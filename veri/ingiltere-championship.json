@@ -1,0 +1,7393 @@
+{
+ "lig": "İngiltere Championship (2. seviye)",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Birmingham",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Charlton",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Coventry City",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Southampton",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Middlesbrough",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Norwich",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Oxford United",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "QPR",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Stoke",
+   "away": "Derby County",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "West Brom",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Sheffield Utd",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Leicester City",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Derby County",
+   "away": "Coventry City",
+   "hg": 3,
+   "ag": 5,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Portsmouth",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Wrexham",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Blackburn",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Bristol City",
+   "away": "Charlton",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Millwall",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Preston NE",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Sheffield Wed",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Swansea",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Watford",
+   "away": "QPR",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Ipswich Town",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Hull City",
+   "away": "Oxford United",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Derby County",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Charlton",
+   "away": "Leicester City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hull City",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Swansea",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Birmingham",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Coventry City",
+   "away": "QPR",
+   "hg": 7,
+   "ag": 1,
+   "hh": 5,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Norwich",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Preston NE",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Sheffield Utd",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Southampton",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "West Brom",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Wrexham",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Leicester City",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Middlesbrough",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "QPR",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Stoke",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Blackburn",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bristol City",
+   "away": "Hull City",
+   "hg": 4,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Ipswich Town",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Millwall",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Oxford United",
+   "away": "Coventry City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Portsmouth",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Sheffield Wed",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Watford",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Ipswich Town",
+   "away": "Sheffield Utd",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Charlton",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Oxford United",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Preston NE",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Coventry City",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Sheffield Wed",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Stoke",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Swansea",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Watford",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "West Brom",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Wrexham",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Southampton",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Middlesbrough",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Birmingham",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Leicester City",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "QPR",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Derby County",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Hull City",
+   "away": "Southampton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Norwich",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Portsmouth",
+   "away": "Sheffield Wed",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Sheffield Utd",
+   "away": "Charlton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Bristol City",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Millwall",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "West Brom",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Coventry City",
+   "away": "Birmingham",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Swansea",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Wrexham",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Charlton",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ipswich Town",
+   "away": "Portsmouth",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Oxford United",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Preston NE",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Sheffield Wed",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Southampton",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Stoke",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Watford",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Birmingham",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Blackburn",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Bristol City",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Hull City",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Leicester City",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Middlesbrough",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Sheffield Utd",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Derby County",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Millwall",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Norwich",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "QPR",
+   "away": "Oxford United",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Wrexham",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Blackburn",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Hull City",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Sheffield Wed",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Bristol City",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Derby County",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Millwall",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Portsmouth",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Preston NE",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Swansea",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Watford",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Ipswich Town",
+   "away": "Norwich",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Middlesbrough",
+   "away": "Ipswich Town",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Oxford United",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "QPR",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Southampton",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Birmingham",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Charlton",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Coventry City",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Norwich",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Sheffield Utd",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "West Brom",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Leicester City",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Blackburn",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Derby County",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Hull City",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Ipswich Town",
+   "away": "Charlton",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Millwall",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Portsmouth",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Preston NE",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Bristol City",
+   "away": "Southampton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Swansea",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Watford",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Wrexham",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Sheffield Wed",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Preston NE",
+   "away": "Sheffield Utd",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Coventry City",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ipswich Town",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Portsmouth",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Blackburn",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Bristol City",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Derby County",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Hull City",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Middlesbrough",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Millwall",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sheffield Wed",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Swansea",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Wrexham",
+   "away": "Coventry City",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Leicester City",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Norwich",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "West Brom",
+   "away": "Sheffield Wed",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Birmingham",
+   "away": "Portsmouth",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Charlton",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Oxford United",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "QPR",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Sheffield Utd",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Southampton",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Stoke",
+   "away": "Bristol City",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Watford",
+   "away": "Middlesbrough",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Birmingham",
+   "away": "Millwall",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Bristol City",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Charlton",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Derby County",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Ipswich Town",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Leicester City",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Oxford United",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Coventry City",
+   "away": "Sheffield Utd",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Preston NE",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "QPR",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Sheffield Wed",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Portsmouth",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Watford",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Blackburn",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Hull City",
+   "away": "Portsmouth",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Millwall",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Middlesbrough",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Norwich",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sheffield Utd",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Southampton",
+   "away": "Sheffield Wed",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Stoke",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Swansea",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "West Brom",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Wrexham",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Preston NE",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Bristol City",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Charlton",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 5
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Coventry City",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Birmingham",
+   "away": "Norwich",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Derby County",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Ipswich Town",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Leicester City",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Oxford United",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Portsmouth",
+   "away": "Millwall",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "QPR",
+   "away": "Hull City",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Sheffield Wed",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Hull City",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Middlesbrough",
+   "away": "Coventry City",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Stoke",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Swansea",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Watford",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Norwich",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Southampton",
+   "away": "Leicester City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Millwall",
+   "away": "Sheffield Wed",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Sheffield Utd",
+   "away": "Portsmouth",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Blackburn",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Wrexham",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "West Brom",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Oxford United",
+   "away": "Ipswich Town",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Leicester City",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Portsmouth",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Stoke",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Coventry City",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Middlesbrough",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Millwall",
+   "away": "Southampton",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Norwich",
+   "away": "QPR",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Sheffield Wed",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "West Brom",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Birmingham",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Blackburn",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Hull City",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Derby County",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Watford",
+   "away": "Norwich",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Bristol City",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ipswich Town",
+   "away": "Coventry City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Preston NE",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "QPR",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Sheffield Utd",
+   "away": "Stoke",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Southampton",
+   "away": "Birmingham",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Swansea",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Blackburn",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Charlton",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Preston NE",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Sheffield Utd",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Southampton",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Swansea",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Watford",
+   "away": "Sheffield Wed",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "QPR",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Bristol City",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Derby County",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Ipswich Town",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Hull City",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "West Brom",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Norwich",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Oxford United",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Stoke",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Birmingham",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Coventry City",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Leicester City",
+   "away": "Ipswich Town",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Middlesbrough",
+   "away": "QPR",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Millwall",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Portsmouth",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Wrexham",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Sheffield Wed",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Swansea",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Blackburn",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Preston NE",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Southampton",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Bristol City",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Charlton",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Derby County",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Hull City",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Ipswich Town",
+   "away": "Sheffield Wed",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "QPR",
+   "away": "Leicester City",
+   "hg": 4,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Sheffield Utd",
+   "away": "Birmingham",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Watford",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Birmingham",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Millwall",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Coventry City",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Leicester City",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Middlesbrough",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Norwich",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Oxford United",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Portsmouth",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Sheffield Wed",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Stoke",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "West Brom",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Wrexham",
+   "away": "Sheffield Utd",
+   "hg": 5,
+   "ag": 3,
+   "hh": 2,
+   "ha": 3
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Leicester City",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Middlesbrough",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Millwall",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Norwich",
+   "away": "Watford",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Oxford United",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Portsmouth",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Sheffield Wed",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Stoke",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "West Brom",
+   "away": "QPR",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Wrexham",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Birmingham",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Blackburn",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Bristol City",
+   "away": "Portsmouth",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Charlton",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Derby County",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Hull City",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Ipswich Town",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Preston NE",
+   "away": "Sheffield Wed",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "QPR",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Southampton",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Swansea",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Watford",
+   "away": "Birmingham",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Sheffield Utd",
+   "away": "Leicester City",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Birmingham",
+   "away": "Coventry City",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "QPR",
+   "away": "Sheffield Wed",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Blackburn",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Bristol City",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Derby County",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Middlesbrough",
+   "away": "Southampton",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Millwall",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Norwich",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Leicester City",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "West Brom",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Coventry City",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Ipswich Town",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Watford",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Charlton",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Oxford United",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Preston NE",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Sheffield Wed",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Southampton",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Stoke",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Wrexham",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Swansea",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Coventry City",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Ipswich Town",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Oxford United",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Preston NE",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Sheffield Wed",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Swansea",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "West Brom",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Charlton",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Wrexham",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Southampton",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Watford",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Stoke",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Derby County",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Middlesbrough",
+   "away": "Preston NE",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Millwall",
+   "away": "Charlton",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Birmingham",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Blackburn",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Bristol City",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Hull City",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Leicester City",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "QPR",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Sheffield Utd",
+   "away": "Ipswich Town",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Portsmouth",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Norwich",
+   "away": "Coventry City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Bristol City",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Leicester City",
+   "away": "Charlton",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sheffield Wed",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Stoke",
+   "away": "Southampton",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Blackburn",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Ipswich Town",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Middlesbrough",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Millwall",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Oxford United",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Portsmouth",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "QPR",
+   "away": "Coventry City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Watford",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Blackburn",
+   "away": "Sheffield Wed",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Hull City",
+   "away": "Watford",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Sheffield Utd",
+   "away": "Oxford United",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Charlton",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Derby County",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Norwich",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Southampton",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Birmingham",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Coventry City",
+   "away": "Oxford United",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Hull City",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Preston NE",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "West Brom",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Wrexham",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Swansea",
+   "away": "Sheffield Wed",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Sheffield Utd",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Leicester City",
+   "away": "Southampton",
+   "hg": 3,
+   "ag": 4,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Oxford United",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Birmingham",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Charlton",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Derby County",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Portsmouth",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Preston NE",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "QPR",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sheffield Wed",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Coventry City",
+   "away": "Middlesbrough",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Charlton",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Bristol City",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Blackburn",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Hull City",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Stoke",
+   "away": "Leicester City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Swansea",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "West Brom",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Middlesbrough",
+   "away": "Oxford United",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Norwich",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Southampton",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Watford",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Wrexham",
+   "away": "Ipswich Town",
+   "hg": 5,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Sheffield Utd",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Hull City",
+   "away": "Derby County",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Middlesbrough",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Swansea",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Watford",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "West Brom",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Wrexham",
+   "away": "Portsmouth",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Blackburn",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Southampton",
+   "away": "QPR",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Millwall",
+   "away": "Birmingham",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Norwich",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Sheffield Utd",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Stoke",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Bristol City",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Derby County",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Leicester City",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Portsmouth",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Charlton",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Coventry City",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ipswich Town",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Oxford United",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Preston NE",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "QPR",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Sheffield Wed",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Birmingham",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Ipswich Town",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Preston NE",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Blackburn",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Hull City",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Bristol City",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Charlton",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Derby County",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Ipswich Town",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Sheffield Utd",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Swansea",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "QPR",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Leicester City",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Millwall",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Portsmouth",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Sheffield Wed",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Wrexham",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Stoke",
+   "away": "Ipswich Town",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Birmingham",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Norwich",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Middlesbrough",
+   "away": "Charlton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Oxford United",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "West Brom",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Coventry City",
+   "away": "Preston NE",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Wrexham",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Coventry City",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Middlesbrough",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Oxford United",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Birmingham",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Leicester City",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Millwall",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Norwich",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sheffield Wed",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Stoke",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "West Brom",
+   "away": "Hull City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Portsmouth",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Watford",
+   "away": "Wrexham",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Southampton",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Preston NE",
+   "away": "Stoke",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Blackburn",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Derby County",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ipswich Town",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Bristol City",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Charlton",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Hull City",
+   "away": "Sheffield Wed",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "QPR",
+   "away": "Portsmouth",
+   "hg": 6,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Sheffield Utd",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Southampton",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Watford",
+   "away": "Leicester City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Swansea",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Middlesbrough",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Norwich",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Oxford United",
+   "away": "Hull City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "QPR",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Sheffield Utd",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Stoke",
+   "away": "Sheffield Wed",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "West Brom",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Birmingham",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Charlton",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Leicester City",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Coventry City",
+   "away": "Derby County",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Portsmouth",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Millwall",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Blackburn",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Bristol City",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Derby County",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Ipswich Town",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Preston NE",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sheffield Wed",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Watford",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Swansea",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Hull City",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Wrexham",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-10",
+   "home": "West Brom",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Coventry City",
+   "away": "Sheffield Wed",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Norwich",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "QPR",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Charlton",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Leicester City",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Oxford United",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sheffield Utd",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Southampton",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Stoke",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Birmingham",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Southampton",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Portsmouth",
+   "away": "Ipswich Town",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Blackburn",
+   "away": "Coventry City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Derby County",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Millwall",
+   "away": "QPR",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Portsmouth",
+   "away": "Leicester City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Bristol City",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hull City",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Preston NE",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sheffield Wed",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Swansea",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Watford",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Wrexham",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Ipswich Town",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Coventry City",
+   "away": "Portsmouth",
+   "hg": 5,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Norwich",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Oxford United",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "QPR",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Southampton",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Stoke",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "West Brom",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Leicester City",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Middlesbrough",
+   "away": "Sheffield Wed",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Birmingham",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Charlton",
+   "away": "Ipswich Town",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Sheffield Utd",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Leicester City",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Charlton",
+   "away": "Hull City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Middlesbrough",
+   "away": "Watford",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "West Brom",
+   "away": "Ipswich Town",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Birmingham",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Norwich",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Oxford United",
+   "away": "Sheffield Wed",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "QPR",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Sheffield Utd",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Stoke",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Coventry City",
+   "away": "Wrexham",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-28",
+   "home": "Southampton",
+   "away": "Ipswich Town",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Blackburn",
+   "away": "Leicester City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Derby County",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Hull City",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Ipswich Town",
+   "away": "QPR",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Millwall",
+   "away": "Oxford United",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Portsmouth",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Preston NE",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Sheffield Wed",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Swansea",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Watford",
+   "away": "Coventry City",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Wrexham",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Hull City",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Middlesbrough",
+   "away": "Southampton",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Millwall",
+   "away": "Hull City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Southampton",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Hull City",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Wolverhampton",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Bolton",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Norwich",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Bristol City",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Middlesbrough",
+   "away": "Lincoln City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Stoke",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Charlton",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Portsmouth",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sheffield Utd",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Watford",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Burnley",
+   "away": "West Ham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Cardiff",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Birmingham",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Lincoln City",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Millwall",
+   "away": "Norwich",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Swansea",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "West Ham",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Derby County",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Preston NE",
+   "away": "Wolverhampton",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Wrexham",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Blackburn",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Southampton",
+   "away": "Stoke",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "QPR",
+   "away": "Bolton",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "West Brom",
+   "away": "Burnley",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Wrexham",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Wolverhampton",
+   "away": "Stoke",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Derby County",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Middlesbrough",
+   "away": "West Brom",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Norwich",
+   "away": "Burnley",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Bolton",
+   "away": "Lincoln City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Bristol City",
+   "away": "Portsmouth",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Southampton",
+   "away": "Millwall",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Charlton",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Blackburn",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Cardiff",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Watford",
+   "away": "West Ham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Preston NE",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "West Ham",
+   "away": "Wolverhampton",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Lincoln City",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Sheffield Utd",
+   "away": "Bolton",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Portsmouth",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Swansea",
+   "away": "Watford",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Stoke",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Birmingham",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Millwall",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "QPR",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "West Brom",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Burnley",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Preston NE",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Stoke",
+   "away": "Charlton",
+   "hg": 4,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Lincoln City",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "QPR",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sheffield Utd",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Portsmouth",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "West Brom",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "West Ham",
+   "away": "Derby County",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Burnley",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Millwall",
+   "away": "Bolton",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Swansea",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Birmingham",
+   "away": "Wolverhampton",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Blackburn",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Southampton",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Watford",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Cardiff",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Wrexham",
+   "away": "Burnley",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Bolton",
+   "away": "West Ham",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Derby County",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Norwich",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Charlton",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "West Ham",
+   "away": "Wrexham",
+   "hg": 6,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Derby County",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Bolton",
+   "away": "Cardiff",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "West Brom",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Southampton",
+   "away": "Bristol City",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Preston NE",
+   "away": "Lincoln City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Blackburn",
+   "away": "Millwall",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Charlton",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Watford",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Swansea",
+   "away": "Burnley",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Middlesbrough",
+   "away": "Norwich",
+   "hg": 4,
+   "ag": 3,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sheffield Utd",
+   "away": "Wolverhampton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Middlesbrough",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Bristol City",
+   "away": "Lincoln City",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Bristol City",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Stoke",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Millwall",
+   "away": "West Ham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Cardiff",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Wrexham",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Burnley",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "QPR",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Portsmouth",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Birmingham",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Lincoln City",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Wolverhampton",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Norwich",
+   "away": "Bolton",
+   "hg": 3,
+   "ag": 4,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "West Ham",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "West Brom",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Swansea",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Charlton",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Sheffield Utd",
+   "away": "Lincoln City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Watford",
+   "away": "Burnley",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Derby County",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Blackburn",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Bolton",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Preston NE",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Middlesbrough",
+   "away": "Wolverhampton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Southampton",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Wolverhampton",
+   "away": "Bolton",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Wrexham",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Millwall",
+   "away": "Swansea",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Cardiff",
+   "away": "Watford",
+   "hg": 5,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Burnley",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Bristol City",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Birmingham",
+   "away": "Preston NE",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Stoke",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Portsmouth",
+   "away": "Sheffield Utd",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Norwich",
+   "away": "Southampton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "QPR",
+   "away": "Derby County",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Lincoln City",
+   "away": "West Ham",
+   "hg": 0,
+   "ag": 6,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Burnley",
+   "away": "Wolverhampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Millwall",
+   "away": "Lincoln City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Middlesbrough",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Watford",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Norwich",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Southampton",
+   "away": "Bolton",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Bristol City",
+   "away": "Sheffield Utd",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Birmingham",
+   "away": "QPR",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Derby County",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Swansea",
+   "away": "West Ham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "West Brom",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Wrexham",
+   "away": "Preston NE",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Wolverhampton",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Bolton",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sheffield Utd",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Charlton",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Portsmouth",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Cardiff",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "QPR",
+   "away": "Swansea",
+   "hg": 5,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Stoke",
+   "away": "Bristol City",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Preston NE",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Lincoln City",
+   "away": "Burnley",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "West Ham",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Blackburn",
+   "away": "Wrexham",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Wolverhampton",
+   "away": "Watford",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Sheffield Utd",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Stoke",
+   "away": "Preston NE",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Norwich",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Lincoln City",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Wolverhampton",
+   "away": "Cardiff",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "West Ham",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Swansea",
+   "away": "Blackburn",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bolton",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Middlesbrough",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Burnley",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Millwall",
+   "away": "Derby County",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Southampton",
+   "away": "QPR",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "QPR",
+   "away": "Burnley",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Derby County",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Blackburn",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Watford",
+   "away": "Lincoln City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Charlton",
+   "away": "Bolton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Portsmouth",
+   "away": "Swansea",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Preston NE",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-03",
+   "home": "West Brom",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Birmingham",
+   "away": "Millwall",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Cardiff",
+   "away": "West Ham",
+   "hg": 3,
+   "ag": 3,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Wrexham",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Bristol City",
+   "away": "Wolverhampton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Derby County",
+   "away": "Bolton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Wrexham",
+   "away": "Wolverhampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Portsmouth",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Bristol City",
+   "away": "Norwich",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "QPR",
+   "away": "Lincoln City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Cardiff",
+   "away": "Burnley",
+   "hg": 5,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Charlton",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Watford",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Blackburn",
+   "away": "West Ham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "West Brom",
+   "away": "Millwall",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Preston NE",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Birmingham",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Southampton",
+   "away": "Derby County",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Norwich",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Millwall",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Sheffield Utd",
+   "away": "Watford",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Swansea",
+   "away": "West Brom",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Middlesbrough",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Bolton",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Stoke",
+   "away": "Birmingham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Lincoln City",
+   "away": "Wrexham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "West Ham",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Wolverhampton",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Burnley",
+   "away": "Blackburn",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Cardiff",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Middlesbrough",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Portsmouth",
+   "away": "West Ham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Sheffield Utd",
+   "away": "Southampton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Charlton",
+   "away": "Lincoln City",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Bristol City",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Norwich",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Wolverhampton",
+   "away": "Derby County",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Watford",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Bolton",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Burnley",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Stoke",
+   "away": "Millwall",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Southampton",
+   "away": "Middlesbrough",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Blackburn",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Lincoln City",
+   "away": "Wolverhampton",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Preston NE",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Wrexham",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "QPR",
+   "away": "Sheffield Utd",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Millwall",
+   "away": "Burnley",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Birmingham",
+   "away": "Bolton",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Derby County",
+   "away": "Watford",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "West Ham",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "West Brom",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Swansea",
+   "away": "Cardiff",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Sheffield Utd",
+   "away": "West Ham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Bristol City",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Bolton",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Watford",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Middlesbrough",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Cardiff",
+   "away": "Lincoln City",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Norwich",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Charlton",
+   "away": "Birmingham",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Wolverhampton",
+   "away": "Southampton",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Portsmouth",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Stoke",
+   "away": "QPR",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Burnley",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Blackburn",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "West Brom",
+   "away": "Cardiff",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Wrexham",
+   "away": "Charlton",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Millwall",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Swansea",
+   "away": "Bolton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "QPR",
+   "away": "Wolverhampton",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "West Ham",
+   "away": "Middlesbrough",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Birmingham",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Preston NE",
+   "away": "Portsmouth",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Lincoln City",
+   "away": "Stoke",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Derby County",
+   "away": "Bristol City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Southampton",
+   "away": "Burnley",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Bolton",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Preston NE",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "QPR",
+   "away": "Watford",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Stoke",
+   "away": "West Brom",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Charlton",
+   "away": "Swansea",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "West Ham",
+   "away": "Bristol City",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Blackburn",
+   "away": "Derby County",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Portsmouth",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Sheffield Utd",
+   "away": "Burnley",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Wolverhampton",
+   "away": "Millwall",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cardiff",
+   "away": "Southampton",
+   "hg": 4,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lincoln City",
+   "away": "Norwich",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "West Brom",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Bristol City",
+   "away": "Cardiff",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Millwall",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Birmingham",
+   "away": "West Ham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Swansea",
+   "away": "Preston NE",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Watford",
+   "away": "Bolton",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Norwich",
+   "away": "Wolverhampton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Burnley",
+   "away": "Stoke",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Derby County",
+   "away": "Lincoln City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Wrexham",
+   "away": "QPR",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Southampton",
+   "away": "Blackburn",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  }
+ ]
+}

@@ -1,0 +1,4947 @@
+{
+ "lig": "La Liga",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-15",
+   "home": "Girona",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Villarreal",
+   "away": "Real Oviedo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Mallorca",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Alavés",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Valencia",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Celta",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Athletic",
+   "away": "Sevilla FC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Espanyol",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Elche",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Real Betis",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Mallorca",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Atleti",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Levante",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Osasuna",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Real Sociedad",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Villarreal",
+   "away": "Girona",
+   "hg": 5,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Real Oviedo",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Athletic",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Sevilla FC",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-27",
+   "home": "Celta",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Elche",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Valencia",
+   "away": "Getafe",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Alavés",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Real Oviedo",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Girona",
+   "away": "Sevilla FC",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Real Madrid",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Celta",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Real Betis",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Espanyol",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Rayo Vallecano",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Sevilla FC",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Getafe",
+   "away": "Real Oviedo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Athletic",
+   "away": "Alavés",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Atleti",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Celta",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Levante",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Osasuna",
+   "away": "Rayo Vallecano",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Barça",
+   "away": "Valencia",
+   "hg": 6,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Espanyol",
+   "away": "Mallorca",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Real Betis",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Girona",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Real Madrid",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Villarreal",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Alavés",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Valencia",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Rayo Vallecano",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Mallorca",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Elche",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Barça",
+   "away": "Getafe",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Athletic",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Espanyol",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Levante",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Sevilla FC",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Getafe",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Atleti",
+   "away": "Rayo Vallecano",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Real Sociedad",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Osasuna",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Real Oviedo",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Girona",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Getafe",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Atleti",
+   "away": "Real Madrid",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Mallorca",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Villarreal",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Rayo Vallecano",
+   "away": "Sevilla FC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Elche",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Barça",
+   "away": "Real Sociedad",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Real Betis",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Valencia",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Osasuna",
+   "away": "Getafe",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Real Oviedo",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Girona",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Athletic",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Real Madrid",
+   "away": "Villarreal",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Alavés",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sevilla FC",
+   "away": "Barça",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Espanyol",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Real Sociedad",
+   "away": "Rayo Vallecano",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Celta",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Real Oviedo",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Sevilla FC",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Barça",
+   "away": "Girona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Villarreal",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Atleti",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Elche",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Celta",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Levante",
+   "away": "Rayo Vallecano",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Getafe",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Alavés",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Real Sociedad",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Girona",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Espanyol",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Athletic",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Valencia",
+   "away": "Villarreal",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Mallorca",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Real Madrid",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Osasuna",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Rayo Vallecano",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Real Betis",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Getafe",
+   "away": "Girona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Atleti",
+   "away": "Sevilla FC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Real Sociedad",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Real Madrid",
+   "away": "Valencia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Levante",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Alavés",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Barça",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Real Betis",
+   "away": "Mallorca",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Real Oviedo",
+   "away": "Osasuna",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Elche",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Girona",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sevilla FC",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Atleti",
+   "away": "Levante",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Espanyol",
+   "away": "Villarreal",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Athletic",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Rayo Vallecano",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Valencia",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Mallorca",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Celta",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 4,
+   "hh": 2,
+   "ha": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Valencia",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Alavés",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Barça",
+   "away": "Athletic",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Osasuna",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Villarreal",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Real Oviedo",
+   "away": "Rayo Vallecano",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Real Betis",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Getafe",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Espanyol",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Getafe",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Mallorca",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Barça",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Levante",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Atleti",
+   "away": "Real Oviedo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Real Sociedad",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sevilla FC",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Celta",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Girona",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Rayo Vallecano",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Barça",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Athletic",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Real Oviedo",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Villarreal",
+   "away": "Getafe",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Alavés",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Real Betis",
+   "away": "Barça",
+   "hg": 3,
+   "ag": 5,
+   "hh": 1,
+   "ha": 4
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Athletic",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Elche",
+   "away": "Girona",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Valencia",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Espanyol",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Real Madrid",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Osasuna",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Real Sociedad",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Atleti",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Mallorca",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Barça",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Getafe",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Sevilla FC",
+   "away": "Real Oviedo",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Celta",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Alavés",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Rayo Vallecano",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Valencia",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Real Oviedo",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Levante",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Osasuna",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Real Madrid",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Girona",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Villarreal",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Elche",
+   "away": "Rayo Vallecano",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Real Betis",
+   "away": "Getafe",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Athletic",
+   "away": "Espanyol",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Rayo Vallecano",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Celta",
+   "away": "Valencia",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Osasuna",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Elche",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Espanyol",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Sevilla FC",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Real Madrid",
+   "away": "Real Betis",
+   "hg": 5,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Alavés",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Mallorca",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Real Sociedad",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Getafe",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Real Oviedo",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Villarreal",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Girona",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Valencia",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Rayo Vallecano",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Levante",
+   "away": "Espanyol",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Sevilla FC",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Espanyol",
+   "away": "Girona",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Real Madrid",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Mallorca",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Osasuna",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Real Betis",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Getafe",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Atleti",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Celta",
+   "away": "Rayo Vallecano",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Real Sociedad",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Elche",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Levante",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Rayo Vallecano",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Sevilla FC",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Villarreal",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Atleti",
+   "away": "Mallorca",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Barça",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Real Sociedad",
+   "away": "Celta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Alavés",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Girona",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Espanyol",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Real Oviedo",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Levante",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Elche",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Real Madrid",
+   "away": "Rayo Vallecano",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Real Betis",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Getafe",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Athletic",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Mallorca",
+   "away": "Sevilla FC",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Celta",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Barça",
+   "away": "Mallorca",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Real Sociedad",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Alavés",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Athletic",
+   "away": "Levante",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sevilla FC",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Atleti",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Valencia",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Villarreal",
+   "away": "Espanyol",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Elche",
+   "away": "Osasuna",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Espanyol",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Getafe",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sevilla FC",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Real Madrid",
+   "away": "Real Sociedad",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Real Oviedo",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Rayo Vallecano",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Levante",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Mallorca",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Girona",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Levante",
+   "away": "Villarreal",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Athletic",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Real Sociedad",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Real Betis",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Osasuna",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Atleti",
+   "away": "Espanyol",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Getafe",
+   "away": "Sevilla FC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Barça",
+   "away": "Levante",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Celta",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Villarreal",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Alavés",
+   "away": "Girona",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Levante",
+   "away": "Alavés",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Rayo Vallecano",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Barça",
+   "away": "Villarreal",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Mallorca",
+   "away": "Real Sociedad",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Real Oviedo",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Elche",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Real Betis",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Girona",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Rayo Vallecano",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Celta",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Osasuna",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Levante",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Atleti",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Athletic",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Villarreal",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Getafe",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sevilla FC",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Valencia",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Espanyol",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Alavés",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Girona",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Atleti",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Real Oviedo",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Real Madrid",
+   "away": "Elche",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Mallorca",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Barça",
+   "away": "Sevilla FC",
+   "hg": 5,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Real Betis",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Rayo Vallecano",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Elche",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Levante",
+   "away": "Real Oviedo",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Osasuna",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Sevilla FC",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Barça",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Celta",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 4,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Athletic",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Real Madrid",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Rayo Vallecano",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Real Sociedad",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Mallorca",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Real Betis",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Atleti",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Getafe",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Valencia",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Real Oviedo",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Alavés",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Girona",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Real Madrid",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Real Sociedad",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Elche",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Barça",
+   "away": "Espanyol",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sevilla FC",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Osasuna",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Mallorca",
+   "away": "Rayo Vallecano",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Celta",
+   "away": "Real Oviedo",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Athletic",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Levante",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Athletic",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Mallorca",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Real Madrid",
+   "away": "Alavés",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Girona",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Elche",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Barça",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Levante",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Rayo Vallecano",
+   "away": "Espanyol",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Real Oviedo",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Real Betis",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Alavés",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Getafe",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Valencia",
+   "away": "Girona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Atleti",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Rayo Vallecano",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Real Oviedo",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Osasuna",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Villarreal",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Espanyol",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Girona",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Villarreal",
+   "away": "Levante",
+   "hg": 5,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Valencia",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Alavés",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Osasuna",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Celta",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Getafe",
+   "away": "Rayo Vallecano",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Real Betis",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Espanyol",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Sevilla FC",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Levante",
+   "away": "Osasuna",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Elche",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Sevilla FC",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Atleti",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Real Sociedad",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Mallorca",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Athletic",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Real Oviedo",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Barça",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Rayo Vallecano",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Celta",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Real Betis",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Osasuna",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Espanyol",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Villarreal",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Alavés",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Getafe",
+   "away": "Mallorca",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Valencia",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Girona",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Real Madrid",
+   "away": "Real Oviedo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Athletic",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Atleti",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Elche",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Levante",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Rayo Vallecano",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Real Sociedad",
+   "away": "Valencia",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Real Oviedo",
+   "away": "Alavés",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Osasuna",
+   "away": "Espanyol",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sevilla FC",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Barça",
+   "away": "Real Betis",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Alavés",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Real Betis",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Celta",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Espanyol",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Getafe",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Mallorca",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Real Madrid",
+   "away": "Athletic",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Valencia",
+   "away": "Barça",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Girona",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Villarreal",
+   "away": "Atleti",
+   "hg": 5,
+   "ag": 1,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Alavés",
+   "away": "Getafe",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sevilla FC",
+   "away": "Rayo Vallecano",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Santander",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Espanyol",
+   "away": "Levante",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Deportivo",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Atleti",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Rayo Vallecano",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Real Betis",
+   "away": "Real Sociedad",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Athletic",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Valencia",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Espanyol",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Atleti",
+   "away": "Villarreal",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Getafe",
+   "away": "Santander",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Elche",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Osasuna",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Málaga",
+   "away": "Deportivo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Valencia",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Real Madrid",
+   "away": "Real Sociedad",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Celta",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Barça",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Santander",
+   "away": "Elche",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Alavés",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Levante",
+   "away": "Real Betis",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Real Sociedad",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Sevilla FC",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Real Madrid",
+   "away": "Málaga",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Deportivo",
+   "away": "Valencia",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Celta",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Osasuna",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Barça",
+   "away": "Rayo Vallecano",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Real Sociedad",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Real Betis",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Athletic",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rayo Vallecano",
+   "away": "Santander",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Villarreal",
+   "away": "Deportivo",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Valencia",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Alavés",
+   "away": "Osasuna",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Málaga",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Espanyol",
+   "away": "Sevilla FC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Getafe",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Elche",
+   "away": "Real Sociedad",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Sevilla FC",
+   "away": "Valencia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Santander",
+   "away": "Alavés",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Osasuna",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Athletic",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Real Madrid",
+   "away": "Rayo Vallecano",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Celta",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Levante",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Getafe",
+   "away": "Deportivo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Real Sociedad",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Villarreal",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Rayo Vallecano",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Alavés",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Deportivo",
+   "away": "Sevilla FC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Atleti",
+   "away": "Osasuna",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Barça",
+   "away": "Santander",
+   "hg": 7,
+   "ag": 2,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Real Betis",
+   "away": "Getafe",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Málaga",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Espanyol",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Osasuna",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Athletic",
+   "away": "Alavés",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Celta",
+   "away": "Santander",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sevilla FC",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Getafe",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Atleti",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Deportivo",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Villarreal",
+   "away": "Levante",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Valencia",
+   "away": "Real Sociedad",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Málaga",
+   "away": "Espanyol",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Alavés",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Barça",
+   "away": "Getafe",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Real Madrid",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Elche",
+   "away": "Celta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Real Sociedad",
+   "away": "Deportivo",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Real Betis",
+   "away": "Osasuna",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Santander",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Levante",
+   "away": "Sevilla FC",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Deportivo",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Espanyol",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Villarreal",
+   "away": "Elche",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Real Betis",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 5,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Valencia",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Osasuna",
+   "away": "Santander",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Celta",
+   "away": "Alavés",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Málaga",
+   "away": "Real Sociedad",
+   "hg": 2,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Real Madrid",
+   "away": "Sevilla FC",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Getafe",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Levante",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Alavés",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Rayo Vallecano",
+   "away": "Elche",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Santander",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Valencia",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Atleti",
+   "away": "Deportivo",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Athletic",
+   "away": "Getafe",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Celta",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Real Sociedad",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Barça",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Sevilla FC",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Villarreal",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Levante",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Rayo Vallecano",
+   "away": "Celta",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Real Betis",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Barça",
+   "away": "Alavés",
+   "hg": 6,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Getafe",
+   "away": "Sevilla FC",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Santander",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Elche",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Athletic",
+   "away": "Real Sociedad",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Deportivo",
+   "away": "Osasuna",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Sevilla FC",
+   "away": "Alavés",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Málaga",
+   "away": "Santander",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Espanyol",
+   "away": "Deportivo",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Osasuna",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Valencia",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Elche",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Real Sociedad",
+   "away": "Rayo Vallecano",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Celta",
+   "away": "Levante",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Villarreal",
+   "away": "Getafe",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Atleti",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Athletic",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Alavés",
+   "away": "Deportivo",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Rayo Vallecano",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Sevilla FC",
+   "away": "Real Betis",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Real Madrid",
+   "away": "Celta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Barça",
+   "away": "Villarreal",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Santander",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Osasuna",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Getafe",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Levante",
+   "away": "Elche",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Levante",
+   "away": "Santander",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Real Betis",
+   "away": "Rayo Vallecano",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Málaga",
+   "away": "Athletic",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Elche",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Real Madrid",
+   "away": "Alavés",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Deportivo",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Celta",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Real Sociedad",
+   "away": "Sevilla FC",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Real Sociedad",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Barça",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Alavés",
+   "away": "Espanyol",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Santander",
+   "away": "Deportivo",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Rayo Vallecano",
+   "away": "Levante",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Barça",
+   "away": "Celta",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Osasuna",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Athletic",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Getafe",
+   "away": "Valencia",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Atleti",
+   "away": "Real Betis",
+   "hg": 5,
+   "ag": 6,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Sevilla FC",
+   "away": "Málaga",
+   "hg": 6,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Rayo Vallecano",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Elche",
+   "away": "Sevilla FC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Levante",
+   "away": "Alavés",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Villarreal",
+   "away": "Rayo Vallecano",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Málaga",
+   "away": "Barça",
+   "hg": 0,
+   "ag": 6,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Real Betis",
+   "away": "Santander",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Atleti",
+   "away": "Valencia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Deportivo",
+   "away": "Athletic",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Sociedad",
+   "away": "Getafe",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Espanyol",
+   "away": "Celta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sevilla FC",
+   "away": "Santander",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Barça",
+   "away": "Real Sociedad",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Celta",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Alavés",
+   "away": "Elche",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  }
+ ]
+}

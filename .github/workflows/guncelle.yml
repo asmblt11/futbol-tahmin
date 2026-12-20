@@ -1,0 +1,60 @@
+name: Günlük veri güncelleme ve yayın
+
+on:
+  schedule:
+    - cron: '0 3 * * *'   # her gün 03:00 UTC (Türkiye saati 06:00)
+  workflow_dispatch: {}    # elle de başlatılabilir
+  push:
+    branches: [main]
+    paths: ['index.html', '.github/workflows/guncelle.yml']
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Güncel sezon sonuçlarını çek
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+        run: node fetch.mjs --guncel
+
+      - name: Değişen veriyi depoya kaydet
+        run: |
+          git config user.name "veri-botu"
+          git config user.email "veri-botu@users.noreply.github.com"
+          git add veri
+          if git diff --cached --quiet; then
+            echo "Veri değişmedi."
+          else
+            git commit -m "Günlük veri güncellemesi"
+            git push
+          fi
+
+      - name: Yayın klasörünü hazırla
+        run: |
+          mkdir -p _site/veri
+          cp index.html _site/
+          cp veri/veri.js _site/veri/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,3921 @@
+{
+ "lig": "Portekiz Primeira Liga",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Casa Pia",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "CD Nacional",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Arouca",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Famalicão",
+   "away": "Santa Clara",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Braga",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Moreirense",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Estoril Praia",
+   "away": "Amadora",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Porto",
+   "away": "Vitória SC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "AVS",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Tondela",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Vitória SC",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Amadora",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Rio Ave",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Alverca",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Santa Clara",
+   "away": "Moreirense",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sporting CP",
+   "away": "Arouca",
+   "hg": 6,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Gil Vicente",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Moreirense",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "CD Nacional",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Arouca",
+   "away": "Rio Ave",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "SL Benfica",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Famalicão",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Porto",
+   "away": "Casa Pia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Braga",
+   "away": "AVS",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Amadora",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Gil Vicente",
+   "away": "Moreirense",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Casa Pia",
+   "away": "CD Nacional",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "AVS",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Vitória SC",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Sporting CP",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Tondela",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Alverca",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Santa Clara",
+   "away": "Amadora",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Rio Ave",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Estoril Praia",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Alverca",
+   "away": "Tondela",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "SL Benfica",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Moreirense",
+   "away": "Rio Ave",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Estoril Praia",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Porto",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Famalicão",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Amadora",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Braga",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Rio Ave",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Santa Clara",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "CD Nacional",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "AVS",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vitória SC",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Tondela",
+   "away": "Amadora",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Gil Vicente",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Casa Pia",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Sporting CP",
+   "away": "Moreirense",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "SL Benfica",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "SL Benfica",
+   "away": "Gil Vicente",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Moreirense",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Santa Clara",
+   "away": "Tondela",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Amadora",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Estoril Praia",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Alverca",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Braga",
+   "away": "CD Nacional",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Famalicão",
+   "away": "Rio Ave",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Arouca",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Casa Pia",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Gil Vicente",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "CD Nacional",
+   "away": "Moreirense",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "AVS",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Vitória SC",
+   "away": "Santa Clara",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Arouca",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Rio Ave",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sporting CP",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Porto",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Santa Clara",
+   "away": "AVS",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Amadora",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "SL Benfica",
+   "away": "Arouca",
+   "hg": 5,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Estoril Praia",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Famalicão",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Tondela",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Braga",
+   "away": "Casa Pia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Moreirense",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Sporting CP",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "CD Nacional",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Casa Pia",
+   "away": "Amadora",
+   "hg": 3,
+   "ag": 5,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Rio Ave",
+   "away": "Estoril Praia",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Vitória SC",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "AVS",
+   "away": "Tondela",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Arouca",
+   "away": "Moreirense",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Porto",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Gil Vicente",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Estoril Praia",
+   "away": "Arouca",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Alverca",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Tondela",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Santa Clara",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "AVS",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Amadora",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Famalicão",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Braga",
+   "away": "Moreirense",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "SL Benfica",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Vitória SC",
+   "away": "AVS",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Casa Pia",
+   "away": "Alverca",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Moreirense",
+   "away": "Famalicão",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "CD Nacional",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Gil Vicente",
+   "away": "Tondela",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Rio Ave",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sporting CP",
+   "away": "Amadora",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Porto",
+   "away": "Estoril Praia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Arouca",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-12-05",
+   "home": "SL Benfica",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Santa Clara",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "AVS",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Famalicão",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Estoril Praia",
+   "away": "Moreirense",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Alverca",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Amadora",
+   "away": "Arouca",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Tondela",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Vitória SC",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Casa Pia",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Rio Ave",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Sporting CP",
+   "away": "AVS",
+   "hg": 6,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Famalicão",
+   "away": "Estoril Praia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Moreirense",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Arouca",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "CD Nacional",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Braga",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Porto",
+   "away": "Amadora",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Estoril Praia",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Gil Vicente",
+   "away": "Rio Ave",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Amadora",
+   "away": "Moreirense",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "AVS",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Tondela",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Santa Clara",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Alverca",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-22",
+   "home": "SL Benfica",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-23",
+   "home": "Vitória SC",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Famalicão",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Estoril Praia",
+   "away": "Alverca",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Casa Pia",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Arouca",
+   "away": "Gil Vicente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Braga",
+   "away": "SL Benfica",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Sporting CP",
+   "away": "Rio Ave",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Porto",
+   "away": "AVS",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Gil Vicente",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Vitória SC",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Tondela",
+   "away": "Arouca",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "SL Benfica",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Amadora",
+   "away": "Braga",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "AVS",
+   "away": "Moreirense",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Santa Clara",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Alverca",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "CD Nacional",
+   "away": "Santa Clara",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Moreirense",
+   "away": "Tondela",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Sporting CP",
+   "away": "Casa Pia",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Gil Vicente",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "AVS",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Rio Ave",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Santa Clara",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Tondela",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Vitória SC",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Amadora",
+   "away": "Estoril Praia",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Casa Pia",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Moreirense",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Arouca",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Estoril Praia",
+   "away": "Vitória SC",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "CD Nacional",
+   "away": "Rio Ave",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Famalicão",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "SL Benfica",
+   "away": "Amadora",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Braga",
+   "away": "Alverca",
+   "hg": 5,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Porto",
+   "away": "Gil Vicente",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Vitória SC",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Santa Clara",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Rio Ave",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Alverca",
+   "away": "Amadora",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Gil Vicente",
+   "away": "Famalicão",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Sporting CP",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Tondela",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "AVS",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Casa Pia",
+   "away": "Porto",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Moreirense",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Amadora",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Estoril Praia",
+   "away": "Tondela",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Arouca",
+   "away": "Vitória SC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "CD Nacional",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Braga",
+   "away": "Rio Ave",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "SL Benfica",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Famalicão",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Porto",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Santa Clara",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Tondela",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Casa Pia",
+   "away": "Arouca",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Vitória SC",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Gil Vicente",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "CD Nacional",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "AVS",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sporting CP",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Rio Ave",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Amadora",
+   "away": "Tondela",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Alverca",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Arouca",
+   "away": "CD Nacional",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "SL Benfica",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Moreirense",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Braga",
+   "away": "Vitória SC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Estoril Praia",
+   "away": "Gil Vicente",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Porto",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Famalicão",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Porto",
+   "away": "Arouca",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Sporting CP",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "AVS",
+   "away": "Amadora",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "CD Nacional",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Vitória SC",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Tondela",
+   "away": "Santa Clara",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Casa Pia",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Rio Ave",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Gil Vicente",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Famalicão",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Alverca",
+   "away": "AVS",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Moreirense",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Braga",
+   "away": "Sporting CP",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Estoril Praia",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Amadora",
+   "away": "Gil Vicente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "SL Benfica",
+   "away": "Porto",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Santa Clara",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Tondela",
+   "away": "Rio Ave",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Vitória SC",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Gil Vicente",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Arouca",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "CD Nacional",
+   "away": "Estoril Praia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "AVS",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Rio Ave",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Porto",
+   "away": "Moreirense",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Amadora",
+   "away": "Casa Pia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Moreirense",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Famalicão",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Santa Clara",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "SL Benfica",
+   "away": "Vitória SC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Tondela",
+   "away": "AVS",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Estoril Praia",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Alverca",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Braga",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Gil Vicente",
+   "away": "AVS",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Vitória SC",
+   "away": "Tondela",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "hg": 4,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "CD Nacional",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Rio Ave",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Moreirense",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Porto",
+   "away": "Famalicão",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Arouca",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Casa Pia",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Famalicão",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "AVS",
+   "away": "Vitória SC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Santa Clara",
+   "away": "Rio Ave",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Amadora",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Alverca",
+   "away": "Casa Pia",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Braga",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "SL Benfica",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Estoril Praia",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Tondela",
+   "away": "Gil Vicente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Rio Ave",
+   "away": "AVS",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "CD Nacional",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Casa Pia",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gil Vicente",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Arouca",
+   "away": "Amadora",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Sporting CP",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Porto",
+   "away": "Tondela",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Braga",
+   "away": "Famalicão",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Moreirense",
+   "away": "Estoril Praia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Casa Pia",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Alverca",
+   "away": "Arouca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Tondela",
+   "away": "CD Nacional",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "SL Benfica",
+   "away": "Moreirense",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Vitória SC",
+   "away": "Rio Ave",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Estoril Praia",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Santa Clara",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Amadora",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "AVS",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Gil Vicente",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-29",
+   "home": "Sporting CP",
+   "away": "Tondela",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "CD Nacional",
+   "away": "AVS",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Moreirense",
+   "away": "Amadora",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Arouca",
+   "away": "Santa Clara",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Famalicão",
+   "away": "SL Benfica",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Porto",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Casa Pia",
+   "away": "Tondela",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Braga",
+   "away": "Estoril Praia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Rio Ave",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Sporting CP",
+   "away": "Vitória SC",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "AVS",
+   "away": "Porto",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Alverca",
+   "away": "Estoril Praia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Vitória SC",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Tondela",
+   "away": "Moreirense",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Amadora",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Rio Ave",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Santa Clara",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "SL Benfica",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Moreirense",
+   "away": "AVS",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Porto",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "CD Nacional",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Casa Pia",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Arouca",
+   "away": "Tondela",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Braga",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Famalicão",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Sporting CP",
+   "away": "Gil Vicente",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Estoril Praia",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Estoril Praia",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Marítimo",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Vitória SC",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Amadora",
+   "away": "Sporting CP",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Porto",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Moreirense",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Gil Vicente",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "SL Benfica",
+   "away": "Acad. Viseu",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Santa Clara",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Sporting CP",
+   "away": "Vitória SC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Alverca",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Acad. Viseu",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Rio Ave",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "CD Nacional",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Arouca",
+   "away": "Moreirense",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Famalicão",
+   "away": "Marítimo",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Casa Pia",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 7,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Marítimo",
+   "away": "Acad. Viseu",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Estoril Praia",
+   "away": "Rio Ave",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sporting CP",
+   "away": "Alverca",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Vitória SC",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Santa Clara",
+   "away": "Famalicão",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Porto",
+   "away": "Arouca",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Gil Vicente",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Rio Ave",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Alverca",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Arouca",
+   "away": "Marítimo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Acad. Viseu",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "CD Nacional",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Casa Pia",
+   "away": "Moreirense",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Famalicão",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "SL Benfica",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Braga",
+   "away": "Vitória SC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Porto",
+   "away": "Moreirense",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Amadora",
+   "away": "Famalicão",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Alverca",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Marítimo",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sporting CP",
+   "away": "CD Nacional",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Santa Clara",
+   "away": "Rio Ave",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Vitória SC",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Gil Vicente",
+   "away": "Acad. Viseu",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Estoril Praia",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Moreirense",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Amadora",
+   "away": "Braga",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "CD Nacional",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Casa Pia",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Acad. Viseu",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "SL Benfica",
+   "away": "Gil Vicente",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Arouca",
+   "away": "Santa Clara",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Famalicão",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Rio Ave",
+   "away": "Amadora",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Moreirense",
+   "away": "Marítimo",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Braga",
+   "away": "Estoril Praia",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "CD Nacional",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Gil Vicente",
+   "away": "Marítimo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Alverca",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sporting CP",
+   "away": "Arouca",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Vitória SC",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Amadora",
+   "away": "Acad. Viseu",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Santa Clara",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Estoril Praia",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Porto",
+   "away": "SL Benfica",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Moreirense",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Braga",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Marítimo",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Casa Pia",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Acad. Viseu",
+   "away": "Estoril Praia",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Rio Ave",
+   "away": "CD Nacional",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "SL Benfica",
+   "away": "Vitória SC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Arouca",
+   "away": "Amadora",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Famalicão",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Braga",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Vitória SC",
+   "away": "Marítimo",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Amadora",
+   "away": "Casa Pia",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Alverca",
+   "away": "Arouca",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Gil Vicente",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Estoril Praia",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Rio Ave",
+   "away": "Famalicão",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "CD Nacional",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sporting CP",
+   "away": "Acad. Viseu",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Santa Clara",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Casa Pia",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Moreirense",
+   "away": "Amadora",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Porto",
+   "away": "Estoril Praia",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Arouca",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Marítimo",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Acad. Viseu",
+   "away": "Rio Ave",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Braga",
+   "away": "Famalicão",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "SL Benfica",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Gil Vicente",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Famalicão",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Alverca",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Sporting CP",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Santa Clara",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "CD Nacional",
+   "away": "Acad. Viseu",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Vitória SC",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Rio Ave",
+   "away": "Braga",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Amadora",
+   "away": "SL Benfica",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Marítimo",
+   "away": "CD Nacional",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Moreirense",
+   "away": "Santa Clara",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Arouca",
+   "away": "Rio Ave",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Acad. Viseu",
+   "away": "Alverca",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Vitória SC",
+   "away": "Amadora",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Gil Vicente",
+   "away": "Estoril Praia",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Porto",
+   "away": "Sporting CP",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Casa Pia",
+   "away": "Braga",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-30",
+   "home": "SL Benfica",
+   "away": "Famalicão",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Sporting CP",
+   "away": "Marítimo",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "CD Nacional",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Santa Clara",
+   "away": "Porto",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Braga",
+   "away": "Arouca",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Amadora",
+   "away": "Gil Vicente",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Estoril Praia",
+   "away": "Vitória SC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Famalicão",
+   "away": "Acad. Viseu",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Acad. Viseu",
+   "away": "Arouca",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Estoril Praia",
+   "away": "Santa Clara",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Marítimo",
+   "away": "Rio Ave",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Gil Vicente",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Casa Pia",
+   "away": "CD Nacional",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Moreirense",
+   "away": "Famalicão",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Vitória SC",
+   "away": "Alverca",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Porto",
+   "away": "Amadora",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-14",
+   "home": "SL Benfica",
+   "away": "Braga",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "CD Nacional",
+   "away": "Moreirense",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Amadora",
+   "away": "Marítimo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  }
+ ]
+}

@@ -1,0 +1,3968 @@
+{
+ "lig": "Türkiye TFF 1. Lig",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Ümraniyespor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Erzurumspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Hatayspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Iğdır",
+   "away": "Sarıyer",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "İstanbulspor",
+   "away": "Serik Belediyespor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Bandırmaspor",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Bodrum",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Boluspor",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Çorum",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Esenler Erokspor",
+   "away": "Adana Demirspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Serik Belediyespor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Adana Demirspor",
+   "away": "Çorum",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Ankara Keçiörengücü",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Pendikspor",
+   "away": "Bandırmaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Sarıyer",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Manisa",
+   "away": "Hatayspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sakaryaspor",
+   "away": "Iğdır",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sivasspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Vanspor FK",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Amed",
+   "away": "Erzurumspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Çorum",
+   "away": "Sarıyer",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Bandırmaspor",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Bodrum",
+   "away": "Sakaryaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Esenler Erokspor",
+   "away": "Serik Belediyespor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Iğdır",
+   "away": "Vanspor FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Amed",
+   "away": "Sivasspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Boluspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Erzurumspor",
+   "away": "Pendikspor",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Ümraniyespor",
+   "away": "Hatayspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "İstanbulspor",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Sarıyer",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Vanspor FK",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hatayspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Manisa",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Sakaryaspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Ümraniyespor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Adana Demirspor",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 8
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Ankara Keçiörengücü",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Pendikspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Serik Belediyespor",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Bodrum",
+   "away": "Adana Demirspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Esenler Erokspor",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Boluspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Çorum",
+   "away": "Vanspor FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "İstanbulspor",
+   "away": "Ümraniyespor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Sivasspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Amed",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Bandırmaspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Iğdır",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Erzurumspor",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Hatayspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "İstanbulspor",
+   "away": "Çorum",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Serik Belediyespor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Ümraniyespor",
+   "away": "Iğdır",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Adana Demirspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Ankara Keçiörengücü",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Manisa",
+   "away": "Esenler Erokspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vanspor FK",
+   "away": "Sivasspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Sakaryaspor",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Sarıyer",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Boluspor",
+   "away": "Ümraniyespor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Çorum",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Iğdır",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Bandırmaspor",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Bodrum",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Esenler Erokspor",
+   "away": "İstanbulspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Erzurumspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Amed",
+   "away": "Sarıyer",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Pendikspor",
+   "away": "Sakaryaspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Sivasspor",
+   "away": "Adana Demirspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Esenler Erokspor",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ümraniyespor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Hatayspor",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "İstanbulspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Manisa",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Serik Belediyespor",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Adana Demirspor",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Ankara Keçiörengücü",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Vanspor FK",
+   "away": "Amed",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Boluspor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Çorum",
+   "away": "Manisa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Amed",
+   "away": "Ankara Keçiörengücü",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Bandırmaspor",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Erzurumspor",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Pendikspor",
+   "away": "Adana Demirspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Bodrum",
+   "away": "Hatayspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Iğdır",
+   "away": "İstanbulspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sarıyer",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sivasspor",
+   "away": "Serik Belediyespor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Ümraniyespor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Adana Demirspor",
+   "away": "Sakaryaspor",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Hatayspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Manisa",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Vanspor FK",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Esenler Erokspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Iğdır",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Ankara Keçiörengücü",
+   "away": "Sivasspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "İstanbulspor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Serik Belediyespor",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Erzurumspor",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Sivasspor",
+   "away": "Hatayspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Adana Demirspor",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Pendikspor",
+   "away": "Serik Belediyespor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sakaryaspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sarıyer",
+   "away": "Manisa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Amed",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Bandırmaspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Bodrum",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Çorum",
+   "away": "Boluspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Hatayspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Ankara Keçiörengücü",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Serik Belediyespor",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Ümraniyespor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Boluspor",
+   "away": "Bodrum",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "İstanbulspor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Manisa",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Vanspor FK",
+   "away": "Sakaryaspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Esenler Erokspor",
+   "away": "Çorum",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Iğdır",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Bodrum",
+   "away": "İstanbulspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Sarıyer",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Amed",
+   "away": "Hatayspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Bandırmaspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sakaryaspor",
+   "away": "Serik Belediyespor",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sivasspor",
+   "away": "Manisa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Adana Demirspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 2,
+   "ag": 7
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Çorum",
+   "away": "Iğdır",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Erzurumspor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Pendikspor",
+   "away": "Ümraniyespor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Manisa",
+   "away": "Adana Demirspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Bandırmaspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Boluspor",
+   "away": "Amed",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Hatayspor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "İstanbulspor",
+   "away": "Sakaryaspor",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Esenler Erokspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Iğdır",
+   "away": "Erzurumspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Ümraniyespor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Vanspor FK",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Serik Belediyespor",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Amed",
+   "away": "Esenler Erokspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Pendikspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Erzurumspor",
+   "away": "İstanbulspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Ankara Keçiörengücü",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Sakaryaspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Vanspor FK",
+   "away": "Serik Belediyespor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Bodrum",
+   "away": "Çorum",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sarıyer",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sivasspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Adana Demirspor",
+   "away": "Hatayspor",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Esenler Erokspor",
+   "away": "Sakaryaspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Serik Belediyespor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ümraniyespor",
+   "away": "Amed",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Boluspor",
+   "away": "Erzurumspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Iğdır",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "İstanbulspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Manisa",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Bandırmaspor",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Çorum",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Hatayspor",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Adana Demirspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Amed",
+   "away": "Bandırmaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Sarıyer",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Serik Belediyespor",
+   "away": "Manisa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Sivasspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Erzurumspor",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Ankara Keçiörengücü",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Pendikspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Vanspor FK",
+   "away": "Ümraniyespor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Sakaryaspor",
+   "away": "Hatayspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Esenler Erokspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Bandırmaspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Boluspor",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Iğdır",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Manisa",
+   "away": "Ankara Keçiörengücü",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Çorum",
+   "away": "Sakaryaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Hatayspor",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "İstanbulspor",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Ümraniyespor",
+   "away": "Adana Demirspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Bodrum",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Sakaryaspor",
+   "away": "Manisa",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Pendikspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Sarıyer",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Sivasspor",
+   "away": "Bandırmaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Vanspor FK",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Amed",
+   "away": "Iğdır",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Erzurumspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Ankara Keçiörengücü",
+   "away": "Ümraniyespor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Serik Belediyespor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Adana Demirspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Amed",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Vanspor FK",
+   "away": "Boluspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Adana Demirspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Sakaryaspor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Serik Belediyespor",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Ankara Keçiörengücü",
+   "away": "Hatayspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Pendikspor",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Sarıyer",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Sivasspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Manisa",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Çorum",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Bandırmaspor",
+   "away": "Pendikspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Esenler Erokspor",
+   "away": "Vanspor FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hatayspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Boluspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Erzurumspor",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Ümraniyespor",
+   "away": "Serik Belediyespor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Bodrum",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Iğdır",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "İstanbulspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Adana Demirspor",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Ankara Keçiörengücü",
+   "away": "Boluspor",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Pendikspor",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Serik Belediyespor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Vanspor FK",
+   "away": "Iğdır",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Hatayspor",
+   "away": "Ümraniyespor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Manisa",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Sarıyer",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Sivasspor",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Sakaryaspor",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "İstanbulspor",
+   "away": "Hatayspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Bodrum",
+   "away": "Serik Belediyespor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Çorum",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Erzurumspor",
+   "away": "Sarıyer",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Iğdır",
+   "away": "Manisa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Amed",
+   "away": "Adana Demirspor",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Bandırmaspor",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Boluspor",
+   "away": "Sakaryaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Sivasspor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Esenler Erokspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Hatayspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Pendikspor",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Sarıyer",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Vanspor FK",
+   "away": "Çorum",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Adana Demirspor",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Ankara Keçiörengücü",
+   "away": "Bandırmaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Manisa",
+   "away": "Boluspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Serik Belediyespor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Ümraniyespor",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Sakaryaspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Boluspor",
+   "away": "Hatayspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Çorum",
+   "away": "İstanbulspor",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Esenler Erokspor",
+   "away": "Manisa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Iğdır",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Bandırmaspor",
+   "away": "Serik Belediyespor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Bodrum",
+   "away": "Ankara Keçiörengücü",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Erzurumspor",
+   "away": "Adana Demirspor",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sivasspor",
+   "away": "Vanspor FK",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Amed",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Pendikspor",
+   "away": "Sarıyer",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Hatayspor",
+   "away": "Iğdır",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "İstanbulspor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Ümraniyespor",
+   "away": "Boluspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Ankara Keçiörengücü",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Manisa",
+   "away": "Bandırmaspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Serik Belediyespor",
+   "away": "Çorum",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Adana Demirspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Sakaryaspor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Sarıyer",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Vanspor FK",
+   "away": "Bodrum",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Boluspor",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Iğdır",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Bandırmaspor",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Bodrum",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Çorum",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Erzurumspor",
+   "away": "Serik Belediyespor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Amed",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Pendikspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Sarıyer",
+   "away": "Adana Demirspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Sivasspor",
+   "away": "Sakaryaspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Esenler Erokspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "İstanbulspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hatayspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ankara Keçiörengücü",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Vanspor FK",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Adana Demirspor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Sakaryaspor",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Serik Belediyespor",
+   "away": "Sivasspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Ümraniyespor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Manisa",
+   "away": "Çorum",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Pendikspor",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Sakaryaspor",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Sarıyer",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Amed",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Bandırmaspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Çorum",
+   "away": "Hatayspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Erzurumspor",
+   "away": "Manisa",
+   "hg": 8,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Sivasspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Bodrum",
+   "away": "Esenler Erokspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Boluspor",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Manisa",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Serik Belediyespor",
+   "away": "Pendikspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Vanspor FK",
+   "away": "Adana Demirspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Hatayspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-11",
+   "home": "İstanbulspor",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Ankara Keçiörengücü",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Ümraniyespor",
+   "away": "Erzurumspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Boluspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Esenler Erokspor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Iğdır",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Adana Demirspor",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Pendikspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Amed",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Erzurumspor",
+   "away": "Hatayspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sakaryaspor",
+   "away": "Vanspor FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sarıyer",
+   "away": "Ankara Keçiörengücü",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sivasspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Bandırmaspor",
+   "away": "Iğdır",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Bodrum",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Çorum",
+   "away": "Esenler Erokspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Boluspor",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ankara Keçiörengücü",
+   "away": "Adana Demirspor",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Manisa",
+   "away": "Sivasspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Serik Belediyespor",
+   "away": "Sakaryaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ümraniyespor",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Esenler Erokspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Hatayspor",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Iğdır",
+   "away": "Çorum",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "İstanbulspor",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Vanspor FK",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Adana Demirspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bodrum",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Çorum",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Pendikspor",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Erzurumspor",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ankara Keçiörengücü",
+   "away": "Vanspor FK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sakaryaspor",
+   "away": "İstanbulspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sarıyer",
+   "away": "Serik Belediyespor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Amed",
+   "away": "Boluspor",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Sivasspor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Bandırmaspor",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Çorum",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Hatayspor",
+   "away": "Adana Demirspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Manisa",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Iğdır",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Serik Belediyespor",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Ümraniyespor",
+   "away": "Sakaryaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-09",
+   "home": "Boluspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-09",
+   "home": "Esenler Erokspor",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-09",
+   "home": "İstanbulspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Bodrum",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Pendikspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sarıyer",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Adana Demirspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Ankara Keçiörengücü",
+   "away": "Serik Belediyespor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Vanspor FK",
+   "away": "Manisa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Amed",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Erzurumspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Sakaryaspor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Sivasspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hatayspor",
+   "away": "Sakaryaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Bandırmaspor",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Bodrum",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Boluspor",
+   "away": "Adana Demirspor",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Çorum",
+   "away": "Sivasspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Esenler Erokspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Iğdır",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "İstanbulspor",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Manisa",
+   "away": "Serik Belediyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Ümraniyespor",
+   "away": "Vanspor FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Adana Demirspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Serik Belediyespor",
+   "away": "Hatayspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Vanspor FK",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Amed",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Erzurumspor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Ankara Keçiörengücü",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Pendikspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sakaryaspor",
+   "away": "Çorum",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sarıyer",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sivasspor",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Boluspor",
+   "away": "Serik Belediyespor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Hatayspor",
+   "away": "Vanspor FK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "İstanbulspor",
+   "away": "Adana Demirspor",
+   "hg": 8,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Manisa",
+   "away": "Sakaryaspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bandırmaspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bodrum",
+   "away": "Sarıyer",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Çorum",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Esenler Erokspor",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Iğdır",
+   "away": "Amed",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Ümraniyespor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Boluspor",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Sivasspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Antalyaspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Ümraniyespor",
+   "away": "Mardin 1969",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Bandırmaspor",
+   "away": "İstanbulspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Bodrum",
+   "away": "Bursaspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Sarıyer",
+   "away": "Muğlaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Vanspor",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Iğdır",
+   "away": "Fatih Karagümrük",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Pendikspor",
+   "away": "Batman Petrolspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Esenler Erokspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Bursaspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "İstanbulspor",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Fatih Karagümrük",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Manisa",
+   "away": "Vanspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Kayserispor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Ankara Keçiörengücü",
+   "away": "Pendikspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Mardin 1969",
+   "away": "Antalyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Muğlaspor",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Batman Petrolspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Fatih Karagümrük",
+   "away": "Bursaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Antalyaspor",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Ümraniyespor",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Bodrum",
+   "away": "Muğlaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Iğdır",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Boluspor",
+   "away": "Mardin 1969",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Bandırmaspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sarıyer",
+   "away": "Batman Petrolspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Vanspor",
+   "away": "İstanbulspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Sivasspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Antalyaspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Ankara Keçiörengücü",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Pendikspor",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Muğlaspor",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Kayserispor",
+   "away": "Bursaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "İstanbulspor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Mardin 1969",
+   "away": "Vanspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Batman Petrolspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Manisa",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Esenler Erokspor",
+   "away": "Iğdır",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Boluspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Ümraniyespor",
+   "away": "Muğlaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Bandırmaspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Sarıyer",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Sivasspor",
+   "away": "Mardin 1969",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Fatih Karagümrük",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Vanspor",
+   "away": "Batman Petrolspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Bursaspor",
+   "away": "İstanbulspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Bodrum",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Iğdır",
+   "away": "Manisa",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Bandırmaspor",
+   "away": "Boluspor",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Ankara Keçiörengücü",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Pendikspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Antalyaspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Batman Petrolspor",
+   "away": "Fatih Karagümrük",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Muğlaspor",
+   "away": "Vanspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "İstanbulspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Manisa",
+   "away": "Bursaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Mardin 1969",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Esenler Erokspor",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Sarıyer",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Boluspor",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Ümraniyespor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Bodrum",
+   "away": "Batman Petrolspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Vanspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sivasspor",
+   "away": "Muğlaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Bursaspor",
+   "away": "Esenler Erokspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Fatih Karagümrük",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Iğdır",
+   "away": "Mardin 1969",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Kayserispor",
+   "away": "İstanbulspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Bandırmaspor",
+   "away": "Ümraniyespor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Muğlaspor",
+   "away": "Iğdır",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Ankara Keçiörengücü",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sarıyer",
+   "away": "Boluspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Batman Petrolspor",
+   "away": "Bursaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Esenler Erokspor",
+   "away": "Fatih Karagümrük",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Antalyaspor",
+   "away": "Vanspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Manisa",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Pendikspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Mardin 1969",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Sivasspor",
+   "away": "Pendikspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Ümraniyespor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Bodrum",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Vanspor",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Kayserispor",
+   "away": "Manisa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Boluspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "İstanbulspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Iğdır",
+   "away": "Batman Petrolspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Bursaspor",
+   "away": "Mardin 1969",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Fatih Karagümrük",
+   "away": "Muğlaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Bandırmaspor",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Pendikspor",
+   "away": "Vanspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Sarıyer",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Antalyaspor",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Ankara Keçiörengücü",
+   "away": "Iğdır",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Batman Petrolspor",
+   "away": "İstanbulspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-15",
+   "home": "Manisa",
+   "away": "Esenler Erokspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-15",
+   "home": "Mardin 1969",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-15",
+   "home": "Muğlaspor",
+   "away": "Bursaspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Sivasspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Bodrum",
+   "away": "Bandırmaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Kayserispor",
+   "away": "Batman Petrolspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "İstanbulspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Vanspor",
+   "away": "Ümraniyespor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Iğdır",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Bursaspor",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Fatih Karagümrük",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Manisa",
+   "away": "Muğlaspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Esenler Erokspor",
+   "away": "Mardin 1969",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Boluspor",
+   "away": "Vanspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Ümraniyespor",
+   "away": "Sivasspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Bandırmaspor",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sarıyer",
+   "away": "Fatih Karagümrük",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Muğlaspor",
+   "away": "İstanbulspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Antalyaspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Ankara Keçiörengücü",
+   "away": "Bursaspor",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Pendikspor",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Batman Petrolspor",
+   "away": "Esenler Erokspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Mardin 1969",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Esenler Erokspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bursaspor",
+   "away": "Bandırmaspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Fatih Karagümrük",
+   "away": "Pendikspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Manisa",
+   "away": "Batman Petrolspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Vanspor",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Sivasspor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "İstanbulspor",
+   "away": "Mardin 1969",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Bodrum",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Iğdır",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Kayserispor",
+   "away": "Muğlaspor",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Antalyaspor",
+   "away": "Bursaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Sarıyer",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Ankara Keçiörengücü",
+   "away": "Manisa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Pendikspor",
+   "away": "İstanbulspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Vanspor",
+   "away": "Sivasspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Muğlaspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Boluspor",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Ümraniyespor",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Bandırmaspor",
+   "away": "Fatih Karagümrük",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Mardin 1969",
+   "away": "Batman Petrolspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Iğdır",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Kayserispor",
+   "away": "Sarıyer",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "İstanbulspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Fatih Karagümrük",
+   "away": "Boluspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Mardin 1969",
+   "away": "Bandırmaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Bursaspor",
+   "away": "Sivasspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Manisa",
+   "away": "Pendikspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Batman Petrolspor",
+   "away": "Muğlaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Esenler Erokspor",
+   "away": "Antalyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Bodrum",
+   "away": "Vanspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Ümraniyespor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Sarıyer",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Sivasspor",
+   "away": "Bodrum",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Bandırmaspor",
+   "away": "Batman Petrolspor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Vanspor",
+   "away": "Bursaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Muğlaspor",
+   "away": "Mardin 1969",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Antalyaspor",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Boluspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Ankara Keçiörengücü",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Pendikspor",
+   "away": "Iğdır",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "İstanbulspor",
+   "away": "Ümraniyespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Manisa",
+   "away": "Bandırmaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Kayserispor",
+   "away": "Bodrum",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Bursaspor",
+   "away": "Boluspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Batman Petrolspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Muğlaspor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Fatih Karagümrük",
+   "away": "Vanspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Esenler Erokspor",
+   "away": "Pendikspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Iğdır",
+   "away": "Sivasspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Ümraniyespor",
+   "away": "Boluspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Antalyaspor",
+   "away": "Manisa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Sivasspor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Bodrum",
+   "away": "Iğdır",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ankara Keçiörengücü",
+   "away": "Mardin 1969",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Pendikspor",
+   "away": "Muğlaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Boluspor",
+   "away": "İstanbulspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Ümraniyespor",
+   "away": "Batman Petrolspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Bandırmaspor",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Sarıyer",
+   "away": "Bursaspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Vanspor",
+   "away": "Esenler Erokspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-17",
+   "home": "Mardin 1969",
+   "away": "Sarıyer",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Bursaspor",
+   "away": "Ümraniyespor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Kayserispor",
+   "away": "Boluspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Fatih Karagümrük",
+   "away": "Bodrum",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Batman Petrolspor",
+   "away": "Antalyaspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "İstanbulspor",
+   "away": "Sivasspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Muğlaspor",
+   "away": "Ankara Keçiörengücü",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Iğdır",
+   "away": "Vanspor",
+   "hg": 2,
+   "ag": 0
+  }
+ ]
+}

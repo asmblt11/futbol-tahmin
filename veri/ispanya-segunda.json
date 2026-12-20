@@ -1,0 +1,4689 @@
+{
+ "lig": "İspanya Segunda División",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-15",
+   "home": "Burgos",
+   "away": "Cultural Leonesa",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Real Valladolid",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Granada",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Racing de Santander",
+   "away": "Castellón",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Málaga",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Las Palmas",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Cádiz",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Real Sociedad B",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Huesca",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Almería",
+   "away": "Albacete",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Sporting de Gijón",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Leganés",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Castellón",
+   "away": "Real Valladolid",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Eibar",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Mirandés",
+   "away": "Huesca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Ceuta",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Real Zaragoza",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Málaga",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Deportivo de La Coruña",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cultural Leonesa",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Córdoba",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Albacete",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Real Sociedad B",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Sporting de Gijón",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Castellón",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Racing de Santander",
+   "away": "Ceuta",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Real Valladolid",
+   "away": "Córdoba",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Granada",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "FC Andorra",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Las Palmas",
+   "away": "Málaga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Cádiz",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Leganés",
+   "away": "Deportivo de La Coruña",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Huesca",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Albacete",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Córdoba",
+   "away": "Castellón",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Málaga",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Real Zaragoza",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Deportivo de La Coruña",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Real Sociedad B",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Almería",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Ceuta",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Burgos",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Cultural Leonesa",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Eibar",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Las Palmas",
+   "away": "Real Sociedad B",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Real Valladolid",
+   "away": "Almería",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Cádiz",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Mirandés",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Huesca",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Granada",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sporting de Gijón",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Racing de Santander",
+   "away": "Cultural Leonesa",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Castellón",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "FC Andorra",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Real Zaragoza",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Deportivo de La Coruña",
+   "away": "Huesca",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Almería",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cultural Leonesa",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Leganés",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "FC Andorra",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Córdoba",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Ceuta",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Málaga",
+   "away": "Cádiz",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Albacete",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Eibar",
+   "away": "Real Sociedad B",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Burgos",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Mirandés",
+   "away": "Real Zaragoza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Racing de Santander",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Las Palmas",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Eibar",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Burgos",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Real Sociedad B",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Cádiz",
+   "away": "Ceuta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Real Valladolid",
+   "away": "Cultural Leonesa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Sporting de Gijón",
+   "away": "Albacete",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Huesca",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Leganés",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Deportivo de La Coruña",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Granada",
+   "away": "Real Sociedad B",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "FC Andorra",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Huesca",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Racing de Santander",
+   "away": "Málaga",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Real Zaragoza",
+   "away": "Córdoba",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Castellón",
+   "away": "Sporting de Gijón",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Real Valladolid",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Las Palmas",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Cultural Leonesa",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Granada",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Mirandés",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Real Sociedad B",
+   "away": "FC Andorra",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Almería",
+   "away": "Real Zaragoza",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Sporting de Gijón",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cádiz",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Albacete",
+   "away": "Ceuta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Málaga",
+   "away": "Deportivo de La Coruña",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Burgos",
+   "away": "Real Valladolid",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Eibar",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Córdoba",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "FC Andorra",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Real Zaragoza",
+   "away": "Cultural Leonesa",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Ceuta",
+   "away": "Mirandés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Leganés",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Real Valladolid",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Las Palmas",
+   "away": "Eibar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Castellón",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Racing de Santander",
+   "away": "Deportivo de La Coruña",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Córdoba",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Cádiz",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Huesca",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Granada",
+   "away": "Cádiz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Eibar",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Albacete",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Mirandés",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Burgos",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cultural Leonesa",
+   "away": "Ceuta",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sporting de Gijón",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Almería",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Deportivo de La Coruña",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Málaga",
+   "away": "FC Andorra",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Racing de Santander",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Albacete",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Cultural Leonesa",
+   "away": "Mirandés",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Leganés",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Almería",
+   "away": "Eibar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "FC Andorra",
+   "away": "Cádiz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Real Zaragoza",
+   "away": "Deportivo de La Coruña",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sporting de Gijón",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Castellón",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Córdoba",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Real Valladolid",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Real Sociedad B",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Mirandés",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Málaga",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Huesca",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Eibar",
+   "away": "Albacete",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Deportivo de La Coruña",
+   "away": "Cultural Leonesa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Real Sociedad B",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Granada",
+   "away": "Real Zaragoza",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Las Palmas",
+   "away": "Racing de Santander",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Cádiz",
+   "away": "Real Valladolid",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Burgos",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Real Valladolid",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Racing de Santander",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Castellón",
+   "away": "Real Sociedad B",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Albacete",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Mirandés",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Sporting de Gijón",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Almería",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Córdoba",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Ceuta",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Real Zaragoza",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Cultural Leonesa",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Las Palmas",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Eibar",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Granada",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "FC Andorra",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Leganés",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cádiz",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Burgos",
+   "away": "Racing de Santander",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Deportivo de La Coruña",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Huesca",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Málaga",
+   "away": "Mirandés",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Real Sociedad B",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Ceuta",
+   "away": "Almería",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Sporting de Gijón",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Ceuta",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Real Valladolid",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Cultural Leonesa",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Almería",
+   "away": "Huesca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Albacete",
+   "away": "Deportivo de La Coruña",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Castellón",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Córdoba",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Mirandés",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Real Zaragoza",
+   "away": "Leganés",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Racing de Santander",
+   "away": "Eibar",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Real Sociedad B",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Huesca",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-06",
+   "home": "FC Andorra",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Cádiz",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Eibar",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Granada",
+   "away": "Ceuta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Deportivo de La Coruña",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Leganés",
+   "away": "Córdoba",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Málaga",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Las Palmas",
+   "away": "Mirandés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Burgos",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Cultural Leonesa",
+   "away": "Huesca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Racing de Santander",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Sporting de Gijón",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Córdoba",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Real Valladolid",
+   "away": "FC Andorra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Deportivo de La Coruña",
+   "away": "Real Sociedad B",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Real Zaragoza",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Almería",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Albacete",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Ceuta",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Castellón",
+   "away": "Mirandés",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Eibar",
+   "away": "Real Valladolid",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Las Palmas",
+   "away": "Cultural Leonesa",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Huesca",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "FC Andorra",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Leganés",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Mirandés",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Málaga",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Granada",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Cádiz",
+   "away": "Castellón",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Burgos",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Real Sociedad B",
+   "away": "Ceuta",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Eibar",
+   "away": "Mirandés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Real Valladolid",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Cultural Leonesa",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Córdoba",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Castellón",
+   "away": "Huesca",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Almería",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Sporting de Gijón",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Albacete",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Deportivo de La Coruña",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Real Zaragoza",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Ceuta",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Cádiz",
+   "away": "Sporting de Gijón",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Racing de Santander",
+   "away": "Real Zaragoza",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Burgos",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Real Sociedad B",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Las Palmas",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Mirandés",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "FC Andorra",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Leganés",
+   "away": "Real Valladolid",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Málaga",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Granada",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Huesca",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Castellón",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Cultural Leonesa",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Almería",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Real Zaragoza",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Ceuta",
+   "away": "Real Valladolid",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Mirandés",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Córdoba",
+   "away": "Málaga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Albacete",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Burgos",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Racing de Santander",
+   "away": "Las Palmas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Granada",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Málaga",
+   "away": "Burgos",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Leganés",
+   "away": "Real Sociedad B",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Real Valladolid",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cádiz",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Las Palmas",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Sporting de Gijón",
+   "away": "Mirandés",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Real Zaragoza",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Deportivo de La Coruña",
+   "away": "Racing de Santander",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Eibar",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "FC Andorra",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Ceuta",
+   "away": "Cultural Leonesa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Real Sociedad B",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Albacete",
+   "away": "Real Zaragoza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Burgos",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cultural Leonesa",
+   "away": "Deportivo de La Coruña",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Córdoba",
+   "away": "Real Valladolid",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Eibar",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Granada",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Castellón",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Almería",
+   "away": "Ceuta",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Huesca",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Mirandés",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Leganés",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Real Zaragoza",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "FC Andorra",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Las Palmas",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Real Valladolid",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Deportivo de La Coruña",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Cádiz",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sporting de Gijón",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Málaga",
+   "away": "Cultural Leonesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Racing de Santander",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Almería",
+   "away": "FC Andorra",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Córdoba",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Granada",
+   "away": "Real Valladolid",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cultural Leonesa",
+   "away": "Real Zaragoza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Burgos",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Eibar",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Albacete",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Huesca",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Mirandés",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Castellón",
+   "away": "Deportivo de La Coruña",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Real Sociedad B",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Ceuta",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Las Palmas",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Almería",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Leganés",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Huesca",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Deportivo de La Coruña",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Racing de Santander",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Sporting de Gijón",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "FC Andorra",
+   "away": "Real Zaragoza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Málaga",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Cádiz",
+   "away": "Real Sociedad B",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Ceuta",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Albacete",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Castellón",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Real Valladolid",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Real Zaragoza",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Granada",
+   "away": "Málaga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cultural Leonesa",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Eibar",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Real Sociedad B",
+   "away": "Deportivo de La Coruña",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Mirandés",
+   "away": "Ceuta",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Sporting de Gijón",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Córdoba",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Cádiz",
+   "away": "Real Zaragoza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Huesca",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Real Sociedad B",
+   "away": "Castellón",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Burgos",
+   "away": "Mirandés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Málaga",
+   "away": "Real Valladolid",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Deportivo de La Coruña",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Racing de Santander",
+   "away": "Córdoba",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Las Palmas",
+   "away": "Ceuta",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Leganés",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "FC Andorra",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Almería",
+   "away": "Cultural Leonesa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Mirandés",
+   "away": "Cádiz",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Ceuta",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Real Zaragoza",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Cultural Leonesa",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Real Valladolid",
+   "away": "Leganés",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Córdoba",
+   "away": "Real Sociedad B",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Eibar",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sporting de Gijón",
+   "away": "Castellón",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Granada",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Málaga",
+   "away": "Huesca",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Albacete",
+   "away": "Las Palmas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Huesca",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "FC Andorra",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cádiz",
+   "away": "Málaga",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Racing de Santander",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Deportivo de La Coruña",
+   "away": "Real Zaragoza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Leganés",
+   "away": "Ceuta",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Las Palmas",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Mirandés",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Real Sociedad B",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Burgos",
+   "away": "Córdoba",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Castellón",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Córdoba",
+   "away": "Mirandés",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Granada",
+   "away": "Huesca",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Málaga",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Albacete",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Ceuta",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Sporting de Gijón",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Real Valladolid",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Eibar",
+   "away": "Las Palmas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Real Zaragoza",
+   "away": "Racing de Santander",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Cultural Leonesa",
+   "away": "FC Andorra",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Almería",
+   "away": "Real Sociedad B",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Deportivo de La Coruña",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Real Valladolid",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Mirandés",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Racing de Santander",
+   "away": "Sporting de Gijón",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Burgos",
+   "away": "Ceuta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-01",
+   "home": "FC Andorra",
+   "away": "Málaga",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Huesca",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Castellón",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Real Sociedad B",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Leganés",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Las Palmas",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cádiz",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Deportivo de La Coruña",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Albacete",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cultural Leonesa",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Eibar",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Real Zaragoza",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Las Palmas",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "FC Andorra",
+   "away": "Racing de Santander",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Almería",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sporting de Gijón",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Castellón",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Ceuta",
+   "away": "Real Sociedad B",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Málaga",
+   "away": "Las Palmas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Burgos",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Córdoba",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Leganés",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Huesca",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Mirandés",
+   "away": "Castellón",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Racing de Santander",
+   "away": "Almería",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Granada",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Cádiz",
+   "away": "FC Andorra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Real Valladolid",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Las Palmas",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Real Sociedad B",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cultural Leonesa",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Real Zaragoza",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Castellón",
+   "away": "Burgos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Eibar",
+   "away": "Huesca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Sporting de Gijón",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Albacete",
+   "away": "Granada",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "FC Andorra",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Almería",
+   "away": "Málaga",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Deportivo de La Coruña",
+   "away": "Mirandés",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Albacete",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Málaga",
+   "away": "Castellón",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Burgos",
+   "away": "Deportivo de La Coruña",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Real Valladolid",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Ceuta",
+   "away": "Racing de Santander",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Mirandés",
+   "away": "Cultural Leonesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Córdoba",
+   "away": "Sporting de Gijón",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Granada",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Huesca",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Leganés",
+   "away": "FC Andorra",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Cádiz",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-01",
+   "home": "FC Andorra",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Deportivo de La Coruña",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Real Zaragoza",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Castellón",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Cultural Leonesa",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Eibar",
+   "away": "Málaga",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Racing de Santander",
+   "away": "Huesca",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Real Sociedad B",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Las Palmas",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sporting de Gijón",
+   "away": "Ceuta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Almería",
+   "away": "Mirandés",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Cádiz",
+   "away": "Deportivo de La Coruña",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Burgos",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Ceuta",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Albacete",
+   "away": "Cultural Leonesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Real Valladolid",
+   "away": "Real Zaragoza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Málaga",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Mirandés",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Leganés",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Córdoba",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "FC Andorra",
+   "away": "Las Palmas",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Huesca",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Córdoba",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Castellón",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Granada",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Almería",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Real Sociedad B",
+   "away": "Mirandés",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Racing de Santander",
+   "away": "Real Valladolid",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Ceuta",
+   "away": "Málaga",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Cultural Leonesa",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Real Zaragoza",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Deportivo de La Coruña",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-18",
+   "home": "Leganés",
+   "away": "Huesca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Huesca",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Las Palmas",
+   "away": "Real Zaragoza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Sporting de Gijón",
+   "away": "Almería",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Cádiz",
+   "away": "Leganés",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Málaga",
+   "away": "Racing de Santander",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Mirandés",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Real Valladolid",
+   "away": "Deportivo de La Coruña",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Cultural Leonesa",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "FC Andorra",
+   "away": "Ceuta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Eibar",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Albacete",
+   "away": "Real Sociedad B",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Granada",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Ceuta",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Real Sociedad B",
+   "away": "Cultural Leonesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Real Zaragoza",
+   "away": "Málaga",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Córdoba",
+   "away": "Huesca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Burgos",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Racing de Santander",
+   "away": "Cádiz",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Almería",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Castellón",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Deportivo de La Coruña",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Leganés",
+   "away": "Mirandés",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Real Sociedad B",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Real Oviedo",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Cádiz",
+   "away": "Celta Fortuna",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Mallorca",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "FC Andorra",
+   "away": "Ceuta",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Las Palmas",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Eibar",
+   "away": "Tenerife",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Girona",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Burgos",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Almería",
+   "away": "Eldense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Sporting de Gijón",
+   "away": "Sabadell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Córdoba",
+   "away": "Girona",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Real Oviedo",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Albacete",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Eldense",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Ceuta",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Eibar",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Tenerife",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sporting de Gijón",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Castellón",
+   "away": "Sabadell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Granada",
+   "away": "Mallorca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Celta Fortuna",
+   "away": "FC Andorra",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Tenerife",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Leganés",
+   "away": "Eldense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Girona",
+   "away": "Las Palmas",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Albacete",
+   "away": "Real Oviedo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Sabadell",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Córdoba",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Cádiz",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Mallorca",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "FC Andorra",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Celta Fortuna",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Burgos",
+   "away": "Real Sociedad B",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Las Palmas",
+   "away": "Leganés",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Real Valladolid",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sporting de Gijón",
+   "away": "Girona",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Real Sociedad B",
+   "away": "Tenerife",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Eldense",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Ceuta",
+   "away": "Celta Fortuna",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Eibar",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Real Oviedo",
+   "away": "Burgos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Almería",
+   "away": "Cádiz",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Castellón",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Sabadell",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Burgos",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Girona",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Córdoba",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Granada",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Cádiz",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "FC Andorra",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Tenerife",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Real Valladolid",
+   "away": "Real Oviedo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sporting de Gijón",
+   "away": "Eldense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Mallorca",
+   "away": "Sabadell",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Celta Fortuna",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Albacete",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Cádiz",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Castellón",
+   "away": "Tenerife",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "FC Andorra",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Real Sociedad B",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Eldense",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Las Palmas",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Leganés",
+   "away": "Granada",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Almería",
+   "away": "Celta Fortuna",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sabadell",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Ceuta",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Girona",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Granada",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Tenerife",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Celta Fortuna",
+   "away": "Sabadell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Ceuta",
+   "away": "Real Sociedad B",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Eibar",
+   "away": "Las Palmas",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Real Oviedo",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Real Valladolid",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Mallorca",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Burgos",
+   "away": "Eldense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-28",
+   "home": "Leganés",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Eldense",
+   "away": "Real Oviedo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Albacete",
+   "away": "Eibar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Almería",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Cádiz",
+   "away": "Leganés",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Las Palmas",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Girona",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Sporting de Gijón",
+   "away": "Celta Fortuna",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Castellón",
+   "away": "Ceuta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Real Sociedad B",
+   "away": "Granada",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Sabadell",
+   "away": "FC Andorra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Córdoba",
+   "away": "Tenerife",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Celta Fortuna",
+   "away": "Real Sociedad B",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Eldense",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Ceuta",
+   "away": "Sabadell",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Almería",
+   "away": "Leganés",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Cádiz",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Mallorca",
+   "away": "Las Palmas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "FC Andorra",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Real Oviedo",
+   "away": "Eibar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Tenerife",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Real Valladolid",
+   "away": "Albacete",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Burgos",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Leganés",
+   "away": "Córdoba",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Las Palmas",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Eibar",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Sporting de Gijón",
+   "away": "Albacete",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Real Sociedad B",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Girona",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Granada",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Real Valladolid",
+   "away": "Eldense",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Burgos",
+   "away": "Sabadell",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Ceuta",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Celta Fortuna",
+   "away": "Tenerife",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Granada",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Las Palmas",
+   "away": "Real Sociedad B",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Leganés",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Girona",
+   "away": "Celta Fortuna",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Córdoba",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Almería",
+   "away": "Real Oviedo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Albacete",
+   "away": "Eldense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Cádiz",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Castellón",
+   "away": "Sporting de Gijón",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sabadell",
+   "away": "Tenerife",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "FC Andorra",
+   "away": "Burgos",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Eibar",
+   "away": "Almería",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Albacete",
+   "away": "Sabadell",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Celta Fortuna",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Real Sociedad B",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Burgos",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Eldense",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Ceuta",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Real Oviedo",
+   "away": "Las Palmas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Tenerife",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Real Valladolid",
+   "away": "Leganés",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Mallorca",
+   "away": "Cádiz",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Leganés",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Córdoba",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Cádiz",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Burgos",
+   "away": "Celta Fortuna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Girona",
+   "away": "Almería",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sporting de Gijón",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Las Palmas",
+   "away": "Eldense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Sabadell",
+   "away": "Real Sociedad B",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Leganés",
+   "away": "Burgos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Real Oviedo",
+   "away": "Girona",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Real Valladolid",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Almería",
+   "away": "FC Andorra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Mallorca",
+   "away": "Córdoba",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Real Sociedad B",
+   "away": "Sporting de Gijón",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Eibar",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Granada",
+   "away": "Las Palmas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Tenerife",
+   "away": "Ceuta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Eldense",
+   "away": "Sabadell",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-16",
+   "home": "Albacete",
+   "away": "Celta Fortuna",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "FC Andorra",
+   "away": "Leganés",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tenerife",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Castellón",
+   "away": "Eldense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Real Sociedad B",
+   "away": "Cádiz",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Sabadell",
+   "away": "Granada",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Girona",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Córdoba",
+   "away": "Real Oviedo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sporting de Gijón",
+   "away": "Las Palmas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Celta Fortuna",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Burgos",
+   "away": "Albacete",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Ceuta",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Leganés",
+   "away": "Sabadell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Las Palmas",
+   "away": "FC Andorra",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Eibar",
+   "away": "Burgos",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Real Valladolid",
+   "away": "Real Sociedad B",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Albacete",
+   "away": "Tenerife",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Eldense",
+   "away": "Girona",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Granada",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Almería",
+   "away": "Sporting de Gijón",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Cádiz",
+   "away": "Córdoba",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Mallorca",
+   "away": "Castellón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Real Oviedo",
+   "away": "Celta Fortuna",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Tenerife",
+   "away": "Eldense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "FC Andorra",
+   "away": "Real Oviedo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Real Sociedad B",
+   "away": "Leganés",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sabadell",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Girona",
+   "away": "Real Valladolid",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Sporting de Gijón",
+   "away": "Granada",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Castellón",
+   "away": "Almería",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Celta Fortuna",
+   "away": "Mallorca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Ceuta",
+   "away": "Albacete",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Córdoba",
+   "away": "Las Palmas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Burgos",
+   "away": "Cádiz",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Granada",
+   "away": "Tenerife",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Castellón",
+   "away": "Eibar",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "FC Andorra",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Almería",
+   "away": "Albacete",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Las Palmas",
+   "away": "Celta Fortuna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Leganés",
+   "away": "Ceuta",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Real Oviedo",
+   "away": "Real Sociedad B",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cádiz",
+   "away": "Sabadell",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Eibar",
+   "away": "Sporting de Gijón",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Córdoba",
+   "away": "Castellón",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Granada",
+   "away": "Girona",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Valladolid",
+   "away": "Tenerife",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Mallorca",
+   "away": "Burgos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Eldense",
+   "away": "FC Andorra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Almería",
+   "away": "Real Valladolid",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Burgos",
+   "away": "Girona",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Real Sociedad B",
+   "away": "Córdoba",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sabadell",
+   "away": "Las Palmas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Tenerife",
+   "away": "Real Oviedo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Albacete",
+   "away": "Mallorca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Sporting de Gijón",
+   "away": "Leganés",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "FC Andorra",
+   "away": "Cádiz",
+   "hg": 1,
+   "ag": 0
+  }
+ ]
+}

@@ -1,0 +1,4857 @@
+{
+ "lig": "Serie A",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-23",
+   "home": "Genoa",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Sassuolo",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Milan",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Roma",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cagliari",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Como 1907",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Atalanta",
+   "away": "AC Pisa",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Juventus",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Udinese",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Inter",
+   "away": "Torino",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Cremonese",
+   "away": "Sassuolo",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Lecce",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bologna",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Parma",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Napoli",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "AC Pisa",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Genoa",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Torino",
+   "away": "Fiorentina",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Inter",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Lazio",
+   "away": "Verona",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Cagliari",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Juventus",
+   "away": "Inter",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Fiorentina",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Roma",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Atalanta",
+   "away": "Lecce",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "AC Pisa",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sassuolo",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Milan",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Verona",
+   "away": "Cremonese",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Como 1907",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Lecce",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bologna",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Verona",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Udinese",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Lazio",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Torino",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Cremonese",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Fiorentina",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Napoli",
+   "away": "AC Pisa",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Como 1907",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Juventus",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Cagliari",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Sassuolo",
+   "away": "Udinese",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Roma",
+   "away": "Verona",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "AC Pisa",
+   "away": "Fiorentina",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Lecce",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Milan",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Parma",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Genoa",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Verona",
+   "away": "Sassuolo",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Lazio",
+   "away": "Torino",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Parma",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Inter",
+   "away": "Cremonese",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Atalanta",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Udinese",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Fiorentina",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Bologna",
+   "away": "AC Pisa",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Napoli",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Juventus",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "AC Pisa",
+   "away": "Verona",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Torino",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Roma",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Como 1907",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Genoa",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Atalanta",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Milan",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Cremonese",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Milan",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Parma",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Udinese",
+   "away": "Lecce",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Napoli",
+   "away": "Inter",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cremonese",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Torino",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Verona",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sassuolo",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Lazio",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Lecce",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Atalanta",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Roma",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Como 1907",
+   "away": "Verona",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Juventus",
+   "away": "Udinese",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Genoa",
+   "away": "Cremonese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Bologna",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Inter",
+   "away": "Fiorentina",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-30",
+   "home": "Cagliari",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-30",
+   "home": "AC Pisa",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Napoli",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Cremonese",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Verona",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Fiorentina",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Torino",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Parma",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Milan",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Sassuolo",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Lazio",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "AC Pisa",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Como 1907",
+   "away": "Cagliari",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Lecce",
+   "away": "Verona",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Juventus",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Parma",
+   "away": "Milan",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Atalanta",
+   "away": "Sassuolo",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Genoa",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Bologna",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Roma",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Inter",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Udinese",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Fiorentina",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Napoli",
+   "away": "Atalanta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Verona",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cremonese",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Lazio",
+   "away": "Lecce",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Inter",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Torino",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Sassuolo",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Como 1907",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Genoa",
+   "away": "Verona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Parma",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Juventus",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Milan",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Lecce",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "AC Pisa",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Atalanta",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Roma",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Bologna",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Sassuolo",
+   "away": "Fiorentina",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Inter",
+   "away": "Como 1907",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Verona",
+   "away": "Atalanta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Cremonese",
+   "away": "Lecce",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Cagliari",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Lazio",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Napoli",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "AC Pisa",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Udinese",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Torino",
+   "away": "Milan",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Lecce",
+   "away": "AC Pisa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Torino",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Parma",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Atalanta",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Milan",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Fiorentina",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Udinese",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Genoa",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Bologna",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Roma",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Lazio",
+   "away": "Cremonese",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Juventus",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Cagliari",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Sassuolo",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Fiorentina",
+   "away": "Udinese",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Genoa",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Torino",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Lecce",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Udinese",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "AC Pisa",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Milan",
+   "away": "Verona",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Cremonese",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Bologna",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Atalanta",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Roma",
+   "away": "Genoa",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Cagliari",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Como 1907",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Genoa",
+   "away": "AC Pisa",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Juventus",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Atalanta",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Lazio",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Fiorentina",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Verona",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Inter",
+   "away": "Bologna",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-06",
+   "home": "AC Pisa",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Lecce",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Sassuolo",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-07",
+   "home": "Bologna",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-07",
+   "home": "Napoli",
+   "away": "Verona",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-07",
+   "home": "Torino",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-07",
+   "home": "Lazio",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-07",
+   "home": "Parma",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-08",
+   "home": "Cremonese",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-08",
+   "home": "Milan",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Como 1907",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Udinese",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Roma",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Atalanta",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Lecce",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Fiorentina",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Verona",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Inter",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Genoa",
+   "away": "Cagliari",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Juventus",
+   "away": "Cremonese",
+   "hg": 5,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Napoli",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Inter",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Verona",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Como 1907",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "AC Pisa",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Udinese",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Napoli",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Cagliari",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Parma",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Torino",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Milan",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Cremonese",
+   "away": "Verona",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Lazio",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Inter",
+   "away": "AC Pisa",
+   "hg": 6,
+   "ag": 2,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Como 1907",
+   "away": "Torino",
+   "hg": 6,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Lecce",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Sassuolo",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Atalanta",
+   "away": "Parma",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Genoa",
+   "away": "Bologna",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Juventus",
+   "away": "Napoli",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Roma",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Verona",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Lazio",
+   "away": "Genoa",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "AC Pisa",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Napoli",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cagliari",
+   "away": "Verona",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Torino",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Como 1907",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Cremonese",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Parma",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Udinese",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Bologna",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Verona",
+   "away": "AC Pisa",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Genoa",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Fiorentina",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Bologna",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Lecce",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sassuolo",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Juventus",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Atalanta",
+   "away": "Cremonese",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Roma",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "AC Pisa",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Como 1907",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Inter",
+   "away": "Juventus",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Udinese",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Parma",
+   "away": "Verona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Cremonese",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Torino",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Napoli",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Cagliari",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Milan",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Sassuolo",
+   "away": "Verona",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Juventus",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Lecce",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Cagliari",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Genoa",
+   "away": "Torino",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Milan",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Roma",
+   "away": "Cremonese",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Fiorentina",
+   "away": "AC Pisa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Bologna",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Parma",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Como 1907",
+   "away": "Lecce",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Verona",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Inter",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cremonese",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Sassuolo",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Torino",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Roma",
+   "away": "Juventus",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "AC Pisa",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Udinese",
+   "away": "Fiorentina",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Napoli",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Cagliari",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Atalanta",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Juventus",
+   "away": "AC Pisa",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Lecce",
+   "away": "Cremonese",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Bologna",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Fiorentina",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Genoa",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Milan",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Lazio",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Torino",
+   "away": "Parma",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Inter",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Napoli",
+   "away": "Lecce",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Udinese",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Verona",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "AC Pisa",
+   "away": "Cagliari",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sassuolo",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Como 1907",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Lazio",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Cremonese",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Cagliari",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Genoa",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Parma",
+   "away": "Cremonese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Milan",
+   "away": "Torino",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Juventus",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Como 1907",
+   "away": "AC Pisa",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Atalanta",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Bologna",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Roma",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Fiorentina",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sassuolo",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Verona",
+   "away": "Fiorentina",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Lazio",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Cremonese",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "AC Pisa",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Inter",
+   "away": "Roma",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Udinese",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Juventus",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Napoli",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Roma",
+   "away": "AC Pisa",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Cagliari",
+   "away": "Cremonese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Torino",
+   "away": "Verona",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Milan",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Atalanta",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Genoa",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Parma",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Bologna",
+   "away": "Lecce",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Como 1907",
+   "away": "Inter",
+   "hg": 3,
+   "ag": 4,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Sassuolo",
+   "away": "Como 1907",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Inter",
+   "away": "Cagliari",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Udinese",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Napoli",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Roma",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Cremonese",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Verona",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "AC Pisa",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Juventus",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Lecce",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Napoli",
+   "away": "Cremonese",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Parma",
+   "away": "AC Pisa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Bologna",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Verona",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Fiorentina",
+   "away": "Sassuolo",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Genoa",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Torino",
+   "away": "Inter",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Milan",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Cagliari",
+   "away": "Atalanta",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Lazio",
+   "away": "Udinese",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "AC Pisa",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Udinese",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Como 1907",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sassuolo",
+   "away": "Milan",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Juventus",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Inter",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Cremonese",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Roma",
+   "away": "Fiorentina",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Torino",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Cagliari",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Lazio",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Lecce",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Verona",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Fiorentina",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Cremonese",
+   "away": "AC Pisa",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Parma",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Milan",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Napoli",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Roma",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Genoa",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Como 1907",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Juventus",
+   "away": "Fiorentina",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "AC Pisa",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Inter",
+   "away": "Verona",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Atalanta",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Cagliari",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sassuolo",
+   "away": "Lecce",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Udinese",
+   "away": "Cremonese",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Fiorentina",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Bologna",
+   "away": "Inter",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Lazio",
+   "away": "AC Pisa",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Parma",
+   "away": "Sassuolo",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Napoli",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Milan",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Verona",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Cremonese",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Lecce",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Torino",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Udinese",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Inter",
+   "away": "Monza",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Genoa",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Parma",
+   "away": "Cagliari",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Frosinone",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Venezia FC",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Atalanta",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Torino",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Bologna",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Roma",
+   "away": "Fiorentina",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Milan",
+   "away": "Venezia FC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Sassuolo",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Monza",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Fiorentina",
+   "away": "Frosinone",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Juventus",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Napoli",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Lazio",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Cagliari",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Lecce",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Atalanta",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Genoa",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Fiorentina",
+   "away": "Torino",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Inter",
+   "away": "Napoli",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Roma",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Parma",
+   "away": "Monza",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Frosinone",
+   "away": "Venezia FC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Bologna",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Juventus",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Cagliari",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Udinese",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Venezia FC",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Genoa",
+   "away": "Frosinone",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Lazio",
+   "away": "Milan",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Atalanta",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Lecce",
+   "away": "Monza",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Napoli",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sassuolo",
+   "away": "Juventus",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Como 1907",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Torino",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Inter",
+   "away": "Udinese",
+   "hg": 5,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Monza",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Bologna",
+   "away": "Torino",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Udinese",
+   "away": "Cagliari",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Roma",
+   "away": "Inter",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Venezia FC",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Fiorentina",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Frosinone",
+   "away": "Como 1907",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Parma",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Juventus",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Milan",
+   "away": "Lecce",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Genoa",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Inter",
+   "away": "Parma",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Napoli",
+   "away": "Frosinone",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Como 1907",
+   "away": "Roma",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Lecce",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Lazio",
+   "away": "Monza",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Sassuolo",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Cagliari",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Atalanta",
+   "away": "Venezia FC",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Torino",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Frosinone",
+   "away": "Sassuolo",
+   "hg": 4,
+   "ag": 2,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Venezia FC",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Bologna",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Roma",
+   "away": "Genoa",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Udinese",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Fiorentina",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Milan",
+   "away": "Atalanta",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Juventus",
+   "away": "Lazio",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Monza",
+   "away": "Cagliari",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Parma",
+   "away": "Torino",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Torino",
+   "away": "Monza",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Como 1907",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Napoli",
+   "away": "Roma",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Lazio",
+   "away": "Parma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Inter",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Atalanta",
+   "away": "Frosinone",
+   "hg": 4,
+   "ag": 4,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Genoa",
+   "away": "Venezia FC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Lecce",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Udinese",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Sassuolo",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 6,
+   "hh": 2,
+   "ha": 4
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Roma",
+   "away": "Cagliari",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Torino",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Milan",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 4,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Venezia FC",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Parma",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Genoa",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Monza",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Frosinone",
+   "away": "Lecce",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Fiorentina",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bologna",
+   "away": "Monza",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Udinese",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 5,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Milan",
+   "away": "Inter",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Como 1907",
+   "away": "Venezia FC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Frosinone",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lazio",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lecce",
+   "away": "Genoa",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Juventus",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Sassuolo",
+   "away": "Fiorentina",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Atalanta",
+   "away": "Parma",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Venezia FC",
+   "away": "Udinese",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Torino",
+   "away": "Lecce",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Cagliari",
+   "away": "Frosinone",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Parma",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Roma",
+   "away": "Sassuolo",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Napoli",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Genoa",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Monza",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Inter",
+   "away": "Como 1907",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Fiorentina",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Como 1907",
+   "away": "Cagliari",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Lazio",
+   "away": "Lecce",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Parma",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Napoli",
+   "away": "Torino",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Juventus",
+   "away": "Venezia FC",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Bologna",
+   "away": "Udinese",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sassuolo",
+   "away": "Genoa",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Milan",
+   "away": "Frosinone",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Atalanta",
+   "away": "Inter",
+   "hg": 4,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Monza",
+   "away": "Fiorentina",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Venezia FC",
+   "away": "Bologna",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Frosinone",
+   "away": "Parma",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Torino",
+   "away": "Lazio",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Inter",
+   "away": "Genoa",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Udinese",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sassuolo",
+   "away": "Napoli",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Roma",
+   "away": "Monza",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Como 1907",
+   "away": "Juventus",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Cagliari",
+   "away": "Milan",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Bologna",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Monza",
+   "away": "Como 1907",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Frosinone",
+   "away": "Inter",
+   "hg": 4,
+   "ag": 4,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Napoli",
+   "away": "Lecce",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Genoa",
+   "away": "Torino",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Juventus",
+   "away": "Udinese",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Milan",
+   "away": "Parma",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Venezia FC",
+   "away": "Sassuolo",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cagliari",
+   "away": "Venezia FC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Como 1907",
+   "away": "Bologna",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lazio",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Inter",
+   "away": "Torino",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Napoli",
+   "away": "Milan",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Juventus",
+   "away": "Monza",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "hg": 2,
+   "ag": 6,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Lecce",
+   "away": "Inter",
+   "hg": 1,
+   "ag": 5,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "hg": 4,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Milan",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Roma",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Torino",
+   "away": "Cagliari",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Venezia FC",
+   "away": "Monza",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Genoa",
+   "away": "Udinese",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  }
+ ]
+}

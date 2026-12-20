@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Futbol Tahmin</title>
+<style>
+  :root { --bg:#0f1720; --card:#18232f; --line:#2a3a4a; --txt:#e8eef4; --mut:#8ca0b3; --acc:#3ddc97; --acc2:#ffc857; --bad:#ff6b6b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--txt); }
+  header { padding:18px 20px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:20px; }
+  header .sub { color:var(--mut); font-size:13px; }
+  nav { display:flex; gap:6px; padding:12px 20px 0; flex-wrap:wrap; }
+  nav button { background:transparent; color:var(--mut); border:1px solid var(--line); border-bottom:none; padding:8px 16px; border-radius:8px 8px 0 0; cursor:pointer; font-size:14px; }
+  nav button.on { background:var(--card); color:var(--txt); }
+  main { padding:0 20px 40px; max-width:980px; margin:0 auto; }
+  section { display:none; background:var(--card); border:1px solid var(--line); border-radius:0 10px 10px 10px; padding:18px; }
+  section.on { display:block; }
+  h2 { margin:0 0 12px; font-size:16px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; margin-bottom:12px; }
+  label { display:flex; flex-direction:column; font-size:12px; color:var(--mut); gap:4px; }
+  input, select, textarea { background:#0f1720; color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:8px 10px; font:inherit; }
+  input[type=number] { width:64px; }
+  textarea { width:100%; min-height:110px; font-family:Consolas,monospace; font-size:13px; }
+  button.b { background:var(--acc); color:#06210f; border:none; padding:9px 16px; border-radius:6px; font-weight:600; cursor:pointer; font:inherit; font-weight:600; }
+  button.b.sec { background:transparent; color:var(--txt); border:1px solid var(--line); }
+  button.b:hover { filter:brightness(1.1); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); }
+  th { color:var(--mut); font-weight:500; font-size:12px; }
+  td.x { text-align:right; }
+  .x button { background:none; border:none; color:var(--bad); cursor:pointer; font-size:16px; }
+  .mut { color:var(--mut); font-size:13px; }
+  .bars { display:grid; gap:8px; margin:14px 0; }
+  .bar { display:grid; grid-template-columns:130px 1fr 54px; gap:10px; align-items:center; }
+  .bar .tr { background:#0f1720; border-radius:6px; height:22px; overflow:hidden; }
+  .bar .fl { height:100%; background:var(--acc); }
+  .bar.d .fl { background:var(--acc2); }
+  .bar.a .fl { background:#5aa9ff; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:12px 0; }
+  .tile { background:#0f1720; border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+  .tile b { display:block; font-size:20px; }
+  .tile span { color:var(--mut); font-size:12px; }
+  .warn { color:var(--acc2); font-size:13px; margin:8px 0; }
+  .teamrow { display:flex; justify-content:space-between; }
+  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--acc); color:#06210f; padding:9px 18px; border-radius:8px; font-weight:600; opacity:0; transition:.25s; pointer-events:none; }
+  #toast.on { opacity:1; }
+  .disc { color:var(--mut); font-size:12px; margin-top:16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚽ Futbol Tahmin</h1>
+  <span class="sub">Elle girilen maç sonuçlarından Poisson modeliyle olasılık tahmini</span>
+</header>
+<nav id="tabs">
+  <button data-t="tahmin" class="on">Tahmin</button>
+  <button data-t="maclar">Maç Verileri</button>
+  <button data-t="takimlar">Takım Güçleri</button>
+  <button data-t="ayar">Ayarlar / Yedek</button>
+</nav>
+<main>
+
+<!-- TAHMİN -->
+<section id="tahmin" class="on">
+  <h2>Maç Tahmini</h2>
+  <div class="row">
+    <label>Ev sahibi <input id="pHome" list="teamList" placeholder="Takım adı" style="width:200px"></label>
+    <label>Deplasman <input id="pAway" list="teamList" placeholder="Takım adı" style="width:200px"></label>
+    <button class="b" id="pGo">Tahmin et</button>
+  </div>
+  <div id="pOut" class="mut">Henüz tahmin yok. Önce "Maç Verileri" sekmesine sonuçları ekle (en az ~20-30 maç, takım başına 5+ maç iyi olur).</div>
+</section>
+
+<!-- MAÇLAR -->
+<section id="maclar">
+  <h2>Oynanmış maç sonucu ekle</h2>
+  <div class="row">
+    <label>Tarih <input type="date" id="mDate"></label>
+    <label>Ev sahibi <input id="mHome" list="teamList" style="width:170px"></label>
+    <label>Skor <span style="display:flex;gap:4px;align-items:center"><input type="number" id="mHg" min="0" max="20"> - <input type="number" id="mAg" min="0" max="20"></span></label>
+    <label>Deplasman <input id="mAway" list="teamList" style="width:170px"></label>
+    <label>İY skor (isteğe bağlı) <span style="display:flex;gap:4px;align-items:center"><input type="number" id="mHh" min="0" max="20"> - <input type="number" id="mHa" min="0" max="20"></span></label>
+    <button class="b" id="mAdd">Ekle</button>
+  </div>
+  <details style="margin-bottom:14px">
+    <summary class="mut" style="cursor:pointer">Toplu ekle (yapıştır)</summary>
+    <p class="mut">Her satıra bir maç: <code>2025-11-02; Galatasaray; Fenerbahçe; 2-1; 1-0</code> (tarih; ev; deplasman; maç sonu skoru; ilk yarı skoru). Son alan (ilk yarı) isteğe bağlı.</p>
+    <textarea id="bulk" placeholder="2025-11-02; Galatasaray; Fenerbahçe; 2-1; 1-0"></textarea>
+    <div class="row" style="margin-top:8px"><button class="b sec" id="bulkAdd">Toplu ekle</button></div>
+  </details>
+  <div class="row"><span class="mut" id="mCount"></span></div>
+  <table>
+    <thead><tr><th>Tarih</th><th>Ev</th><th>Skor</th><th>Deplasman</th><th>İY</th><th></th></tr></thead>
+    <tbody id="mBody"></tbody>
+  </table>
+</section>
+
+<!-- TAKIMLAR -->
+<section id="takimlar">
+  <h2>Takım güçleri</h2>
+  <p class="mut">1.00 = lig ortalaması. Hücum yüksek = iyi. Savunma <b>düşük</b> = iyi (az gol yer).</p>
+  <table>
+    <thead><tr><th>Takım</th><th>Maç</th><th>Hücum</th><th>Savunma</th><th>Genel</th></tr></thead>
+    <tbody id="tBody"></tbody>
+  </table>
+  <p class="mut">Bir takıma tıkla, kendi maç listesini ve performansını gör.</p>
+  <div id="tDetail"></div>
+</section>
+
+<!-- AYAR -->
+<section id="ayar">
+  <h2>Model ayarı</h2>
+  <div class="row">
+    <label>Yarı ömür (gün) — eski maçların ağırlığı bu sürede yarıya düşer <input type="number" id="sHalf" min="10" max="1000" style="width:90px"></label>
+    <label>Pencere (gün) <input type="number" id="sWin" min="30" max="1500" style="width:90px"></label>
+    <button class="b sec" id="sSave">Kaydet</button>
+  </div>
+  <h2 style="margin-top:22px">İnternetten çekilen lig verisi</h2>
+  <p class="mut">Verileri çekmek için bana "verileri güncelle" de ya da bilgisayarda <code>node fetch.mjs</code> çalıştır; <code>veri</code> klasörüne lig dosyaları yazılır. Aşağıdan yükle — maçlar mevcutlara <b>eklenir</b> (aynı maç iki kez eklenmez).</p>
+  <div id="ligInfo" class="mut" style="margin-bottom:8px"></div>
+  <div class="row" id="ligBtns"></div>
+  <details><summary class="mut" style="cursor:pointer">Ya da dosyadan seç</summary>
+    <div class="row" style="margin-top:8px"><label>Lig dosyaları (.json) <input type="file" id="impLeague" accept=".json" multiple></label></div>
+  </details>
+  <h2 style="margin-top:22px">Yedek</h2>
+  <div class="row">
+    <button class="b sec" id="exp">JSON olarak indir</button>
+    <label>Yedeği geri yükle (mevcudun yerine geçer) <input type="file" id="imp" accept=".json"></label>
+    <button class="b sec" id="clr" style="border-color:var(--bad);color:var(--bad)">Tüm verileri sil</button>
+  </div>
+  <p class="mut">Veriler bu tarayıcıda (localStorage) saklanır. Başka bilgisayara geçmeden önce JSON indir.</p>
+</section>
+
+<p class="disc">Bu araç istatistiksel bir tahmindir, kesinlik taşımaz; bahis tavsiyesi değildir. Sakatlık, kadro, motivasyon gibi şeyleri bilmez.</p>
+</main>
+<datalist id="teamList"></datalist>
+<div id="toast"></div>
+
+<script src="veri/veri.js" onerror="void 0"></script>
+<script>
+// ---------- Model (Poisson, zaman ağırlıklı, büzülmeli, Dixon-Coles) ----------
+const DAY = 86400000;
+function fitModel(matches, asOf, o) {
+  const t0 = +new Date(asOf), rows = [];
+  for (const m of matches) {
+    const age = (t0 - +new Date(m.date)) / DAY;
+    if (age < 0 || age > o.windowDays) continue;
+    rows.push({ h:m.home, a:m.away, hg:m.hg, ag:m.ag, w:Math.pow(0.5, age / o.halfLife) });
+  }
+  const teams = new Map();
+  const get = t => { if (!teams.has(t)) teams.set(t, {att:1, def:1, n:0}); return teams.get(t); };
+  let W=0, SH=0, SA=0;
+  for (const r of rows) { get(r.h).n++; get(r.a).n++; W+=r.w; SH+=r.w*r.hg; SA+=r.w*r.ag; }
+  if (!W) return { teams, muHome:1.4, muAway:1.1, n:0, o };
+  const muHome = SH/W, muAway = SA/W;
+  for (let it=0; it<25; it++) {
+    const num=new Map(), den=new Map(), dnum=new Map(), dden=new Map();
+    const add=(m,k,v)=>m.set(k,(m.get(k)||0)+v);
+    for (const r of rows) {
+      const H=teams.get(r.h), A=teams.get(r.a);
+      add(num,r.h,r.w*r.hg); add(den,r.h,r.w*muHome*A.def);
+      add(num,r.a,r.w*r.ag); add(den,r.a,r.w*muAway*H.def);
+      add(dnum,r.h,r.w*r.ag); add(dden,r.h,r.w*muAway*A.att);
+      add(dnum,r.a,r.w*r.hg); add(dden,r.a,r.w*muHome*H.att);
+    }
+    let sa=0, sd=0;
+    for (const [t,s] of teams) {
+      s.att=(num.get(t)+o.shrink)/(den.get(t)+o.shrink);
+      s.def=(dnum.get(t)+o.shrink)/(dden.get(t)+o.shrink);
+      sa+=s.att; sd+=s.def;
+    }
+    const n=teams.size;
+    for (const s of teams.values()) { s.att/=sa/n; s.def/=sd/n; }
+  }
+  return { teams, muHome, muAway, n:rows.length, o };
+}
+const fact=[1]; for (let i=1;i<25;i++) fact[i]=fact[i-1]*i;
+const pois=(k,l)=>Math.exp(-l)*Math.pow(l,k)/fact[k];
+function predict(model, home, away) {
+  const H=model.teams.get(home)||{att:1,def:1,n:0}, A=model.teams.get(away)||{att:1,def:1,n:0};
+  const lh=model.muHome*H.att*A.def, la=model.muAway*A.att*H.def;
+  const G=9, rho=-0.06; const grid=[]; let tot=0;
+  for (let i=0;i<=G;i++){ grid[i]=[]; for (let j=0;j<=G;j++){
+    let p=pois(i,lh)*pois(j,la);
+    if(i===0&&j===0)p*=1-lh*la*rho; else if(i===0&&j===1)p*=1+lh*rho;
+    else if(i===1&&j===0)p*=1+la*rho; else if(i===1&&j===1)p*=1-rho;
+    grid[i][j]=p; tot+=p; }}
+  let p1=0,pX=0,p2=0,o25=0,o15=0,btts=0; const sc=[];
+  for (let i=0;i<=G;i++) for (let j=0;j<=G;j++){
+    const p=grid[i][j]/tot;
+    if(i>j)p1+=p; else if(i===j)pX+=p; else p2+=p;
+    if(i+j>2)o25+=p; if(i+j>1)o15+=p; if(i>0&&j>0)btts+=p;
+    sc.push({s:i+'-'+j,p}); }
+  sc.sort((a,b)=>b.p-a.p);
+  // Yarılar: gol oranı yarılara bölünür, her yarı bağımsız Poisson
+  const s1=model.share||0.45;
+  const h1=lh*s1, a1=la*s1, h2=lh*(1-s1), a2=la*(1-s1), K=8;
+  const pv=l=>Array.from({length:K+1},(_,k)=>pois(k,l));
+  const ph1=pv(h1), pa1=pv(a1), ph2=pv(h2), pa2=pv(a2);
+  const res=(x,y)=>x>y?0:x===y?1:2;
+  const htft=[[0,0,0],[0,0,0],[0,0,0]], ht=[0,0,0]; let tt=0;
+  for (let i=0;i<=K;i++) for (let j=0;j<=K;j++) {
+    const q=ph1[i]*pa1[j];
+    for (let k=0;k<=K;k++) for (let l=0;l<=K;l++) {
+      const p=q*ph2[k]*pa2[l]; htft[res(i,j)][res(i+k,j+l)]+=p; ht[res(i,j)]+=p; tt+=p;
+    }
+  }
+  for (let a=0;a<3;a++){ ht[a]/=tt; for (let b=0;b<3;b++) htft[a][b]/=tt; }
+  const bt1=(1-Math.exp(-h1))*(1-Math.exp(-a1)), bt2=(1-Math.exp(-h2))*(1-Math.exp(-a2));
+  return { lh, la, p1, pX, p2, o25, o15, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
+    ht, htft, bt1, bt2, btBoth:bt1*bt2, o05h1:1-Math.exp(-(h1+a1)), share:s1, nHt:model.nHt||0,
+    hAtt:H.att, hDef:H.def, aAtt:A.att, aDef:A.def, muHome:model.muHome, muAway:model.muAway };
+}
+
+// ---------- Veri ----------
+const KEY='futbol-tahmin-v1';
+let db = JSON.parse(localStorage.getItem(KEY) || 'null') || { matches:[], halfLife:75, windowDays:400 };
+const save = () => localStorage.setItem(KEY, JSON.stringify(db));
+const $ = id => document.getElementById(id);
+const pct = x => (x*100).toFixed(0)+'%';
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(t){ const e=$('toast'); e.textContent=t; e.classList.add('on'); setTimeout(()=>e.classList.remove('on'),1800); }
+const today = () => new Date().toISOString().slice(0,10);
+function model(){
+  const m = fitModel(db.matches, today(), { halfLife:db.halfLife, windowDays:db.windowDays, shrink:4 });
+  // İlk yarı gol payı: İY skoru girilmiş maçlardan, 20 gollük %45 ön bilgiyle yumuşatılmış
+  let g1=0, gt=0, nHt=0;
+  for (const x of db.matches) if (x.hh!=null) { g1+=x.hh+x.ha; gt+=x.hg+x.ag; nHt++; }
+  m.share = (g1 + 0.45*20) / (gt + 20);
+  m.nHt = nHt;
+  return m;
+}
+const teamNames = () => [...new Set(db.matches.flatMap(m=>[m.home,m.away]))].sort((a,b)=>a.localeCompare(b,'tr'));
+
+// ---------- Arayüz ----------
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on', x===b));
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('on', s.id===b.dataset.t));
+  if (b.dataset.t==='takimlar') renderTeams();
+});
+
+function renderMatches() {
+  const list=[...db.matches].map((m,i)=>({...m,i})).sort((a,b)=>b.date.localeCompare(a.date));
+  $('mBody').innerHTML = list.map(m=>`<tr><td>${m.date}</td><td>${esc(m.home)}</td><td><b>${m.hg}-${m.ag}</b></td><td>${esc(m.away)}</td><td class="mut">${m.hh!=null?m.hh+'-'+m.ha:'–'}</td><td class="x"><button title="Sil" onclick="delMatch(${m.i})">✕</button></td></tr>`).join('');
+  $('mCount').textContent = db.matches.length + ' maç kayıtlı';
+  $('teamList').innerHTML = teamNames().map(t=>`<option value="${esc(t)}">`).join('');
+}
+function delMatch(i){ db.matches.splice(i,1); save(); renderMatches(); }
+
+$('mDate').value = today();
+$('mAdd').onclick = () => {
+  const m = { date:$('mDate').value, home:$('mHome').value.trim(), away:$('mAway').value.trim(), hg:parseInt($('mHg').value), ag:parseInt($('mAg').value) };
+  if (!m.date || !m.home || !m.away || isNaN(m.hg) || isNaN(m.ag)) return toast('Tüm alanları doldur');
+  if (m.home.toLowerCase()===m.away.toLowerCase()) return toast('Takımlar aynı olamaz');
+  const hh=parseInt($('mHh').value), ha=parseInt($('mHa').value);
+  if (!isNaN(hh) && !isNaN(ha)) {
+    if (hh>m.hg || ha>m.ag) return toast('İlk yarı skoru maç sonundan büyük olamaz');
+    m.hh=hh; m.ha=ha;
+  }
+  db.matches.push(m); save(); renderMatches();
+  $('mHg').value=''; $('mAg').value=''; $('mHh').value=''; $('mHa').value=''; $('mHome').focus(); toast('Eklendi');
+};
+$('bulkAdd').onclick = () => {
+  let ok=0, bad=0;
+  for (const line of $('bulk').value.split('\n')) {
+    if (!line.trim()) continue;
+    const p=line.split(/[;\t]/).map(s=>s.trim());
+    const sc=(p[3]||'').match(/^(\d+)\s*[-:]\s*(\d+)$/);
+    const ht=(p[4]||'').match(/^(\d+)\s*[-:]\s*(\d+)$/);
+    if (p.length>=4 && /^\d{4}-\d{2}-\d{2}$/.test(p[0]) && p[1] && p[2] && sc && (!p[4] || (ht && +ht[1]<=+sc[1] && +ht[2]<=+sc[2]))) {
+      const m={date:p[0],home:p[1],away:p[2],hg:+sc[1],ag:+sc[2]};
+      if (ht) { m.hh=+ht[1]; m.ha=+ht[2]; }
+      db.matches.push(m); ok++;
+    } else bad++;
+  }
+  save(); renderMatches(); $('bulk').value='';
+  toast(ok+' maç eklendi'+(bad?', '+bad+' satır hatalı':''));
+};
+
+function renderTeams() {
+  const m=model();
+  const rows=[...m.teams].map(([t,s])=>({t,...s,ovr:s.att/s.def})).sort((a,b)=>b.ovr-a.ovr);
+  tRows = rows; $('tDetail').innerHTML = '';
+  $('tBody').innerHTML = rows.length ? rows.map((r,i)=>`<tr style="cursor:pointer" onclick="showTeam(${i})" title="Fikstürünü göster"><td>${esc(r.t)}</td><td>${r.n}</td><td>${r.att.toFixed(2)}</td><td>${r.def.toFixed(2)}</td><td><b>${r.ovr.toFixed(2)}</b></td></tr>`).join('') : '<tr><td colspan="5" class="mut">Veri yok.</td></tr>';
+}
+
+function bar(cls,label,p){ return `<div class="bar ${cls}"><span>${esc(label)}</span><div class="tr"><div class="fl" style="width:${(p*100).toFixed(1)}%"></div></div><b>${pct(p)}</b></div>`; }
+// Takım kartı: takımın KENDİ maçları (tüm rakiplere karşı), rakip gücüne göre düzeltilmiş performansla
+function teamCard(t, m) {
+  const s = m.teams.get(t);
+  const all = db.matches.filter(x=>x.home===t||x.away===t).sort((a,b)=>b.date.localeCompare(a.date));
+  if (!all.length) return `<div class="tile"><b>${esc(t)}</b><span>Bu takıma ait maç verisi yok — tahmin lig ortalamasına dayanır.</span></div>`;
+  const rows = all.map(x => {
+    const home = x.home===t, opp = home?x.away:x.home, gf = home?x.hg:x.ag, ga = home?x.ag:x.hg;
+    const O = m.teams.get(opp);
+    return { x, home, opp, gf, ga, r: gf>ga?'G':gf===ga?'B':'M', O,
+      attP: O ? gf/((home?m.muHome:m.muAway)*O.def) : null,
+      defP: O ? ga/((home?m.muAway:m.muHome)*O.att) : null };
+  });
+  const rec = rs => { const w=rs.filter(r=>r.r==='G').length, d=rs.filter(r=>r.r==='B').length, l=rs.length-w-d;
+    return rs.length ? `${w}G ${d}B ${l}M · ${rs.reduce((a,r)=>a+r.gf,0)}-${rs.reduce((a,r)=>a+r.ga,0)}` : '—'; };
+  const col = {G:'#3ddc97', B:'#ffc857', M:'#ff6b6b'};
+  const chips = rows.slice(0,5).map(r=>`<span style="background:${col[r.r]};color:#06210f;border-radius:4px;padding:1px 7px;font-weight:700;margin-right:3px">${r.r}</span>`).join('');
+  const last8 = rows.slice(0,8);
+  const perf = (v, good) => v==null ? '<span class="mut">–</span>' :
+    `<span style="color:${(good?v>=1.15:v<=0.85)?'#3ddc97':(good?v<=0.85:v>=1.15)?'#ff6b6b':'inherit'}">${v.toFixed(2)}</span>`;
+  const body = last8.map(r=>`<tr><td>${r.x.date.slice(5)}</td><td>${r.home?'E':'D'}</td><td>${esc(r.opp)}${r.O?` <span class="mut">(${(r.O.att/r.O.def).toFixed(2)})</span>`:''}</td><td><b>${r.gf}-${r.ga}</b></td><td style="color:${col[r.r]}">${r.r}</td><td>${perf(r.attP,true)}</td><td>${perf(r.defP,false)}</td></tr>`).join('');
+  return `<div class="tile" style="padding:12px">
+    <div class="teamrow"><b style="font-size:17px">${esc(t)}</b><span>${chips}</span></div>
+    <div class="mut" style="margin:4px 0 8px">Güç — hücum <b style="color:var(--txt)">${s?s.att.toFixed(2):'–'}</b> · savunma zayıflığı <b style="color:var(--txt)">${s?s.def.toFixed(2):'–'}</b> (düşük = iyi) · ${all.length} maç</div>
+    <div class="mut">Toplam: ${rec(rows)}<br>Evde: ${rec(rows.filter(r=>r.home))}<br>Deplasmanda: ${rec(rows.filter(r=>!r.home))}</div>
+    <table style="margin-top:8px;font-size:12.5px"><thead><tr><th>Tarih</th><th></th><th>Rakip (güç)</th><th>Skor</th><th></th><th title="Beklenenin kaç katı gol attı">Hücum</th><th title="Beklenenin kaç katı gol yedi (düşük = iyi)">Savunma</th></tr></thead><tbody>${body}</tbody></table>
+  </div>`;
+}
+let tRows = [];
+function showTeam(i) { $('tDetail').innerHTML = teamCard(tRows[i].t, model()); }
+
+let last=null;
+$('pGo').onclick = () => {
+  const home=$('pHome').value.trim(), away=$('pAway').value.trim();
+  if (!home||!away) return toast('İki takımı da yaz');
+  if (home.toLowerCase()===away.toLowerCase()) return toast('Takımlar aynı olamaz');
+  const m=model(); if(!m.n) return toast('Önce maç verisi ekle');
+  const r=predict(m,home,away); last={home,away,r};
+  const warn=[]; if(r.nH<5) warn.push(home+' için yalnızca '+r.nH+' maç verisi var'); if(r.nA<5) warn.push(away+' için yalnızca '+r.nA+' maç verisi var');
+  const fav = r.p1>r.p2 ? home : away;
+  $('pOut').innerHTML = `
+    <div class="bars">${bar('',home+' (1)',r.p1)}${bar('d','Beraberlik (X)',r.pX)}${bar('a',away+' (2)',r.p2)}</div>
+    ${warn.length?`<div class="warn">⚠ ${warn.join('; ')} — tahmin güvenilmez olabilir.</div>`:''}
+    <div class="tile" style="margin:6px 0 12px">
+      <span>Bu tahmin nasıl çıktı? Her takımın gücü, <u>kendi</u> maçlarından (rakip gücü düzeltilerek) ayrı ayrı hesaplandı:</span>
+      <div style="margin-top:6px">⚽ <b>${esc(home)}</b> beklenen gol = lig ev ort. <b>${r.muHome.toFixed(2)}</b> × ${esc(home)} hücumu <b>${r.hAtt.toFixed(2)}</b> × ${esc(away)} savunma zayıflığı <b>${r.aDef.toFixed(2)}</b> = <b>${r.lh.toFixed(2)}</b></div>
+      <div>⚽ <b>${esc(away)}</b> beklenen gol = lig deplasman ort. <b>${r.muAway.toFixed(2)}</b> × ${esc(away)} hücumu <b>${r.aAtt.toFixed(2)}</b> × ${esc(home)} savunma zayıflığı <b>${r.hDef.toFixed(2)}</b> = <b>${r.la.toFixed(2)}</b></div>
+    </div>
+    <div class="grid2">
+      <div class="tile"><b>${r.lh.toFixed(2)} – ${r.la.toFixed(2)}</b><span>Beklenen gol (ev – dep)</span></div>
+      <div class="tile"><b>${r.top.map(s=>s.s).join(' · ')}</b><span>En olası skorlar (${r.top.map(s=>pct(s.p)).join(', ')})</span></div>
+      <div class="tile"><b>${pct(r.o25)} / ${pct(1-r.o25)}</b><span>2.5 Üst / Alt</span></div>
+      <div class="tile"><b>${pct(r.o15)}</b><span>1.5 Üst</span></div>
+      <div class="tile"><b>${pct(r.btts)}</b><span>Karşılıklı gol (KG Var)</span></div>
+      <div class="tile"><b>${(1/r.p1).toFixed(2)} · ${(1/r.pX).toFixed(2)} · ${(1/r.p2).toFixed(2)}</b><span>"Adil" oranlar 1 · X · 2 (piyasa oranı bundan yüksekse değer olabilir)</span></div>
+    </div>
+    <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
+    <div class="grid2">
+      <div class="tile"><b>${pct(r.ht[0])} · ${pct(r.ht[1])} · ${pct(r.ht[2])}</b><span>İlk yarı sonucu 1 · X · 2</span></div>
+      <div class="tile"><b>${pct(r.o05h1)}</b><span>İlk yarı 0.5 Üst</span></div>
+    </div>
+    <table style="max-width:460px;margin-bottom:6px">
+      <thead><tr><th>İY ↓ / MS →</th><th>1</th><th>X</th><th>2</th></tr></thead>
+      <tbody>${[0,1,2].map(a=>`<tr><td><b>${['1','X','2'][a]}</b></td>${[0,1,2].map(b=>{
+        const p=r.htft[a][b], top=p===Math.max(...r.htft.flat());
+        return `<td style="${top?'background:rgba(61,220,151,.18);font-weight:700':''}">${pct(p)} <span class="mut">(${(1/p).toFixed(1)})</span></td>`;}).join('')}</tr>`).join('')}</tbody>
+    </table>
+    <div class="mut" style="margin-bottom:6px">Parantez içi: "adil" oran. Örn. satır 1, sütun 2 = İY 1 / MS 2.</div>
+    <h2 style="margin-top:20px">Yarılara göre karşılıklı gol</h2>
+    <div class="grid2">
+      <div class="tile"><b>${pct(r.bt1)}</b><span>İlk yarı KG Var</span></div>
+      <div class="tile"><b>${pct(r.bt2)}</b><span>İkinci yarı KG Var</span></div>
+      <div class="tile"><b>${pct(r.btBoth)}</b><span>Her iki yarıda KG Var (adil oran ${(1/r.btBoth).toFixed(1)})</span></div>
+    </div>
+    <div class="mut" style="margin-bottom:10px">Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}. Yarı bazlı hesaplar tamamen bağımsız Poisson olduğundan ana 1X2 ile birkaç puan farklı çıkabilir.</div>
+    <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
+    <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
+    <div class="row"><button class="b sec" id="aiCopy">🤖 AI analiz istemini kopyala</button><span class="mut">Kopyala, Claude'a yapıştır; sakatlık/form gibi bağlamı o yorumlasın.</span></div>`;
+  $('aiCopy').onclick = copyPrompt;
+};
+function copyPrompt() {
+  const {home,away,r}=last;
+  const recent=t=>db.matches.filter(m=>m.home===t||m.away===t).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6).map(m=>`${m.date} ${m.home} ${m.hg}-${m.ag} ${m.away}`).join('\n');
+  const txt=`Aşağıdaki istatistiksel model çıktısını yorumla. Modelin göremediği faktörleri (sakatlık, ceza, kadro, fikstür yoğunluğu, motivasyon, ev sahibi avantajı) belirt, tahmine ne kadar güvenilebileceğini söyle. Bilmediğin güncel bilgiyi uydurma.
+
+Maç: ${home} (ev) - ${away} (deplasman)
+Model (Poisson): 1=${pct(r.p1)}, X=${pct(r.pX)}, 2=${pct(r.p2)}
+Beklenen gol: ${r.lh.toFixed(2)} - ${r.la.toFixed(2)}
+En olası skorlar: ${r.top.map(s=>s.s+' ('+pct(s.p)+')').join(', ')}
+2.5 Üst: ${pct(r.o25)}, KG Var: ${pct(r.btts)}
+İlk yarı sonucu: 1=${pct(r.ht[0])}, X=${pct(r.ht[1])}, 2=${pct(r.ht[2])}
+En olası İY/MS: ${(()=>{let b=[0,0];r.htft.forEach((row,a)=>row.forEach((p,c)=>{if(p>r.htft[b[0]][b[1]])b=[a,c];}));return ['1','X','2'][b[0]]+'/'+['1','X','2'][b[1]]+' ('+pct(r.htft[b[0]][b[1]])+')';})()}
+KG Var: İlk yarı ${pct(r.bt1)}, ikinci yarı ${pct(r.bt2)}, her iki yarıda ${pct(r.btBoth)}
+Veri miktarı: ${home} ${r.nH} maç, ${away} ${r.nA} maç
+
+${home} son maçları:
+${recent(home)}
+
+${away} son maçları:
+${recent(away)}`;
+  navigator.clipboard.writeText(txt).then(()=>toast('Kopyalandı'), ()=>toast('Kopyalanamadı'));
+}
+
+// Ayarlar / yedek
+$('sHalf').value=db.halfLife; $('sWin').value=db.windowDays;
+$('sSave').onclick=()=>{ db.halfLife=+$('sHalf').value||75; db.windowDays=+$('sWin').value||400; save(); toast('Kaydedildi'); };
+$('exp').onclick=()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,1)],{type:'application/json'})); a.download='futbol-tahmin-yedek-'+today()+'.json'; a.click(); };
+$('imp').onchange=e=>{ const f=e.target.files[0]; if(!f) return; f.text().then(t=>{ try{ const d=JSON.parse(t); if(!Array.isArray(d.matches)) throw 0; db=Object.assign({halfLife:75,windowDays:400},d); save(); renderMatches(); toast('İçe aktarıldı'); }catch{ toast('Geçersiz dosya'); } }); };
+function mergeMatches(list) {
+  const key=m=>[m.date,m.home,m.away].join('|');
+  const seen=new Set(db.matches.map(key)); let add=0;
+  for (const m of list) if (!seen.has(key(m))) { seen.add(key(m)); db.matches.push(m); add++; }
+  save(); renderMatches(); return add;
+}
+$('impLeague').onchange=async e=>{
+  let add=0, files=0;
+  for (const f of e.target.files) {
+    try { const d=JSON.parse(await f.text()); if (!Array.isArray(d.matches)) throw 0; add+=mergeMatches(d.matches); files++; }
+    catch { toast(f.name+' geçersiz'); }
+  }
+  e.target.value=''; toast(files+' dosyadan '+add+' yeni maç eklendi');
+};
+// veri\veri.js (fetch.mjs üretir) yüklüyse lig düğmelerini göster
+function renderLigBtns() {
+  const L=window.LIG_VERISI;
+  if (!L || !L.length) { $('ligInfo').textContent='Henüz çekilmiş lig verisi yok (veri\\veri.js bulunamadı).'; return; }
+  $('ligInfo').textContent='Son çekim: '+L.map(l=>l.cekildi).sort().pop()+' · '+L.reduce((a,l)=>a+l.matches.length,0)+' maç';
+  $('ligBtns').innerHTML = `<button class="b" id="ligAll">Hepsini yükle</button>` + L.map((l,i)=>`<button class="b sec" data-i="${i}">${esc(l.lig)} (${l.matches.length})</button>`).join('');
+  $('ligAll').onclick=()=>toast(mergeMatches(L.flatMap(l=>l.matches))+' yeni maç eklendi');
+  $('ligBtns').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>toast(mergeMatches(L[+b.dataset.i].matches)+' yeni maç eklendi'));
+}
+renderLigBtns();
+// Açılışta: veri\veri.js içindeki yeni/güncellenmiş ligleri otomatik ekle (her lig bir kez)
+(function autoLoad() {
+  const L=window.LIG_VERISI; if (!L||!L.length) return;
+  db.yuklu = db.yuklu || {};
+  let add=0, n=0;
+  for (const l of L) {
+    const stamp=l.cekildi+':'+l.matches.length;
+    if (db.yuklu[l.id]===stamp) continue;
+    add+=mergeMatches(l.matches); db.yuklu[l.id]=stamp; n++;
+  }
+  if (n) { save(); toast(n+' lig otomatik yüklendi ('+add+' yeni maç)'); }
+})();
+$('clr').onclick=()=>{ if(confirm('Tüm maç verileri silinecek. Emin misin?')){ db.matches=[]; save(); renderMatches(); } };
+
+renderMatches();
+</script>
+</body>
+</html>

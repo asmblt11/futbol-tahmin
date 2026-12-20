@@ -1,0 +1,3885 @@
+{
+ "lig": "Bundesliga",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-22",
+   "home": "Bayern",
+   "away": "RB Leipzig",
+   "hg": 6,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Frankfurt",
+   "away": "Bremen",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Leverkusen",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Freiburg",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Union Berlin",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Heidenheim",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "St. Pauli",
+   "away": "Dortmund",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Mainz",
+   "away": "1. FC Köln",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "M'gladbach",
+   "away": "HSV",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "HSV",
+   "away": "St. Pauli",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "RB Leipzig",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bremen",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Stuttgart",
+   "away": "M'gladbach",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hoffenheim",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Augsburg",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Wolfsburg",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Dortmund",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "1. FC Köln",
+   "away": "Freiburg",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Leverkusen",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Mainz",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Wolfsburg",
+   "away": "1. FC Köln",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Heidenheim",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Bayern",
+   "away": "HSV",
+   "hg": 5,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "St. Pauli",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "M'gladbach",
+   "away": "Bremen",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Stuttgart",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bremen",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Augsburg",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Hoffenheim",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "HSV",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "RB Leipzig",
+   "away": "1. FC Köln",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Frankfurt",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Leverkusen",
+   "away": "M'gladbach",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Dortmund",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Bayern",
+   "away": "Bremen",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Mainz",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Wolfsburg",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "St. Pauli",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Heidenheim",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "M'gladbach",
+   "away": "Frankfurt",
+   "hg": 4,
+   "ag": 6,
+   "hh": 0,
+   "ha": 5
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Freiburg",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "1. FC Köln",
+   "away": "Stuttgart",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Union Berlin",
+   "away": "HSV",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Hoffenheim",
+   "away": "1. FC Köln",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Leverkusen",
+   "away": "Union Berlin",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Dortmund",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Bremen",
+   "away": "St. Pauli",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Augsburg",
+   "away": "Wolfsburg",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Frankfurt",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Stuttgart",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "HSV",
+   "away": "Mainz",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "M'gladbach",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Union Berlin",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Mainz",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "RB Leipzig",
+   "away": "HSV",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Wolfsburg",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Heidenheim",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "1. FC Köln",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Bayern",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Freiburg",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "St. Pauli",
+   "away": "Hoffenheim",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Bremen",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Frankfurt",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Augsburg",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 6,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Hoffenheim",
+   "away": "Heidenheim",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "HSV",
+   "away": "Wolfsburg",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "M'gladbach",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Dortmund",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Leverkusen",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Stuttgart",
+   "away": "Mainz",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Augsburg",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Mainz",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "RB Leipzig",
+   "away": "Stuttgart",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Union Berlin",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "St. Pauli",
+   "away": "M'gladbach",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Heidenheim",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Bayern",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "1. FC Köln",
+   "away": "HSV",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Wolfsburg",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Bremen",
+   "away": "Wolfsburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Leverkusen",
+   "away": "Heidenheim",
+   "hg": 6,
+   "ag": 0,
+   "hh": 5,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Union Berlin",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Hoffenheim",
+   "away": "RB Leipzig",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "HSV",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "M'gladbach",
+   "away": "1. FC Köln",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Freiburg",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Stuttgart",
+   "away": "Augsburg",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Frankfurt",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Mainz",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Bayern",
+   "away": "Freiburg",
+   "hg": 6,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dortmund",
+   "away": "Stuttgart",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Wolfsburg",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Augsburg",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Heidenheim",
+   "away": "M'gladbach",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "1. FC Köln",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "RB Leipzig",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "St. Pauli",
+   "away": "Union Berlin",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "M'gladbach",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Bayern",
+   "away": "St. Pauli",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Bremen",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Union Berlin",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Hoffenheim",
+   "away": "Augsburg",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Leverkusen",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "HSV",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Frankfurt",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Freiburg",
+   "away": "Mainz",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Mainz",
+   "away": "M'gladbach",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Stuttgart",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Wolfsburg",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Heidenheim",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "1. FC Köln",
+   "away": "St. Pauli",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Augsburg",
+   "away": "Leverkusen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "RB Leipzig",
+   "away": "Frankfurt",
+   "hg": 6,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "HSV",
+   "away": "Bremen",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Dortmund",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Union Berlin",
+   "away": "RB Leipzig",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Frankfurt",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "M'gladbach",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "St. Pauli",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Hoffenheim",
+   "away": "HSV",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Leverkusen",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Freiburg",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Bayern",
+   "away": "Mainz",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Bremen",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Dortmund",
+   "away": "M'gladbach",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Stuttgart",
+   "away": "Hoffenheim",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Wolfsburg",
+   "away": "Freiburg",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Augsburg",
+   "away": "Bremen",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "1. FC Köln",
+   "away": "Union Berlin",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "HSV",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "RB Leipzig",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Mainz",
+   "away": "St. Pauli",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Heidenheim",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Frankfurt",
+   "away": "Dortmund",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Freiburg",
+   "away": "HSV",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Union Berlin",
+   "away": "Mainz",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Heidenheim",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Leverkusen",
+   "away": "Stuttgart",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-01-11",
+   "home": "M'gladbach",
+   "away": "Augsburg",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Bayern",
+   "away": "Wolfsburg",
+   "hg": 8,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-13",
+   "home": "Stuttgart",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-13",
+   "home": "Dortmund",
+   "away": "Bremen",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-13",
+   "home": "Mainz",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Wolfsburg",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-14",
+   "home": "RB Leipzig",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Hoffenheim",
+   "away": "M'gladbach",
+   "hg": 5,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-14",
+   "home": "1. FC Köln",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Augsburg",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Bremen",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hoffenheim",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "1. FC Köln",
+   "away": "Mainz",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "HSV",
+   "away": "M'gladbach",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dortmund",
+   "away": "St. Pauli",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Wolfsburg",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "RB Leipzig",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Stuttgart",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Augsburg",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "St. Pauli",
+   "away": "HSV",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Heidenheim",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Leverkusen",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Mainz",
+   "away": "Wolfsburg",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Bayern",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Frankfurt",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Union Berlin",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "M'gladbach",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Freiburg",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Bremen",
+   "away": "Hoffenheim",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "St. Pauli",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "1. FC Köln",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Frankfurt",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "RB Leipzig",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Bremen",
+   "away": "M'gladbach",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Hoffenheim",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Augsburg",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "HSV",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Stuttgart",
+   "away": "Freiburg",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Dortmund",
+   "away": "Heidenheim",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Union Berlin",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Wolfsburg",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Freiburg",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "St. Pauli",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Mainz",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Heidenheim",
+   "away": "HSV",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "M'gladbach",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "1. FC Köln",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Bayern",
+   "away": "Hoffenheim",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Dortmund",
+   "away": "Mainz",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Bremen",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hoffenheim",
+   "away": "Freiburg",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Frankfurt",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "HSV",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Leverkusen",
+   "away": "St. Pauli",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Stuttgart",
+   "away": "1. FC Köln",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Augsburg",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "RB Leipzig",
+   "away": "Wolfsburg",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Mainz",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Union Berlin",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Bayern",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Wolfsburg",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "1. FC Köln",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Freiburg",
+   "away": "M'gladbach",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "St. Pauli",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Heidenheim",
+   "away": "Stuttgart",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Augsburg",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Leverkusen",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "M'gladbach",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hoffenheim",
+   "away": "St. Pauli",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Bremen",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dortmund",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Stuttgart",
+   "away": "Wolfsburg",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Frankfurt",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "HSV",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "HSV",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Bayern",
+   "away": "M'gladbach",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Freiburg",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Mainz",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "RB Leipzig",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Heidenheim",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Wolfsburg",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "1. FC Köln",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "St. Pauli",
+   "away": "Frankfurt",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Union Berlin",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "M'gladbach",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Leverkusen",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hoffenheim",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Dortmund",
+   "away": "Augsburg",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Frankfurt",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "HSV",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Bremen",
+   "away": "Mainz",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Freiburg",
+   "away": "Union Berlin",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Stuttgart",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "RB Leipzig",
+   "away": "Hoffenheim",
+   "hg": 5,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Heidenheim",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Wolfsburg",
+   "away": "Bremen",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "1. FC Köln",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Bayern",
+   "away": "Union Berlin",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Dortmund",
+   "away": "HSV",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Mainz",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "St. Pauli",
+   "away": "Freiburg",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Augsburg",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 5,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Freiburg",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Hoffenheim",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Bremen",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Leverkusen",
+   "away": "Wolfsburg",
+   "hg": 6,
+   "ag": 3,
+   "hh": 2,
+   "ha": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "HSV",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "M'gladbach",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Stuttgart",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Union Berlin",
+   "away": "St. Pauli",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Frankfurt",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Augsburg",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Dortmund",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Wolfsburg",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "RB Leipzig",
+   "away": "M'gladbach",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Heidenheim",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "St. Pauli",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "1. FC Köln",
+   "away": "Bremen",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Stuttgart",
+   "away": "HSV",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "St. Pauli",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Bremen",
+   "away": "HSV",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Leverkusen",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hoffenheim",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Union Berlin",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Frankfurt",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Freiburg",
+   "away": "Heidenheim",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Bayern",
+   "away": "Stuttgart",
+   "hg": 4,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "M'gladbach",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "RB Leipzig",
+   "away": "Union Berlin",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Mainz",
+   "away": "Bayern",
+   "hg": 3,
+   "ag": 4,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "1. FC Köln",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Augsburg",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Wolfsburg",
+   "away": "M'gladbach",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Heidenheim",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "HSV",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Stuttgart",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Dortmund",
+   "away": "Freiburg",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Hoffenheim",
+   "away": "Stuttgart",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bremen",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bayern",
+   "away": "Heidenheim",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Union Berlin",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Frankfurt",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Leverkusen",
+   "away": "RB Leipzig",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "St. Pauli",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "M'gladbach",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Freiburg",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Dortmund",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Stuttgart",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Hoffenheim",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Augsburg",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "RB Leipzig",
+   "away": "St. Pauli",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Wolfsburg",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "HSV",
+   "away": "Freiburg",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "1. FC Köln",
+   "away": "Heidenheim",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Mainz",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Bremen",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Heidenheim",
+   "away": "Mainz",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Freiburg",
+   "away": "RB Leipzig",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Frankfurt",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "St. Pauli",
+   "away": "Wolfsburg",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Union Berlin",
+   "away": "Augsburg",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "M'gladbach",
+   "away": "Hoffenheim",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Bayern",
+   "away": "1. FC Köln",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Leverkusen",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Bayern",
+   "away": "Stuttgart",
+   "hg": 5,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "RB Leipzig",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Mainz",
+   "away": "SC Paderborn",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Union Berlin",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Elversberg",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "1. FC Köln",
+   "away": "Hoffenheim",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Dortmund",
+   "away": "HSV",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Freiburg",
+   "away": "Bremen",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Augsburg",
+   "away": "Schalke",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Stuttgart",
+   "away": "1. FC Köln",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Bremen",
+   "away": "RB Leipzig",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hoffenheim",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Leverkusen",
+   "away": "Union Berlin",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "M'gladbach",
+   "away": "Elversberg",
+   "hg": 3,
+   "ag": 4,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "SC Paderborn",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Schalke",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "HSV",
+   "away": "Mainz",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Frankfurt",
+   "away": "Augsburg",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Union Berlin",
+   "away": "Schalke",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hoffenheim",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Dortmund",
+   "away": "SC Paderborn",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Augsburg",
+   "away": "Leverkusen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Mainz",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Freiburg",
+   "away": "M'gladbach",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "1. FC Köln",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "RB Leipzig",
+   "away": "HSV",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Elversberg",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Bayern",
+   "away": "Union Berlin",
+   "hg": 7,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "HSV",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "M'gladbach",
+   "away": "Mainz",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Bremen",
+   "away": "Augsburg",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Frankfurt",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Stuttgart",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Leverkusen",
+   "away": "RB Leipzig",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Schalke",
+   "away": "Elversberg",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "SC Paderborn",
+   "away": "Hoffenheim",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Dortmund",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Mainz",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 4,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "SC Paderborn",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Union Berlin",
+   "away": "Elversberg",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Hoffenheim",
+   "away": "HSV",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Augsburg",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "RB Leipzig",
+   "away": "Frankfurt",
+   "hg": 6,
+   "ag": 0,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "1. FC Köln",
+   "away": "M'gladbach",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Freiburg",
+   "away": "Schalke",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Frankfurt",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Union Berlin",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "HSV",
+   "away": "Stuttgart",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Bremen",
+   "away": "SC Paderborn",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Elversberg",
+   "away": "Augsburg",
+   "hg": 4,
+   "ag": 3,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Schalke",
+   "away": "Mainz",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Bayern",
+   "away": "RB Leipzig",
+   "hg": 6,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Leverkusen",
+   "away": "Freiburg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "M'gladbach",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Stuttgart",
+   "away": "M'gladbach",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Mainz",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "1. FC Köln",
+   "away": "Schalke",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "RB Leipzig",
+   "away": "Elversberg",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "SC Paderborn",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Augsburg",
+   "away": "Union Berlin",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Dortmund",
+   "away": "Frankfurt",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Hoffenheim",
+   "away": "Leverkusen",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Freiburg",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Elversberg",
+   "away": "Mainz",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "M'gladbach",
+   "away": "SC Paderborn",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Schalke",
+   "away": "RB Leipzig",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Augsburg",
+   "away": "Freiburg",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bremen",
+   "away": "Hoffenheim",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Leverkusen",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bayern",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Union Berlin",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Frankfurt",
+   "away": "HSV",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "HSV",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "RB Leipzig",
+   "away": "Augsburg",
+   "hg": 5,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Dortmund",
+   "away": "Elversberg",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Mainz",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "SC Paderborn",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Stuttgart",
+   "away": "Bremen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "1. FC Köln",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Freiburg",
+   "away": "Union Berlin",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Hoffenheim",
+   "away": "Schalke",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Bayern",
+   "away": "1. FC Köln",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Leverkusen",
+   "away": "SC Paderborn",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Union Berlin",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Elversberg",
+   "away": "Freiburg",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "M'gladbach",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Frankfurt",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Schalke",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Augsburg",
+   "away": "Mainz",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Bremen",
+   "away": "HSV",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Bremen",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "1. FC Köln",
+   "away": "Elversberg",
+   "hg": 5,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Mainz",
+   "away": "Union Berlin",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "SC Paderborn",
+   "away": "Schalke",
+   "hg": 8,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "HSV",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Stuttgart",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Freiburg",
+   "away": "RB Leipzig",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Hoffenheim",
+   "away": "Augsburg",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Dortmund",
+   "away": "Leverkusen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Bayern",
+   "away": "SC Paderborn",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Union Berlin",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Leverkusen",
+   "away": "M'gladbach",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "RB Leipzig",
+   "away": "Mainz",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Freiburg",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Augsburg",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Frankfurt",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Schalke",
+   "away": "Dortmund",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "hg": 5,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "HSV",
+   "away": "Schalke",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "SC Paderborn",
+   "away": "Elversberg",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Stuttgart",
+   "away": "Union Berlin",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Dortmund",
+   "away": "Augsburg",
+   "hg": 4,
+   "ag": 2,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "1. FC Köln",
+   "away": "RB Leipzig",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "M'gladbach",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Hoffenheim",
+   "away": "Bayern",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Bremen",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Bayern",
+   "away": "Bremen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Elversberg",
+   "away": "HSV",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Leverkusen",
+   "away": "Frankfurt",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Mainz",
+   "away": "1. FC Köln",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Augsburg",
+   "away": "SC Paderborn",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "hg": 1,
+   "ag": 5,
+   "hh": 0,
+   "ha": 3
+  }
+ ]
+}

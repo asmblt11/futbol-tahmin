@@ -1,0 +1,2679 @@
+{
+ "lig": "Şampiyonlar Ligi",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-09-16",
+   "home": "Athletic",
+   "away": "Arsenal",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "PSV",
+   "away": "Union SG",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Juventus",
+   "away": "Dortmund",
+   "hg": 4,
+   "ag": 4,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "SL Benfica",
+   "away": "Qarabağ Ağdam",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Tottenham",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Real Madrid",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Slavia Praha",
+   "away": "Bodø/Glimt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Olympiakos",
+   "away": "Paphos FC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Ajax",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Liverpool",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "PSG",
+   "away": "Atalanta",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Bayern",
+   "away": "Chelsea",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-18",
+   "home": "København",
+   "away": "Leverkusen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Club Brugge",
+   "away": "Monaco",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Newcastle",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Man City",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Frankfurt",
+   "away": "Galatasaray",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Sporting CP",
+   "away": "FK Kairat",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Atalanta",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "FK Kairat",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Galatasaray",
+   "away": "Liverpool",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Atleti",
+   "away": "Frankfurt",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Marseille",
+   "away": "Ajax",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Bodø/Glimt",
+   "away": "Tottenham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Paphos FC",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 4
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Chelsea",
+   "away": "SL Benfica",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Inter",
+   "away": "Slavia Praha",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Qarabağ Ağdam",
+   "away": "København",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Union SG",
+   "away": "Newcastle",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Dortmund",
+   "away": "Athletic",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Barça",
+   "away": "PSG",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Monaco",
+   "away": "Man City",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Leverkusen",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Arsenal",
+   "away": "Olympiakos",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Villarreal",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Napoli",
+   "away": "Sporting CP",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Barça",
+   "away": "Olympiakos",
+   "hg": 6,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "FK Kairat",
+   "away": "Paphos FC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Union SG",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "København",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Leverkusen",
+   "away": "PSG",
+   "hg": 2,
+   "ag": 7,
+   "hh": 1,
+   "ha": 4
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Villarreal",
+   "away": "Man City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Arsenal",
+   "away": "Atleti",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Newcastle",
+   "away": "SL Benfica",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "PSV",
+   "away": "Napoli",
+   "hg": 6,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Galatasaray",
+   "away": "Bodø/Glimt",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Athletic",
+   "away": "Qarabağ Ağdam",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Frankfurt",
+   "away": "Liverpool",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Atalanta",
+   "away": "Slavia Praha",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Sporting CP",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Monaco",
+   "away": "Tottenham",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Bayern",
+   "away": "Club Brugge",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Chelsea",
+   "away": "Ajax",
+   "hg": 5,
+   "ag": 1,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Real Madrid",
+   "away": "Juventus",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Slavia Praha",
+   "away": "Arsenal",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Napoli",
+   "away": "Frankfurt",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Juventus",
+   "away": "Sporting CP",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Atleti",
+   "away": "Union SG",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Tottenham",
+   "away": "København",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Bodø/Glimt",
+   "away": "Monaco",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Olympiakos",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "PSG",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Liverpool",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Paphos FC",
+   "away": "Villarreal",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Qarabağ Ağdam",
+   "away": "Chelsea",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Inter",
+   "away": "FK Kairat",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Man City",
+   "away": "Dortmund",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Club Brugge",
+   "away": "Barça",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "SL Benfica",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Marseille",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Ajax",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Newcastle",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Ajax",
+   "away": "SL Benfica",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Galatasaray",
+   "away": "Union SG",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Dortmund",
+   "away": "Villarreal",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Man City",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Bodø/Glimt",
+   "away": "Juventus",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Marseille",
+   "away": "Newcastle",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Slavia Praha",
+   "away": "Athletic",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Napoli",
+   "away": "Qarabağ Ağdam",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Chelsea",
+   "away": "Barça",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Paphos FC",
+   "away": "Monaco",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-26",
+   "home": "København",
+   "away": "FK Kairat",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Liverpool",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-26",
+   "home": "PSG",
+   "away": "Tottenham",
+   "hg": 5,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Frankfurt",
+   "away": "Atalanta",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Sporting CP",
+   "away": "Club Brugge",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Arsenal",
+   "away": "Bayern",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Olympiakos",
+   "away": "Real Madrid",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Atleti",
+   "away": "Inter",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "FK Kairat",
+   "away": "Olympiakos",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Bayern",
+   "away": "Sporting CP",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Barça",
+   "away": "Frankfurt",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "PSV",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Union SG",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Tottenham",
+   "away": "Slavia Praha",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Monaco",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Atalanta",
+   "away": "Chelsea",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Inter",
+   "away": "Liverpool",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Villarreal",
+   "away": "København",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Qarabağ Ağdam",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Dortmund",
+   "away": "Bodø/Glimt",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Athletic",
+   "away": "PSG",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Leverkusen",
+   "away": "Newcastle",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Club Brugge",
+   "away": "Arsenal",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "SL Benfica",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Juventus",
+   "away": "Paphos FC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Real Madrid",
+   "away": "Man City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-20",
+   "home": "FK Kairat",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Bodø/Glimt",
+   "away": "Man City",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Tottenham",
+   "away": "Dortmund",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Sporting CP",
+   "away": "PSG",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Olympiakos",
+   "away": "Leverkusen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Villarreal",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "København",
+   "away": "Napoli",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Real Madrid",
+   "away": "Monaco",
+   "hg": 6,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Inter",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Qarabağ Ağdam",
+   "away": "Frankfurt",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Galatasaray",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Marseille",
+   "away": "Liverpool",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Slavia Praha",
+   "away": "Barça",
+   "hg": 2,
+   "ag": 4,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Atalanta",
+   "away": "Athletic",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Juventus",
+   "away": "SL Benfica",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Newcastle",
+   "away": "PSV",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Bayern",
+   "away": "Union SG",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Chelsea",
+   "away": "Paphos FC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Liverpool",
+   "away": "Qarabağ Ağdam",
+   "hg": 6,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Barça",
+   "away": "København",
+   "hg": 4,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Man City",
+   "away": "Galatasaray",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Leverkusen",
+   "away": "Villarreal",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Arsenal",
+   "away": "FK Kairat",
+   "hg": 3,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Union SG",
+   "away": "Atalanta",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Club Brugge",
+   "away": "Marseille",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Frankfurt",
+   "away": "Tottenham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Monaco",
+   "away": "Juventus",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Atleti",
+   "away": "Bodø/Glimt",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Athletic",
+   "away": "Sporting CP",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Ajax",
+   "away": "Olympiakos",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "PSG",
+   "away": "Newcastle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Paphos FC",
+   "away": "Slavia Praha",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "PSV",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Napoli",
+   "away": "Chelsea",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "SL Benfica",
+   "away": "Real Madrid",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Dortmund",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Galatasaray",
+   "away": "Juventus",
+   "hg": 5,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "SL Benfica",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Monaco",
+   "away": "PSG",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Dortmund",
+   "away": "Atalanta",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Qarabağ Ağdam",
+   "away": "Newcastle",
+   "hg": 1,
+   "ag": 6,
+   "hh": 0,
+   "ha": 5
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Club Brugge",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Olympiakos",
+   "away": "Leverkusen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Bodø/Glimt",
+   "away": "Inter",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Atleti",
+   "away": "Club Brugge",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Newcastle",
+   "away": "Qarabağ Ağdam",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Leverkusen",
+   "away": "Olympiakos",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Inter",
+   "away": "Bodø/Glimt",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Atalanta",
+   "away": "Dortmund",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Real Madrid",
+   "away": "SL Benfica",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "PSG",
+   "away": "Monaco",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Juventus",
+   "away": "Galatasaray",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Galatasaray",
+   "away": "Liverpool",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Atalanta",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 6,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Newcastle",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Atleti",
+   "away": "Tottenham",
+   "hg": 5,
+   "ag": 2,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Leverkusen",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "PSG",
+   "away": "Chelsea",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Real Madrid",
+   "away": "Man City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Bodø/Glimt",
+   "away": "Sporting CP",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Sporting CP",
+   "away": "Bodø/Glimt",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Chelsea",
+   "away": "PSG",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Man City",
+   "away": "Real Madrid",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Arsenal",
+   "away": "Leverkusen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Barça",
+   "away": "Newcastle",
+   "hg": 7,
+   "ag": 2,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Liverpool",
+   "away": "Galatasaray",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Bayern",
+   "away": "Atalanta",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Tottenham",
+   "away": "Atleti",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Real Madrid",
+   "away": "Bayern",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Sporting CP",
+   "away": "Arsenal",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-08",
+   "home": "PSG",
+   "away": "Liverpool",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Barça",
+   "away": "Atleti",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Liverpool",
+   "away": "PSG",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Atleti",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Bayern",
+   "away": "Real Madrid",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 3
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Arsenal",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-28",
+   "home": "PSG",
+   "away": "Bayern",
+   "hg": 5,
+   "ag": 4,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-29",
+   "home": "Atleti",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Arsenal",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Bayern",
+   "away": "PSG",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "PSG",
+   "away": "Arsenal",
+   "hg": 5,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Club Brugge",
+   "away": "Aston Villa",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-09-08",
+   "home": "PAE AEK",
+   "away": "LASK",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Real Madrid",
+   "away": "Inter",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Porto",
+   "away": "Man City",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Dortmund",
+   "away": "Villarreal",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Lille",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Barça",
+   "away": "Feyenoord",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Stuttgart",
+   "away": "Viking",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Liverpool",
+   "away": "Atleti",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "PSG",
+   "away": "Sl. Bratislava",
+   "hg": 6,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Napoli",
+   "away": "Arsenal",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Sporting CP",
+   "away": "Galatasaray",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Fenerbahçe",
+   "away": "Roma",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-10",
+   "home": "PSV",
+   "away": "Shaktar",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Bayern",
+   "away": "Bodø/Glimt",
+   "hg": 5,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Man United",
+   "away": "Sabah FK",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Como 1907",
+   "away": "RB Leipzig",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Slavia Praha",
+   "away": "RC Lens",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "RC Lens",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Sabah FK",
+   "away": "Slavia Praha",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Inter",
+   "away": "Club Brugge",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Galatasaray",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Atleti",
+   "away": "Man United",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Arsenal",
+   "away": "Lille",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Viking",
+   "away": "Bayern",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "RB Leipzig",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Villarreal",
+   "away": "Napoli",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "LASK",
+   "away": "Liverpool",
+   "hg": 3,
+   "ag": 6,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Feyenoord",
+   "away": "Como 1907",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Roma",
+   "away": "Real Madrid",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Man City",
+   "away": "PSG",
+   "hg": 2,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Bodø/Glimt",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Aston Villa",
+   "away": "Fenerbahçe",
+   "hg": 6,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Real Betis",
+   "away": "Porto",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Shaktar",
+   "away": "PAE AEK",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Sl. Bratislava",
+   "away": "Stuttgart",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Sabah FK",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Fenerbahçe",
+   "away": "Slavia Praha",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Man City",
+   "away": "PAE AEK",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Stuttgart",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Liverpool",
+   "away": "Villarreal",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Roma",
+   "away": "Sl. Bratislava",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Porto",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Napoli",
+   "away": "Bodø/Glimt",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "PSG",
+   "away": "Barça",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Como 1907",
+   "away": "Man United",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Lille",
+   "away": "Galatasaray",
+   "hg": 2,
+   "ag": 4,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Real Madrid",
+   "away": "RB Leipzig",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Inter",
+   "away": "Shaktar",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Bayern",
+   "away": "Arsenal",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Club Brugge",
+   "away": "RC Lens",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Aston Villa",
+   "away": "Viking",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Sporting CP",
+   "away": "LASK",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Real Betis",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Shaktar",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Galatasaray",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Feyenoord",
+   "away": "Inter",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Barça",
+   "away": "Aston Villa",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Atleti",
+   "away": "Bayern",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Villarreal",
+   "away": "PSG",
+   "hg": 0,
+   "ag": 6,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Man United",
+   "away": "Roma",
+   "hg": 3,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Bodø/Glimt",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "LASK",
+   "away": "Sl. Bratislava",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "PAE AEK",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Fenerbahçe",
+   "away": "Liverpool",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "RB Leipzig",
+   "away": "Man City",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Slavia Praha",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-04",
+   "home": "PSV",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Dortmund",
+   "away": "Real Betis",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Porto",
+   "away": "Napoli",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "RC Lens",
+   "away": "Como 1907",
+   "hg": 1,
+   "ag": 9,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Viking",
+   "away": "Sabah FK",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Galatasaray",
+   "away": "Aston Villa",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Bodø/Glimt",
+   "away": "LASK",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Real Madrid",
+   "away": "PSV",
+   "hg": 5,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Man City",
+   "away": "Napoli",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Arsenal",
+   "away": "Dortmund",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Feyenoord",
+   "away": "Porto",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Sl. Bratislava",
+   "away": "Real Betis",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "RB Leipzig",
+   "away": "RC Lens",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Como 1907",
+   "away": "PAE AEK",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Sabah FK",
+   "away": "Barça",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Slavia Praha",
+   "away": "Villarreal",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Inter",
+   "away": "Stuttgart",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Atleti",
+   "away": "Viking",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "PSG",
+   "away": "Roma",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Club Brugge",
+   "away": "Liverpool",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Lille",
+   "away": "Bayern",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Sporting CP",
+   "away": "Man United",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Shaktar",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Viking",
+   "away": "Feyenoord",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Barça",
+   "away": "Man City",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Aston Villa",
+   "away": "PSG",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Bayern",
+   "away": "Slavia Praha",
+   "hg": 3,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Roma",
+   "away": "Sporting CP",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Man United",
+   "away": "RB Leipzig",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "PAE AEK",
+   "away": "Galatasaray",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Real Betis",
+   "away": "Como 1907",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Sl. Bratislava",
+   "away": "Shaktar",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "hg": 2,
+   "ag": 4,
+   "hh": 2,
+   "ha": 4
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Dortmund",
+   "away": "Inter",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "PSV",
+   "away": "Atleti",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Liverpool",
+   "away": "Porto",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "RC Lens",
+   "away": "Bodø/Glimt",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "LASK",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Stuttgart",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  }
+ ]
+}

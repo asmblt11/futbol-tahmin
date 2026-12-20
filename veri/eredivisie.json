@@ -1,0 +1,4110 @@
+{
+ "lig": "Eredivisie",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Sittard",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "NEC",
+   "away": "Excelsior",
+   "hg": 5,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Feyenoord",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Heerenveen",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "PSV",
+   "away": "Sparta",
+   "hg": 6,
+   "ag": 1,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Zwolle",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Ajax",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "AZ",
+   "away": "Groningen",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Utrecht",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Telstar",
+   "away": "Zwolle",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Excelsior",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Heracles",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Groningen",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Go Ahead",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sparta",
+   "away": "Utrecht",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Twente",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Volendam",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "NAC",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Go Ahead",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "PSV",
+   "away": "Groningen",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Telstar",
+   "away": "Volendam",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Heerenveen",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Utrecht",
+   "away": "Excelsior",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "NEC",
+   "away": "NAC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Ajax",
+   "away": "Heracles",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Groningen",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Volendam",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Heerenveen",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "PSV",
+   "away": "Telstar",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Excelsior",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Sittard",
+   "away": "NEC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Zwolle",
+   "away": "Utrecht",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Sparta",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "NAC",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Ajax",
+   "away": "Zwolle",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "NEC",
+   "away": "PSV",
+   "hg": 3,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Go Ahead",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Feyenoord",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Twente",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Excelsior",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Utrecht",
+   "away": "Groningen",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Heracles",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Telstar",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Feyenoord",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Sparta",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Volendam",
+   "away": "Excelsior",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Groningen",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Sittard",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "NAC",
+   "away": "Heracles",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Zwolle",
+   "away": "Go Ahead",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "PSV",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Heerenveen",
+   "away": "NEC",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "AZ",
+   "away": "Feyenoord",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "AZ",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Twente",
+   "away": "Sittard",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ajax",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Volendam",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Excelsior",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Heracles",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "NEC",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Groningen",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Utrecht",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Telstar",
+   "away": "Go Ahead",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "NAC",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Sparta",
+   "away": "Ajax",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Sittard",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Zwolle",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Heerenveen",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Twente",
+   "away": "Heracles",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Feyenoord",
+   "away": "Utrecht",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "AZ",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Go Ahead",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "NEC",
+   "away": "Twente",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Utrecht",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "PSV",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Ajax",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "NAC",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Telstar",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Groningen",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Excelsior",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Heracles",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 7,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Heerenveen",
+   "away": "NAC",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sittard",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sparta",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Volendam",
+   "away": "Heracles",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Zwolle",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Twente",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Feyenoord",
+   "away": "PSV",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "AZ",
+   "away": "Utrecht",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Go Ahead",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "PSV",
+   "away": "Sittard",
+   "hg": 5,
+   "ag": 2,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Ajax",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "NAC",
+   "away": "Go Ahead",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Feyenoord",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Telstar",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Heracles",
+   "away": "Zwolle",
+   "hg": 8,
+   "ag": 2,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Groningen",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sparta",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Utrecht",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Twente",
+   "away": "Telstar",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Excelsior",
+   "away": "Heracles",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Volendam",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sittard",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Zwolle",
+   "away": "Sparta",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Utrecht",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "NEC",
+   "away": "Groningen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "AZ",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Go Ahead",
+   "away": "Feyenoord",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "NAC",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Ajax",
+   "away": "Excelsior",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Volendam",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Heracles",
+   "away": "Go Ahead",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Sparta",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Heerenveen",
+   "away": "AZ",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Feyenoord",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 4,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Telstar",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Groningen",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Zwolle",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Excelsior",
+   "away": "NAC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Sittard",
+   "away": "Heracles",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "NEC",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "PSV",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Go Ahead",
+   "away": "Utrecht",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Telstar",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Twente",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Ajax",
+   "away": "Groningen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Excelsior",
+   "away": "Groningen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Heerenveen",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Sittard",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Heracles",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Feyenoord",
+   "away": "Zwolle",
+   "hg": 6,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Utrecht",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "AZ",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Volendam",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Sparta",
+   "away": "NAC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Telstar",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Groningen",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "PSV",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Zwolle",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Sparta",
+   "away": "Heerenveen",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Ajax",
+   "away": "Feyenoord",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Twente",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "NAC",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Heracles",
+   "away": "Heerenveen",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Excelsior",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "NEC",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "NAC",
+   "away": "Telstar",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Utrecht",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Feyenoord",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Go Ahead",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Volendam",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Sittard",
+   "away": "AZ",
+   "hg": 4,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "AZ",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Twente",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "PSV",
+   "away": "Excelsior",
+   "hg": 5,
+   "ag": 1,
+   "hh": 4,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Groningen",
+   "away": "NAC",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Heerenveen",
+   "away": "Feyenoord",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Telstar",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Go Ahead",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Sparta",
+   "away": "Heracles",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Ajax",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Zwolle",
+   "away": "AZ",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Excelsior",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Sittard",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "NAC",
+   "away": "NEC",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Heerenveen",
+   "away": "Groningen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Volendam",
+   "away": "Utrecht",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Heracles",
+   "away": "Twente",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Feyenoord",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "AZ",
+   "away": "Excelsior",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Ajax",
+   "away": "Volendam",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "NEC",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "PSV",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Twente",
+   "away": "Excelsior",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Telstar",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Groningen",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Utrecht",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Feyenoord",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "NAC",
+   "away": "Twente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "AZ",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Zwolle",
+   "away": "Telstar",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sparta",
+   "away": "Groningen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Excelsior",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Heracles",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "PSV",
+   "away": "Feyenoord",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Heerenveen",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Volendam",
+   "away": "Go Ahead",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "NAC",
+   "away": "Excelsior",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "NEC",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Zwolle",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Twente",
+   "away": "Heerenveen",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Sittard",
+   "away": "Sparta",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Utrecht",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "AZ",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Go Ahead",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Groningen",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Go Ahead",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "NEC",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Volendam",
+   "away": "PSV",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Heracles",
+   "away": "NAC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Excelsior",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Ajax",
+   "away": "Sittard",
+   "hg": 4,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Groningen",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Feyenoord",
+   "away": "Go Ahead",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Heerenveen",
+   "away": "Zwolle",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Telstar",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Sparta",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Sittard",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "PSV",
+   "away": "Heerenveen",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "NAC",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Ajax",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Twente",
+   "away": "Groningen",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Utrecht",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Go Ahead",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "AZ",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Feyenoord",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Telstar",
+   "away": "NAC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Heerenveen",
+   "away": "Sparta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Heracles",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "NEC",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Zwolle",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Volendam",
+   "away": "Groningen",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Twente",
+   "away": "Feyenoord",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Utrecht",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Excelsior",
+   "away": "Go Ahead",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Heracles",
+   "away": "Utrecht",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Groningen",
+   "away": "Ajax",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "PSV",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Excelsior",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sparta",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sittard",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Go Ahead",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "NAC",
+   "away": "Feyenoord",
+   "hg": 3,
+   "ag": 3,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "NEC",
+   "away": "Volendam",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Zwolle",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Volendam",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "PSV",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Heerenveen",
+   "away": "Telstar",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Ajax",
+   "away": "Sparta",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Twente",
+   "away": "Utrecht",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "AZ",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Feyenoord",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Go Ahead",
+   "away": "NAC",
+   "hg": 6,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Heracles",
+   "away": "Excelsior",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Sittard",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Sparta",
+   "away": "Volendam",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Zwolle",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "NEC",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Utrecht",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Feyenoord",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Groningen",
+   "away": "AZ",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Telstar",
+   "away": "PSV",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "PSV",
+   "away": "Utrecht",
+   "hg": 4,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Telstar",
+   "away": "Groningen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "AZ",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ajax",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Excelsior",
+   "away": "NEC",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Go Ahead",
+   "away": "Zwolle",
+   "hg": 5,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Volendam",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Heerenveen",
+   "away": "Heracles",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "NAC",
+   "away": "Sparta",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Twente",
+   "away": "Volendam",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Utrecht",
+   "away": "Telstar",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sparta",
+   "away": "PSV",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Groningen",
+   "away": "Go Ahead",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Heracles",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Sittard",
+   "away": "NAC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "NEC",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Zwolle",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "AZ",
+   "away": "Heerenveen",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Telstar",
+   "away": "Sparta",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Go Ahead",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "PSV",
+   "away": "Zwolle",
+   "hg": 6,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Feyenoord",
+   "away": "Groningen",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Heerenveen",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "NAC",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Twente",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Excelsior",
+   "away": "Utrecht",
+   "hg": 5,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Heracles",
+   "away": "Volendam",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Utrecht",
+   "away": "NAC",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Groningen",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Ajax",
+   "away": "PSV",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "NEC",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Volendam",
+   "away": "Heerenveen",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sittard",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Zwolle",
+   "away": "Heracles",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "AZ",
+   "away": "Twente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sparta",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Excelsior",
+   "away": "Volendam",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Groningen",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Feyenoord",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sittard",
+   "away": "Zwolle",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Go Ahead",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Telstar",
+   "away": "Heracles",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Twente",
+   "away": "Sparta",
+   "hg": 4,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "NAC",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "AZ",
+   "away": "NAC",
+   "hg": 3,
+   "ag": 3,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Utrecht",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Volendam",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Heracles",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "NEC",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Zwolle",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "PSV",
+   "away": "Twente",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Heerenveen",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sparta",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Cambuur",
+   "away": "Excelsior",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "NEC",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Go Ahead",
+   "away": "Willem II",
+   "hg": 4,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "PSV",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "AZ",
+   "away": "Den Haag",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Sparta",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Groningen",
+   "away": "Utrecht",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Zwolle",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Heerenveen",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Telstar",
+   "away": "Sparta",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Willem II",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Utrecht",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Excelsior",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sittard",
+   "away": "Cambuur",
+   "hg": 3,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Den Haag",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Feyenoord",
+   "away": "Go Ahead",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Twente",
+   "away": "Zwolle",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Ajax",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sittard",
+   "away": "AZ",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sparta",
+   "away": "Utrecht",
+   "hg": 3,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Heerenveen",
+   "away": "Zwolle",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Go Ahead",
+   "away": "Den Haag",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "PSV",
+   "away": "Groningen",
+   "hg": 5,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Cambuur",
+   "away": "Feyenoord",
+   "hg": 2,
+   "ag": 5,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Groningen",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Excelsior",
+   "away": "Sparta",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "AZ",
+   "away": "Go Ahead",
+   "hg": 5,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Zwolle",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Utrecht",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 6,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Willem II",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Feyenoord",
+   "away": "Den Haag",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Telstar",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Cambuur",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Sparta",
+   "away": "Zwolle",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "NEC",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Ajax",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Willem II",
+   "away": "Excelsior",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Groningen",
+   "away": "Twente",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Heerenveen",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Telstar",
+   "away": "Cambuur",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Den Haag",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Utrecht",
+   "away": "Go Ahead",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "NEC",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Twente",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "AZ",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Twente",
+   "away": "Den Haag",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Go Ahead",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Sittard",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 5,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Cambuur",
+   "away": "NEC",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Excelsior",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Heerenveen",
+   "away": "Telstar",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Zwolle",
+   "away": "Feyenoord",
+   "hg": 0,
+   "ag": 7,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "PSV",
+   "away": "Sparta",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Ajax",
+   "away": "Willem II",
+   "hg": 5,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Groningen",
+   "away": "Zwolle",
+   "hg": 3,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Den Haag",
+   "away": "Cambuur",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sparta",
+   "away": "Heerenveen",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Ajax",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Willem II",
+   "away": "Sittard",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Feyenoord",
+   "away": "Utrecht",
+   "hg": 5,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Twente",
+   "away": "PSV",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "AZ",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "NEC",
+   "away": "Go Ahead",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "PSV",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Go Ahead",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Feyenoord",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Sittard",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Ajax",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Utrecht",
+   "away": "Willem II",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Zwolle",
+   "away": "Cambuur",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Telstar",
+   "away": "Den Haag",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Excelsior",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Heerenveen",
+   "away": "Excelsior",
+   "hg": 4,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Den Haag",
+   "away": "PSV",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Telstar",
+   "away": "Feyenoord",
+   "hg": 3,
+   "ag": 4,
+   "hh": 2,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Sparta",
+   "away": "Willem II",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Zwolle",
+   "away": "Go Ahead",
+   "hg": 4,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cambuur",
+   "away": "AZ",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Groningen",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 5,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Twente",
+   "away": "Utrecht",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "NEC",
+   "away": "Sittard",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Go Ahead",
+   "away": "Telstar",
+   "hg": 3,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Utrecht",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Willem II",
+   "away": "Cambuur",
+   "hg": 1,
+   "ag": 6,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Den Haag",
+   "away": "Heerenveen",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sittard",
+   "away": "Excelsior",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "NEC",
+   "away": "Groningen",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "PSV",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sparta",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "AZ",
+   "away": "Twente",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Feyenoord",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Heerenveen",
+   "away": "NEC",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "PSV",
+   "away": "Willem II",
+   "hg": 7,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Cambuur",
+   "away": "Go Ahead",
+   "hg": 4,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Ajax",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Zwolle",
+   "away": "Den Haag",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Telstar",
+   "away": "Utrecht",
+   "hg": 4,
+   "ag": 2,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Excelsior",
+   "away": "Twente",
+   "hg": 0,
+   "ag": 9,
+   "hh": 0,
+   "ha": 5
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Groningen",
+   "away": "Sparta",
+   "hg": 2,
+   "ag": 3,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Willem II",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Sittard",
+   "away": "Telstar",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Den Haag",
+   "away": "Sparta",
+   "hg": 3,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Excelsior",
+   "away": "Go Ahead",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Heerenveen",
+   "away": "Feyenoord",
+   "hg": 5,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Twente",
+   "away": "Ajax",
+   "hg": 2,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "AZ",
+   "away": "Groningen",
+   "hg": 4,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Cambuur",
+   "away": "PSV",
+   "hg": 2,
+   "ag": 5,
+   "hh": 1,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Utrecht",
+   "away": "NEC",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "NEC",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 4,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Feyenoord",
+   "away": "Excelsior",
+   "hg": 2,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Utrecht",
+   "away": "Cambuur",
+   "hg": 2,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Telstar",
+   "away": "Zwolle",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Groningen",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Twente",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sparta",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 5,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Ajax",
+   "away": "Den Haag",
+   "hg": 3,
+   "ag": 0,
+   "hh": 3,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Go Ahead",
+   "away": "Sittard",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Groningen",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Excelsior",
+   "away": "Telstar",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "PSV",
+   "away": "Go Ahead",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Cambuur",
+   "away": "Sparta",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Den Haag",
+   "away": "Utrecht",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sittard",
+   "away": "Heerenveen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Feyenoord",
+   "away": "Ajax",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Zwolle",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "NEC",
+   "away": "Twente",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Telstar",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Willem II",
+   "away": "Feyenoord",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sparta",
+   "away": "NEC",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "AZ",
+   "away": "PSV",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sittard",
+   "away": "Zwolle",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Heerenveen",
+   "away": "Cambuur",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "hg": 4,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Go Ahead",
+   "away": "Twente",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Utrecht",
+   "away": "Sittard",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Heerenveen",
+   "away": "Go Ahead",
+   "hg": 3,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Zwolle",
+   "away": "Excelsior",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "PSV",
+   "away": "Telstar",
+   "hg": 4,
+   "ag": 1,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Groningen",
+   "away": "Feyenoord",
+   "hg": 6,
+   "ag": 5,
+   "hh": 3,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Willem II",
+   "away": "Den Haag",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "AZ",
+   "away": "NEC",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Telstar",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Excelsior",
+   "away": "AZ",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sittard",
+   "away": "Sparta",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Utrecht",
+   "away": "Heerenveen",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "NEC",
+   "away": "Den Haag",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Cambuur",
+   "away": "Groningen",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Feyenoord",
+   "away": "Twente",
+   "hg": 1,
+   "ag": 4,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Go Ahead",
+   "away": "Ajax",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  }
+ ]
+}

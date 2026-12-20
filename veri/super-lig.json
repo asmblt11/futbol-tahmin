@@ -1,0 +1,3142 @@
+{
+ "lig": "Trendyol Süper Lig",
+ "cekildi": "2026-12-20",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Gaziantep",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Antalyaspor",
+   "away": "Kasımpaşa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Samsunspor",
+   "away": "Gençlerbirliği",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Eyüpspor",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Rizespor",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Galatasaray",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Alanyaspor",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Göztepe",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Kocaelispor",
+   "away": "Samsunspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "İstanbul Başakşehir",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Beşiktaş",
+   "away": "Eyüpspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Gençlerbirliği",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Konyaspor",
+   "away": "Gaziantep",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Kasımpaşa",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Fatih Karagümrük",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Fenerbahçe",
+   "away": "Kocaelispor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Gaziantep",
+   "away": "Gençlerbirliği",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Kayserispor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Trabzonspor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Eyüpspor",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Göztepe",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Antalyaspor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Kasımpaşa",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Kocaelispor",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Alanyaspor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "İstanbul Başakşehir",
+   "away": "Eyüpspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Gençlerbirliği",
+   "away": "Fenerbahçe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Trabzonspor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Beşiktaş",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Eyüpspor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Fatih Karagümrük",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Konyaspor",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Samsunspor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Gaziantep",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Kayserispor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Rizespor",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Fenerbahçe",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Fatih Karagümrük",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Samsunspor",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Göztepe",
+   "away": "Beşiktaş",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Antalyaspor",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Gençlerbirliği",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Trabzonspor",
+   "away": "Gaziantep",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "İstanbul Başakşehir",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Kasımpaşa",
+   "away": "Fenerbahçe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Kocaelispor",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Samsunspor",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Galatasaray",
+   "away": "Konyaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Kayserispor",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Alanyaspor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Eyüpspor",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Gaziantep",
+   "away": "Samsunspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Fatih Karagümrük",
+   "away": "Trabzonspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Fenerbahçe",
+   "away": "Antalyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Kayserispor",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Konyaspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Rizespor",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Beşiktaş",
+   "away": "Kocaelispor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Antalyaspor",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Trabzonspor",
+   "away": "Kayserispor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Galatasaray",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Gençlerbirliği",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Kocaelispor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Göztepe",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Fatih Karagümrük",
+   "away": "Gaziantep",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Kasımpaşa",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Samsunspor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "İstanbul Başakşehir",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Beşiktaş",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Konyaspor",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Rizespor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Alanyaspor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Fenerbahçe",
+   "away": "Fatih Karagümrük",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Gaziantep",
+   "away": "Antalyaspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Kayserispor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Eyüpspor",
+   "away": "Kasımpaşa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Konyaspor",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Rizespor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Fatih Karagümrük",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Kocaelispor",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Trabzonspor",
+   "away": "Eyüpspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Antalyaspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Galatasaray",
+   "away": "Göztepe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Gençlerbirliği",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Kasımpaşa",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Gaziantep",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Samsunspor",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "İstanbul Başakşehir",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Galatasaray",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Göztepe",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Beşiktaş",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Kayserispor",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Konyaspor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Alanyaspor",
+   "away": "Gaziantep",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Eyüpspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Rizespor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Gençlerbirliği",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Antalyaspor",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Gaziantep",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Kasımpaşa",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Trabzonspor",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Fenerbahçe",
+   "away": "Kayserispor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Fatih Karagümrük",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Kocaelispor",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Samsunspor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Eyüpspor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Galatasaray",
+   "away": "Gençlerbirliği",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Kayserispor",
+   "away": "Gaziantep",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Alanyaspor",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Beşiktaş",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Göztepe",
+   "away": "Kocaelispor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Rizespor",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-24",
+   "home": "İstanbul Başakşehir",
+   "away": "Trabzonspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Konyaspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Kocaelispor",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Gaziantep",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Kasımpaşa",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Rizespor",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Trabzonspor",
+   "away": "Konyaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Antalyaspor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Fatih Karagümrük",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Fenerbahçe",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Samsunspor",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Galatasaray",
+   "away": "Samsunspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "İstanbul Başakşehir",
+   "away": "Fenerbahçe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Eyüpspor",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Konyaspor",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Gençlerbirliği",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Göztepe",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Kocaelispor",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Alanyaspor",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Beşiktaş",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Kasımpaşa",
+   "away": "Gençlerbirliği",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Antalyaspor",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Kayserispor",
+   "away": "Alanyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Rizespor",
+   "away": "Eyüpspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Gaziantep",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Fatih Karagümrük",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Samsunspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Trabzonspor",
+   "away": "Beşiktaş",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Fenerbahçe",
+   "away": "Konyaspor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Kocaelispor",
+   "away": "Antalyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Beşiktaş",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Eyüpspor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Konyaspor",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Alanyaspor",
+   "away": "Fatih Karagümrük",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Galatasaray",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Göztepe",
+   "away": "Samsunspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-22",
+   "home": "İstanbul Başakşehir",
+   "away": "Gaziantep",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Gençlerbirliği",
+   "away": "Trabzonspor",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "İstanbul Başakşehir",
+   "away": "Fatih Karagümrük",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Galatasaray",
+   "away": "Gaziantep",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Alanyaspor",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Gençlerbirliği",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Kasımpaşa",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Kocaelispor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Beşiktaş",
+   "away": "Kayserispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Göztepe",
+   "away": "Rizespor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Konyaspor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Trabzonspor",
+   "away": "Kasımpaşa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Fatih Karagümrük",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Kayserispor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Samsunspor",
+   "away": "Kocaelispor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Antalyaspor",
+   "away": "Gençlerbirliği",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Fenerbahçe",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Gaziantep",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Rizespor",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Eyüpspor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Antalyaspor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Kasımpaşa",
+   "away": "Samsunspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Alanyaspor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "İstanbul Başakşehir",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Beşiktaş",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Göztepe",
+   "away": "Fatih Karagümrük",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Galatasaray",
+   "away": "Kayserispor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Gençlerbirliği",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Kocaelispor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Fatih Karagümrük",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Samsunspor",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Beşiktaş",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Eyüpspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Konyaspor",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Rizespor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Fenerbahçe",
+   "away": "Gençlerbirliği",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Gaziantep",
+   "away": "Kasımpaşa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Kayserispor",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Antalyaspor",
+   "away": "Samsunspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Galatasaray",
+   "away": "Eyüpspor",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Alanyaspor",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Gençlerbirliği",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Trabzonspor",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "İstanbul Başakşehir",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Göztepe",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Kocaelispor",
+   "away": "Gaziantep",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Kasımpaşa",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Rizespor",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Alanyaspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Eyüpspor",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Konyaspor",
+   "away": "Galatasaray",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Beşiktaş",
+   "away": "Göztepe",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Gaziantep",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Fatih Karagümrük",
+   "away": "Samsunspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Kayserispor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Fenerbahçe",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "İstanbul Başakşehir",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Trabzonspor",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Göztepe",
+   "away": "Eyüpspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Kasımpaşa",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Kocaelispor",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Antalyaspor",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Gençlerbirliği",
+   "away": "Kayserispor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Samsunspor",
+   "away": "Gaziantep",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "İstanbul Başakşehir",
+   "away": "Göztepe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Beşiktaş",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Fenerbahçe",
+   "away": "Samsunspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Gaziantep",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Konyaspor",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Rizespor",
+   "away": "Antalyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Alanyaspor",
+   "away": "Gençlerbirliği",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Eyüpspor",
+   "away": "Kocaelispor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Kayserispor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Antalyaspor",
+   "away": "Gaziantep",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Fatih Karagümrük",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Galatasaray",
+   "away": "İstanbul Başakşehir",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Göztepe",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Kocaelispor",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Trabzonspor",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Gençlerbirliği",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Kasımpaşa",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Samsunspor",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Fenerbahçe",
+   "away": "Gaziantep",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Alanyaspor",
+   "away": "Kocaelispor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "İstanbul Başakşehir",
+   "away": "Antalyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Eyüpspor",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Beşiktaş",
+   "away": "Kasımpaşa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Kayserispor",
+   "away": "Fatih Karagümrük",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Konyaspor",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Gaziantep",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Gençlerbirliği",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Kasımpaşa",
+   "away": "Kayserispor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Trabzonspor",
+   "away": "Galatasaray",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Antalyaspor",
+   "away": "Eyüpspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Fenerbahçe",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Fatih Karagümrük",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Samsunspor",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Kocaelispor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Göztepe",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-09",
+   "home": "Rizespor",
+   "away": "Samsunspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Beşiktaş",
+   "away": "Antalyaspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Alanyaspor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "İstanbul Başakşehir",
+   "away": "Gençlerbirliği",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Kayserispor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Galatasaray",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Göztepe",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Konyaspor",
+   "away": "Fatih Karagümrük",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Eyüpspor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Rizespor",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Antalyaspor",
+   "away": "Konyaspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Fenerbahçe",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gençlerbirliği",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Fatih Karagümrük",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Kocaelispor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Kasımpaşa",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Samsunspor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Trabzonspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Gaziantep",
+   "away": "Kayserispor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "İstanbul Başakşehir",
+   "away": "Kasımpaşa",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Eyüpspor",
+   "away": "Gaziantep",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Göztepe",
+   "away": "Antalyaspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Kayserispor",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Galatasaray",
+   "away": "Fenerbahçe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Gençlerbirliği",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Beşiktaş",
+   "away": "Fatih Karagümrük",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Konyaspor",
+   "away": "Trabzonspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Gaziantep",
+   "away": "Beşiktaş",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Rizespor",
+   "away": "Konyaspor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Fenerbahçe",
+   "away": "İstanbul Başakşehir",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Samsunspor",
+   "away": "Galatasaray",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Trabzonspor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Antalyaspor",
+   "away": "Alanyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Fatih Karagümrük",
+   "away": "Gençlerbirliği",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Kasımpaşa",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Kayserispor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Alanyaspor",
+   "away": "Kayserispor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "İstanbul Başakşehir",
+   "away": "Samsunspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Beşiktaş",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Eyüpspor",
+   "away": "Rizespor",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Galatasaray",
+   "away": "Antalyaspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Gençlerbirliği",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Göztepe",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Kocaelispor",
+   "away": "Fatih Karagümrük",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Konyaspor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Rizespor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Gaziantep",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Fatih Karagümrük",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Samsunspor",
+   "away": "Göztepe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Antalyaspor",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Fenerbahçe",
+   "away": "Eyüpspor",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Kasımpaşa",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Kayserispor",
+   "away": "Konyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Trabzonspor",
+   "away": "Gençlerbirliği",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Galatasaray",
+   "away": "Çorum",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Konyaspor",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Gençlerbirliği",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Kasımpaşa",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Gaziantep",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Beşiktaş",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "İstanbul Başakşehir",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Amed",
+   "away": "Erzurumspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Samsunspor",
+   "away": "Göztepe",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Erzurumspor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Fenerbahçe",
+   "away": "Konyaspor",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Rizespor",
+   "away": "Samsunspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Çorum",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Göztepe",
+   "away": "Gençlerbirliği",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Alanyaspor",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Trabzonspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Eyüpspor",
+   "away": "Gaziantep",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Kocaelispor",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Gençlerbirliği",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Konyaspor",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Galatasaray",
+   "away": "Göztepe",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Gaziantep",
+   "away": "Rizespor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "İstanbul Başakşehir",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Eyüpspor",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Samsunspor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Beşiktaş",
+   "away": "Çorum",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Amed",
+   "away": "Trabzonspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "İstanbul Başakşehir",
+   "away": "Galatasaray",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Fenerbahçe",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Erzurumspor",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Trabzonspor",
+   "away": "Gençlerbirliği",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Kasımpaşa",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Çorum",
+   "away": "Eyüpspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Kocaelispor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Göztepe",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Rizespor",
+   "away": "Alanyaspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Beşiktaş",
+   "away": "Erzurumspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Konyaspor",
+   "away": "Trabzonspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Alanyaspor",
+   "away": "Göztepe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Eyüpspor",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Samsunspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Galatasaray",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Gençlerbirliği",
+   "away": "Kasımpaşa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Amed",
+   "away": "İstanbul Başakşehir",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Gaziantep",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Kasımpaşa",
+   "away": "Konyaspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "İstanbul Başakşehir",
+   "away": "Gençlerbirliği",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Trabzonspor",
+   "away": "Galatasaray",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Çorum",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Kocaelispor",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Fenerbahçe",
+   "away": "Eyüpspor",
+   "hg": 8,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Göztepe",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Erzurumspor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Amed",
+   "away": "Beşiktaş",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Galatasaray",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Alanyaspor",
+   "away": "Erzurumspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Gençlerbirliği",
+   "away": "Amed",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Rizespor",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Samsunspor",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Beşiktaş",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Konyaspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Gaziantep",
+   "away": "Çorum",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Eyüpspor",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Çorum",
+   "away": "Rizespor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Fenerbahçe",
+   "away": "Alanyaspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Gençlerbirliği",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Erzurumspor",
+   "away": "Eyüpspor",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Amed",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "İstanbul Başakşehir",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Kasımpaşa",
+   "away": "Samsunspor",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Kocaelispor",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Trabzonspor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Alanyaspor",
+   "away": "Kocaelispor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Gaziantep",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Eyüpspor",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Samsunspor",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Konyaspor",
+   "away": "Gençlerbirliği",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Göztepe",
+   "away": "Çorum",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Beşiktaş",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Galatasaray",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Rizespor",
+   "away": "Trabzonspor",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Konyaspor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Fenerbahçe",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Erzurumspor",
+   "away": "Çorum",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Kocaelispor",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "İstanbul Başakşehir",
+   "away": "Samsunspor",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Trabzonspor",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Kasımpaşa",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Amed",
+   "away": "Eyüpspor",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Gençlerbirliği",
+   "away": "Alanyaspor",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Gaziantep",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Galatasaray",
+   "away": "Amed",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Göztepe",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Eyüpspor",
+   "away": "Kocaelispor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Samsunspor",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Beşiktaş",
+   "away": "Gençlerbirliği",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Alanyaspor",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Rizespor",
+   "away": "Erzurumspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Çorum",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Galatasaray",
+   "away": "Samsunspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Gençlerbirliği",
+   "away": "Gaziantep",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Amed",
+   "away": "Rizespor",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Kocaelispor",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Konyaspor",
+   "away": "Beşiktaş",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Trabzonspor",
+   "away": "Eyüpspor",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Kasımpaşa",
+   "away": "Alanyaspor",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Erzurumspor",
+   "away": "Göztepe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "İstanbul Başakşehir",
+   "away": "Çorum",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Alanyaspor",
+   "away": "Konyaspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Rizespor",
+   "away": "Kasımpaşa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Gaziantep",
+   "away": "Amed",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Samsunspor",
+   "away": "Gençlerbirliği",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Fenerbahçe",
+   "away": "Erzurumspor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Eyüpspor",
+   "away": "İstanbul Başakşehir",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Çorum",
+   "away": "Kocaelispor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Beşiktaş",
+   "away": "Galatasaray",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Göztepe",
+   "away": "Trabzonspor",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Galatasaray",
+   "away": "Rizespor",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "İstanbul Başakşehir",
+   "away": "Fenerbahçe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Konyaspor",
+   "away": "Gaziantep",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Amed",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Beşiktaş",
+   "away": "Samsunspor",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Gençlerbirliği",
+   "away": "Eyüpspor",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Trabzonspor",
+   "away": "Çorum",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Erzurumspor",
+   "away": "Kocaelispor",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Kasımpaşa",
+   "away": "Göztepe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Çorum",
+   "away": "Amed",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Alanyaspor",
+   "away": "Samsunspor",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Erzurumspor",
+   "away": "Kasımpaşa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Eyüpspor",
+   "away": "Galatasaray",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Göztepe",
+   "away": "Konyaspor",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Rizespor",
+   "away": "İstanbul Başakşehir",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Kocaelispor",
+   "away": "Gençlerbirliği",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Gaziantep",
+   "away": "Beşiktaş",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Kasımpaşa",
+   "away": "Fenerbahçe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Amed",
+   "away": "Göztepe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "İstanbul Başakşehir",
+   "away": "Erzurumspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Beşiktaş",
+   "away": "Rizespor",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Gençlerbirliği",
+   "away": "Çorum",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Samsunspor",
+   "away": "Gaziantep",
+   "hg": 1,
+   "ag": 1
+  }
+ ]
+}
