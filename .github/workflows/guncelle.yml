@@ -25,6 +25,8 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sıraya alınmış çalışma eski bir sürümle başlamasın: dalın en güncel ucunu al
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -43,6 +45,7 @@ jobs:
             echo "Veri değişmedi."
           else
             git commit -m "Günlük veri güncellemesi"
+            git pull --rebase origin main   # arada başka kayıt geldiyse üstüne ekle
             git push
           fi
 
