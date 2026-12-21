@@ -41,7 +41,7 @@
   .bar.a .fl { background:#5aa9ff; }
   .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:12px 0; }
   .tile { background:#0f1720; border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
-  .tile b { display:block; font-size:20px; }
+  .tile > b { display:block; font-size:20px; }
   .tile span { color:var(--mut); font-size:12px; }
   .pazarlar { display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:start; }
   .pazar { display:grid; grid-template-columns:34% 1fr; border:1px solid var(--line); border-bottom:none; }
@@ -56,6 +56,30 @@
   .pv.en b, .pv.en span { color:var(--acc); }
   @media (max-width:760px) { .pazarlar { grid-template-columns:1fr; } }
   @media (max-width:480px) { .pazar { grid-template-columns:1fr; } .pn { border-right:none; } main { padding:0 8px 40px; } section { padding:12px; } }
+  .pv[data-oran] { cursor:pointer; }
+  .pv[data-oran]:hover { filter:brightness(1.35); }
+  .pv.secili { background:#4a3c10; box-shadow:inset 0 0 0 2px var(--acc2); }
+  .mac { border:1px solid var(--line); border-radius:8px; margin-bottom:8px; overflow:hidden; }
+  .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:6px 10px; background:#1d2b39; font-size:13.5px; }
+  .oranlar { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); margin:4px 0; }
+  .mac .oranlar { margin:0; }
+  .dus { color:var(--bad) !important; font-weight:700; }
+  .cik { color:var(--acc) !important; font-weight:700; }
+  button.kucuk { padding:3px 10px; font-size:12px; white-space:nowrap; }
+  .kaydir { overflow-x:auto; }
+  #kDugme { position:fixed; right:14px; bottom:14px; z-index:5; background:var(--acc2); color:#241a00; border:none; border-radius:24px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.4); }
+  #kupon { position:fixed; right:14px; bottom:66px; z-index:6; width:300px; max-width:calc(100vw - 28px); max-height:70vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; display:none; flex-direction:column; gap:8px; box-shadow:0 8px 28px rgba(0,0,0,.5); }
+  #kupon.acik { display:flex; }
+  .kbas { display:flex; justify-content:space-between; align-items:center; }
+  .kbas button, .ksatir button { background:none; border:none; color:var(--bad); cursor:pointer; font-size:15px; }
+  .ksatir { border-top:1px solid var(--line); padding-top:6px; font-size:13px; display:flex; flex-direction:column; position:relative; padding-right:22px; }
+  .ksatir button { position:absolute; right:0; top:6px; }
+  .ksatir span { color:var(--mut); }
+  .ksatir .koran { color:var(--acc2); font-weight:700; }
+  .ksatir i { font-weight:400; font-size:11px; color:var(--mut); }
+  #kToplam b { font-size:20px; color:var(--acc2); margin-left:6px; }
+  main { padding-bottom:80px !important; }
+  @media (max-width:560px) { .oranlar { grid-template-columns:repeat(3,1fr); } }
   .warn { color:var(--acc2); font-size:13px; margin:8px 0; }
   .teamrow { display:flex; justify-content:space-between; }
   #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--acc); color:#06210f; padding:9px 18px; border-radius:8px; font-weight:600; opacity:0; transition:.25s; pointer-events:none; }
@@ -70,6 +94,8 @@
 </header>
 <nav id="tabs">
   <button data-t="tahmin" class="on">Tahmin</button>
+  <button data-t="gunluk">Günün Maçları</button>
+  <button data-t="hakem">Hakemler</button>
   <button data-t="maclar">Maç Verileri</button>
   <button data-t="takimlar">Takım Güçleri</button>
   <button data-t="ayar">Ayarlar / Yedek</button>
@@ -85,6 +111,24 @@
     <button class="b" id="pGo">Tahmin et</button>
   </div>
   <div id="pOut" class="mut">Henüz tahmin yok. Önce "Maç Verileri" sekmesine sonuçları ekle (en az ~20-30 maç, takım başına 5+ maç iyi olur).</div>
+</section>
+
+<!-- GÜNÜN MAÇLARI -->
+<section id="gunluk">
+  <h2>Günün maçları ve oran değişimi</h2>
+  <div class="row"><label>Tarih <input type="date" id="gTarih"></label><button class="b sec" id="gYenile">Yenile</button><span class="mut" id="gDurum"></span></div>
+  <p class="mut">Açılış ve güncel oranlar (DraftKings, ESPN üzerinden; iddaa/Nesine oranı değildir). Sekme açıkken 5 dakikada bir yenilenir. Bir orana tıklayınca kupona eklenir.</p>
+  <div id="gHareket"></div>
+  <div id="gListe"></div>
+</section>
+
+<!-- HAKEMLER -->
+<section id="hakem">
+  <h2>Hakemlerin maç başına kart ortalaması</h2>
+  <div class="row"><label>Lig <select id="hLig"></select></label></div>
+  <p class="mut" id="hOzet"></p>
+  <table><thead><tr><th>Hakem</th><th>Maç</th><th>Sarı / maç</th><th>Kırmızı / maç</th></tr></thead><tbody id="hBody"></tbody></table>
+  <p class="mut">Bu sezon. Sarı/kırmızı sayıları iki takımın toplamıdır. Süper Lig'de hakem adı veren ücretsiz kaynak yok.</p>
 </section>
 
 <!-- MAÇLAR -->
@@ -150,6 +194,14 @@
 <p class="disc">Bu araç istatistiksel bir tahmindir, kesinlik taşımaz; bahis tavsiyesi değildir. Sakatlık, kadro, motivasyon gibi şeyleri bilmez.</p>
 </main>
 <datalist id="teamList"></datalist>
+<button id="kDugme" title="Kuponu aç">🧾 Kupon <b id="kAdet">0</b></button>
+<aside id="kupon">
+  <div class="kbas"><b>Kuponum</b><button id="kKapat" title="Kapat">✕</button></div>
+  <div id="kListe"></div>
+  <div id="kToplam"></div>
+  <button class="b sec" id="kTemizle">Kuponu temizle</button>
+  <div class="mut" style="font-size:11px">Takip amaçlıdır; bu site bahis oynatmaz. Her maçtan bir seçim tutulur.</div>
+</aside>
 <div id="toast"></div>
 
 <script src="veri/veri.js" onerror="void 0"></script>
@@ -339,7 +391,7 @@ function renderTeams() {
 
 function bar(cls,label,p){ return `<div class="bar ${cls}"><span>${esc(label)}</span><div class="tr"><div class="fl" style="width:${(p*100).toFixed(1)}%"></div></div><b>${pct(p)}</b></div>`; }
 // Tek pazar bloğu: solda ad, sağda üçlü (ya da ikili) seçenek satırları
-function pazarHtml(pz, p) {
+function pazarHtml(pz, p, mac) {
   const enIyi=Math.max(...p), sutun=3;
   let h='';
   for (let i=0;i<pz.o.length;i+=sutun) {
@@ -347,7 +399,8 @@ function pazarHtml(pz, p) {
     h+=dilim.map(k=>`<div class="pb">${pz.o[k]??''}</div>`).join('');
     h+=dilim.map(k=>{ if(pz.o[k]==null) return '<div class="pv"></div>';
       const oran=p[k]>=0.001?(1/p[k]).toFixed(2):'-';
-      return `<div class="pv${p[k]===enIyi?' en':''}"><b>${oran}</b><span>${pct(p[k])}</span></div>`; }).join('');
+      const sec=oran==='-'?'':` data-mac="${esc(mac)}" data-pazar="${esc(pz.n)}" data-secim="${esc(pz.o[k])}" data-oran="${oran}" data-kaynak="model"`;
+      return `<div class="pv${p[k]===enIyi?' en':''}"${sec}><b>${oran}</b><span>${pct(p[k])}</span></div>`; }).join('');
   }
   return `<div class="pazar"><div class="pn">${pz.n}</div><div class="pg">${h}</div></div>`;
 }
@@ -393,6 +446,7 @@ $('pGo').onclick = () => {
   $('pOut').innerHTML = `
     <div class="bars">${bar('',home+' (1)',r.p1)}${bar('d','Beraberlik (X)',r.pX)}${bar('a',away+' (2)',r.p2)}</div>
     ${warn.length?`<div class="warn">⚠ ${warn.join('; ')} — tahmin güvenilmez olabilir.</div>`:''}
+    <div id="ekOran"></div>
     <div class="tile" style="margin:6px 0 12px">
       <span>Bu tahmin nasıl çıktı? Her takımın gücü, <u>kendi</u> maçlarından (rakip gücü düzeltilerek) ayrı ayrı hesaplandı:</span>
       <div style="margin-top:6px">⚽ <b>${esc(home)}</b> beklenen gol = lig ev ort. <b>${r.muHome.toFixed(2)}</b> × ${esc(home)} hücumu <b>${r.hAtt.toFixed(2)}</b> × ${esc(away)} savunma zayıflığı <b>${r.aDef.toFixed(2)}</b> = <b>${r.lh.toFixed(2)}</b></div>
@@ -408,15 +462,17 @@ $('pGo').onclick = () => {
     </div>
     <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
     <div class="pazarlar">
-      <div>${PAZAR_SOL.map((pz,n)=>pazarHtml(pz,r.olas[n])).join('')}</div>
-      <div>${PAZAR_SAG.map((pz,n)=>pazarHtml(pz,r.olas[PAZAR_SOL.length+n])).join('')}</div>
+      <div>${PAZAR_SOL.map((pz,n)=>pazarHtml(pz,r.olas[n],home+' – '+away)).join('')}</div>
+      <div>${PAZAR_SAG.map((pz,n)=>pazarHtml(pz,r.olas[PAZAR_SOL.length+n],home+' – '+away)).join('')}</div>
     </div>
     <div class="mut" style="margin:8px 0 10px">Büyük sayı "adil" oran (modele göre, piyasa oranı değil), altındaki olasılık. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}.</div>
+    <div id="ekIst"></div>
     <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
     <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
     <div class="row"><button class="b sec" id="aiCopy">🤖 AI analiz istemini kopyala</button><span class="mut">Kopyala, Claude'a yapıştır; sakatlık/form gibi bağlamı o yorumlasın.</span></div>`;
   $('aiCopy').onclick = copyPrompt;
+  window.ekTahmin?.(home, away, r);
 };
 function copyPrompt() {
   const {home,away,r}=last;
@@ -486,5 +542,7 @@ $('clr').onclick=()=>{ if(confirm('Tüm maç verileri silinecek. Emin misin?')){
 
 renderMatches();
 </script>
+<script src="veri/istatistik.js" onerror="void 0"></script>
+<script src="ek.js"></script>
 </body>
 </html>

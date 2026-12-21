@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['index.html', '.github/workflows/guncelle.yml']
+    paths: ['index.html', 'ek.js', 'istatistik.mjs', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -36,6 +36,12 @@ jobs:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node fetch.mjs --guncel
 
+      - name: Korner, kart ve hakem istatistiği
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+        run: node istatistik.mjs
+        continue-on-error: true
+
       - name: Değişen veriyi depoya kaydet
         run: |
           git config user.name "veri-botu"
@@ -52,8 +58,8 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html _site/
-          cp veri/veri.js _site/veri/
+          cp index.html ek.js _site/
+          cp veri/veri.js veri/istatistik.js _site/veri/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
