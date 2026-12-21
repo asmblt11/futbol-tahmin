@@ -43,6 +43,19 @@
   .tile { background:#0f1720; border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
   .tile b { display:block; font-size:20px; }
   .tile span { color:var(--mut); font-size:12px; }
+  .pazarlar { display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:start; }
+  .pazar { display:grid; grid-template-columns:34% 1fr; border:1px solid var(--line); border-bottom:none; }
+  .pazar:last-child { border-bottom:1px solid var(--line); }
+  .pn { display:flex; align-items:center; padding:6px 10px; font-size:13px; font-weight:600; line-height:1.3; background:#1d2b39; border-right:1px solid var(--line); }
+  .pg { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); }
+  .pb { background:#24384a; color:#b9cbdb; font-size:11.5px; text-align:center; padding:2px; white-space:nowrap; }
+  .pv { background:#0f1720; text-align:center; padding:3px 2px; line-height:1.25; }
+  .pv b { display:block; font-size:14px; }
+  .pv span { color:var(--mut); font-size:11px; }
+  .pv.en { background:#14382c; }
+  .pv.en b, .pv.en span { color:var(--acc); }
+  @media (max-width:760px) { .pazarlar { grid-template-columns:1fr; } }
+  @media (max-width:480px) { .pazar { grid-template-columns:1fr; } .pn { border-right:none; } main { padding:0 8px 40px; } section { padding:12px; } }
   .warn { color:var(--acc2); font-size:13px; margin:8px 0; }
   .teamrow { display:flex; justify-content:space-between; }
   #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--acc); color:#06210f; padding:9px 18px; border-radius:8px; font-weight:600; opacity:0; transition:.25s; pointer-events:none; }
@@ -179,6 +192,43 @@ function fitModel(matches, asOf, o) {
 }
 const fact=[1]; for (let i=1;i<25;i++) fact[i]=fact[i-1]*i;
 const pois=(k,l)=>Math.exp(-l)*Math.pow(l,k)/fact[k];
+// ---------- Yarı / maç sonucu pazarları ----------
+// Her pazar: seçenek adları + (ev 1.Y, dep 1.Y, ev 2.Y, dep 2.Y) golleri -> hangi seçenekler tuttu
+const res=(x,y)=>x>y?0:x===y?1:2;
+const R=['1','X','2'];
+const sonuc=r=>[r===0,r===1,r===2];
+const cifte=r=>[r<2,r!==1,r>0];
+const evetHayir=b=>[b,!b];
+const msGol=(cizgi)=>(a,b,c,d)=>{ const r=res(a+c,b+d), ust=a+b+c+d>cizgi; return [...sonuc(r).map(v=>v&&!ust), ...sonuc(r).map(v=>v&&ust)]; };
+const msGolAd=['MS1 & Alt','MSX & Alt','MS2 & Alt','MS1 & Üst','MSX & Üst','MS2 & Üst'];
+const hnd=(ev,dep)=>({ n:`Handikaplı Maç Sonucu (${ev}:${dep})`, o:['HMS 1','HMS X','HMS 2'], f:(a,b,c,d)=>sonuc(res(a+c+ev,b+d+dep)) });
+const PAZAR_SOL=[
+  { id:'ms', n:'Maç Sonucu', o:['MS 1','MS X','MS 2'], f:(a,b,c,d)=>sonuc(res(a+c,b+d)) },
+  { id:'cs', n:'Çifte Şans', o:['ÇŞ 1-X','ÇŞ 1-2','ÇŞ X-2'], f:(a,b,c,d)=>cifte(res(a+c,b+d)) },
+  hnd(1,0), hnd(0,1), hnd(0,2),
+  { id:'iyms', n:'İlk Yarı / Maç Sonucu', o:R.flatMap(x=>R.map(y=>x+'/'+y)), f:(a,b,c,d)=>{ const i=res(a,b)*3+res(a+c,b+d); return Array.from({length:9},(_,k)=>k===i); } },
+  { n:'Maç Sonucu ve 1,5 Alt/Üst', o:msGolAd, f:msGol(1.5) },
+  { n:'Maç Sonucu ve 2,5 Alt/Üst', o:msGolAd, f:msGol(2.5) },
+  { n:'Maç Sonucu ve 3,5 Alt/Üst', o:msGolAd, f:msGol(3.5) },
+];
+const PAZAR_SAG=[
+  { id:'iy', n:'1. Yarı Sonucu', o:['1.Y 1','1.Y X','1.Y 2'], f:(a,b)=>sonuc(res(a,b)) },
+  { n:'1. Yarı Çifte Şans', o:['1.Y 1-X','1.Y 1-2','1.Y X-2'], f:(a,b)=>cifte(res(a,b)) },
+  { n:'1.Y Sonucu ve 1.Y 1,5 Alt/Üst', o:['1.Y 1 & Alt','1.Y X & Alt','1.Y 2 & Alt','1.Y 1 & Üst','1.Y X & Üst','1.Y 2 & Üst'],
+    f:(a,b)=>{ const s=sonuc(res(a,b)), ust=a+b>1.5; return [...s.map(v=>v&&!ust), ...s.map(v=>v&&ust)]; } },
+  { n:'1. Yarı Sonucu ve 1. Yarı Karşılıklı Gol', o:['1.Y 1 & Var','1.Y X & Var','1.Y 2 & Var','1.Y 1 & Yok','1.Y X & Yok','1.Y 2 & Yok'],
+    f:(a,b)=>{ const s=sonuc(res(a,b)), kg=a>0&&b>0; return [...s.map(v=>v&&kg), ...s.map(v=>v&&!kg)]; } },
+  { n:'2. Yarı Sonucu', o:['2.Y 1','2.Y X','2.Y 2'], f:(a,b,c,d)=>sonuc(res(c,d)) },
+  { n:'Ev Sahibi Herhangi Bir Yarıyı Kazanır', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(a>b||c>d) },
+  { n:'Deplasman Herhangi Bir Yarıyı Kazanır', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(b>a||d>c) },
+  { n:'Ev Sahibi Her İki Yarıyı da Kazanır', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(a>b&&c>d) },
+  { n:'Deplasman Her İki Yarıyı da Kazanır', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(b>a&&d>c) },
+  { id:'o05', n:'1. Yarı 0,5 Alt/Üst', o:['Alt','Üst'], f:(a,b)=>evetHayir(a+b<0.5) },
+  { id:'kg1', n:'1. Yarı Karşılıklı Gol', o:['Var','Yok'], f:(a,b)=>evetHayir(a>0&&b>0) },
+  { id:'kg2', n:'2. Yarı Karşılıklı Gol', o:['Var','Yok'], f:(a,b,c,d)=>evetHayir(c>0&&d>0) },
+  { id:'kg12', n:'Her İki Yarıda Karşılıklı Gol', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(a>0&&b>0&&c>0&&d>0) },
+];
+const PAZARLAR=[...PAZAR_SOL,...PAZAR_SAG];
 function predict(model, home, away) {
   const H=model.teams.get(home)||{att:1,def:1,n:0}, A=model.teams.get(away)||{att:1,def:1,n:0};
   const lh=model.muHome*H.att*A.def, la=model.muAway*A.att*H.def;
@@ -195,23 +245,23 @@ function predict(model, home, away) {
     if(i+j>2)o25+=p; if(i+j>1)o15+=p; if(i>0&&j>0)btts+=p;
     sc.push({s:i+'-'+j,p}); }
   sc.sort((a,b)=>b.p-a.p);
-  // Yarılar: gol oranı yarılara bölünür, her yarı bağımsız Poisson
-  const s1=model.share||0.45;
-  const h1=lh*s1, a1=la*s1, h2=lh*(1-s1), a2=la*(1-s1), K=8;
+  // Yarılar: gol oranı yarılara bölünür (bağımsız Poisson). Maç sonu skor dağılımı yukarıdaki
+  // Dixon-Coles tablosuyla aynı olsun diye her kombinasyon yeniden ağırlıklandırılır.
+  const s1=model.share||0.45, K=8;
   const pv=l=>Array.from({length:K+1},(_,k)=>pois(k,l));
-  const ph1=pv(h1), pa1=pv(a1), ph2=pv(h2), pa2=pv(a2);
-  const res=(x,y)=>x>y?0:x===y?1:2;
-  const htft=[[0,0,0],[0,0,0],[0,0,0]], ht=[0,0,0]; let tt=0;
-  for (let i=0;i<=K;i++) for (let j=0;j<=K;j++) {
-    const q=ph1[i]*pa1[j];
-    for (let k=0;k<=K;k++) for (let l=0;l<=K;l++) {
-      const p=q*ph2[k]*pa2[l]; htft[res(i,j)][res(i+k,j+l)]+=p; ht[res(i,j)]+=p; tt+=p;
-    }
+  const ph1=pv(lh*s1), pa1=pv(la*s1), ph2=pv(lh*(1-s1)), pa2=pv(la*(1-s1));
+  const olas=PAZARLAR.map(pz=>pz.o.map(()=>0)); let tt=0;
+  for (let i=0;i<=K;i++) for (let j=0;j<=K;j++) for (let k=0;k<=K;k++) for (let l=0;l<=K;l++) {
+    const x=i+k, y=j+l; if (x>G || y>G) continue;
+    const p=ph1[i]*pa1[j]*ph2[k]*pa2[l] * (grid[x][y]/tot) / (pois(x,lh)*pois(y,la));
+    tt+=p;
+    PAZARLAR.forEach((pz,n)=>pz.f(i,j,k,l).forEach((v,o)=>{ if(v) olas[n][o]+=p; }));
   }
-  for (let a=0;a<3;a++){ ht[a]/=tt; for (let b=0;b<3;b++) htft[a][b]/=tt; }
-  const bt1=(1-Math.exp(-h1))*(1-Math.exp(-a1)), bt2=(1-Math.exp(-h2))*(1-Math.exp(-a2));
+  const mk={};
+  PAZARLAR.forEach((pz,n)=>{ olas[n]=olas[n].map(v=>v/tt); if(pz.id) mk[pz.id]=olas[n]; });
+  const htft=[0,1,2].map(a=>mk.iyms.slice(a*3,a*3+3));
   return { lh, la, p1, pX, p2, o25, o15, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
-    ht, htft, bt1, bt2, btBoth:bt1*bt2, o05h1:1-Math.exp(-(h1+a1)), share:s1, nHt:model.nHt||0,
+    olas, ht:mk.iy, htft, bt1:mk.kg1[0], bt2:mk.kg2[0], btBoth:mk.kg12[0], o05h1:mk.o05[1], share:s1, nHt:model.nHt||0,
     hAtt:H.att, hDef:H.def, aAtt:A.att, aDef:A.def, muHome:model.muHome, muAway:model.muAway };
 }
 
@@ -288,6 +338,19 @@ function renderTeams() {
 }
 
 function bar(cls,label,p){ return `<div class="bar ${cls}"><span>${esc(label)}</span><div class="tr"><div class="fl" style="width:${(p*100).toFixed(1)}%"></div></div><b>${pct(p)}</b></div>`; }
+// Tek pazar bloğu: solda ad, sağda üçlü (ya da ikili) seçenek satırları
+function pazarHtml(pz, p) {
+  const enIyi=Math.max(...p), sutun=3;
+  let h='';
+  for (let i=0;i<pz.o.length;i+=sutun) {
+    const dilim=Array.from({length:sutun},(_,k)=>i+k);
+    h+=dilim.map(k=>`<div class="pb">${pz.o[k]??''}</div>`).join('');
+    h+=dilim.map(k=>{ if(pz.o[k]==null) return '<div class="pv"></div>';
+      const oran=p[k]>=0.001?(1/p[k]).toFixed(2):'-';
+      return `<div class="pv${p[k]===enIyi?' en':''}"><b>${oran}</b><span>${pct(p[k])}</span></div>`; }).join('');
+  }
+  return `<div class="pazar"><div class="pn">${pz.n}</div><div class="pg">${h}</div></div>`;
+}
 // Takım kartı: takımın KENDİ maçları (tüm rakiplere karşı), rakip gücüne göre düzeltilmiş performansla
 function teamCard(t, m) {
   const s = m.teams.get(t);
@@ -344,24 +407,11 @@ $('pGo').onclick = () => {
       <div class="tile"><b>${(1/r.p1).toFixed(2)} · ${(1/r.pX).toFixed(2)} · ${(1/r.p2).toFixed(2)}</b><span>"Adil" oranlar 1 · X · 2 (piyasa oranı bundan yüksekse değer olabilir)</span></div>
     </div>
     <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
-    <div class="grid2">
-      <div class="tile"><b>${pct(r.ht[0])} · ${pct(r.ht[1])} · ${pct(r.ht[2])}</b><span>İlk yarı sonucu 1 · X · 2</span></div>
-      <div class="tile"><b>${pct(r.o05h1)}</b><span>İlk yarı 0.5 Üst</span></div>
+    <div class="pazarlar">
+      <div>${PAZAR_SOL.map((pz,n)=>pazarHtml(pz,r.olas[n])).join('')}</div>
+      <div>${PAZAR_SAG.map((pz,n)=>pazarHtml(pz,r.olas[PAZAR_SOL.length+n])).join('')}</div>
     </div>
-    <table style="max-width:460px;margin-bottom:6px">
-      <thead><tr><th>İY ↓ / MS →</th><th>1</th><th>X</th><th>2</th></tr></thead>
-      <tbody>${[0,1,2].map(a=>`<tr><td><b>${['1','X','2'][a]}</b></td>${[0,1,2].map(b=>{
-        const p=r.htft[a][b], top=p===Math.max(...r.htft.flat());
-        return `<td style="${top?'background:rgba(61,220,151,.18);font-weight:700':''}">${pct(p)} <span class="mut">(${(1/p).toFixed(1)})</span></td>`;}).join('')}</tr>`).join('')}</tbody>
-    </table>
-    <div class="mut" style="margin-bottom:6px">Parantez içi: "adil" oran. Örn. satır 1, sütun 2 = İY 1 / MS 2.</div>
-    <h2 style="margin-top:20px">Yarılara göre karşılıklı gol</h2>
-    <div class="grid2">
-      <div class="tile"><b>${pct(r.bt1)}</b><span>İlk yarı KG Var</span></div>
-      <div class="tile"><b>${pct(r.bt2)}</b><span>İkinci yarı KG Var</span></div>
-      <div class="tile"><b>${pct(r.btBoth)}</b><span>Her iki yarıda KG Var (adil oran ${(1/r.btBoth).toFixed(1)})</span></div>
-    </div>
-    <div class="mut" style="margin-bottom:10px">Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}. Yarı bazlı hesaplar tamamen bağımsız Poisson olduğundan ana 1X2 ile birkaç puan farklı çıkabilir.</div>
+    <div class="mut" style="margin:8px 0 10px">Büyük sayı "adil" oran (modele göre, piyasa oranı değil), altındaki olasılık. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}.</div>
     <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
     <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
