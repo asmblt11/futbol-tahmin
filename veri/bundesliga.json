@@ -1,6 +1,6 @@
 {
  "lig": "Bundesliga",
- "cekildi": "2026-12-20",
+ "cekildi": "2026-12-21",
  "matches": [
   {
    "date": "2025-08-22",
@@ -3880,6 +3880,15 @@
    "ag": 5,
    "hh": 0,
    "ha": 3
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Schalke",
+   "away": "M'gladbach",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
   }
  ]
 }

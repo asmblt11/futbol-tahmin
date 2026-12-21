@@ -1,6 +1,6 @@
 {
  "lig": "La Liga",
- "cekildi": "2026-12-20",
+ "cekildi": "2026-12-21",
  "matches": [
   {
    "date": "2025-08-15",
@@ -4942,6 +4942,24 @@
    "ag": 0,
    "hh": 0,
    "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Getafe",
+   "away": "Levante",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
   }
  ]
 }
