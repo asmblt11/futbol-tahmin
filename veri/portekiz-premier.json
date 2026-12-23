@@ -1,6 +1,6 @@
 {
  "lig": "Portekiz Primeira Liga",
- "cekildi": "2026-12-22",
+ "cekildi": "2026-12-23",
  "matches": [
   {
    "date": "2025-08-08",
@@ -3943,6 +3943,24 @@
    "ag": 4,
    "hh": 1,
    "ha": 3
+  },
+  {
+   "date": "2026-12-22",
+   "home": "Braga",
+   "away": "Acad. Viseu",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-22",
+   "home": "Sporting CP",
+   "away": "Estoril Praia",
+   "hg": 3,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
   }
  ]
 }
