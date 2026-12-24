@@ -148,7 +148,7 @@ async function gunYukle(taze) {
   el('gHareket').innerHTML = hr.length ? `<div class="tile" style="margin-bottom:12px"><span>Oran hareketleri (%5 ve üzeri, başlamamış maçlar)</span>
     ${liste(hr.filter(x => x.d < 0).slice(0, 8))}${liste(hr.filter(x => x.d > 0).slice(-5).reverse())}</div>` : '';
   el('gListe').innerHTML = hata === sonuc.length ? '<div class="warn">Oran kaynağına şu anda bu tarayıcıdan ulaşılamıyor. Biraz sonra “Yenile” ile tekrar dene.</div>' : maclar.length ? maclar.map(m => `<div class="mac">
-      <div class="macbas"><span><b>${saat(m.t)}</b> <span class="mut">${LIG_AD[m.lig]}</span> · ${esc(m.h)} – ${esc(m.a)}
+      <div class="macbas"><span><b>${saat(m.t)}</b> <span class="mut">${LIG_AD[m.lig]}</span> · ${rozet(m.h)} ${esc(m.h)} – ${rozet(m.a)} ${esc(m.a)}
         ${m.durum === 'pre' ? '' : `<span class="mut">(${m.durum === 'in' ? 'oynanıyor' : 'bitti'} ${m.skor})</span>`}</span>
         <button class="b sec kucuk" data-tahmin="${esc(m.h)}|${esc(m.a)}">Tahmin et</button></div>
       ${m.ms || m.au ? oranSatiri(m) : '<div class="mut" style="padding:6px 10px">Oran henüz açılmadı.</div>'}

@@ -6,69 +6,142 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Futbol Tahmin</title>
 <style>
-  :root { --bg:#0f1720; --card:#18232f; --line:#2a3a4a; --txt:#e8eef4; --mut:#8ca0b3; --acc:#3ddc97; --acc2:#ffc857; --bad:#ff6b6b; }
+  :root { --bg:#0a111b; --card:#131f2e; --card2:#0d1724; --line:#26394d; --txt:#eaf1f8; --mut:#8ea4ba; --acc:#3ddc97; --acc2:#ffc857; --acc3:#5aa9ff; --bad:#ff6b6b; }
   * { box-sizing:border-box; }
-  body { margin:0; font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--txt); }
-  header { padding:18px 20px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
-  header h1 { margin:0; font-size:20px; }
-  header .sub { color:var(--mut); font-size:13px; }
-  nav { display:flex; gap:6px; padding:12px 20px 0; flex-wrap:wrap; }
-  nav button { background:transparent; color:var(--mut); border:1px solid var(--line); border-bottom:none; padding:8px 16px; border-radius:8px 8px 0 0; cursor:pointer; font-size:14px; }
-  nav button.on { background:var(--card); color:var(--txt); }
-  main { padding:0 20px 40px; max-width:980px; margin:0 auto; }
-  section { display:none; background:var(--card); border:1px solid var(--line); border-radius:0 10px 10px 10px; padding:18px; }
-  section.on { display:block; }
-  h2 { margin:0 0 12px; font-size:16px; }
+  body { margin:0; font:15px/1.55 "Segoe UI",system-ui,Arial,sans-serif; color:var(--txt); min-height:100vh;
+    background:radial-gradient(1100px 520px at 12% -10%, rgba(61,220,151,.16), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(90,169,255,.14), transparent 60%), var(--bg); background-attachment:fixed; }
+
+  /* başlık: saha çizgili afiş */
+  .hero { position:relative; overflow:hidden; border-bottom:1px solid var(--line);
+    background:linear-gradient(120deg, rgba(8,40,30,.92), rgba(10,26,45,.9)), repeating-linear-gradient(90deg,#14553a 0 70px,#0f4a32 70px 140px); }
+  .hero > svg { position:absolute; inset:0; width:100%; height:100%; opacity:.18; pointer-events:none; }
+  .hic { position:relative; max-width:1060px; margin:0 auto; padding:26px 20px 22px; display:flex; justify-content:space-between; align-items:flex-end; gap:18px; flex-wrap:wrap; }
+  .hero h1 { margin:0; font-size:34px; font-weight:800; letter-spacing:-.5px; line-height:1.15; }
+  .hero h1 em { font-style:normal; background:linear-gradient(90deg,var(--acc),#a6ffd5); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero .sub { color:#b7cbdd; font-size:14px; }
+  .sayac { display:flex; gap:10px; flex-wrap:wrap; }
+  .sayac div { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); border-radius:12px; padding:8px 16px; min-width:98px; }
+  .sayac b { display:block; font-size:22px; color:var(--acc); line-height:1.2; }
+  .sayac span { font-size:11.5px; color:#b7cbdd; }
+
+  nav { position:sticky; top:0; z-index:4; display:flex; gap:8px; padding:10px 20px; overflow-x:auto; justify-content:safe center;
+    background:rgba(10,17,27,.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  nav button { flex:none; background:transparent; color:var(--mut); border:1px solid transparent; padding:8px 16px; border-radius:999px; cursor:pointer; font:inherit; font-size:14px; transition:.18s; }
+  nav button:hover { color:var(--txt); background:var(--card); }
+  nav button.on { background:linear-gradient(135deg,var(--acc),#2bbd7e); color:#05200f; font-weight:700; box-shadow:0 4px 16px rgba(61,220,151,.3); }
+
+  main { padding:18px 20px 80px; max-width:1060px; margin:0 auto; }
+  section { display:none; background:linear-gradient(180deg,var(--card),#111b29); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:0 14px 40px rgba(0,0,0,.35); }
+  section.on { display:block; animation:gel .25s ease; }
+  @keyframes gel { from { opacity:0; transform:translateY(6px); } }
+  h2 { margin:0 0 12px; font-size:17px; display:flex; align-items:center; gap:10px; }
+  h2::before { content:""; width:4px; height:18px; border-radius:3px; background:linear-gradient(var(--acc),var(--acc3)); flex:none; }
   .row { display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; margin-bottom:12px; }
   label { display:flex; flex-direction:column; font-size:12px; color:var(--mut); gap:4px; }
-  input, select, textarea { background:#0f1720; color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:8px 10px; font:inherit; }
+  input, select, textarea { background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; transition:.15s; }
+  input:focus, select:focus, textarea:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px rgba(61,220,151,.18); }
   input[type=number] { width:64px; }
   textarea { width:100%; min-height:110px; font-family:Consolas,monospace; font-size:13px; }
-  button.b { background:var(--acc); color:#06210f; border:none; padding:9px 16px; border-radius:6px; font-weight:600; cursor:pointer; font:inherit; font-weight:600; }
-  button.b.sec { background:transparent; color:var(--txt); border:1px solid var(--line); }
-  button.b:hover { filter:brightness(1.1); }
+  button.b { background:linear-gradient(135deg,var(--acc),#2bbd7e); color:#06210f; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; font:inherit; font-weight:700; transition:.15s; }
+  button.b.sec { background:rgba(255,255,255,.03); color:var(--txt); border:1px solid var(--line); font-weight:600; }
+  button.b:hover { filter:brightness(1.12); transform:translateY(-1px); }
   table { width:100%; border-collapse:collapse; font-size:14px; }
-  th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); }
-  th { color:var(--mut); font-weight:500; font-size:12px; }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid rgba(38,57,77,.7); }
+  th { color:var(--mut); font-weight:600; font-size:11.5px; text-transform:uppercase; letter-spacing:.4px; }
+  tbody tr:hover { background:rgba(90,169,255,.07); }
   td.x { text-align:right; }
   .x button { background:none; border:none; color:var(--bad); cursor:pointer; font-size:16px; }
   .mut { color:var(--mut); font-size:13px; }
+
+  /* takım rozeti */
+  .rozet { --b:28px; display:inline-grid; place-items:center; flex:none; width:var(--b); height:calc(var(--b) * 1.12); vertical-align:middle; font-weight:800; font-size:calc(var(--b) * .34); color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.6);
+    background:linear-gradient(115deg, hsl(var(--h1) 68% 46%) 0 50%, hsl(var(--h2) 62% 30%) 50% 100%); clip-path:polygon(0 0,100% 0,100% 62%,50% 100%,0 62%); padding-bottom:calc(var(--b) * .08); }
+
+  /* öneri kartları */
+  .oneriler { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; margin-top:10px; }
+  .oneri { text-align:left; background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:12px; cursor:pointer; font:inherit; transition:.18s; display:flex; flex-direction:column; gap:7px; }
+  .oneri:hover { border-color:var(--acc); transform:translateY(-3px); box-shadow:0 10px 24px rgba(0,0,0,.35); }
+  .oneri small { color:var(--acc); font-weight:700; font-size:12px; letter-spacing:.3px; }
+  .oneri span { display:flex; align-items:center; gap:8px; font-weight:600; --b:24px; }
+
+  /* skor tabelası */
+  .tabela { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:12px; align-items:center; text-align:center; margin:16px 0; padding:22px 14px; border-radius:16px; border:1px solid var(--line);
+    background:radial-gradient(300px 200px at 0 50%, rgba(61,220,151,.2), transparent), radial-gradient(300px 200px at 100% 50%, rgba(90,169,255,.2), transparent), var(--card2); }
+  .tabela .tk { display:flex; flex-direction:column; align-items:center; gap:8px; --b:64px; min-width:0; }
+  .tabela .tk b { font-size:19px; line-height:1.25; overflow-wrap:anywhere; }
+  .tabela .skor { font-size:46px; font-weight:800; line-height:1; letter-spacing:2px; white-space:nowrap; }
+  .tabela .orta span { display:block; font-size:12px; color:var(--mut); margin-top:6px; }
+  .form { display:flex; gap:4px; justify-content:center; }
+  .form i { font-style:normal; font-size:11px; font-weight:800; width:21px; height:21px; border-radius:6px; display:grid; place-items:center; color:#06210f; }
+  .form .G { background:var(--acc); } .form .B { background:var(--acc2); } .form .M { background:var(--bad); }
+
+  /* grafik panelleri */
+  .paneller { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px; margin:12px 0; }
+  .panel { background:var(--card2); border:1px solid var(--line); border-radius:14px; padding:14px 16px; min-width:0; }
+  .panel h3 { margin:0 0 10px; font-size:12px; color:var(--mut); text-transform:uppercase; letter-spacing:.6px; }
+  .donutk { display:flex; align-items:center; gap:18px; flex-wrap:wrap; justify-content:center; }
+  .halka circle { fill:none; }
+  .halka .iz { stroke:#1f3044; }
+  .halka .dol { stroke-linecap:butt; transform:rotate(-90deg); transform-origin:50% 50%; animation:ciz .9s ease; }
+  @keyframes ciz { from { stroke-dasharray:0 1000; } }
+  .halka text { fill:var(--txt); font-weight:800; text-anchor:middle; }
+  .halka text.k { fill:var(--mut); font-weight:500; }
+  .lejant { display:grid; gap:6px; font-size:13.5px; }
+  .lejant div { display:flex; align-items:center; gap:8px; }
+  .lejant i { width:11px; height:11px; border-radius:3px; flex:none; }
+  .lejant b { margin-left:auto; padding-left:12px; }
+  .halkalar { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; text-align:center; font-size:12px; color:var(--mut); }
+  .halkalar svg { width:100%; max-width:96px; height:auto; }
+  .isi { display:grid; grid-template-columns:22px repeat(6,1fr); gap:3px; font-size:11.5px; text-align:center; }
+  .isi span { padding:6px 0; border-radius:5px; min-width:0; }
+  .isi .bas { color:var(--mut); font-weight:700; }
+  .isi .en { outline:2px solid var(--acc2); outline-offset:-2px; font-weight:800; }
+  .kiyas { display:grid; gap:11px; }
+  .kiyas .ust { display:flex; justify-content:space-between; font-size:12.5px; }
+  .kiyas .ust span { color:var(--mut); }
+  .kiyas .cb { display:flex; gap:3px; height:8px; margin-top:4px; }
+  .kiyas .cb i { border-radius:4px; background:var(--acc); transition:width .6s; }
+  .kiyas .cb i + i { background:var(--acc3); }
+
   .bars { display:grid; gap:8px; margin:14px 0; }
-  .bar { display:grid; grid-template-columns:130px 1fr 54px; gap:10px; align-items:center; }
-  .bar .tr { background:#0f1720; border-radius:6px; height:22px; overflow:hidden; }
-  .bar .fl { height:100%; background:var(--acc); }
-  .bar.d .fl { background:var(--acc2); }
-  .bar.a .fl { background:#5aa9ff; }
   .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:12px 0; }
-  .tile { background:#0f1720; border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
-  .tile > b { display:block; font-size:20px; }
+  .tile { background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:12px 14px; min-width:0; }
+  .tile > b { display:block; font-size:21px; }
   .tile span { color:var(--mut); font-size:12px; }
+  .golg { width:100%; height:74px; margin:8px 0 2px; }
+  .guc { display:flex; align-items:center; gap:8px; }
+  .guc i { display:block; height:8px; border-radius:4px; background:linear-gradient(90deg,var(--acc3),var(--acc)); }
+  .tak { display:inline-flex; align-items:center; gap:8px; --b:22px; }
+
   .pazarlar { display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:start; }
   .pazar { display:grid; grid-template-columns:34% 1fr; border:1px solid var(--line); border-bottom:none; }
-  .pazar:last-child { border-bottom:1px solid var(--line); }
-  .pn { display:flex; align-items:center; padding:6px 10px; font-size:13px; font-weight:600; line-height:1.3; background:#1d2b39; border-right:1px solid var(--line); }
+  .pazar:first-child { border-radius:12px 12px 0 0; overflow:hidden; }
+  .pazar:last-child { border-bottom:1px solid var(--line); border-radius:0 0 12px 12px; overflow:hidden; }
+  .pn { display:flex; align-items:center; padding:6px 10px; font-size:13px; font-weight:600; line-height:1.3; background:#1a2a3c; border-right:1px solid var(--line); }
   .pg { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); }
-  .pb { background:#24384a; color:#b9cbdb; font-size:11.5px; text-align:center; padding:2px; white-space:nowrap; }
-  .pv { background:#0f1720; text-align:center; padding:3px 2px; line-height:1.25; }
+  .pb { background:#213650; color:#b9cbdb; font-size:11.5px; text-align:center; padding:2px; white-space:nowrap; }
+  .pv { background:var(--card2); text-align:center; padding:3px 2px; line-height:1.25; }
   .pv b { display:block; font-size:14px; }
   .pv span { color:var(--mut); font-size:11px; }
-  .pv.en { background:#14382c; }
+  .pv.en { background:#123c2e; }
   .pv.en b, .pv.en span { color:var(--acc); }
   @media (max-width:760px) { .pazarlar { grid-template-columns:1fr; } }
-  @media (max-width:480px) { .pazar { grid-template-columns:1fr; } .pn { border-right:none; } main { padding:0 8px 40px; } section { padding:12px; } }
+  @media (max-width:560px) { .oranlar { grid-template-columns:repeat(3,1fr) !important; } .hero h1 { font-size:26px; } .tabela { gap:6px; padding:16px 8px; } .tabela .tk { --b:44px; } .tabela .tk b { font-size:14px; } .tabela .skor { font-size:30px; } .tabela .orta span { max-width:92px; margin-left:auto; margin-right:auto; font-size:11px; } .form { gap:2px; } .form i { width:17px; height:17px; font-size:10px; border-radius:4px; } nav { justify-content:flex-start; padding:8px; } }
+  @media (max-width:480px) { .pazar { grid-template-columns:1fr; } .pn { border-right:none; } main { padding:10px 8px 80px; } section { padding:13px; } .paneller { grid-template-columns:1fr; } }
   .pv[data-oran] { cursor:pointer; }
   .pv[data-oran]:hover { filter:brightness(1.35); }
   .pv.secili { background:#4a3c10; box-shadow:inset 0 0 0 2px var(--acc2); }
-  .mac { border:1px solid var(--line); border-radius:8px; margin-bottom:8px; overflow:hidden; }
-  .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:6px 10px; background:#1d2b39; font-size:13.5px; }
+  .mac { border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden; transition:.15s; }
+  .mac:hover { border-color:#3b5775; }
+  .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:8px 12px; background:#1a2a3c; font-size:13.5px; --b:18px; }
   .oranlar { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); margin:4px 0; }
   .mac .oranlar { margin:0; }
   .dus { color:var(--bad) !important; font-weight:700; }
   .cik { color:var(--acc) !important; font-weight:700; }
-  button.kucuk { padding:3px 10px; font-size:12px; white-space:nowrap; }
+  button.kucuk { padding:4px 11px; font-size:12px; white-space:nowrap; }
   .kaydir { overflow-x:auto; }
   #kDugme { position:fixed; right:14px; bottom:14px; z-index:5; background:var(--acc2); color:#241a00; border:none; border-radius:24px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.4); }
-  #kupon { position:fixed; right:14px; bottom:66px; z-index:6; width:300px; max-width:calc(100vw - 28px); max-height:70vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; display:none; flex-direction:column; gap:8px; box-shadow:0 8px 28px rgba(0,0,0,.5); }
+  #kupon { position:fixed; right:14px; bottom:66px; z-index:6; width:300px; max-width:calc(100vw - 28px); max-height:70vh; overflow:auto; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; display:none; flex-direction:column; gap:8px; box-shadow:0 8px 28px rgba(0,0,0,.5); }
   #kupon.acik { display:flex; }
   .kbas { display:flex; justify-content:space-between; align-items:center; }
   .kbas button, .ksatir button { background:none; border:none; color:var(--bad); cursor:pointer; font-size:15px; }
@@ -78,27 +151,32 @@
   .ksatir .koran { color:var(--acc2); font-weight:700; }
   .ksatir i { font-weight:400; font-size:11px; color:var(--mut); }
   #kToplam b { font-size:20px; color:var(--acc2); margin-left:6px; }
-  main { padding-bottom:80px !important; }
-  @media (max-width:560px) { .oranlar { grid-template-columns:repeat(3,1fr); } }
   .warn { color:var(--acc2); font-size:13px; margin:8px 0; }
-  .teamrow { display:flex; justify-content:space-between; }
-  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--acc); color:#06210f; padding:9px 18px; border-radius:8px; font-weight:600; opacity:0; transition:.25s; pointer-events:none; }
+  .teamrow { display:flex; justify-content:space-between; gap:8px; align-items:center; flex-wrap:wrap; }
+  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--acc); color:#06210f; padding:9px 18px; border-radius:8px; font-weight:600; opacity:0; transition:.25s; pointer-events:none; z-index:8; }
   #toast.on { opacity:1; }
-  .disc { color:var(--mut); font-size:12px; margin-top:16px; }
+  .disc { color:var(--mut); font-size:12px; margin-top:16px; text-align:center; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
 <body>
-<header>
-  <h1>⚽ Futbol Tahmin</h1>
-  <span class="sub">Elle girilen maç sonuçlarından Poisson modeliyle olasılık tahmini</span>
+<header class="hero">
+  <svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+    <path d="M10 10H990V190H10ZM500 10V190M10 55H120V145H10M990 55H880V145H990M10 80H50V120H10M990 80H950V120H990M120 70Q165 100 120 130M880 70Q835 100 880 130"/>
+    <circle cx="500" cy="100" r="52"/><circle cx="500" cy="100" r="3" fill="#fff"/>
+  </svg>
+  <div class="hic">
+    <div><h1>⚽ Futbol <em>Tahmin</em></h1><span class="sub">Maç sonuçlarından Poisson modeliyle olasılık tahmini ve analiz</span></div>
+    <div class="sayac" id="sayac"></div>
+  </div>
 </header>
 <nav id="tabs">
-  <button data-t="tahmin" class="on">Tahmin</button>
-  <button data-t="gunluk">Günün Maçları</button>
-  <button data-t="hakem">Hakemler</button>
-  <button data-t="maclar">Maç Verileri</button>
-  <button data-t="takimlar">Takım Güçleri</button>
-  <button data-t="ayar">Ayarlar / Yedek</button>
+  <button data-t="tahmin" class="on">🎯 Tahmin</button>
+  <button data-t="gunluk">📅 Günün Maçları</button>
+  <button data-t="hakem">🟨 Hakemler</button>
+  <button data-t="maclar">📋 Maç Verileri</button>
+  <button data-t="takimlar">📊 Takım Güçleri</button>
+  <button data-t="ayar">⚙️ Ayarlar / Yedek</button>
 </nav>
 <main>
 
@@ -110,7 +188,7 @@
     <label>Deplasman <input id="pAway" list="teamList" placeholder="Takım adı" style="width:200px"></label>
     <button class="b" id="pGo">Tahmin et</button>
   </div>
-  <div id="pOut" class="mut">Henüz tahmin yok. Önce "Maç Verileri" sekmesine sonuçları ekle (en az ~20-30 maç, takım başına 5+ maç iyi olur).</div>
+  <div id="pOut"><div class="mut">İki takım yazıp “Tahmin et”e bas. Veri yoksa önce “Maç Verileri” sekmesine sonuç ekle.</div></div>
 </section>
 
 <!-- GÜNÜN MAÇLARI -->
@@ -312,7 +390,8 @@ function predict(model, home, away) {
   const mk={};
   PAZARLAR.forEach((pz,n)=>{ olas[n]=olas[n].map(v=>v/tt); if(pz.id) mk[pz.id]=olas[n]; });
   const htft=[0,1,2].map(a=>mk.iyms.slice(a*3,a*3+3));
-  return { lh, la, p1, pX, p2, o25, o15, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
+  const mat=grid.slice(0,6).map(r=>r.slice(0,6).map(v=>v/tot));
+  return { mat, lh, la, p1, pX, p2, o25, o15, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
     olas, ht:mk.iy, htft, bt1:mk.kg1[0], bt2:mk.kg2[0], btBoth:mk.kg12[0], o05h1:mk.o05[1], share:s1, nHt:model.nHt||0,
     hAtt:H.att, hDef:H.def, aAtt:A.att, aDef:A.def, muHome:model.muHome, muAway:model.muAway };
 }
@@ -336,6 +415,65 @@ function model(){
   return m;
 }
 const teamNames = () => [...new Set(db.matches.flatMap(m=>[m.home,m.away]))].sort((a,b)=>a.localeCompare(b,'tr'));
+
+// ---------- Görsel yardımcılar ----------
+// Takım rozeti: kulüp arması değil, ada göre üretilen iki renkli kalkan
+function rozet(ad) {
+  let x=0; for (const c of String(ad)) x=(x*31+c.codePointAt(0))>>>0;
+  const k=String(ad).replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(w=>w && !/^(fc|cf|afc|sc|ac|as|sk|cd|ud|sv|fk)$/i.test(w));
+  const harf=(k.length>1 ? k[0][0]+k[1][0] : (k[0]||String(ad)).slice(0,2)).toUpperCase();
+  return `<span class="rozet" style="--h1:${x%360};--h2:${(x>>>9)%360}" aria-hidden="true">${esc(harf)}</span>`;
+}
+const sonMaclar = (t,n) => db.matches.filter(x=>x.home===t||x.away===t).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,n)
+  .map(x=>{ const ev=x.home===t, gf=ev?x.hg:x.ag, ga=ev?x.ag:x.hg; return { x, ev, gf, ga, r:gf>ga?'G':gf===ga?'B':'M' }; });
+const formHtml = t => `<div class="form" title="Son 5 maç (soldan sağa eskiden yeniye)">${sonMaclar(t,5).reverse().map(m=>`<i class="${m.r}">${m.r}</i>`).join('')}</div>`;
+// dilimler: [[oran 0..1, renk]] — halka grafik
+function halka(dilimler, buyuk, alt, boy) {
+  const r=42, C=2*Math.PI*r; let bas=0;
+  const d=dilimler.map(([v,renk])=>{ const s=`<circle class="dol" cx="50" cy="50" r="${r}" stroke="${renk}" stroke-width="12" stroke-dasharray="${(v*C).toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${(-bas*C).toFixed(1)}"/>`; bas+=v; return s; }).join('');
+  return `<svg class="halka" viewBox="0 0 100 100" width="${boy}" height="${boy}" role="img" aria-label="${esc(buyuk+' '+alt)}"><circle class="iz" cx="50" cy="50" r="${r}" stroke-width="12"/>${d}<text x="50" y="${alt?52:56}" font-size="19">${buyuk}</text>${alt?`<text class="k" x="50" y="65" font-size="9">${alt}</text>`:''}</svg>`;
+}
+function isiHaritasi(r, home, away) {
+  const enb=Math.max(...r.mat.flat());
+  let h='<div class="isi"><span></span>'+[0,1,2,3,4,5].map(j=>`<span class="bas">${j}</span>`).join('');
+  r.mat.forEach((sat,i)=>{ h+=`<span class="bas">${i}</span>`+sat.map((v,j)=>{ const renk=i>j?'61,220,151':i===j?'255,200,87':'90,169,255';
+    return `<span class="${v===enb?'en':''}" style="background:rgba(${renk},${(0.06+0.6*v/enb).toFixed(2)})" title="${i}-${j}: %${(v*100).toFixed(1)}">${(v*100).toFixed(v>=0.095?0:1)}</span>`; }).join(''); });
+  return h+`</div><div class="mut" style="margin-top:8px;font-size:11.5px">Satır: ${esc(home)} golü · Sütun: ${esc(away)} golü · hücreler % olasılık</div>`;
+}
+function kiyas(r, home, away) {
+  const ort=(t,f)=>{ const m=sonMaclar(t,8); return m.length ? m.reduce((a,x)=>a+f(x),0)/m.length : 0; };
+  const satir=(ad,h,a,yaz)=>{ const t=h+a||1; return `<div><div class="ust"><b>${yaz(h)}</b><span>${ad}</span><b>${yaz(a)}</b></div><div class="cb"><i style="width:${(h/t*100).toFixed(1)}%"></i><i style="width:${(a/t*100).toFixed(1)}%"></i></div></div>`; };
+  const iki=v=>v.toFixed(2);
+  return `<div class="kiyas"><div class="ust"><b style="color:var(--acc)">${esc(home)}</b><b style="color:var(--acc3)">${esc(away)}</b></div>${
+    satir('Beklenen gol', r.lh, r.la, iki) + satir('Hücum gücü', r.hAtt, r.aAtt, iki) + satir('Savunma sağlamlığı', 1/r.hDef, 1/r.aDef, iki) +
+    satir('Attığı gol (son 8)', ort(home,m=>m.gf), ort(away,m=>m.gf), iki) +
+    satir('Puan / maç (son 8)', ort(home,m=>m.r==='G'?3:m.r==='B'?1:0), ort(away,m=>m.r==='G'?3:m.r==='B'?1:0), iki)}</div>`;
+}
+// Son 10 maç: yukarı yeşil = atılan, aşağı kırmızı = yenen
+function golGrafigi(t) {
+  const m=sonMaclar(t,10).reverse(); if (!m.length) return '';
+  const enb=Math.max(3,...m.flatMap(x=>[x.gf,x.ga])), W=300, adim=W/10, y=36;
+  return `<svg class="golg" viewBox="0 0 ${W} 72" preserveAspectRatio="none" role="img" aria-label="Son maçlarda atılan ve yenen goller">${m.map((x,i)=>{ const u=x.gf/enb*34, a=x.ga/enb*34, sx=i*adim+4;
+    return `<g><title>${x.x.date}: ${esc(x.x.home)} ${x.x.hg}-${x.x.ag} ${esc(x.x.away)}</title><rect x="${sx}" y="${y-u}" width="${adim-8}" height="${u}" rx="2" fill="#3ddc97"/><rect x="${sx}" y="${y+1}" width="${adim-8}" height="${a}" rx="2" fill="#ff6b6b"/></g>`; }).join('')}<line x1="0" x2="${W}" y1="${y+.5}" y2="${y+.5}" stroke="#4a6079"/></svg>
+    <div class="mut" style="font-size:11px">Son ${m.length} maç (eskiden yeniye): yeşil attığı, kırmızı yediği gol</div>`;
+}
+// Açılış: her ligin en güçlü iki takımı + üstte sayaçlar
+function anaGorunum() {
+  const L=window.LIG_VERISI||[];
+  const tarih=L.map(l=>l.cekildi).sort().pop();
+  $('sayac').innerHTML = db.matches.length ? `<div><b>${db.matches.length.toLocaleString('tr-TR')}</b><span>maç</span></div><div><b>${teamNames().length}</b><span>takım</span></div>`
+    + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') : '';
+  if (!L.length || !db.matches.length || last) return;
+  const m=model();
+  const kart=L.map(l=>{
+    const bas=l.matches.map(x=>x.date).sort().pop(); if(!bas) return '';
+    const esik=new Date(+new Date(bas)-90*DAY).toISOString().slice(0,10);
+    const ad=[...new Set(l.matches.filter(x=>x.date>=esik).flatMap(x=>[x.home,x.away]))].filter(t=>m.teams.get(t)?.n>=5)
+      .sort((a,b)=>{ const A=m.teams.get(a), B=m.teams.get(b); return B.att/B.def - A.att/A.def; });
+    return ad.length<2 ? '' : `<button class="oneri" data-tahmin="${esc(ad[0])}|${esc(ad[1])}"><small>${esc(l.lig)}</small><span>${rozet(ad[0])}${esc(ad[0])}</span><span>${rozet(ad[1])}${esc(ad[1])}</span></button>`;
+  }).join('');
+  $('pOut').innerHTML = `<div class="mut">İki takım yaz ya da hazır bir zirve eşleşmesine tıkla (ligin modele göre en güçlü iki takımı; fikstür değildir).</div><div class="oneriler">${kart}</div>`;
+}
 
 // ---------- Arayüz ----------
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
@@ -386,7 +524,8 @@ function renderTeams() {
   const m=model();
   const rows=[...m.teams].map(([t,s])=>({t,...s,ovr:s.att/s.def})).sort((a,b)=>b.ovr-a.ovr);
   tRows = rows; $('tDetail').innerHTML = '';
-  $('tBody').innerHTML = rows.length ? rows.map((r,i)=>`<tr style="cursor:pointer" onclick="showTeam(${i})" title="Fikstürünü göster"><td>${esc(r.t)}</td><td>${r.n}</td><td>${r.att.toFixed(2)}</td><td>${r.def.toFixed(2)}</td><td><b>${r.ovr.toFixed(2)}</b></td></tr>`).join('') : '<tr><td colspan="5" class="mut">Veri yok.</td></tr>';
+  const enb = rows[0]?.ovr || 1;
+  $('tBody').innerHTML = rows.length ? rows.map((r,i)=>`<tr style="cursor:pointer" onclick="showTeam(${i})" title="Fikstürünü göster"><td><span class="tak">${rozet(r.t)}${esc(r.t)}</span></td><td>${r.n}</td><td>${r.att.toFixed(2)}</td><td>${r.def.toFixed(2)}</td><td><div class="guc"><b>${r.ovr.toFixed(2)}</b><i style="width:${(r.ovr/enb*90).toFixed(0)}px"></i></div></td></tr>`).join('') : '<tr><td colspan="5" class="mut">Veri yok.</td></tr>';
 }
 
 function bar(cls,label,p){ return `<div class="bar ${cls}"><span>${esc(label)}</span><div class="tr"><div class="fl" style="width:${(p*100).toFixed(1)}%"></div></div><b>${pct(p)}</b></div>`; }
@@ -425,10 +564,11 @@ function teamCard(t, m) {
     `<span style="color:${(good?v>=1.15:v<=0.85)?'#3ddc97':(good?v<=0.85:v>=1.15)?'#ff6b6b':'inherit'}">${v.toFixed(2)}</span>`;
   const body = last8.map(r=>`<tr><td>${r.x.date.slice(5)}</td><td>${r.home?'E':'D'}</td><td>${esc(r.opp)}${r.O?` <span class="mut">(${(r.O.att/r.O.def).toFixed(2)})</span>`:''}</td><td><b>${r.gf}-${r.ga}</b></td><td style="color:${col[r.r]}">${r.r}</td><td>${perf(r.attP,true)}</td><td>${perf(r.defP,false)}</td></tr>`).join('');
   return `<div class="tile" style="padding:12px">
-    <div class="teamrow"><b style="font-size:17px">${esc(t)}</b><span>${chips}</span></div>
+    <div class="teamrow"><b class="tak" style="font-size:17px;--b:30px">${rozet(t)}${esc(t)}</b><span>${chips}</span></div>
+    ${golGrafigi(t)}
     <div class="mut" style="margin:4px 0 8px">Güç — hücum <b style="color:var(--txt)">${s?s.att.toFixed(2):'–'}</b> · savunma zayıflığı <b style="color:var(--txt)">${s?s.def.toFixed(2):'–'}</b> (düşük = iyi) · ${all.length} maç</div>
     <div class="mut">Toplam: ${rec(rows)}<br>Evde: ${rec(rows.filter(r=>r.home))}<br>Deplasmanda: ${rec(rows.filter(r=>!r.home))}</div>
-    <table style="margin-top:8px;font-size:12.5px"><thead><tr><th>Tarih</th><th></th><th>Rakip (güç)</th><th>Skor</th><th></th><th title="Beklenenin kaç katı gol attı">Hücum</th><th title="Beklenenin kaç katı gol yedi (düşük = iyi)">Savunma</th></tr></thead><tbody>${body}</tbody></table>
+    <div class="kaydir"><table style="margin-top:8px;font-size:12.5px"><thead><tr><th>Tarih</th><th></th><th>Rakip (güç)</th><th>Skor</th><th></th><th title="Beklenenin kaç katı gol attı">Hücum</th><th title="Beklenenin kaç katı gol yedi (düşük = iyi)">Savunma</th></tr></thead><tbody>${body}</tbody></table></div>
   </div>`;
 }
 let tRows = [];
@@ -442,10 +582,27 @@ $('pGo').onclick = () => {
   const m=model(); if(!m.n) return toast('Önce maç verisi ekle');
   const r=predict(m,home,away); last={home,away,r};
   const warn=[]; if(r.nH<5) warn.push(home+' için yalnızca '+r.nH+' maç verisi var'); if(r.nA<5) warn.push(away+' için yalnızca '+r.nA+' maç verisi var');
-  const fav = r.p1>r.p2 ? home : away;
+  const R1='#3ddc97', RX='#ffc857', R2='#5aa9ff';
+  const enb = Math.max(r.p1,r.pX,r.p2);
+  const lej=(renk,ad,p)=>`<div><i style="background:${renk}"></i>${esc(ad)}<b>${pct(p)}</b></div>`;
   $('pOut').innerHTML = `
-    <div class="bars">${bar('',home+' (1)',r.p1)}${bar('d','Beraberlik (X)',r.pX)}${bar('a',away+' (2)',r.p2)}</div>
+    <div class="tabela">
+      <div class="tk">${rozet(home)}<b>${esc(home)}</b>${formHtml(home)}</div>
+      <div class="orta"><div class="skor">${r.top[0].s.replace('-',' - ')}</div><span>en olası skor · ${pct(r.top[0].p)}</span><span>beklenen gol ${r.lh.toFixed(2)} – ${r.la.toFixed(2)}</span></div>
+      <div class="tk">${rozet(away)}<b>${esc(away)}</b>${formHtml(away)}</div>
+    </div>
     ${warn.length?`<div class="warn">⚠ ${warn.join('; ')} — tahmin güvenilmez olabilir.</div>`:''}
+    <div class="paneller">
+      <div class="panel"><h3>Maç sonucu olasılığı</h3><div class="donutk">${halka([[r.p1,R1],[r.pX,RX],[r.p2,R2]], pct(enb), enb===r.p1?'ev sahibi':enb===r.p2?'deplasman':'beraberlik', 150)}
+        <div class="lejant">${lej(R1,home+' (1)',r.p1)}${lej(RX,'Beraberlik (X)',r.pX)}${lej(R2,away+' (2)',r.p2)}</div></div></div>
+      <div class="panel"><h3>Gol beklentisi</h3><div class="halkalar">
+        <div>${halka([[r.o15,R1]],pct(r.o15),'',96)}<br>1,5 Üst</div>
+        <div>${halka([[r.o25,RX]],pct(r.o25),'',96)}<br>2,5 Üst</div>
+        <div>${halka([[r.btts,R2]],pct(r.btts),'',96)}<br>KG Var</div></div>
+        <div class="mut" style="margin-top:10px;text-align:center">2,5 Alt: ${pct(1-r.o25)} · Diğer olası skorlar: ${r.top.slice(1).map(x=>x.s+' ('+pct(x.p)+')').join(', ')}</div></div>
+      <div class="panel"><h3>Takım karşılaştırması</h3>${kiyas(r,home,away)}</div>
+      <div class="panel"><h3>Skor ısı haritası</h3>${isiHaritasi(r,home,away)}</div>
+    </div>
     <div id="ekOran"></div>
     <div class="tile" style="margin:6px 0 12px">
       <span>Bu tahmin nasıl çıktı? Her takımın gücü, <u>kendi</u> maçlarından (rakip gücü düzeltilerek) ayrı ayrı hesaplandı:</span>
@@ -453,12 +610,9 @@ $('pGo').onclick = () => {
       <div>⚽ <b>${esc(away)}</b> beklenen gol = lig deplasman ort. <b>${r.muAway.toFixed(2)}</b> × ${esc(away)} hücumu <b>${r.aAtt.toFixed(2)}</b> × ${esc(home)} savunma zayıflığı <b>${r.hDef.toFixed(2)}</b> = <b>${r.la.toFixed(2)}</b></div>
     </div>
     <div class="grid2">
-      <div class="tile"><b>${r.lh.toFixed(2)} – ${r.la.toFixed(2)}</b><span>Beklenen gol (ev – dep)</span></div>
-      <div class="tile"><b>${r.top.map(s=>s.s).join(' · ')}</b><span>En olası skorlar (${r.top.map(s=>pct(s.p)).join(', ')})</span></div>
-      <div class="tile"><b>${pct(r.o25)} / ${pct(1-r.o25)}</b><span>2.5 Üst / Alt</span></div>
-      <div class="tile"><b>${pct(r.o15)}</b><span>1.5 Üst</span></div>
-      <div class="tile"><b>${pct(r.btts)}</b><span>Karşılıklı gol (KG Var)</span></div>
-      <div class="tile"><b>${(1/r.p1).toFixed(2)} · ${(1/r.pX).toFixed(2)} · ${(1/r.p2).toFixed(2)}</b><span>"Adil" oranlar 1 · X · 2 (piyasa oranı bundan yüksekse değer olabilir)</span></div>
+      <div class="tile"><b>${(1/r.p1).toFixed(2)}</b><span>Adil oran 1</span></div>
+      <div class="tile"><b>${(1/r.pX).toFixed(2)}</b><span>Adil oran X</span></div>
+      <div class="tile"><b>${(1/r.p2).toFixed(2)}</b><span>Adil oran 2 (piyasa bundan yüksekse değer olabilir)</span></div>
     </div>
     <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
     <div class="pazarlar">
@@ -469,7 +623,7 @@ $('pGo').onclick = () => {
     <div id="ekIst"></div>
     <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
     <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
     <div class="row"><button class="b sec" id="aiCopy">🤖 AI analiz istemini kopyala</button><span class="mut">Kopyala, Claude'a yapıştır; sakatlık/form gibi bağlamı o yorumlasın.</span></div>`;
   $('aiCopy').onclick = copyPrompt;
   window.ekTahmin?.(home, away, r);
@@ -541,6 +695,7 @@ renderLigBtns();
 $('clr').onclick=()=>{ if(confirm('Tüm maç verileri silinecek. Emin misin?')){ db.matches=[]; save(); renderMatches(); } };
 
 renderMatches();
+anaGorunum();
 </script>
 <script src="veri/istatistik.js" onerror="void 0"></script>
 <script src="ek.js"></script>
