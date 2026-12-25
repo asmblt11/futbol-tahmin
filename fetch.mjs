@@ -25,6 +25,7 @@ const LEAGUES = [
   { id: 'tff-1-lig', name: 'Türkiye TFF 1. Lig', src: 'sdb', sdbId: 4676 },
   { id: 'ingiltere-league-one', name: 'İngiltere League One (3. seviye)', src: 'sdb', sdbId: 4396 },
   { id: 'ispanya-segunda', name: 'İspanya Segunda División', src: 'sdb', sdbId: 4400 },
+  { id: 'belcika-pro-lig', name: 'Belçika Pro Lig', src: 'sdb', sdbId: 4338 },
 ];
 const args = process.argv.slice(2);
 const incr = args.includes('--guncel'); // sadece güncel sezonu çek, mevcut dosyayla birleştir (günlük çalışma için hızlı)

@@ -5,9 +5,9 @@ const IST = window.ISTATISTIK || { ligler: {}, atama: [] };
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const LIG_AD = { 'super-lig':'Süper Lig', 'premier-league':'Premier League', 'la-liga':'La Liga', 'serie-a':'Serie A', 'bundesliga':'Bundesliga',
   'eredivisie':'Eredivisie', 'champions-league':'Şampiyonlar Ligi', 'portekiz-premier':'Portekiz', 'ingiltere-championship':'Championship',
-  'tff-1-lig':'TFF 1. Lig', 'ingiltere-league-one':'League One', 'ispanya-segunda':'La Liga 2' };
+  'tff-1-lig':'TFF 1. Lig', 'ingiltere-league-one':'League One', 'ispanya-segunda':'La Liga 2', 'belcika-pro-lig':'Belçika Pro Lig' };
 const ESPN_KOD = { 'super-lig':'tur.1', 'premier-league':'eng.1', 'la-liga':'esp.1', 'serie-a':'ita.1', 'bundesliga':'ger.1', 'eredivisie':'ned.1',
-  'champions-league':'uefa.champions', 'portekiz-premier':'por.1', 'ingiltere-championship':'eng.2', 'tff-1-lig':'tur.2', 'ingiltere-league-one':'eng.3', 'ispanya-segunda':'esp.2' };
+  'champions-league':'uefa.champions', 'portekiz-premier':'por.1', 'ingiltere-championship':'eng.2', 'tff-1-lig':'tur.2', 'ingiltere-league-one':'eng.3', 'ispanya-segunda':'esp.2', 'belcika-pro-lig':'bel.1' };
 const el = id => document.getElementById(id);
 const ort = (a) => a.length ? a.reduce((p, c) => p + c, 0) / a.length : null;
 const f1 = x => x == null ? '–' : x.toFixed(1);

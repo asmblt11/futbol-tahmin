@@ -1,0 +1,3135 @@
+{
+ "lig": "Belçika Pro Lig",
+ "cekildi": "2026-12-25",
+ "matches": [
+  {
+   "date": "2025-07-25",
+   "home": "Antwerp",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Dender",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Zulte Waregem",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "RAAL La Louvière",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Anderlecht",
+   "away": "Westerlo",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Club Brugge",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Sint-Truiden",
+   "away": "Gent",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Mechelen",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Westerlo",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Standard Liège",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Gent",
+   "away": "RAAL La Louvière",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Genk",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Cercle Brugge",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Union Saint-Gilloise",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Charleroi",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Sint-Truiden",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Club Brugge",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Westerlo",
+   "away": "Mechelen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Gent",
+   "away": "Union Saint-Gilloise",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "RAAL La Louvière",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Anderlecht",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Standard Liège",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Antwerp",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Zulte Waregem",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Mechelen",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Union Saint-Gilloise",
+   "away": "Standard Liège",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Dender",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sint-Truiden",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Charleroi",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Cercle Brugge",
+   "away": "Westerlo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Standard Liège",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Zulte Waregem",
+   "away": "Sint-Truiden",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Antwerp",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "RAAL La Louvière",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Dender",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Cercle Brugge",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Mechelen",
+   "away": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Westerlo",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Charleroi",
+   "away": "Dender",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Gent",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Union Saint-Gilloise",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Genk",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Standard Liège",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Zulte Waregem",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Dender",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "RAAL La Louvière",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Antwerp",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Cercle Brugge",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Anderlecht",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sint-Truiden",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Genk",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Gent",
+   "away": "Dender",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Anderlecht",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Oud-Heverlee Leuven",
+   "away": "RAAL La Louvière",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Charleroi",
+   "away": "Zulte Waregem",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Club Brugge",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Mechelen",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Genk",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Westerlo",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Anderlecht",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "hg": 5,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Zulte Waregem",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Standard Liège",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Union Saint-Gilloise",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Sint-Truiden",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Dender",
+   "away": "RAAL La Louvière",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Cercle Brugge",
+   "away": "Gent",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Charleroi",
+   "away": "Mechelen",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Gent",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "RAAL La Louvière",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Antwerp",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Mechelen",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Club Brugge",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Anderlecht",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Westerlo",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Genk",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Union Saint-Gilloise",
+   "away": "Charleroi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "RAAL La Louvière",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Sint-Truiden",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Zulte Waregem",
+   "away": "Gent",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Cercle Brugge",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Dender",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Standard Liège",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Charleroi",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Mechelen",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Gent",
+   "away": "Standard Liège",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Westerlo",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Cercle Brugge",
+   "away": "Zulte Waregem",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Union Saint-Gilloise",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Antwerp",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Genk",
+   "away": "RAAL La Louvière",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Standard Liège",
+   "away": "Charleroi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Anderlecht",
+   "away": "Mechelen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Zulte Waregem",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Club Brugge",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "RAAL La Louvière",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Westerlo",
+   "away": "Genk",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sint-Truiden",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Gent",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Dender",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Antwerp",
+   "away": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Charleroi",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Cercle Brugge",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Gent",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Mechelen",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Anderlecht",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sint-Truiden",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Standard Liège",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Westerlo",
+   "away": "Gent",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Union Saint-Gilloise",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Genk",
+   "away": "Mechelen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Antwerp",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "RAAL La Louvière",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Mechelen",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Dender",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Zulte Waregem",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Charleroi",
+   "away": "RAAL La Louvière",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Club Brugge",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Anderlecht",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "RAAL La Louvière",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Union Saint-Gilloise",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Cercle Brugge",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Sint-Truiden",
+   "away": "Club Brugge",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Mechelen",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Zulte Waregem",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Westerlo",
+   "away": "Anderlecht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Antwerp",
+   "away": "Genk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Standard Liège",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Zulte Waregem",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Cercle Brugge",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Gent",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Genk",
+   "away": "Westerlo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Charleroi",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Dender",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Charleroi",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Union Saint-Gilloise",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dender",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Westerlo",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Antwerp",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Club Brugge",
+   "away": "Gent",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Sint-Truiden",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Genk",
+   "away": "Club Brugge",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Standard Liège",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Anderlecht",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Cercle Brugge",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "RAAL La Louvière",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Mechelen",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Gent",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Antwerp",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Club Brugge",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Zulte Waregem",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Westerlo",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Union Saint-Gilloise",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Charleroi",
+   "away": "Standard Liège",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Sint-Truiden",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Dender",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Gent",
+   "away": "Anderlecht",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Standard Liège",
+   "away": "Gent",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Club Brugge",
+   "away": "Zulte Waregem",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "RAAL La Louvière",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Anderlecht",
+   "away": "Dender",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Genk",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Antwerp",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Mechelen",
+   "away": "Westerlo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "RAAL La Louvière",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cercle Brugge",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sint-Truiden",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Zulte Waregem",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Union Saint-Gilloise",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Standard Liège",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Dender",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Westerlo",
+   "away": "Sint-Truiden",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Zulte Waregem",
+   "away": "Dender",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Gent",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Charleroi",
+   "away": "Cercle Brugge",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Club Brugge",
+   "away": "Standard Liège",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Genk",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Mechelen",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Union Saint-Gilloise",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Mechelen",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Standard Liège",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Charleroi",
+   "away": "Gent",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Dender",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Antwerp",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sint-Truiden",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Cercle Brugge",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Anderlecht",
+   "away": "RAAL La Louvière",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Gent",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Club Brugge",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Union Saint-Gilloise",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Dender",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-22",
+   "home": "RAAL La Louvière",
+   "away": "Mechelen",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Westerlo",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Zulte Waregem",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Genk",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Standard Liège",
+   "away": "RAAL La Louvière",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Anderlecht",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Antwerp",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Charleroi",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Genk",
+   "away": "Gent",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cercle Brugge",
+   "away": "Dender",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Westerlo",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "RAAL La Louvière",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Dender",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Union Saint-Gilloise",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Zulte Waregem",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sint-Truiden",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Club Brugge",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Gent",
+   "away": "Mechelen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Gent",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Union Saint-Gilloise",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Westerlo",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Charleroi",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Cercle Brugge",
+   "away": "RAAL La Louvière",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Mechelen",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Genk",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Antwerp",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Anderlecht",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Dender",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Zulte Waregem",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Standard Liège",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "RAAL La Louvière",
+   "away": "Genk",
+   "hg": 5,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Club Brugge",
+   "away": "Mechelen",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sint-Truiden",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Antwerp",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Zulte Waregem",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Union Saint-Gilloise",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Westerlo",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Club Brugge",
+   "away": "Anderlecht",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "RAAL La Louvière",
+   "away": "Dender",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Gent",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Charleroi",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Cercle Brugge",
+   "away": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Standard Liège",
+   "away": "Westerlo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sint-Truiden",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Mechelen",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Anderlecht",
+   "away": "Gent",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Dender",
+   "away": "Zulte Waregem",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Antwerp",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Westerlo",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Charleroi",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Mechelen",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Dender",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Union Saint-Gilloise",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "RAAL La Louvière",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Standard Liège",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Genk",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Club Brugge",
+   "away": "Mechelen",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Union Saint-Gilloise",
+   "away": "Gent",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Sint-Truiden",
+   "away": "Anderlecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Cercle Brugge",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Genk",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Westerlo",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Zulte Waregem",
+   "away": "RAAL La Louvière",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Gent",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Mechelen",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Anderlecht",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Cercle Brugge",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Westerlo",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Charleroi",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Sint-Truiden",
+   "away": "Union Saint-Gilloise",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Dender",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Mechelen",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Antwerp",
+   "away": "Standard Liège",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Anderlecht",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Standard Liège",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Zulte Waregem",
+   "away": "Dender",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "RAAL La Louvière",
+   "away": "Cercle Brugge",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Club Brugge",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Gent",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Antwerp",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Union Saint-Gilloise",
+   "away": "Mechelen",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Genk",
+   "away": "Westerlo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Antwerp",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Charleroi",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Standard Liège",
+   "away": "Genk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Sint-Truiden",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Anderlecht",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Club Brugge",
+   "away": "Union Saint-Gilloise",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-19",
+   "home": "Westerlo",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-19",
+   "home": "Charleroi",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-19",
+   "home": "Genk",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-21",
+   "home": "Mechelen",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-21",
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-21",
+   "home": "Gent",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Genk",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Standard Liège",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Antwerp",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Club Brugge",
+   "away": "Gent",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Sint-Truiden",
+   "away": "Mechelen",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Union Saint-Gilloise",
+   "away": "Anderlecht",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Club Brugge",
+   "away": "Kortrijk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Standard Liège",
+   "away": "Cercle Brugge",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Westerlo",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Sint-Truiden",
+   "away": "Lommel",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Charleroi",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Gent",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Zulte Waregem",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Anderlecht",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Antwerp",
+   "away": "Beveren",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Cercle Brugge",
+   "away": "Sint-Truiden",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Union Saint-Gilloise",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Kortrijk",
+   "away": "Antwerp",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Genk",
+   "away": "Westerlo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Beveren",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "RAAL La Louvière",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Mechelen",
+   "away": "Standard Liège",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Lommel",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Standard Liège",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Zulte Waregem",
+   "away": "Beveren",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Charleroi",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Antwerp",
+   "away": "Genk",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Lommel",
+   "away": "Westerlo",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Club Brugge",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Genk",
+   "away": "Beveren",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "RAAL La Louvière",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Kortrijk",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Cercle Brugge",
+   "away": "Lommel",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Gent",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Antwerp",
+   "away": "Sint-Truiden",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Union Saint-Gilloise",
+   "away": "Anderlecht",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Westerlo",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Sint-Truiden",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Gent",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Anderlecht",
+   "away": "Kortrijk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Lommel",
+   "away": "Club Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Charleroi",
+   "away": "Union Saint-Gilloise",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Mechelen",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Standard Liège",
+   "away": "Antwerp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sint-Truiden",
+   "away": "RAAL La Louvière",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Cercle Brugge",
+   "away": "Gent",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Kortrijk",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Anderlecht",
+   "away": "Genk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Beveren",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Mechelen",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Beveren",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Westerlo",
+   "away": "Standard Liège",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Cercle Brugge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Union Saint-Gilloise",
+   "away": "Lommel",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Club Brugge",
+   "away": "Antwerp",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Genk",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Zulte Waregem",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "RAAL La Louvière",
+   "away": "Kortrijk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Gent",
+   "away": "Standard Liège",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Oud-Heverlee Leuven",
+   "away": "RAAL La Louvière",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Charleroi",
+   "away": "Cercle Brugge",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Lommel",
+   "away": "Mechelen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Anderlecht",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Antwerp",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sint-Truiden",
+   "away": "Westerlo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Club Brugge",
+   "away": "Genk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Kortrijk",
+   "away": "Beveren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Beveren",
+   "away": "Lommel",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Zulte Waregem",
+   "away": "Gent",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Cercle Brugge",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Genk",
+   "away": "Kortrijk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "RAAL La Louvière",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Westerlo",
+   "away": "Antwerp",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Mechelen",
+   "away": "Sint-Truiden",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Standard Liège",
+   "away": "Charleroi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Union Saint-Gilloise",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Lommel",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Westerlo",
+   "away": "Beveren",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Antwerp",
+   "away": "Charleroi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "RAAL La Louvière",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Club Brugge",
+   "away": "Sint-Truiden",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Gent",
+   "away": "Anderlecht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Genk",
+   "away": "Standard Liège",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Union Saint-Gilloise",
+   "away": "Cercle Brugge",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Zulte Waregem",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Mechelen",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Anderlecht",
+   "away": "Westerlo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Standard Liège",
+   "away": "Kortrijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Beveren",
+   "away": "Union Saint-Gilloise",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lommel",
+   "away": "Gent",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Sint-Truiden",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Charleroi",
+   "away": "RAAL La Louvière",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cercle Brugge",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Kortrijk",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Standard Liège",
+   "away": "Beveren",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Mechelen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Westerlo",
+   "away": "Charleroi",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Antwerp",
+   "away": "Lommel",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "RAAL La Louvière",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Club Brugge",
+   "away": "Anderlecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Gent",
+   "away": "Kortrijk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sint-Truiden",
+   "away": "Zulte Waregem",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Union Saint-Gilloise",
+   "away": "Genk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Cercle Brugge",
+   "away": "Westerlo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Mechelen",
+   "away": "Club Brugge",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Zulte Waregem",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Charleroi",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Genk",
+   "away": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Lommel",
+   "away": "Standard Liège",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Anderlecht",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Kortrijk",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Beveren",
+   "away": "Gent",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Kortrijk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Lommel",
+   "away": "Zulte Waregem",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Westerlo",
+   "away": "RAAL La Louvière",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Charleroi",
+   "away": "Beveren",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Cercle Brugge",
+   "away": "Mechelen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Standard Liège",
+   "away": "Club Brugge",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sint-Truiden",
+   "away": "Genk",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Antwerp",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Union Saint-Gilloise",
+   "away": "Gent",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Zulte Waregem",
+   "away": "Standard Liège",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Kortrijk",
+   "away": "Lommel",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Beveren",
+   "away": "Cercle Brugge",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "RAAL La Louvière",
+   "away": "Antwerp",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Mechelen",
+   "away": "Union Saint-Gilloise",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Anderlecht",
+   "away": "Charleroi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Club Brugge",
+   "away": "Westerlo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Gent",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Antwerp",
+   "away": "Oud-Heverlee Leuven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Lommel",
+   "away": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Charleroi",
+   "away": "Genk",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Beveren",
+   "away": "Mechelen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Cercle Brugge",
+   "away": "Zulte Waregem",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Westerlo",
+   "away": "Gent",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Standard Liège",
+   "away": "Anderlecht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Sint-Truiden",
+   "away": "Kortrijk",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Union Saint-Gilloise",
+   "away": "Club Brugge",
+   "hg": 2,
+   "ag": 2
+  }
+ ]
+}
