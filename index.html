@@ -136,8 +136,6 @@
   .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:8px 12px; background:#1a2a3c; font-size:13.5px; --b:18px; }
   .oranlar { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); margin:4px 0; }
   .mac .oranlar { margin:0; }
-  .dus { color:var(--bad) !important; font-weight:700; }
-  .cik { color:var(--acc) !important; font-weight:700; }
   button.kucuk { padding:4px 11px; font-size:12px; white-space:nowrap; }
   .kaydir { overflow-x:auto; }
   #kDugme { position:fixed; right:14px; bottom:14px; z-index:5; background:var(--acc2); color:#241a00; border:none; border-radius:24px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.4); }
@@ -157,6 +155,19 @@
   #toast.on { opacity:1; }
   .disc { color:var(--mut); font-size:12px; margin-top:16px; text-align:center; }
   @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+  #gSecim { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:12px 0 8px; }
+  #gSecim button { background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:14px 8px; cursor:pointer; font:inherit; font-weight:700; transition:.18s; }
+  #gSecim button:hover { border-color:var(--acc); }
+  #gSecim button.on { background:linear-gradient(135deg,var(--acc),#2bbd7e); border-color:transparent; color:#05200f; }
+  .ilkbas { margin:6px 0 10px; }
+  .ilk { display:grid; grid-template-columns:34px minmax(0,1fr) 76px; gap:12px; align-items:center; width:100%; text-align:left; background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin-bottom:8px; cursor:pointer; font:inherit; }
+  .ilk:hover { border-color:var(--acc); }
+  .ilk .sira { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:var(--card2); color:var(--acc); font-weight:800; font-size:13px; }
+  .ilk .kim { display:flex; flex-direction:column; gap:2px; }
+  .ilk small { color:var(--mut); font-size:12px; }
+  .ilk .yuzde { text-align:right; font-size:21px; font-weight:800; color:var(--acc); }
+  .ilk .yuzde i { display:block; height:4px; margin:4px 0 0 auto; border-radius:2px; background:var(--acc); }
+  @media (max-width:520px) { #gSecim button { font-size:13px; padding:12px 4px; } .ilk { grid-template-columns:30px minmax(0,1fr) 58px; gap:8px; padding:10px; } .ilk .yuzde { font-size:17px; } }
 </style>
 </head>
 <body>
@@ -193,10 +204,14 @@
 
 <!-- GÜNÜN MAÇLARI -->
 <section id="gunluk">
-  <h2>Günün maçları ve oran değişimi</h2>
+  <h2>Günün maçları</h2>
   <div class="row"><label>Tarih <input type="date" id="gTarih"></label><button class="b sec" id="gYenile">Yenile</button><span class="mut" id="gDurum"></span></div>
-  <p class="mut">Açılış ve güncel oranlar (DraftKings, ESPN üzerinden; iddaa/Nesine oranı değildir). Sekme açıkken 5 dakikada bir yenilenir. Bir orana tıklayınca kupona eklenir.</p>
-  <div id="gHareket"></div>
+  <div id="gSecim">
+    <button type="button" data-s="kg">⚽ Karşılıklı Gol Var</button>
+    <button type="button" data-s="korner">🚩 Korner</button>
+    <button type="button" data-s="ust">🥅 2,5 Üst</button>
+  </div>
+  <p class="mut">Bir butona bas: o günün en yüksek olasılıklı 10 maçı listelenir. Oranlar DraftKings'ten (ESPN üzerinden), iddaa/Nesine oranı değildir; bir orana tıklayınca kupona eklenir.</p>
   <div id="gListe"></div>
 </section>
 
@@ -698,6 +713,7 @@ renderMatches();
 anaGorunum();
 </script>
 <script src="veri/istatistik.js" onerror="void 0"></script>
+<script src="veri/bulten.js" onerror="void 0"></script>
 <script src="ek.js"></script>
 </body>
 </html>
