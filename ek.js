@@ -1,8 +1,7 @@
-// Ek bölümler: hakem / kart / korner, günün maçları (bülten ve en olası 10), kupon.
+// Ek bölümler: hakem / kart / korner, tahmin ekranındaki piyasa oranı, kupon. (Günün Maçları: kartlar.js)
 // index.html'deki ana betiğin (teamNames, esc, pct, toast) ardından yüklenir.
 (function () {
 const IST = window.ISTATISTIK || { ligler: {}, atama: [] };
-const BUL = window.BULTEN || null; // bulten.mjs'in kaydettiği fikstür
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const LIG_AD = { 'super-lig':'Süper Lig', 'premier-league':'Premier League', 'la-liga':'La Liga', 'serie-a':'Serie A', 'bundesliga':'Bundesliga',
   'eredivisie':'Eredivisie', 'champions-league':'Şampiyonlar Ligi', 'portekiz-premier':'Portekiz', 'ingiltere-championship':'Championship',
@@ -127,88 +126,6 @@ function oranSatiri(m) {
 const yerelGun = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
 const saat = t => t.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
 
-// Sunucuda kaydedilmiş bültenden o günün maçları; gün ya da lig bültende yoksa null
-function kayitli(lig, gun) {
-  const g = gun.replaceAll('-', '');
-  if (!BUL || !BUL.ligler[lig] || g < BUL.bas || g > BUL.son) return null;
-  return BUL.ligler[lig].map(e => macOku(lig, e)).filter(m => yerelGun(m.t) === gun);
-}
-
-let gunListe = [], secili = null; // secili: null (tüm maçlar) | 'kg' | 'korner' | 'ust' | 'alti'
-const SECIM = { kg: 'Karşılıklı Gol Var', korner: 'Korner 9,5 Üst', ust: '2,5 Üst', alti: '6+ Gol' };
-
-function macKarti(m) {
-  const durum = m.durum === 'pre' ? '' : `<span class="mut">(${m.durum === 'gec' ? 'başladı' : m.durum === 'in' ? 'oynanıyor ' + m.skor : 'bitti ' + m.skor})</span>`;
-  return `<div class="mac">
-    <div class="macbas"><span><b>${saat(m.t)}</b> <span class="mut">${LIG_AD[m.lig]}</span> · ${rozet(m.h)} ${esc(m.h)} – ${rozet(m.a)} ${esc(m.a)} ${durum}</span>
-      <button class="b sec kucuk" data-tahmin="${esc(m.h)}|${esc(m.a)}">Tahmin et</button></div>
-    ${m.ms || m.au ? oranSatiri(m) : '<div class="mut" style="padding:6px 10px">Oran henüz açılmadı.</div>'}
-  </div>`;
-}
-
-// Başlamamış maçları seçilen pazarın olasılığına göre sıralar; verisi az maçlar dışarıda kalır
-function enOlasi(tur) {
-  const md = tur === 'korner' ? null : model();
-  const rows = [], oynanacak = gunListe.filter(m => m.durum === 'pre');
-  for (const m of oynanacak) {
-    if (tur === 'korner') {
-      const H = takimIst(m.h), A = takimIst(m.a);
-      if (H.tum.n < 3 || A.tum.n < 3) continue;
-      const { kh, ka, top } = kornerBek(H, A);
-      if (top == null) continue;
-      rows.push({ m, p: pUst(top, 9), not: `beklenen korner ${f1(top)} (${f1(kh)} – ${f1(ka)}) · 8,5 üst ${pct(pUst(top, 8))}` });
-    } else {
-      if ((md.teams.get(m.h)?.n || 0) < 5 || (md.teams.get(m.a)?.n || 0) < 5) continue;
-      const r = predict(md, m.h, m.a), p = tur === 'kg' ? r.btts : tur === 'alti' ? r.o55 : r.o25;
-      const u = m.au?.[0], piyasa = tur === 'ust' && u?.son && u.cizgi === '2.5' ? ` · piyasa oranı ${u.son.toFixed(2)}` : '';
-      rows.push({ m, p, not: `beklenen gol ${r.lh.toFixed(2)} – ${r.la.toFixed(2)} · adil oran ${(1 / p).toFixed(2)}${piyasa}` });
-    }
-  }
-  rows.sort((a, b) => b.p - a.p);
-  return { ilk: rows.slice(0, 10), aday: rows.length, atlanan: oynanacak.length - rows.length, oynanacak: oynanacak.length };
-}
-
-function gunCiz() {
-  document.querySelectorAll('#gSecim button').forEach(b => { b.classList.toggle('on', b.dataset.s === secili); b.setAttribute('aria-pressed', b.dataset.s === secili); });
-  if (!secili) {
-    el('gListe').innerHTML = gunListe.length ? gunListe.map(macKarti).join('') : '<div class="mut">Bu tarihte takip edilen liglerde maç bulunamadı.</div>';
-    return kuponIsaretle();
-  }
-  const s = enOlasi(secili);
-  if (!s.oynanacak) { el('gListe').innerHTML = '<div class="warn">Bu tarihte başlamamış maç yok. Yukarıdan başka bir tarih seç.</div>'; return; }
-  el('gListe').innerHTML = `<h3 class="ilkbas">${SECIM[secili]} · en yüksek ${s.ilk.length} olasılık</h3>
-    ${s.ilk.map((x, i) => `<button class="ilk" data-tahmin="${esc(x.m.h)}|${esc(x.m.a)}">
-      <span class="sira">${i + 1}</span>
-      <span class="kim"><small>${saat(x.m.t)} · ${LIG_AD[x.m.lig]}</small><b>${esc(x.m.h)} – ${esc(x.m.a)}</b><small>${x.not}</small></span>
-      <span class="yuzde">${pct(x.p)}<i style="width:${(x.p * 100).toFixed(0)}%"></i></span></button>`).join('')}
-    <div class="mut">${s.aday} maç sıralandı${s.atlanan ? `, ${s.atlanan} maç yeterli veri olmadığı için alınmadı` : ''}. Bir satıra tıklayınca ayrıntılı tahmin açılır. Seçili butona tekrar basınca tüm maçlar görünür. Olasılıklar modelin tahminidir, garanti değildir.</div>`;
-}
-
-let yukleniyor = false;
-async function gunYukle(taze) {
-  if (yukleniyor) return; yukleniyor = true;
-  const gun = el('gTarih').value, ligler = Object.keys(ESPN_KOD);
-  const sirala = l => l.sort((a, b) => a.t - b.t);
-  // önce kayıtlı bülten hemen görünsün, sonra canlısı denensin
-  const hazir = sirala(ligler.flatMap(l => kayitli(l, gun) || []));
-  if (hazir.length) { gunListe = hazir; el('gDurum').textContent = `${hazir.length} maç · güncelleniyor…`; gunCiz(); }
-  else if (!el('gListe').innerHTML) el('gDurum').textContent = 'Yükleniyor…';
-  const sonuc = await Promise.allSettled(ligler.map(l => gunMaclari(l, gun, taze)));
-  yukleniyor = false;
-  if (gun !== el('gTarih').value) return gunYukle(taze);
-  let eski = 0, yok = 0;
-  gunListe = sirala(sonuc.flatMap((s, i) => {
-    if (s.status === 'fulfilled') return s.value.filter(m => yerelGun(m.t) === gun);
-    const k = kayitli(ligler[i], gun);
-    if (k) { eski++; return k; }
-    yok++; return [];
-  }));
-  const kayitZamani = BUL ? new Date(BUL.guncel).toLocaleString('tr-TR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
-  el('gDurum').textContent = `${gunListe.length} maç · ${eski ? `kayıtlı bülten (${kayitZamani})` : `son güncelleme ${saat(new Date())}`}${yok ? ` · ${yok} lig alınamadı` : ''}`;
-  if (yok === ligler.length) { el('gListe').innerHTML = '<div class="warn">Maç kaynağına şu anda ulaşılamıyor. Biraz sonra “Yenile” ile tekrar dene.</div>'; return; }
-  gunCiz();
-}
-
 // Tahmin ekranında: bu eşleşmenin önümüzdeki 10 gündeki maçı ve oranları
 async function macOrani(home, away, r) {
   const kutu = el('ekOran'); if (!kutu) return;
@@ -271,17 +188,18 @@ document.addEventListener('change', (e) => { if (e.target.id === 'hakemSec') hak
 el('kDugme').onclick = () => el('kupon').classList.toggle('acik');
 el('kKapat').onclick = () => el('kupon').classList.remove('acik');
 el('kTemizle').onclick = () => { kupon = []; kuponCiz(); };
-el('gTarih').value = yerelGun();
-el('gTarih').onchange = () => { el('gListe').innerHTML = ''; gunListe = []; gunYukle(); };
-el('gSecim').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; secili = secili === b.dataset.s ? null : b.dataset.s; gunCiz(); };
-el('gYenile').onclick = () => gunYukle(true);
 el('hLig').innerHTML = Object.keys(IST.ligler).filter(l => hakemler(l).length).map(l => `<option value="${l}">${LIG_AD[l]}</option>`).join('');
 el('hLig').onchange = hakemTablosu;
-document.querySelector('#tabs [data-t=gunluk]').addEventListener('click', () => gunYukle());
 document.querySelector('#tabs [data-t=hakem]').addEventListener('click', hakemTablosu);
-// Günün maçları açıkken 5 dakikada bir yenile
-setInterval(() => { if (el('gunluk').classList.contains('on') && !document.hidden) gunYukle(true); }, 300000);
 kuponCiz();
+
+// kartlar.js için: kuponu toplu ekle, seçili oranları işaretle
+window.ekIsaretle = kuponIsaretle;
+window.ekKuponEkle = (liste) => {
+  if (!liste.length) return toast('Kupondaki maçlar başladı');
+  for (const x of liste) { kupon = kupon.filter(y => y.mac !== x.mac); kupon.push(x); }
+  kuponCiz(); el('kupon').classList.add('acik');
+};
 
 window.ekTahmin = (home, away, r) => {
   el('ekIst').innerHTML = istBolumu(home, away); hakemGoster();

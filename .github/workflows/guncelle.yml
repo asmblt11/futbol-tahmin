@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', '.github/workflows/guncelle.yml']
+    paths: ['index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -46,6 +46,14 @@ jobs:
         run: node bulten.mjs
         continue-on-error: true
 
+      - name: xG, şut ve oran istatistikleri
+        run: node analiz.mjs
+        continue-on-error: true
+
+      - name: Tahminler, günün kuponu ve tutma karnesi
+        run: node tahmin.mjs
+        continue-on-error: true
+
       - name: Değişen veriyi depoya kaydet
         run: |
           git config user.name "veri-botu"
@@ -62,8 +70,8 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html ek.js _site/
-          cp veri/veri.js veri/istatistik.js veri/bulten.js _site/veri/
+          cp index.html ek.js kartlar.js _site/
+          cp veri/veri.js veri/istatistik.js veri/tahmin.js _site/veri/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

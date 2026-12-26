@@ -205,15 +205,7 @@
 <!-- GÜNÜN MAÇLARI -->
 <section id="gunluk">
   <h2>Günün maçları</h2>
-  <div class="row"><label>Tarih <input type="date" id="gTarih"></label><button class="b sec" id="gYenile">Yenile</button><span class="mut" id="gDurum"></span></div>
-  <div id="gSecim">
-    <button type="button" data-s="kg">⚽ Karşılıklı Gol Var</button>
-    <button type="button" data-s="korner">🚩 Korner</button>
-    <button type="button" data-s="ust">🥅 2,5 Üst</button>
-    <button type="button" data-s="alti">🔥 6+ Gol</button>
-  </div>
-  <p class="mut">Bir butona bas: o günün en yüksek olasılıklı 10 maçı listelenir. Oranlar DraftKings'ten (ESPN üzerinden), iddaa/Nesine oranı değildir; bir orana tıklayınca kupona eklenir.</p>
-  <div id="gListe"></div>
+  <div id="mk"></div>
 </section>
 
 <!-- HAKEMLER -->
@@ -714,7 +706,8 @@ renderMatches();
 anaGorunum();
 </script>
 <script src="veri/istatistik.js" onerror="void 0"></script>
-<script src="veri/bulten.js" onerror="void 0"></script>
 <script src="ek.js"></script>
+<script src="veri/tahmin.js" onerror="void 0"></script>
+<script src="kartlar.js"></script>
 </body>
 </html>

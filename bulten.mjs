@@ -22,6 +22,7 @@ const oran = (k) => k && { open: k.open && { odds: k.open.odds, line: k.open.lin
 function kirp(e) {
   const c = e.competitions[0], o = c.odds?.[0];
   return {
+    id: e.id,
     date: e.date,
     status: { type: { state: e.status.type.state } },
     competitions: [{
