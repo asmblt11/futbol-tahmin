@@ -5489,6 +5489,90 @@
    "away": "Leyton Orient",
    "hg": 1,
    "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Huddersfield Town",
+   "away": "Blackpool",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Leicester City",
+   "away": "AFC Wimbledon",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Burton Albion",
+   "away": "Sheffield Wednesday",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Oxford United",
+   "away": "Plymouth Argyle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Bradford City",
+   "away": "Stockport County",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Milton Keynes Dons",
+   "away": "Leyton Orient",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Peterborough United",
+   "away": "Wycombe Wanderers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Doncaster Rovers",
+   "away": "Wigan Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Luton Town",
+   "away": "Bromley",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Stevenage",
+   "away": "Reading",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Mansfield Town",
+   "away": "Barnsley",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Notts County",
+   "away": "Cambridge United",
+   "hg": 2,
+   "ag": 0
   }
  ]
 }

@@ -3130,6 +3130,20 @@
    "away": "Club Brugge",
    "hg": 2,
    "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "hg": 0,
+   "ag": 1
   }
  ]
 }

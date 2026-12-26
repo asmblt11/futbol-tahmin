@@ -4861,6 +4861,51 @@
    "ag": 2,
    "hh": 0,
    "ha": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Everton",
+   "away": "Sunderland",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Fulham",
+   "away": "Brighton Hove",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
   }
  ]
 }
