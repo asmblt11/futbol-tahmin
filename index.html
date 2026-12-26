@@ -155,7 +155,7 @@
   #toast.on { opacity:1; }
   .disc { color:var(--mut); font-size:12px; margin-top:16px; text-align:center; }
   @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
-  #gSecim { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:12px 0 8px; }
+  #gSecim { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:12px 0 8px; }
   #gSecim button { background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:14px 8px; cursor:pointer; font:inherit; font-weight:700; transition:.18s; }
   #gSecim button:hover { border-color:var(--acc); }
   #gSecim button.on { background:linear-gradient(135deg,var(--acc),#2bbd7e); border-color:transparent; color:#05200f; }
@@ -167,7 +167,7 @@
   .ilk small { color:var(--mut); font-size:12px; }
   .ilk .yuzde { text-align:right; font-size:21px; font-weight:800; color:var(--acc); }
   .ilk .yuzde i { display:block; height:4px; margin:4px 0 0 auto; border-radius:2px; background:var(--acc); }
-  @media (max-width:520px) { #gSecim button { font-size:13px; padding:12px 4px; } .ilk { grid-template-columns:30px minmax(0,1fr) 58px; gap:8px; padding:10px; } .ilk .yuzde { font-size:17px; } }
+  @media (max-width:520px) { #gSecim { grid-template-columns:repeat(2,minmax(0,1fr)); } #gSecim button { font-size:13px; padding:12px 4px; } .ilk { grid-template-columns:30px minmax(0,1fr) 58px; gap:8px; padding:10px; } .ilk .yuzde { font-size:17px; } }
 </style>
 </head>
 <body>
@@ -210,6 +210,7 @@
     <button type="button" data-s="kg">⚽ Karşılıklı Gol Var</button>
     <button type="button" data-s="korner">🚩 Korner</button>
     <button type="button" data-s="ust">🥅 2,5 Üst</button>
+    <button type="button" data-s="alti">🔥 6+ Gol</button>
   </div>
   <p class="mut">Bir butona bas: o günün en yüksek olasılıklı 10 maçı listelenir. Oranlar DraftKings'ten (ESPN üzerinden), iddaa/Nesine oranı değildir; bir orana tıklayınca kupona eklenir.</p>
   <div id="gListe"></div>
@@ -383,11 +384,11 @@ function predict(model, home, away) {
     if(i===0&&j===0)p*=1-lh*la*rho; else if(i===0&&j===1)p*=1+lh*rho;
     else if(i===1&&j===0)p*=1+la*rho; else if(i===1&&j===1)p*=1-rho;
     grid[i][j]=p; tot+=p; }}
-  let p1=0,pX=0,p2=0,o25=0,o15=0,btts=0; const sc=[];
+  let p1=0,pX=0,p2=0,o25=0,o15=0,o55=0,btts=0; const sc=[];
   for (let i=0;i<=G;i++) for (let j=0;j<=G;j++){
     const p=grid[i][j]/tot;
     if(i>j)p1+=p; else if(i===j)pX+=p; else p2+=p;
-    if(i+j>2)o25+=p; if(i+j>1)o15+=p; if(i>0&&j>0)btts+=p;
+    if(i+j>2)o25+=p; if(i+j>5)o55+=p; if(i+j>1)o15+=p; if(i>0&&j>0)btts+=p;
     sc.push({s:i+'-'+j,p}); }
   sc.sort((a,b)=>b.p-a.p);
   // Yarılar: gol oranı yarılara bölünür (bağımsız Poisson). Maç sonu skor dağılımı yukarıdaki
@@ -406,7 +407,7 @@ function predict(model, home, away) {
   PAZARLAR.forEach((pz,n)=>{ olas[n]=olas[n].map(v=>v/tt); if(pz.id) mk[pz.id]=olas[n]; });
   const htft=[0,1,2].map(a=>mk.iyms.slice(a*3,a*3+3));
   const mat=grid.slice(0,6).map(r=>r.slice(0,6).map(v=>v/tot));
-  return { mat, lh, la, p1, pX, p2, o25, o15, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
+  return { mat, lh, la, p1, pX, p2, o25, o15, o55, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,
     olas, ht:mk.iy, htft, bt1:mk.kg1[0], bt2:mk.kg2[0], btBoth:mk.kg12[0], o05h1:mk.o05[1], share:s1, nHt:model.nHt||0,
     hAtt:H.att, hDef:H.def, aAtt:A.att, aDef:A.def, muHome:model.muHome, muAway:model.muAway };
 }

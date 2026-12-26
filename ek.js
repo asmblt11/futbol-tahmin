@@ -134,8 +134,8 @@ function kayitli(lig, gun) {
   return BUL.ligler[lig].map(e => macOku(lig, e)).filter(m => yerelGun(m.t) === gun);
 }
 
-let gunListe = [], secili = null; // secili: null (tüm maçlar) | 'kg' | 'korner' | 'ust'
-const SECIM = { kg: 'Karşılıklı Gol Var', korner: 'Korner 9,5 Üst', ust: '2,5 Üst' };
+let gunListe = [], secili = null; // secili: null (tüm maçlar) | 'kg' | 'korner' | 'ust' | 'alti'
+const SECIM = { kg: 'Karşılıklı Gol Var', korner: 'Korner 9,5 Üst', ust: '2,5 Üst', alti: '6+ Gol' };
 
 function macKarti(m) {
   const durum = m.durum === 'pre' ? '' : `<span class="mut">(${m.durum === 'gec' ? 'başladı' : m.durum === 'in' ? 'oynanıyor ' + m.skor : 'bitti ' + m.skor})</span>`;
@@ -159,7 +159,7 @@ function enOlasi(tur) {
       rows.push({ m, p: pUst(top, 9), not: `beklenen korner ${f1(top)} (${f1(kh)} – ${f1(ka)}) · 8,5 üst ${pct(pUst(top, 8))}` });
     } else {
       if ((md.teams.get(m.h)?.n || 0) < 5 || (md.teams.get(m.a)?.n || 0) < 5) continue;
-      const r = predict(md, m.h, m.a), p = tur === 'kg' ? r.btts : r.o25;
+      const r = predict(md, m.h, m.a), p = tur === 'kg' ? r.btts : tur === 'alti' ? r.o55 : r.o25;
       const u = m.au?.[0], piyasa = tur === 'ust' && u?.son && u.cizgi === '2.5' ? ` · piyasa oranı ${u.son.toFixed(2)}` : '';
       rows.push({ m, p, not: `beklenen gol ${r.lh.toFixed(2)} – ${r.la.toFixed(2)} · adil oran ${(1 / p).toFixed(2)}${piyasa}` });
     }
