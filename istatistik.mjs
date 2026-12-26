@@ -16,6 +16,7 @@ const LIGLER = {
   'bundesliga': ['ger.1', 'BL1'], 'eredivisie': ['ned.1', 'DED'], 'champions-league': ['uefa.champions'],
   'portekiz-premier': ['por.1', 'PPL'], 'ingiltere-championship': ['eng.2', 'ELC'], 'tff-1-lig': ['tur.2'],
   'ingiltere-league-one': ['eng.3'], 'ispanya-segunda': ['esp.2'], 'belcika-pro-lig': ['bel.1'],
+  'italya-serie-b': ['ita.2'],
 };
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const now = new Date();

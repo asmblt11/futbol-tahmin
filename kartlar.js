@@ -4,15 +4,22 @@
   const T = window.TAHMIN, kok = document.getElementById('mk');
   if (!T) { kok.innerHTML = '<div class="warn">Tahmin verisi yüklenemedi. Sayfayı yenilemeyi dene.</div>'; return; }
   const LIG = { 'super-lig': 'Süper Lig', 'premier-league': 'Premier League', 'la-liga': 'La Liga', 'serie-a': 'Serie A', 'bundesliga': 'Bundesliga', 'eredivisie': 'Eredivisie',
-    'champions-league': 'Şampiyonlar Ligi', 'portekiz-premier': 'Portekiz', 'ingiltere-championship': 'Championship', 'tff-1-lig': 'TFF 1. Lig', 'ingiltere-league-one': 'League One', 'ispanya-segunda': 'La Liga 2', 'belcika-pro-lig': 'Belçika' };
+    'champions-league': 'Şampiyonlar Ligi', 'portekiz-premier': 'Portekiz', 'ingiltere-championship': 'Championship', 'tff-1-lig': 'TFF 1. Lig', 'ingiltere-league-one': 'League One', 'ispanya-segunda': 'La Liga 2', 'belcika-pro-lig': 'Belçika',
+    'ingiltere-national': 'National League', 'ingiltere-national-north': 'National North', 'ingiltere-national-south': 'National South', 'ingiltere-isthmian': 'Isthmian',
+    'italya-serie-b': 'Serie B', 'italya-serie-c-a': 'Serie C · A', 'italya-serie-c-b': 'Serie C · B', 'italya-serie-c-c': 'Serie C · C' };
   const yz = (p) => Math.round(p * 100) + '%';
   const s1 = (x) => (x == null ? '–' : x.toFixed(1)), s2 = (x) => (x == null ? '–' : x.toFixed(2));
-  const saat = (m) => new Date(m.t).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' });
+  const saat = (m) => !m.t ? '' : new Date(m.t).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' });
   const gunAdi = (g) => new Date(g + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' });
   const bugun = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
-  const basladi = (m) => new Date(m.t) <= Date.now();
-  const gunler = [...new Set(T.maclar.map((m) => m.gun))].filter((g) => g >= bugun);
-  let gun = gunler.find((g) => T.maclar.some((m) => m.gun === g && !basladi(m))) || gunler[0];
+  const basladi = (m) => !!m.sonuc || new Date(m.t) <= Date.now();
+  // biten maçlar (son 3 gün) + yaklaşanlar; aynı maç iki kez görünmesin
+  const bitenId = new Set((T.biten || []).map((m) => String(m.id)));
+  const hepsi = [...(T.biten || []), ...T.maclar.filter((m) => !bitenId.has(String(m.id)))];
+  const eskiGunler = [3, 2, 1].map((n) => new Date(Date.now() - n * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' }));
+  const gunler = [...new Set([...eskiGunler, ...hepsi.map((m) => m.gun)])].filter((g) => g >= eskiGunler[0]).sort();
+  let gun = gunler.find((g) => hepsi.some((m) => m.gun === g && !basladi(m))) || (gunler.includes(bugun) ? bugun : gunler[gunler.length - 1]);
+  const isareti = (v) => (v == null ? '' : v ? '<i class="ok">✓</i>' : '<i class="yok">✗</i>');
   let lig = '', liste = null; // liste: null | 'kg' | 'korner' | 'ust' | 'alti'
   const sekme = {};
 
@@ -25,13 +32,28 @@
   }
   const isaret = (x) => (x.tuttu == null ? '' : x.tuttu ? '<i class="ok">✓ tuttu</i>' : '<i class="yok">✗ tutmadı</i>');
   function gununKuponu() {
-    const k = T.kuponlar[gun];
+    const k = T.kuponlar[gun] || T.gecmisKupon?.[gun], sonradan = !T.kuponlar[gun] && !!k;
     if (!k) return `<div class="mk-kutu"><h3>🎟️ Günün Kuponu</h3><p class="mk-not">Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p></div>`;
     const p = k.reduce((a, x) => a * x.sec.p, 1), oran = k.reduce((a, x) => a * kuponSecimi(x, x.sec).oran, 1);
-    return `<div class="mk-kutu mk-kupon"><h3>🎟️ Günün Kuponu · ${gunAdi(gun)}</h3>
-      ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}</b></div><div class="mk-sag"><span class="mk-cip">${x.sec.ad}</span><small>${yz(x.sec.p)} ${isaret(x)}</small></div></div>`).join('')}
+    const bitti = k.every((x) => x.tuttu != null), eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
+    return `<div class="mk-kutu mk-kupon"><h3>🎟️ Günün Kuponu · ${gunAdi(gun)}${bitti ? (k.every((x) => x.tuttu) ? ' <i class="ok">✓ tuttu</i>' : ' <i class="yok">✗ tutmadı</i>') : ''}</h3>
+      ${sonradan ? '<p class="mk-not">Bu gün kupon yayınlanmamıştı; aynı kuralla sonradan hesaplandı.</p>' : ''}
+      ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b></div><div class="mk-sag"><span class="mk-cip">${x.sec.ad}</span><small>${yz(x.sec.p)} ${isaret(x)}</small></div></div>`).join('')}
       <div class="mk-toplam"><span>Üçünün birden tutma olasılığı <b>${yz(p)}</b></span><span>Toplam oran <b>${oran.toFixed(2)}</b></span></div>
-      <button class="b" id="mkKuponEkle">Kuponuma ekle</button></div>`;
+      ${eklenebilir ? '<button class="b" id="mkKuponEkle">Kuponuma ekle</button>' : ''}</div>`;
+  }
+  const favori = (m) => { const p = [m.p1, m.pX, m.p2]; return p.indexOf(Math.max(...p)); };
+  const sonucu = (m) => (m.sonuc.h > m.sonuc.a ? 0 : m.sonuc.h === m.sonuc.a ? 1 : 2);
+  function gunOzeti(maclar) {
+    const b = maclar.filter((m) => m.sonuc);
+    if (!b.length) return '';
+    const say = (l, f) => { const v = l.map(f).filter((x) => x != null); return v.length ? [v.filter(Boolean).length, v.length] : null; };
+    const kutu2 = (ad, x) => x ? `<div><b>${x[0]}/${x[1]}</b><span>${ad} · ${yz(x[0] / x[1])}</span></div>` : '';
+    const yayin = b.filter((m) => m.yayinlandi).length;
+    return `<div class="mk-kutu mk-ozet"><h3>🧾 ${gunAdi(gun)} · tahminler tuttu mu?</h3><div class="mk-pano">
+      ${kutu2('En güvendiğim', say(b, (m) => m.tuttu))}${kutu2('Maç sonucu (1-X-2)', say(b, (m) => favori(m) === sonucu(m)))}${kutu2('2,5 Alt/Üst', say(b, (m) => (m.o25 >= 0.5) === (m.sonuc.h + m.sonuc.a > 2)))}
+      ${kutu2('Karşılıklı gol', say(b, (m) => (m.kg >= 0.5) === (m.sonuc.h > 0 && m.sonuc.a > 0)))}${kutu2('Korner 9,5', say(b, (m) => m.korner && m.sonuc.korner != null ? (m.korner.u95 >= 0.5) === (m.sonuc.korner > 9.5) : null))}${kutu2('Skor birebir', say(b, (m) => m.skorlar[0][0] === `${m.sonuc.h}-${m.sonuc.a}`))}</div>
+      <p class="mk-not">${yayin === b.length ? 'Tahminlerin hepsi maçtan önce yayınlanmıştı.' : `${b.length - yayin} maçın tahmini maçtan önce yayınlanmamıştı: aynı yöntemle, yalnız o maçtan önceki verilerle (maç öncesi son oranla) sonradan hesaplandı.${yayin ? ` ${yayin} maçınki maçtan önce yayınlanmıştı.` : ''}`}</p></div>`;
   }
 
   // ---------- karne ----------
@@ -71,44 +93,52 @@
   }
   function oranlar(m) {
     const o = m.oran;
-    if (!o?.h) return '<p class="mk-not">Piyasa oranı henüz açılmadı; olasılıklar yalnız modelden.</p>';
+    if (!o?.h) return m.sonuc ? '' : '<p class="mk-not">Piyasa oranı henüz açılmadı; olasılıklar yalnız modelden.</p>';
     const h = (pazar, secim, oran) => oran ? `<div class="pv"${basladi(m) ? '' : ` data-mac="${esc(m.h + ' – ' + m.a)}" data-pazar="${pazar}" data-secim="${secim}" data-oran="${oran.toFixed(2)}" data-kaynak="piyasa"`}><span>${secim}</span><b>${oran.toFixed(2)}</b></div>` : '';
     return `<div class="oranlar mk-oran">${h('Maç Sonucu', 'MS 1', o.h)}${h('Maç Sonucu', 'MS X', o.d)}${h('Maç Sonucu', 'MS 2', o.a)}${o.cizgi ? h('Alt/Üst', 'Üst ' + o.cizgi, o.ust) + h('Alt/Üst', 'Alt ' + o.cizgi, o.alt) : ''}</div>`;
   }
+  function gerceklesen(m) {
+    const r = m.sonuc; if (!r) return '';
+    const g = r.h + r.a;
+    return `<p class="mk-gercek">Gerçekleşen: <b>${g} gol</b> · KG ${r.h && r.a ? 'var' : 'yok'}${r.korner != null ? ` · <b>${r.korner}</b> korner` : ''}${r.kart != null ? ` · <b>${r.kart}</b> kart` : ''}</p>`;
+  }
   function kart(m, i) {
-    const k = sekme[m.id] || 'skor';
-    return `<article class="mk-kart" style="animation-delay:${Math.min(i, 8) * 0.05}s">
-      <div class="mk-ust"><span>${LIG[m.lig]}</span><span>${basladi(m) ? '<b>başladı</b> · ' : ''}${saat(m)}</span></div>
-      <div class="mk-takim"><div>${rozet(m.h)}<b>${esc(m.h)}</b></div><div class="mk-skor">${m.skorlar[0][0]}<small>skor beklentisi</small></div><div>${rozet(m.a)}<b>${esc(m.a)}</b></div></div>
+    const k = sekme[m.id] || 'skor', r = m.sonuc;
+    const sekmeler = [['skor', 'Skor'], ['gol', 'Gol'], ['kg', 'KG'], ['korner', 'Korner'], ['kart', 'Kart'], ...(r ? [] : [['son', 'Son 7']])];
+    return `<article class="mk-kart${r ? ' mk-bitti' : ''}" style="animation-delay:${Math.min(i, 8) * 0.05}s">
+      <div class="mk-ust"><span>${LIG[m.lig]}</span><span>${r ? '<b>bitti</b>' : basladi(m) ? '<b>başladı</b>' : ''}${m.t ? (basladi(m) ? ' · ' : '') + saat(m) : ''}</span></div>
+      <div class="mk-takim"><div>${rozet(m.h)}<b>${esc(m.h)}</b></div><div class="mk-skor">${r ? `${r.h}-${r.a}<small>beklenen ${m.skorlar[0][0]}</small>` : `${m.skorlar[0][0]}<small>skor beklentisi</small>`}</div><div>${rozet(m.a)}<b>${esc(m.a)}</b></div></div>
       <div class="mk-serit"><i style="width:${m.p1 * 100}%"></i><i style="width:${m.pX * 100}%"></i><i style="width:${m.p2 * 100}%"></i></div>
-      <div class="mk-yuz"><span>1 · ${yz(m.p1)}</span><span>X · ${yz(m.pX)}</span><span>2 · ${yz(m.p2)}</span></div>
-      ${m.sec ? `<div class="mk-guven"><small>⭐ En güvendiğim</small><b>${m.sec.ad}</b><span>${yz(m.sec.p)} <em>lig ort. ${yz(m.sec.taban)}</em></span></div>` : ''}
-      ${radar(m)}
-      <div class="mk-cipler">${[['skor', 'Skor'], ['gol', 'Gol'], ['kg', 'KG'], ['korner', 'Korner'], ['kart', 'Kart'], ['son', 'Son 7']].map(([id, ad]) => `<button data-mk="${esc(m.id)}" data-s="${id}" class="${k === id ? 'on' : ''}">${ad}</button>`).join('')}</div>
+      <div class="mk-yuz">${['1', 'X', '2'].map((ad, j) => `<span class="${r && sonucu(m) === j ? 'mk-oldu' : ''}">${ad} · ${yz([m.p1, m.pX, m.p2][j])}${r && favori(m) === j ? ' ' + isareti(sonucu(m) === j) : ''}</span>`).join('')}</div>
+      ${m.sec ? `<div class="mk-guven${m.tuttu === true ? ' tuttu' : m.tuttu === false ? ' yatti' : ''}"><small>⭐ En güvendiğim${r ? (m.tuttu ? ' · ✓ TUTTU' : m.tuttu === false ? ' · ✗ TUTMADI' : '') : ''}</small><b>${m.sec.ad}</b><span>${yz(m.sec.p)} <em>lig ort. ${yz(m.sec.taban)}</em></span></div>` : ''}
+      ${gerceklesen(m)}${r ? '' : radar(m)}
+      <div class="mk-cipler">${sekmeler.map(([id, ad]) => `<button data-mk="${esc(m.id)}" data-s="${id}" class="${k === id ? 'on' : ''}">${ad}</button>`).join('')}</div>
       <div class="mk-icerik">${pano(m, k)}</div>${oranlar(m)}</article>`;
   }
 
   // ---------- en olası 10 ----------
-  const LISTE = { kg: ['Karşılıklı Gol Var', (m) => m.kg], korner: ['Korner 9,5 Üst', (m) => m.korner?.u95], ust: ['2,5 Üst', (m) => m.o25], alti: ['6+ Gol', (m) => m.o55] };
+  const LISTE = { kg: ['Karşılıklı Gol Var', (m) => m.kg, (r) => r.h > 0 && r.a > 0], korner: ['Korner 9,5 Üst', (m) => m.korner?.u95, (r) => (r.korner == null ? null : r.korner > 9.5)],
+    ust: ['2,5 Üst', (m) => m.o25, (r) => r.h + r.a > 2], alti: ['6+ Gol', (m) => m.o55, (r) => r.h + r.a > 5] };
   function ilkOn(maclar) {
-    const [ad, f] = LISTE[liste];
-    const s = maclar.filter((m) => !basladi(m) && f(m) != null).sort((a, b) => f(b) - f(a)).slice(0, 10);
+    const [ad, f, oldu] = LISTE[liste];
+    const s = maclar.filter((m) => (m.sonuc || !basladi(m)) && f(m) != null).sort((a, b) => f(b) - f(a)).slice(0, 10);
     if (!s.length) return '<div class="warn">Bu tarihte başlamamış maç yok. Başka bir gün seç.</div>';
     return `<h3 class="ilkbas">${ad} · en yüksek ${s.length} olasılık</h3>${s.map((m, i) => `<button class="ilk" data-git="${esc(m.id)}"><span class="sira">${i + 1}</span>
       <span class="kim"><small>${saat(m)} · ${LIG[m.lig]}</small><b>${esc(m.h)} – ${esc(m.a)}</b><small>beklenen ${liste === 'korner' ? 'korner ' + s1(m.korner.top) : 'gol ' + s2(m.lh) + ' – ' + s2(m.la)}</small></span>
-      <span class="yuzde">${yz(f(m))}<i style="width:${(f(m) * 100).toFixed(0)}%"></i></span></button>`).join('')}
+      <span class="yuzde">${m.sonuc ? `${isareti(oldu(m.sonuc))} <small>${m.sonuc.h}-${m.sonuc.a}</small> ` : ''}${yz(f(m))}<i style="width:${(f(m) * 100).toFixed(0)}%"></i></span></button>`).join('')}
       <p class="mk-not">Bir satıra tıklayınca maç kartı açılır. Seçili butona tekrar basınca tüm kartlar görünür.</p>`;
   }
 
   function ciz() {
-    const gunMac = T.maclar.filter((m) => m.gun === gun), ligler = [...new Set(gunMac.map((m) => m.lig))];
+    const gunMac = hepsi.filter((m) => m.gun === gun), ligler = [...new Set(gunMac.map((m) => m.lig))];
     if (lig && !ligler.includes(lig)) lig = '';
     const maclar = gunMac.filter((m) => !lig || m.lig === lig);
-    kok.innerHTML = `<div class="mk-gunler">${gunler.map((g) => `<button data-gun="${g}" class="${g === gun ? 'on' : ''}">${g === bugun ? 'Bugün' : gunAdi(g)}</button>`).join('')}</div>
+    kok.innerHTML = `<div class="mk-gunler">${gunler.map((g) => `<button data-gun="${g}" class="${g === gun ? 'on' : ''}${g < bugun ? ' eski' : ''}">${g === bugun ? 'Bugün' : gunAdi(g)}</button>`).join('')}</div>
+      ${gunOzeti(maclar)}
       <div class="mk-ikili">${gununKuponu()}${karne()}</div>
       <div id="gSecim">${[['kg', '⚽ Karşılıklı Gol Var'], ['korner', '🚩 Korner'], ['ust', '🥅 2,5 Üst'], ['alti', '🔥 6+ Gol']].map(([id, ad]) => `<button type="button" data-liste="${id}" class="${liste === id ? 'on' : ''}">${ad}</button>`).join('')}</div>
       <div class="row mk-filtre"><label>Lig <select id="mkLig"><option value="">Tüm ligler (${gunMac.length} maç)</option>${ligler.map((l) => `<option value="${l}" ${l === lig ? 'selected' : ''}>${LIG[l]}</option>`).join('')}</select></label></div>
-      ${liste ? ilkOn(maclar) : `<div class="mk-izgara">${maclar.map(kart).join('') || '<p class="mk-not">Bu tarihte maç yok.</p>'}</div>`}
+      ${liste ? ilkOn(maclar) : `<div class="mk-izgara">${maclar.map(kart).join('') || '<p class="mk-not">Bu tarihte takip ettiğimiz liglerde maç yok.</p>'}</div>`}
       <p class="mk-not">Güncelleme: ${new Date(T.guncel).toLocaleString('tr-TR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' })}. Oranlar DraftKings (ESPN üzerinden), iddaa/Nesine oranı değildir. Olasılıklar tahmindir, garanti değildir.</p>`;
     window.ekIsaretle?.();
   }
@@ -120,10 +150,10 @@
     else if (b.dataset.git) { liste = null; ciz(); const k = kok.querySelector(`[data-mk="${CSS.escape(b.dataset.git)}"]`)?.closest('.mk-kart'); if (k) { k.scrollIntoView({ behavior: 'smooth', block: 'center' }); k.classList.add('mk-vurgu'); } }
     else if (b.dataset.mk) {
       sekme[b.dataset.mk] = b.dataset.s;
-      const m = T.maclar.find((x) => String(x.id) === b.dataset.mk), k = b.closest('.mk-kart');
+      const m = hepsi.find((x) => String(x.id) === b.dataset.mk && x.gun === gun), k = b.closest('.mk-kart');
       k.querySelector('.mk-icerik').innerHTML = pano(m, b.dataset.s);
       b.parentNode.querySelectorAll('button').forEach((y) => y.classList.toggle('on', y === b));
-    } else if (b.id === 'mkKuponEkle') window.ekKuponEkle?.(T.kuponlar[gun].filter((x) => !basladi(x)).map((x) => kuponSecimi(T.maclar.find((m) => m.id === x.id) || x, x.sec)));
+    } else if (b.id === 'mkKuponEkle') window.ekKuponEkle?.(T.kuponlar[gun].filter((x) => !basladi(x)).map((x) => kuponSecimi(hepsi.find((m) => m.id === x.id) || x, x.sec)));
   });
   kok.addEventListener('change', (e) => { if (e.target.id === 'mkLig') { lig = e.target.value; ciz(); } });
 
@@ -149,6 +179,12 @@
     #mk .mk-izgara { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr)); gap:16px; align-items:start; }
     #mk .mk-kart { border-radius:26px; padding:16px; background:linear-gradient(170deg,#3b1578,#12104a 55%,#071a35); border:1px solid #ffffff2b; box-shadow:0 18px 40px #0006; animation:mkGel .45s ease both; min-width:0; }
     @keyframes mkGel { from { opacity:0; transform:translateY(20px) scale(.98); } }
+    #mk .mk-gunler button.eski { opacity:.65; border:1px dashed #ffffff40; } #mk .mk-gunler button.eski.on { opacity:1; }
+    #mk .mk-ozet { margin-bottom:12px; } #mk .mk-ozet .mk-pano span { display:block; }
+    #mk .mk-kupon em { font-style:normal; color:#ffd76a; }
+    #mk .mk-yuz .mk-oldu { font-weight:800; text-decoration:underline; text-underline-offset:3px; }
+    #mk .mk-guven.tuttu { background:#3ddc971f; border-color:#3ddc97aa; } #mk .mk-guven.yatti { background:#ff6b6b1f; border-color:#ff6b6baa; }
+    #mk .mk-gercek { text-align:center; font-size:12.5px; color:#c9c2f5; margin:10px 0 0; }
     #mk .mk-vurgu { box-shadow:0 0 0 2px #ffd76a,0 0 30px #ffd76a66; }
     #mk .mk-ust { display:flex; justify-content:space-between; font-size:12px; color:#c9c2f5; }
     #mk .mk-takim { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:8px; align-items:center; text-align:center; margin:12px 0; }

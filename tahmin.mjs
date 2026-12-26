@@ -159,7 +159,9 @@ const SECENEK = [
 ];
 const ALT_AD = { o15: '1,5 Alt', o25: '2,5 Alt', o35: '3,5 Alt', kg: 'Karşılıklı Gol Yok', k85: 'Korner 8,5 Alt', k95: 'Korner 9,5 Alt', c35: 'Kart 3,5 Alt', c45: 'Kart 4,5 Alt' };
 const tabanlar = (gun, lig) => bir('taban' + gun + lig, () => {
-  const once = ham.filter((m) => m.lig === lig && m.gun < gun);
+  let once = ham.filter((m) => m.lig === lig && m.gun < gun);
+  // istatistik kaynağında olmayan ligler: gol ve KG ortalaması sonuç verisinden
+  if (once.length < 30) once = gecmis.filter((m) => m.lig === lig && m.t < +new Date(gun)).map((m) => ({ h: { g: m.hg }, a: { g: m.ag } }));
   return Object.fromEntries(SECENEK.map(([k, , , , f]) => { const v = once.map(f).filter((x) => x != null); return [k, v.length >= 30 ? v.filter(Boolean).length / v.length : null]; }));
 });
 // Lig ortalamasından en çok ayrışan, olasılığı en az %60 olan seçenek
@@ -184,6 +186,11 @@ const formAl = (ad) => {
   return { n: f.n, puan: f.puan, xpts: yuv(f.xpts, 1), xg: yuv(f.xg, 2), xga: yuv(f.xga, 2), xgd: yuv(f.xgd, 2), top: yuv(f.top, 1), s: yuv(f.s, 1), si: yuv(f.si, 1), k: yuv(f.k, 1), kart: yuv(f.kart, 1), tac: yuv(f.tac, 1),
     tahminiXg: t.mac.some((x) => x.tah), seri: t.mac.map((x) => [x.g > x.ga ? 'G' : x.g === x.ga ? 'B' : 'M', x.rakip, `${x.g}-${x.ga}`, x.xg, x.xga]).reverse() };
 };
+const olasilikAlanlari = (t) => ({
+  lh: yuv(t.lh, 2), la: yuv(t.la, 2), p1: yuv(t.p1), pX: yuv(t.pX), p2: yuv(t.p2), o15: yuv(t.o15), o25: yuv(t.o25), o35: yuv(t.o35), o55: yuv(t.o55), kg: yuv(t.kg), skorlar: t.skorlar,
+  korner: t.korner && { ev: yuv(t.korner.ev, 1), dep: yuv(t.korner.dep, 1), top: yuv(t.korner.top, 1), u85: yuv(t.korner.ust[8.5]), u95: yuv(t.korner.ust[9.5]) },
+  kart: t.kart && { ev: yuv(t.kart.ev, 1), dep: yuv(t.kart.dep, 1), top: yuv(t.kart.top, 1), u35: yuv(t.kart.ust[3.5]), u45: yuv(t.kart.ust[4.5]) },
+});
 const maclar = [];
 for (const [lig, L] of Object.entries(window.BULTEN.ligler)) for (const e of L) {
   const c = e.competitions[0], ev = c.competitors.find((x) => x.homeAway === 'home'), dep = c.competitors.find((x) => x.homeAway === 'away');
@@ -198,9 +205,7 @@ for (const [lig, L] of Object.entries(window.BULTEN.ligler)) for (const e of L) 
   if (!t) continue;
   const fh = formAl(h), fa = formAl(a);
   maclar.push({ id: e.id || `${lig}|${gun}|${h}`, lig, t: e.date, gun: trGun(zaman), h, a, oran, hakem, piyasa: t.piyasa,
-    lh: yuv(t.lh, 2), la: yuv(t.la, 2), p1: yuv(t.p1), pX: yuv(t.pX), p2: yuv(t.p2), o15: yuv(t.o15), o25: yuv(t.o25), o35: yuv(t.o35), o55: yuv(t.o55), kg: yuv(t.kg), skorlar: t.skorlar,
-    korner: t.korner && { ev: yuv(t.korner.ev, 1), dep: yuv(t.korner.dep, 1), top: yuv(t.korner.top, 1), u85: yuv(t.korner.ust[8.5]), u95: yuv(t.korner.ust[9.5]) },
-    kart: t.kart && { ev: yuv(t.kart.ev, 1), dep: yuv(t.kart.dep, 1), top: yuv(t.kart.top, 1), u35: yuv(t.kart.ust[3.5]), u45: yuv(t.kart.ust[4.5]) },
+    ...olasilikAlanlari(t),
     fh, fa, sec: enGuvenli(t, gun, lig) });
 }
 maclar.sort((a, b) => a.t.localeCompare(b.t));
@@ -210,13 +215,48 @@ for (const m of maclar) if (m.sec) karne.kayit[m.id] = { t: m.t, gun: m.gun, lig
 const basladi = (id) => karne.kayit[id] && +new Date(karne.kayit[id].t) <= simdi;
 for (const gun of [...new Set(maclar.map((m) => m.gun))]) {
   if (karne.kupon[gun]?.some((x) => basladi(x.id))) continue;
-  const k = kuponSec(maclar.filter((m) => m.gun === gun));
+  // kupona yalnız tutma oranı geçmiş maçlarda ölçülebilen ligler girer (sdb… = istatistiği olmayan alt ligler)
+  const k = kuponSec(maclar.filter((m) => m.gun === gun && !String(m.id).startsWith('sdb')));
   if (k.length === 3) karne.kupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sec: m.sec }));
 }
-const sonuclandir = (x, id) => { const m = HAM.maclar[id]; if (!m) return; const v = tuttu(x.sec.k, m); if (v != null) { x.tuttu = v; x.skor = `${m.h.g}-${m.a.g}`; } };
+const sonuctan = (x) => { const e = gecmis.find((m) => m.lig === x.lig && m.h === x.h && m.a === x.a && Math.abs(m.t - +new Date(x.t.slice(0, 10))) <= GUN);
+  return e && { h: { g: e.hg }, a: { g: e.ag } }; };
+const sonuclandir = (x, id) => { const m = HAM.maclar[id] || (String(id).startsWith('sdb') && sonuctan(x)); if (!m) return; const v = tuttu(x.sec.k, m); if (v != null) { x.tuttu = v; x.skor = `${m.h.g}-${m.a.g}`; } };
 for (const [id, x] of Object.entries(karne.kayit)) if (x.tuttu == null) sonuclandir(x, id);
 for (const l of Object.values(karne.kupon)) for (const x of l) if (x.tuttu == null) sonuclandir(x, x.id);
 await writeFile(new URL('./veri/karne.json', import.meta.url), JSON.stringify(karne));
+
+// ---------- son 3 günün biten maçları: tahmin yalnız maçtan önceki veriyle, yanında gerçek sonuç ----------
+const ilkGun = trGun(simdi - 3 * GUN);
+const kaynak = ham.filter((m) => m.h.s != null && trGun(m.t) >= ilkGun).map((m) => ({ ...m, utc: m.gun, gun: trGun(m.t) }));
+const kelimeler = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((w) => w.length > 2);
+const benzerAd = (a, b) => kelimeler(a).some((w) => kelimeler(b).includes(w));
+const istatistikli = [...kaynak];
+for (const x of gecmis) { // istatistik kaynağında olmayan maçlar sonuç verisinden
+  if (x.t < +new Date(ilkGun)) continue;
+  if (istatistikli.some((m) => m.lig === x.lig && Math.abs(+new Date(m.utc) - x.t) <= GUN && m.h.g === x.hg && m.a.g === x.ag && (benzerAd(site(x.lig, m.h.ad), x.h) || benzerAd(site(x.lig, m.a.ad), x.a)))) continue;
+  const d = new Date(x.t).toISOString().slice(0, 10);
+  kaynak.push({ id: `sdb:${x.lig}|${d}|${x.h}`, lig: x.lig, t: null, utc: d, gun: d, h: { ad: x.h, g: x.hg }, a: { ad: x.a, g: x.ag }, oran: null });
+}
+const yayinlanan = (m) => karne.kayit[m.id] || Object.values(karne.kayit).find((x) => x.lig === m.lig && x.h === m.h.ad && x.a === m.a.ad && Math.abs(+new Date(x.t) - +new Date(m.utc)) <= 2 * GUN);
+const biten = [];
+for (const m of kaynak) {
+  const hakem = hakemKaydi.get(`${m.lig}|${m.utc}|${site(m.lig, m.h.ad)}`) || null;
+  const t = tahminEt({ lig: m.lig, gun: m.utc, h: m.h.ad, a: m.a.ad, oran: m.oran, hakem });
+  if (!t) continue;
+  const y = yayinlanan(m), sec = y?.sec || enGuvenli(t, m.utc, m.lig);
+  biten.push({ id: m.id, lig: m.lig, t: m.t, gun: m.gun, h: m.h.ad, a: m.a.ad, oran: m.oran || null, hakem, piyasa: t.piyasa, ...olasilikAlanlari(t),
+    sec, yayinlandi: !!y, tuttu: sec ? tuttu(sec.k, m) : null,
+    sonuc: { h: m.h.g, a: m.a.g, korner: m.h.k != null ? m.h.k + m.a.k : null, kart: m.h.sk != null ? m.h.sk + m.h.kk + m.a.sk + m.a.kk : null } });
+}
+biten.sort((a, b) => (a.gun + (a.t || '')).localeCompare(b.gun + (b.t || '')));
+// yayınlanmış kuponu olmayan geçmiş günler için aynı kuralla sonradan hesaplanan kupon
+const gecmisKupon = {};
+for (const gun of [...new Set(biten.map((m) => m.gun))]) {
+  if (karne.kupon[gun]) continue;
+  const k = kuponSec(biten.filter((m) => m.gun === gun && !String(m.id).startsWith('sdb') && m.tuttu != null));
+  if (k.length === 3) gecmisKupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sec: m.sec, tuttu: m.tuttu, skor: `${m.sonuc.h}-${m.sonuc.a}` }));
+}
 
 // ---------- 3) karne özetleri ----------
 function ozet(secimler, kuponlar) {
@@ -239,7 +279,7 @@ const gunluk = Object.values(Object.groupBy(gecmisSecim, (x) => x.gun)).map(kupo
 const canli = Object.values(karne.kayit).filter((x) => x.tuttu != null).sort((a, b) => b.t.localeCompare(a.t));
 const kuponlar = Object.fromEntries(Object.entries(karne.kupon).filter(([g]) => g >= trGun(simdi - 7 * GUN)));
 const cikti = {
-  guncel: new Date().toISOString(), maclar, kuponlar,
+  guncel: new Date().toISOString(), maclar, kuponlar, biten, gecmisKupon,
   karne: { sinama: { gun: 60, ...ozet(gecmisSecim, gunluk) }, canli: { ...ozet(canli, Object.values(karne.kupon)), son: canli.slice(0, 20) } },
 };
 await writeFile(new URL('./veri/tahmin.js', import.meta.url), `window.TAHMIN=${JSON.stringify(cikti)};\n`);

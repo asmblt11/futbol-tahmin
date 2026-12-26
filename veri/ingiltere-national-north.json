@@ -1,0 +1,7465 @@
+{
+ "lig": "İngiltere National League North",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-09",
+   "home": "AFC Fylde",
+   "away": "Oxford City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Bedford Town",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Buxton",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Chester",
+   "away": "Peterborough Sports",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Curzon Ashton",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Darlington",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Kidderminster Harriers",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "King's Lynn Town",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Macclesfield",
+   "away": "Worksop Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Merthyr Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "South Shields",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Spennymoor Town",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "AFC Telford United",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Alfreton Town",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Chorley",
+   "away": "Chester",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Hereford",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Leamington",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Marine",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Oxford City",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Peterborough Sports",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Radcliffe",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Scarborough Athletic",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Southport",
+   "away": "Bedford Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Worksop Town",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Alfreton Town",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Bedford Town",
+   "away": "AFC Telford United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Buxton",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Chester",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Chorley",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Darlington",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Kidderminster Harriers",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Merthyr Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Peterborough Sports",
+   "away": "Leamington",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Radcliffe",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Southport",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Spennymoor Town",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-23",
+   "home": "AFC Fylde",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "AFC Telford United",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Curzon Ashton",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hereford",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-23",
+   "home": "King's Lynn Town",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Leamington",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Macclesfield",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Marine",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Oxford City",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Scarborough Athletic",
+   "away": "Peterborough Sports",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "South Shields",
+   "away": "Chester",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Worksop Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Alfreton Town",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Bedford Town",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Buxton",
+   "away": "Curzon Ashton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Chester",
+   "away": "Oxford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Chorley",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Darlington",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Kidderminster Harriers",
+   "away": "Leamington",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Merthyr Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Peterborough Sports",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Radcliffe",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Southport",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Spennymoor Town",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "AFC Fylde",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "AFC Telford United",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Curzon Ashton",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hereford",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "King's Lynn Town",
+   "away": "Merthyr Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Leamington",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Macclesfield",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Marine",
+   "away": "Peterborough Sports",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Oxford City",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Scarborough Athletic",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "South Shields",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Worksop Town",
+   "away": "Chester",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "AFC Fylde",
+   "away": "Chester",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "AFC Telford United",
+   "away": "Peterborough Sports",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Curzon Ashton",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Hereford",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "King's Lynn Town",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Leamington",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Macclesfield",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Marine",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Oxford City",
+   "away": "Alfreton Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Scarborough Athletic",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "South Shields",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Worksop Town",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Alfreton Town",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Bedford Town",
+   "away": "Curzon Ashton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Buxton",
+   "away": "Oxford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chester",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chorley",
+   "away": "AFC Telford United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Darlington",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Kidderminster Harriers",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Merthyr Town",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Peterborough Sports",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Radcliffe",
+   "away": "Marine",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Southport",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Spennymoor Town",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Alfreton Town",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bedford Town",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Chorley",
+   "away": "Macclesfield",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Curzon Ashton",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Darlington",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Hereford",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Kidderminster Harriers",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Marine",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Merthyr Town",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Scarborough Athletic",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "AFC Telford United",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Buxton",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chester",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "King's Lynn Town",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Leamington",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Macclesfield",
+   "away": "Marine",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Oxford City",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Peterborough Sports",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Radcliffe",
+   "away": "Alfreton Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "South Shields",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Spennymoor Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Worksop Town",
+   "away": "Bedford Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-07",
+   "home": "AFC Fylde",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "AFC Fylde",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Chorley",
+   "away": "Oxford City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Kidderminster Harriers",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Scarborough Athletic",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Marine",
+   "away": "Curzon Ashton",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-18",
+   "home": "AFC Telford United",
+   "away": "Scarborough Athletic",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Buxton",
+   "away": "Chorley",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chester",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "King's Lynn Town",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Leamington",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Macclesfield",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Oxford City",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Peterborough Sports",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Radcliffe",
+   "away": "Bedford Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "South Shields",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Spennymoor Town",
+   "away": "Merthyr Town",
+   "hg": 6,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Worksop Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Alfreton Town",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Bedford Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Hereford",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Leamington",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Merthyr Town",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Peterborough Sports",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Radcliffe",
+   "away": "Darlington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Southport",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "South Shields",
+   "away": "Scarborough Athletic",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Spennymoor Town",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Worksop Town",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "AFC Fylde",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "AFC Telford United",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Buxton",
+   "away": "Alfreton Town",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Chester",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Chorley",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Curzon Ashton",
+   "away": "Peterborough Sports",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Darlington",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Kidderminster Harriers",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "King's Lynn Town",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Macclesfield",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Oxford City",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Scarborough Athletic",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Southport",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Curzon Ashton",
+   "away": "King's Lynn Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Alfreton Town",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Hereford",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Marine",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Merthyr Town",
+   "away": "Darlington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Peterborough Sports",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Southport",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Worksop Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Oxford City",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "AFC Telford United",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Buxton",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Chester",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Chorley",
+   "away": "Alfreton Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Curzon Ashton",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Darlington",
+   "away": "Worksop Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Kidderminster Harriers",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "King's Lynn Town",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Macclesfield",
+   "away": "Peterborough Sports",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Oxford City",
+   "away": "Hereford",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "AFC Fylde",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Alfreton Town",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Bedford Town",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Buxton",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Curzon Ashton",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Hereford",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Kidderminster Harriers",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Leamington",
+   "away": "Marine",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Macclesfield",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Oxford City",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Radcliffe",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "South Shields",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Spennymoor Town",
+   "away": "Peterborough Sports",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Alfreton Town",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Bedford Town",
+   "away": "Buxton",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Marine",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Merthyr Town",
+   "away": "South Shields",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Southport",
+   "away": "Chester",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Darlington",
+   "away": "Peterborough Sports",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-18",
+   "home": "South Shields",
+   "away": "Oxford City",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "AFC Fylde",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "AFC Telford United",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Chester",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Chorley",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Darlington",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Marine",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Merthyr Town",
+   "away": "Alfreton Town",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Peterborough Sports",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Southport",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Worksop Town",
+   "away": "Curzon Ashton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "AFC Fylde",
+   "away": "Macclesfield",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "AFC Telford United",
+   "away": "Oxford City",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Chester",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Chorley",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Darlington",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-25",
+   "home": "King's Lynn Town",
+   "away": "Buxton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Marine",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Merthyr Town",
+   "away": "Leamington",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Peterborough Sports",
+   "away": "Bedford Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Scarborough Athletic",
+   "away": "Alfreton Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Southport",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Worksop Town",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Bedford Town",
+   "away": "Darlington",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Buxton",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Curzon Ashton",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Kidderminster Harriers",
+   "away": "Chorley",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Leamington",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Macclesfield",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Oxford City",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Radcliffe",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Radcliffe",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "AFC Fylde",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "AFC Telford United",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Curzon Ashton",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Hereford",
+   "away": "Peterborough Sports",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "King's Lynn Town",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Marine",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Oxford City",
+   "away": "Darlington",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Scarborough Athletic",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "South Shields",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Worksop Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Peterborough Sports",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Leamington",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-10",
+   "home": "King's Lynn Town",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Spennymoor Town",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Bedford Town",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Scarborough Athletic",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Alfreton Town",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-16",
+   "home": "South Shields",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Bedford Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Buxton",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Chester",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Chorley",
+   "away": "Hereford",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Darlington",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Kidderminster Harriers",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Merthyr Town",
+   "away": "Curzon Ashton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Peterborough Sports",
+   "away": "Scarborough Athletic",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Radcliffe",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Southport",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Spennymoor Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "AFC Fylde",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "AFC Telford United",
+   "away": "Chester",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Curzon Ashton",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Hereford",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "King's Lynn Town",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Leamington",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Macclesfield",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Marine",
+   "away": "Southport",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Oxford City",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Scarborough Athletic",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "South Shields",
+   "away": "Spennymoor Town",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Worksop Town",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Alfreton Town",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Bedford Town",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Buxton",
+   "away": "Worksop Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Chester",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Chorley",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Darlington",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Kidderminster Harriers",
+   "away": "AFC Telford United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Merthyr Town",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Peterborough Sports",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Radcliffe",
+   "away": "AFC Fylde",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Southport",
+   "away": "Curzon Ashton",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Spennymoor Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Bedford Town",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Buxton",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Chester",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Kidderminster Harriers",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Merthyr Town",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Southport",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Macclesfield",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Oxford City",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Scarborough Athletic",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Worksop Town",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-17",
+   "home": "AFC Fylde",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Bedford Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Buxton",
+   "away": "Marine",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Chester",
+   "away": "Chorley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Curzon Ashton",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 8
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Darlington",
+   "away": "Alfreton Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Kidderminster Harriers",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "King's Lynn Town",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Macclesfield",
+   "away": "Oxford City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Merthyr Town",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "South Shields",
+   "away": "Leamington",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Spennymoor Town",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Spennymoor Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Marine",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "South Shields",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "AFC Telford United",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Alfreton Town",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Chorley",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Marine",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Oxford City",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Peterborough Sports",
+   "away": "Chester",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Radcliffe",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Scarborough Athletic",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Southport",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Worksop Town",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Leamington",
+   "away": "Curzon Ashton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Bedford Town",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Marine",
+   "away": "Chester",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Merthyr Town",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Peterborough Sports",
+   "away": "Macclesfield",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Radcliffe",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Worksop Town",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "King's Lynn Town",
+   "away": "Alfreton Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Buxton",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chester",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chorley",
+   "away": "Peterborough Sports",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Curzon Ashton",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Darlington",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Macclesfield",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Oxford City",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Scarborough Athletic",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Chorley",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Radcliffe",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Spennymoor Town",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-03",
+   "home": "AFC Fylde",
+   "away": "Peterborough Sports",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Curzon Ashton",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Macclesfield",
+   "away": "Kidderminster Harriers",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "King's Lynn Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Bedford Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Leamington",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Marine",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Merthyr Town",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Peterborough Sports",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Radcliffe",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Southport",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Worksop Town",
+   "away": "AFC Telford United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "AFC Fylde",
+   "away": "Spennymoor Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "AFC Telford United",
+   "away": "Hereford",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Buxton",
+   "away": "Peterborough Sports",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Chester",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Chorley",
+   "away": "Southport",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Curzon Ashton",
+   "away": "Marine",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Kidderminster Harriers",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "King's Lynn Town",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Macclesfield",
+   "away": "Leamington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Scarborough Athletic",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "AFC Fylde",
+   "away": "Alfreton Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Chester",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Chorley",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Marine",
+   "away": "Leamington",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Merthyr Town",
+   "away": "Bedford Town",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Peterborough Sports",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Scarborough Athletic",
+   "away": "Curzon Ashton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Southport",
+   "away": "Hereford",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Worksop Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "AFC Telford United",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Hereford",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Leamington",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Southport",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Alfreton Town",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Bedford Town",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Buxton",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Curzon Ashton",
+   "away": "Worksop Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Hereford",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Kidderminster Harriers",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Leamington",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Macclesfield",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Oxford City",
+   "away": "Marine",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Radcliffe",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "South Shields",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Spennymoor Town",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Alfreton Town",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Bedford Town",
+   "away": "Peterborough Sports",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Buxton",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Curzon Ashton",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Hereford",
+   "away": "Chester",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Kidderminster Harriers",
+   "away": "Marine",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Leamington",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Macclesfield",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Oxford City",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Radcliffe",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "South Shields",
+   "away": "Worksop Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Spennymoor Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "AFC Fylde",
+   "away": "Curzon Ashton",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "AFC Telford United",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Chester",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Darlington",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "King's Lynn Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Merthyr Town",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Peterborough Sports",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Scarborough Athletic",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Worksop Town",
+   "away": "Leamington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Scarborough Athletic",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Darlington",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "South Shields",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "AFC Telford United",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Kidderminster Harriers",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "AFC Telford United",
+   "away": "Alfreton Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Buxton",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chester",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "King's Lynn Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Leamington",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Macclesfield",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Oxford City",
+   "away": "Scarborough Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Peterborough Sports",
+   "away": "Southport",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Radcliffe",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "South Shields",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Spennymoor Town",
+   "away": "Bedford Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Worksop Town",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "AFC Fylde",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Alfreton Town",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Bedford Town",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Chorley",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Curzon Ashton",
+   "away": "Oxford City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Darlington",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Hereford",
+   "away": "Leamington",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Kidderminster Harriers",
+   "away": "Peterborough Sports",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Marine",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Merthyr Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Scarborough Athletic",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Southport",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "AFC Fylde",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Alfreton Town",
+   "away": "Peterborough Sports",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Bedford Town",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Chorley",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Curzon Ashton",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Darlington",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hereford",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Kidderminster Harriers",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Marine",
+   "away": "Worksop Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Merthyr Town",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Scarborough Athletic",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Southport",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Leamington",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Peterborough Sports",
+   "away": "Marine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Spennymoor Town",
+   "away": "Curzon Ashton",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Hereford",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Darlington",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "AFC Telford United",
+   "away": "Macclesfield",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "King's Lynn Town",
+   "away": "South Shields",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Chorley",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Southport",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Alfreton Town",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "AFC Telford United",
+   "away": "Marine",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Buxton",
+   "away": "Bedford Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Chester",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "King's Lynn Town",
+   "away": "Curzon Ashton",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Leamington",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Macclesfield",
+   "away": "Hereford",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Oxford City",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Peterborough Sports",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "South Shields",
+   "away": "Merthyr Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Spennymoor Town",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Worksop Town",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Alfreton Town",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Hereford",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Leamington",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Darlington",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "AFC Fylde",
+   "away": "Darlington",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "AFC Telford United",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Curzon Ashton",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Hereford",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "King's Lynn Town",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Leamington",
+   "away": "Peterborough Sports",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Oxford City",
+   "away": "Kidderminster Harriers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Scarborough Athletic",
+   "away": "Chorley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "South Shields",
+   "away": "Alfreton Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Worksop Town",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Hereford",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Alfreton Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "AFC Fylde",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Spennymoor Town",
+   "away": "Kidderminster Harriers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Alfreton Town",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bedford Town",
+   "away": "Leamington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Buxton",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Chester",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Chorley",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Darlington",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Kidderminster Harriers",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Merthyr Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Peterborough Sports",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Radcliffe",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Southport",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Spennymoor Town",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "AFC Fylde",
+   "away": "Radcliffe",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "AFC Telford United",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Curzon Ashton",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Hereford",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "King's Lynn Town",
+   "away": "Bedford Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Leamington",
+   "away": "Alfreton Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Macclesfield",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Marine",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Oxford City",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Scarborough Athletic",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "South Shields",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Worksop Town",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Marine",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Alfreton Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Bedford Town",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Buxton",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chester",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chorley",
+   "away": "Curzon Ashton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Darlington",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Kidderminster Harriers",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Merthyr Town",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Peterborough Sports",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Radcliffe",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Southport",
+   "away": "Leamington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Spennymoor Town",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Hereford",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Alfreton Town",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "South Shields",
+   "away": "Macclesfield",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Radcliffe",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Marine",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "AFC Fylde",
+   "away": "Southport",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "AFC Telford United",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Curzon Ashton",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hereford",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "King's Lynn Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Leamington",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Macclesfield",
+   "away": "Spennymoor Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Marine",
+   "away": "Alfreton Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Oxford City",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Scarborough Athletic",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "South Shields",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Worksop Town",
+   "away": "Peterborough Sports",
+   "hg": 8,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Hereford",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Macclesfield",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Alfreton Town",
+   "away": "Curzon Ashton",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Bedford Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Buxton",
+   "away": "Leamington",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Chester",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Chorley",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Darlington",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Kidderminster Harriers",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Merthyr Town",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Peterborough Sports",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Radcliffe",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Southport",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Spennymoor Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Hereford",
+   "away": "Peterborough Sports",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Morecambe",
+   "away": "Spennymoor Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Chorley",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Oxford City",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "AFC Telford United",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Marine",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Buxton",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Merthyr Town",
+   "away": "Hednesford Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Radcliffe",
+   "away": "Spalding United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Scarborough Athletic",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "King's Lynn Town",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Hebburn Town",
+   "away": "Southport",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Darlington",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Macclesfield",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Chester",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Southport",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Hereford",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Brackley Town",
+   "away": "Hebburn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Spennymoor Town",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Worksop Town",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Bedford Town",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Spalding United",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Hednesford Town",
+   "away": "Scarborough Athletic",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-15",
+   "home": "South Shields",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Harborough Town",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Morecambe",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Oxford City",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Hereford",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Brackley Town",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Bedford Town",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Marine",
+   "away": "Chorley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Spalding United",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Hednesford Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Merthyr Town",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Scarborough Athletic",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Hebburn Town",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Darlington",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Macclesfield",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Chester",
+   "away": "Spalding United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Southport",
+   "away": "Bedford Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Chorley",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "AFC Telford United",
+   "away": "Hednesford Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Spennymoor Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Worksop Town",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Buxton",
+   "away": "Hebburn Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Radcliffe",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "South Shields",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "King's Lynn Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Harborough Town",
+   "away": "Darlington",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Morecambe",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Oxford City",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Hednesford Town",
+   "away": "Harborough Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Hereford",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Bedford Town",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Marine",
+   "away": "Radcliffe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Spalding United",
+   "away": "Worksop Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Merthyr Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Scarborough Athletic",
+   "away": "Southport",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Hebburn Town",
+   "away": "King's Lynn Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Darlington",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Macclesfield",
+   "away": "Hebburn Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Chester",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Southport",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Chorley",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "AFC Telford United",
+   "away": "Bedford Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Spennymoor Town",
+   "away": "Hednesford Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Worksop Town",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Buxton",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Radcliffe",
+   "away": "Darlington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "South Shields",
+   "away": "Spalding United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "King's Lynn Town",
+   "away": "Scarborough Athletic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Harborough Town",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Morecambe",
+   "away": "Buxton",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Oxford City",
+   "away": "Chorley",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hereford",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Brackley Town",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Bedford Town",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Marine",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Spalding United",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hednesford Town",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Merthyr Town",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Scarborough Athletic",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hebburn Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Darlington",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Macclesfield",
+   "away": "Scarborough Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Chester",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Southport",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Chorley",
+   "away": "Darlington",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "AFC Telford United",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Spennymoor Town",
+   "away": "Spalding United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Worksop Town",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Buxton",
+   "away": "Brackley Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Radcliffe",
+   "away": "Hebburn Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "South Shields",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "King's Lynn Town",
+   "away": "Hednesford Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Harborough Town",
+   "away": "Hereford",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Morecambe",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hereford",
+   "away": "South Shields",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Spennymoor Town",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Worksop Town",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Marine",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Spalding United",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Buxton",
+   "away": "Chester",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Radcliffe",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Scarborough Athletic",
+   "away": "Merthyr Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "King's Lynn Town",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Harborough Town",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hebburn Town",
+   "away": "Hednesford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Macclesfield",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Chester",
+   "away": "Worksop Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Southport",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Chorley",
+   "away": "Spalding United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Oxford City",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "AFC Telford United",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Brackley Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Bedford Town",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Hednesford Town",
+   "away": "Radcliffe",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Merthyr Town",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "South Shields",
+   "away": "Buxton",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Darlington",
+   "away": "Hebburn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Brackley Town",
+   "away": "South Shields",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Macclesfield",
+   "away": "South Shields",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Chester",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Chorley",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Hereford",
+   "away": "Hednesford Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Brackley Town",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Worksop Town",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Marine",
+   "away": "Spalding United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Radcliffe",
+   "away": "Scarborough Athletic",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "King's Lynn Town",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Harborough Town",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Hebburn Town",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Darlington",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Southport",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "AFC Telford United",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Buxton",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Hednesford Town",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Merthyr Town",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Hebburn Town",
+   "away": "Scarborough Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Macclesfield",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Chorley",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "AFC Telford United",
+   "away": "Hebburn Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Brackley Town",
+   "away": "Radcliffe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Marine",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hednesford Town",
+   "away": "Spalding United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Merthyr Town",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Scarborough Athletic",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "South Shields",
+   "away": "Chester",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "King's Lynn Town",
+   "away": "Southport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Harborough Town",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Darlington",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Morecambe",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Chester",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Oxford City",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Hereford",
+   "away": "AFC Telford United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Spennymoor Town",
+   "away": "South Shields",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Worksop Town",
+   "away": "King's Lynn Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Bedford Town",
+   "away": "Hednesford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Spalding United",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Buxton",
+   "away": "Harborough Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Radcliffe",
+   "away": "Chorley",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Morecambe",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Chester",
+   "away": "Hednesford Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Southport",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Oxford City",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Hereford",
+   "away": "King's Lynn Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Spennymoor Town",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Worksop Town",
+   "away": "Brackley Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bedford Town",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Spalding United",
+   "away": "Darlington",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Buxton",
+   "away": "Marine",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Radcliffe",
+   "away": "Merthyr Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Hebburn Town",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Chorley",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "AFC Telford United",
+   "away": "Spalding United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Brackley Town",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Hednesford Town",
+   "away": "Morecambe",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Merthyr Town",
+   "away": "Hebburn Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Scarborough Athletic",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "South Shields",
+   "away": "Southport",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "King's Lynn Town",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Morecambe",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Scarborough Athletic",
+   "away": "Marine",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Darlington",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Oxford City",
+   "away": "Macclesfield",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Spennymoor Town",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Bedford Town",
+   "away": "Chorley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Spalding United",
+   "away": "Hebburn Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Morecambe",
+   "away": "King's Lynn Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Chester",
+   "away": "Macclesfield",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Southport",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Oxford City",
+   "away": "Scarborough Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Hereford",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Spennymoor Town",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Worksop Town",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Bedford Town",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Spalding United",
+   "away": "Merthyr Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Buxton",
+   "away": "Hednesford Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Radcliffe",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Hebburn Town",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Macclesfield",
+   "away": "Morecambe",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Chorley",
+   "away": "Hebburn Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "AFC Telford United",
+   "away": "Buxton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Brackley Town",
+   "away": "Hereford",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Marine",
+   "away": "Spennymoor Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Hednesford Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Merthyr Town",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Scarborough Athletic",
+   "away": "Spalding United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "South Shields",
+   "away": "Worksop Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "King's Lynn Town",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Harborough Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Darlington",
+   "away": "Southport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Morecambe",
+   "away": "Spalding United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Chorley",
+   "away": "Harborough Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Oxford City",
+   "away": "Southport",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "AFC Telford United",
+   "away": "South Shields",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Marine",
+   "away": "Hednesford Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Buxton",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Merthyr Town",
+   "away": "Worksop Town",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Radcliffe",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Scarborough Athletic",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "King's Lynn Town",
+   "away": "Macclesfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Hebburn Town",
+   "away": "Bedford Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Darlington",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Marine",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Harborough Town",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Macclesfield",
+   "away": "Chorley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Chester",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Southport",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Hereford",
+   "away": "Hebburn Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Brackley Town",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Spennymoor Town",
+   "away": "AFC Telford United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Worksop Town",
+   "away": "Radcliffe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Bedford Town",
+   "away": "Morecambe",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Spalding United",
+   "away": "Buxton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Hednesford Town",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "South Shields",
+   "away": "King's Lynn Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Harborough Town",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Macclesfield",
+   "away": "Marine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Hereford",
+   "away": "Buxton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Brackley Town",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Spennymoor Town",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Worksop Town",
+   "away": "Darlington",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Bedford Town",
+   "away": "Oxford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Spalding United",
+   "away": "Radcliffe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Hednesford Town",
+   "away": "Merthyr Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "South Shields",
+   "away": "Scarborough Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Harborough Town",
+   "away": "King's Lynn Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Macclesfield",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Chester",
+   "away": "Chorley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Hereford",
+   "away": "Harborough Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Morecambe",
+   "away": "Harborough Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Chorley",
+   "away": "South Shields",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Oxford City",
+   "away": "Spalding United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "AFC Telford United",
+   "away": "Worksop Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Marine",
+   "away": "Hereford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Buxton",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Merthyr Town",
+   "away": "Spennymoor Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Radcliffe",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Scarborough Athletic",
+   "away": "Hednesford Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "King's Lynn Town",
+   "away": "Chester",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Hebburn Town",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Darlington",
+   "away": "Bedford Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Macclesfield",
+   "away": "Buxton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Chester",
+   "away": "AFC Telford United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Chorley",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Hereford",
+   "away": "Merthyr Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Brackley Town",
+   "away": "Oxford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Worksop Town",
+   "away": "Hednesford Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Marine",
+   "away": "Southport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Radcliffe",
+   "away": "Spennymoor Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "King's Lynn Town",
+   "away": "Spalding United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Harborough Town",
+   "away": "Bedford Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Darlington",
+   "away": "Scarborough Athletic",
+   "hg": 1,
+   "ag": 3
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2530197",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "South Shields",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530212",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Southport",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530296",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Southport",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530330",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Marine"
+  },
+  {
+   "id": "2530331",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Southport",
+   "away": "Chester"
+  },
+  {
+   "id": "2530332",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530333",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530334",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530335",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530336",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Spalding United",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530337",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Buxton",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530338",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530339",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530340",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530341",
+   "t": "2026-12-29T19:45:00Z",
+   "home": "South Shields",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530342",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530343",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Southport",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530344",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Oxford City",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530345",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Marine"
+  },
+  {
+   "id": "2530346",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530347",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530348",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Spalding United",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530349",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Buxton",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530350",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530351",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530352",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Chester"
+  },
+  {
+   "id": "2530353",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "South Shields",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530354",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530355",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Chester",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530356",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Chorley",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530357",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Hereford",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530358",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530359",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530360",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Marine",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530361",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Southport"
+  },
+  {
+   "id": "2530362",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530363",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530364",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530365",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Darlington",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530372",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Brackley Town",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530366",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530368",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Southport",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530369",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Chorley",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530370",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530376",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "South Shields",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530377",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Darlington",
+   "away": "Marine"
+  },
+  {
+   "id": "2530375",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Merthyr Town",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530371",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "AFC Telford United",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530374",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Hednesford Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530367",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Chester",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530373",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Bedford Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530378",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530379",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Hereford",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530380",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Southport"
+  },
+  {
+   "id": "2530381",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Chester"
+  },
+  {
+   "id": "2530382",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Marine",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530383",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Spalding United",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530384",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Buxton",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530385",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530386",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530387",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530388",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530389",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530391",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Chester",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530390",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Morecambe",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530392",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Southport",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530393",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Oxford City",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530394",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Hereford",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530395",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Spennymoor Town",
+   "away": "Marine"
+  },
+  {
+   "id": "2530396",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Worksop Town",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530397",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Bedford Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530398",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Spalding United",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530399",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Buxton",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530400",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Radcliffe",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530401",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Hebburn Town",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530402",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Chester"
+  },
+  {
+   "id": "2530403",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Chorley",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530404",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530405",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Southport"
+  },
+  {
+   "id": "2530406",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Marine",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530407",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530408",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530409",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530410",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "South Shields",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530411",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530412",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530413",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Darlington",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530414",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530415",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Chester",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530416",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Southport",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530417",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530418",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Hereford",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530419",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530420",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530421",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "Marine"
+  },
+  {
+   "id": "2530422",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Spalding United",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530423",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Buxton",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530424",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530425",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530426",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530427",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Chorley",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530428",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Southport"
+  },
+  {
+   "id": "2530429",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530430",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Marine",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530431",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Chester"
+  },
+  {
+   "id": "2530432",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530433",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530434",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "South Shields",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530435",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530436",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530437",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Darlington",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530438",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Macclesfield",
+   "away": "Southport"
+  },
+  {
+   "id": "2530439",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Chorley",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530440",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "AFC Telford United",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530441",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Brackley Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530442",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Marine",
+   "away": "Chester"
+  },
+  {
+   "id": "2530443",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Hednesford Town",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530444",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Merthyr Town",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530445",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530446",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "South Shields",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530447",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "King's Lynn Town",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530448",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Harborough Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530449",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Darlington",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530450",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530451",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Chester",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530452",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Southport",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530453",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Marine"
+  },
+  {
+   "id": "2530454",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Hereford",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530455",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530456",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530457",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530458",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Spalding United",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530459",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Buxton",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530460",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530461",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530462",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Morecambe",
+   "away": "Southport"
+  },
+  {
+   "id": "2530463",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Oxford City",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530465",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Brackley Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530466",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Bedford Town",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530467",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Marine",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530468",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Spalding United",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530469",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Hednesford Town",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530470",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Merthyr Town",
+   "away": "Chester"
+  },
+  {
+   "id": "2530471",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530472",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Hebburn Town",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530473",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Darlington",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530474",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530475",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Chester",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530476",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Southport",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530477",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Chorley",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530478",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530479",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530480",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530481",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Buxton",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530482",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Marine"
+  },
+  {
+   "id": "2530483",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "South Shields",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530484",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530485",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530486",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530487",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530488",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Hereford",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530489",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530490",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "Southport"
+  },
+  {
+   "id": "2530491",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Marine",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530492",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Spalding United",
+   "away": "Chester"
+  },
+  {
+   "id": "2530493",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530494",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530495",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530496",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530497",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Darlington",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530498",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Macclesfield",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530499",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Chester",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530500",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Southport",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530501",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Chorley",
+   "away": "Marine"
+  },
+  {
+   "id": "2530502",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "AFC Telford United",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530503",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Spennymoor Town",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530504",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Worksop Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530505",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Buxton",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530506",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Radcliffe",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530507",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "South Shields",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530508",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "King's Lynn Town",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530509",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Harborough Town",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530510",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530511",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Chester",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530512",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Southport",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530513",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Chorley",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530514",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530515",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530516",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Marine"
+  },
+  {
+   "id": "2530517",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Buxton",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530518",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530519",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "South Shields",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530520",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530521",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530522",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Morecambe",
+   "away": "Chester"
+  },
+  {
+   "id": "2530523",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Oxford City",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530524",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Hereford",
+   "away": "Southport"
+  },
+  {
+   "id": "2530525",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530526",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Bedford Town",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530527",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Marine",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530528",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Spalding United",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530529",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530530",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530531",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530532",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530533",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Darlington",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530534",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Macclesfield",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530535",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Chester",
+   "away": "Southport"
+  },
+  {
+   "id": "2530536",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Chorley",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530537",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Hereford",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530538",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Brackley Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530539",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Worksop Town",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530540",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Marine",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530541",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Radcliffe",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530542",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530543",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Harborough Town",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530544",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530545",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Darlington",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530546",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Morecambe",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530547",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Southport",
+   "away": "Marine"
+  },
+  {
+   "id": "2530548",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Oxford City",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530549",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Chester"
+  },
+  {
+   "id": "2530550",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530551",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Bedford Town",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530552",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Spalding United",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530553",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Buxton",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530554",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530555",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530556",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530557",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "South Shields",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530558",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Macclesfield",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530559",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Chester",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530560",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Chorley",
+   "away": "Southport"
+  },
+  {
+   "id": "2530561",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Hereford",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530562",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Brackley Town",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530563",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Worksop Town",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530564",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Marine",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530565",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Radcliffe",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530566",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530567",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Harborough Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530568",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530569",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Darlington",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530570",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Morecambe",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530571",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Southport",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530572",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Oxford City",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530573",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Chorley"
+  },
+  {
+   "id": "2530574",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Spennymoor Town",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530575",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Bedford Town",
+   "away": "Chester"
+  },
+  {
+   "id": "2530576",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Spalding United",
+   "away": "Marine"
+  },
+  {
+   "id": "2530577",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Buxton",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530578",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Hednesford Town",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530579",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530580",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530581",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "South Shields",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530582",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Morecambe",
+   "away": "Bedford Town"
+  },
+  {
+   "id": "2530583",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Chorley",
+   "away": "Macclesfield"
+  },
+  {
+   "id": "2530584",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Oxford City",
+   "away": "Chester"
+  },
+  {
+   "id": "2530585",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "AFC Telford United",
+   "away": "Spennymoor Town"
+  },
+  {
+   "id": "2530586",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Marine",
+   "away": "Brackley Town"
+  },
+  {
+   "id": "2530587",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Buxton",
+   "away": "Spalding United"
+  },
+  {
+   "id": "2530588",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Merthyr Town",
+   "away": "Southport"
+  },
+  {
+   "id": "2530589",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Radcliffe",
+   "away": "Worksop Town"
+  },
+  {
+   "id": "2530590",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Scarborough Athletic",
+   "away": "Harborough Town"
+  },
+  {
+   "id": "2530591",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "King's Lynn Town",
+   "away": "South Shields"
+  },
+  {
+   "id": "2530592",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Hebburn Town",
+   "away": "Hereford"
+  },
+  {
+   "id": "2530593",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Darlington",
+   "away": "Hednesford Town"
+  },
+  {
+   "id": "2530594",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Macclesfield",
+   "away": "King's Lynn Town"
+  },
+  {
+   "id": "2530595",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Chester",
+   "away": "Radcliffe"
+  },
+  {
+   "id": "2530596",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Southport",
+   "away": "Oxford City"
+  },
+  {
+   "id": "2530597",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Hereford",
+   "away": "Scarborough Athletic"
+  },
+  {
+   "id": "2530598",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Brackley Town",
+   "away": "Darlington"
+  },
+  {
+   "id": "2530599",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Spennymoor Town",
+   "away": "Buxton"
+  },
+  {
+   "id": "2530600",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Worksop Town",
+   "away": "Merthyr Town"
+  },
+  {
+   "id": "2530601",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Bedford Town",
+   "away": "Hebburn Town"
+  },
+  {
+   "id": "2530602",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Spalding United",
+   "away": "Morecambe"
+  },
+  {
+   "id": "2530603",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Hednesford Town",
+   "away": "Marine"
+  },
+  {
+   "id": "2530604",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "South Shields",
+   "away": "AFC Telford United"
+  },
+  {
+   "id": "2530605",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Harborough Town",
+   "away": "Chorley"
+  }
+ ]
+}

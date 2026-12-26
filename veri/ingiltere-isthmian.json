@@ -1,0 +1,6314 @@
+{
+ "lig": "İngiltere Isthmian League Premier",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "Aveley",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Lewes",
+   "away": "Hashtag United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Dulwich Hamlet",
+   "away": "Dartford",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "St Albans City",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Billericay Town",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Cheshunt",
+   "away": "Welling United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Cray Valley Paper Mills",
+   "away": "Carshalton Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Cray Wanderers",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Chichester City",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Ramsgate",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Potters Bar Town",
+   "away": "Burgess Hill Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Carshalton Athletic",
+   "away": "Lewes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Hashtag United",
+   "away": "Potters Bar Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Dartford",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Welling United",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Chatham Town",
+   "away": "Ramsgate",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Wingate and Finchley",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Brentwood Town",
+   "away": "St Albans City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Canvey Island",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Whitehawk",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Cray Valley Paper Mills",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Cray Wanderers",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Burgess Hill Town",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Aveley",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Hashtag United",
+   "away": "Chichester City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "St Albans City",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Welling United",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Carshalton Athletic",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Chatham Town",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Ramsgate",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Canvey Island",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Cray Wanderers",
+   "away": "Wingate and Finchley",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Whitehawk",
+   "away": "Cray Valley Paper Mills",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Potters Bar Town",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Cheshunt",
+   "away": "Hashtag United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Aveley",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Dartford",
+   "away": "Carshalton Athletic",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Billericay Town",
+   "away": "Cray Wanderers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Folkestone Invicta",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Chichester City",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Lewes",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Dulwich Hamlet",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Cray Valley Paper Mills",
+   "away": "Ramsgate",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Wingate and Finchley",
+   "away": "Whitehawk",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Brentwood Town",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Hashtag United",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Ramsgate",
+   "away": "Dartford",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Canvey Island",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "St Albans City",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Chatham Town",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Welling United",
+   "away": "Cray Valley Paper Mills",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Potters Bar Town",
+   "away": "Wingate and Finchley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Whitehawk",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Carshalton Athletic",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Cray Wanderers",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Lewes",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Cray Valley Paper Mills",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Aveley",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Dartford",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Dulwich Hamlet",
+   "away": "Welling United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Billericay Town",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Wingate and Finchley",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Lewes",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chichester City",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Folkestone Invicta",
+   "away": "Whitehawk",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Cheshunt",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Brentwood Town",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Potters Bar Town",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-09",
+   "home": "Wingate and Finchley",
+   "away": "Hashtag United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-09",
+   "home": "Cheshunt",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-09",
+   "home": "Lewes",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-09",
+   "home": "Brentwood Town",
+   "away": "Canvey Island",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Carshalton Athletic",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Ramsgate",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Aveley",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Chatham Town",
+   "away": "Cray Valley Paper Mills",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cray Wanderers",
+   "away": "Hashtag United",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Aveley",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Chatham Town",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Welling United",
+   "away": "Canvey Island",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Whitehawk",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cheshunt",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Potters Bar Town",
+   "away": "Cray Valley Paper Mills",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Brentwood Town",
+   "away": "Billericay Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Lewes",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Wingate and Finchley",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Burgess Hill Town",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Burgess Hill Town",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Welling United",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-23",
+   "home": "St Albans City",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Dulwich Hamlet",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Hashtag United",
+   "away": "Whitehawk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Dartford",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Carshalton Athletic",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ramsgate",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Cray Wanderers",
+   "away": "Dulwich Hamlet",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Hashtag United",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Dartford",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Burgess Hill Town",
+   "away": "Hashtag United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Brentwood Town",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Potters Bar Town",
+   "away": "Canvey Island",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Cheshunt",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Whitehawk",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Wingate and Finchley",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Dulwich Hamlet",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Chichester City",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Ramsgate",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Carshalton Athletic",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Hashtag United",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Dartford",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Billericay Town",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Cray Valley Paper Mills",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Ramsgate",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Canvey Island",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Carshalton Athletic",
+   "away": "Hashtag United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Dartford",
+   "away": "Potters Bar Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "St Albans City",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Aveley",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chatham Town",
+   "away": "Cray Wanderers",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Folkestone Invicta",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chichester City",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Cheshunt",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Cray Valley Paper Mills",
+   "away": "Canvey Island",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Brentwood Town",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Burgess Hill Town",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Folkestone Invicta",
+   "away": "Lewes",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Chatham Town",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Cray Wanderers",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Cray Wanderers",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Chatham Town",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cray Wanderers",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Potters Bar Town",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ramsgate",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Dulwich Hamlet",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Billericay Town",
+   "away": "Potters Bar Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Cray Valley Paper Mills",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Hashtag United",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Lewes",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Dartford",
+   "away": "Welling United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Folkestone Invicta",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Aveley",
+   "away": "Ramsgate",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Carshalton Athletic",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Cheshunt",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Chichester City",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Cray Valley Paper Mills",
+   "away": "Lewes",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Brentwood Town",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Burgess Hill Town",
+   "away": "Canvey Island",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Billericay Town",
+   "away": "Chatham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Cray Valley Paper Mills",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Canvey Island",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Welling United",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Whitehawk",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Hashtag United",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Wingate and Finchley",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dulwich Hamlet",
+   "away": "St Albans City",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Whitehawk",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Billericay Town",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Potters Bar Town",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Canvey Island",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Cray Wanderers",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Welling United",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Ramsgate",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Lewes",
+   "away": "Brentwood Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dartford",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Folkestone Invicta",
+   "away": "Cray Wanderers",
+   "hg": 8,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Billericay Town",
+   "away": "Dartford",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Ramsgate",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Lewes",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Dulwich Hamlet",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-11",
+   "home": "St Albans City",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Chichester City",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Burgess Hill Town",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Hashtag United",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Dartford",
+   "away": "Chichester City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Carshalton Athletic",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Welling United",
+   "away": "Cray Wanderers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Canvey Island",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Whitehawk",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Wingate and Finchley",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Burgess Hill Town",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Dulwich Hamlet",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dulwich Hamlet",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Billericay Town",
+   "away": "Welling United",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Cray Valley Paper Mills",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Aveley",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "St Albans City",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Lewes",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Cheshunt",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Potters Bar Town",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Ramsgate",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Cray Wanderers",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Chichester City",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Whitehawk",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "St Albans City",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Welling United",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Cheshunt",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Wingate and Finchley",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Brentwood Town",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Hashtag United",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Dartford",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Chatham Town",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Welling United",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Wingate and Finchley",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Canvey Island",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Folkestone Invicta",
+   "away": "Chichester City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Carshalton Athletic",
+   "away": "Cray Valley Paper Mills",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Whitehawk",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Burgess Hill Town",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Canvey Island",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Chichester City",
+   "away": "Chatham Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-02",
+   "home": "St Albans City",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Hashtag United",
+   "away": "Canvey Island",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Lewes",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Billericay Town",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Potters Bar Town",
+   "away": "Cray Wanderers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ramsgate",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Whitehawk",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Wingate and Finchley",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Chatham Town",
+   "away": "Burgess Hill Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Chichester City",
+   "away": "Cray Valley Paper Mills",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Folkestone Invicta",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Brentwood Town",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Cray Wanderers",
+   "away": "Whitehawk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Aveley",
+   "away": "Billericay Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Brentwood Town",
+   "away": "Hashtag United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Dartford",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Dulwich Hamlet",
+   "away": "Lewes",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-13",
+   "home": "St Albans City",
+   "away": "Chichester City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Cray Valley Paper Mills",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Burgess Hill Town",
+   "away": "Ramsgate",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Chichester City",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Chatham Town",
+   "away": "Potters Bar Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Folkestone Invicta",
+   "away": "Cray Valley Paper Mills",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Chichester City",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dartford",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Billericay Town",
+   "away": "Carshalton Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Lewes",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Cheshunt",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Folkestone Invicta",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dulwich Hamlet",
+   "away": "Ramsgate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Wingate and Finchley",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Brentwood Town",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Cray Valley Paper Mills",
+   "away": "Whitehawk",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Burgess Hill Town",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Hashtag United",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Chatham Town",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Canvey Island",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "St Albans City",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Carshalton Athletic",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Potters Bar Town",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Cray Wanderers",
+   "away": "Cray Valley Paper Mills",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Ramsgate",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Welling United",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Burgess Hill Town",
+   "away": "Chichester City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Aveley",
+   "away": "Canvey Island",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Billericay Town",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Folkestone Invicta",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Chichester City",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Brentwood Town",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Burgess Hill Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Folkestone Invicta",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Hashtag United",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Cray Wanderers",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Potters Bar Town",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-10",
+   "home": "St Albans City",
+   "away": "Cray Valley Paper Mills",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Welling United",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Carshalton Athletic",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Canvey Island",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Burgess Hill Town",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Ramsgate",
+   "away": "Chichester City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Carshalton Athletic",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hashtag United",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dartford",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Carshalton Athletic",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Canvey Island",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "St Albans City",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dulwich Hamlet",
+   "away": "Cheshunt",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Cray Valley Paper Mills",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Billericay Town",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Ramsgate",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Chichester City",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Folkestone Invicta",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Aveley",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "St Albans City",
+   "away": "Hashtag United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Folkestone Invicta",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Welling United",
+   "away": "Hashtag United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Chatham Town",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Aveley",
+   "away": "Cray Valley Paper Mills",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Lewes",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Burgess Hill Town",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cray Wanderers",
+   "away": "Carshalton Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Potters Bar Town",
+   "away": "Ramsgate",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cheshunt",
+   "away": "Chichester City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Brentwood Town",
+   "away": "Dulwich Hamlet",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Whitehawk",
+   "away": "Canvey Island",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Potters Bar Town",
+   "away": "Hashtag United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Billericay Town",
+   "away": "St Albans City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Wingate and Finchley",
+   "away": "Ramsgate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Hashtag United",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Billericay Town",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "St Albans City",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Folkestone Invicta",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chichester City",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dartford",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Canvey Island",
+   "away": "Potters Bar Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cray Valley Paper Mills",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Carshalton Athletic",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Ramsgate",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Chatham Town",
+   "away": "Brentwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Whitehawk",
+   "away": "Hashtag United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Aveley",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Potters Bar Town",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Chatham Town",
+   "away": "Chichester City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Lewes",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Cray Wanderers",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Burgess Hill Town",
+   "away": "St Albans City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Brentwood Town",
+   "away": "Cray Valley Paper Mills",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hashtag United",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Potters Bar Town",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Welling United",
+   "away": "St Albans City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Lewes",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cray Wanderers",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Dulwich Hamlet",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Billericay Town",
+   "away": "Chichester City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Wingate and Finchley",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Canvey Island",
+   "away": "Cray Valley Paper Mills",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Ramsgate",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Whitehawk",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Aveley",
+   "away": "Chichester City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Cheshunt",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Wingate and Finchley",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Folkestone Invicta",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Dartford",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "St Albans City",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Chatham Town",
+   "away": "Welling United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Aveley",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Cray Valley Paper Mills",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Cheshunt",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Carshalton Athletic",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Chichester City",
+   "away": "Canvey Island",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Brentwood Town",
+   "away": "Whitehawk",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Burgess Hill Town",
+   "away": "Wingate and Finchley",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Cheshunt",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Whitehawk",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Dulwich Hamlet",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Welling United",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Wingate and Finchley",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hashtag United",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Welling United",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Billericay Town",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ramsgate",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Potters Bar Town",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Whitehawk",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Cray Wanderers",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dulwich Hamlet",
+   "away": "Chichester City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Lewes",
+   "away": "Cray Valley Paper Mills",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Wingate and Finchley",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Canvey Island",
+   "away": "Burgess Hill Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Lewes",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Wingate and Finchley",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Chatham Town",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Dartford",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Cray Valley Paper Mills",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chatham Town",
+   "away": "Hashtag United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Dartford",
+   "away": "Wingate and Finchley",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "St Albans City",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Aveley",
+   "away": "Whitehawk",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Cray Valley Paper Mills",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Folkestone Invicta",
+   "away": "Potters Bar Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Carshalton Athletic",
+   "away": "Canvey Island",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chichester City",
+   "away": "Cray Wanderers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Burgess Hill Town",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Cheshunt",
+   "away": "Ramsgate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Brentwood Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Wingate and Finchley",
+   "away": "Dartford",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Canvey Island",
+   "away": "Chichester City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Dulwich Hamlet",
+   "away": "Whitehawk",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Cheshunt",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hashtag United",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Billericay Town",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Folkestone Invicta",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Potters Bar Town",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Chatham Town",
+   "away": "Canvey Island",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Lewes",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Chichester City",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Cheshunt",
+   "away": "Carshalton Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Whitehawk",
+   "away": "Cray Wanderers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Wingate and Finchley",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Ramsgate",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Canvey Island",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Whitehawk",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Canvey Island",
+   "away": "Hashtag United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Dartford",
+   "away": "Lewes",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Dulwich Hamlet",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Aveley",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cray Wanderers",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "St Albans City",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Welling United",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Carshalton Athletic",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Burgess Hill Town",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cray Valley Paper Mills",
+   "away": "Chichester City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Brentwood Town",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Dartford",
+   "away": "Hashtag United",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Aveley",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Dulwich Hamlet",
+   "away": "Potters Bar Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Cray Valley Paper Mills",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Wingate and Finchley",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Folkestone Invicta",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Lewes",
+   "away": "Canvey Island",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Billericay Town",
+   "away": "Burgess Hill Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Brentwood Town",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Cheshunt",
+   "away": "Whitehawk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Chichester City",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Potters Bar Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Ramsgate",
+   "away": "Cray Valley Paper Mills",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Hashtag United",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Chatham Town",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Carshalton Athletic",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cray Wanderers",
+   "away": "Billericay Town",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-04",
+   "home": "St Albans City",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Welling United",
+   "away": "Chichester City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Canvey Island",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Whitehawk",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Burgess Hill Town",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Aveley",
+   "away": "Hashtag United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Dartford",
+   "away": "Chatham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Billericay Town",
+   "away": "Canvey Island",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Wingate and Finchley",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Dulwich Hamlet",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Cheshunt",
+   "away": "Potters Bar Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Cray Valley Paper Mills",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Folkestone Invicta",
+   "away": "Ramsgate",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Brentwood Town",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Lewes",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Chichester City",
+   "away": "Burgess Hill Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Hashtag United",
+   "away": "Cray Valley Paper Mills",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "St Albans City",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Canvey Island",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Welling United",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Ramsgate",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chatham Town",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Cray Wanderers",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Potters Bar Town",
+   "away": "Chichester City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Whitehawk",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Carshalton Athletic",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Burgess Hill Town",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Welling United",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Ramsgate",
+   "away": "Hashtag United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Chichester City",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Aveley",
+   "away": "Carshalton Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cray Wanderers",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Potters Bar Town",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-18",
+   "home": "St Albans City",
+   "away": "Canvey Island",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Billericay Town",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cray Valley Paper Mills",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Lewes",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Dulwich Hamlet",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cheshunt",
+   "away": "Brentwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Hashtag United",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Welling United",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Dartford",
+   "away": "Cray Valley Paper Mills",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Wingate and Finchley",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Carshalton Athletic",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Chatham Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Folkestone Invicta",
+   "away": "Cheshunt",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Whitehawk",
+   "away": "Potters Bar Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Canvey Island",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Burgess Hill Town",
+   "away": "Cray Wanderers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Brentwood Town",
+   "away": "Chichester City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "St Albans City",
+   "away": "Chatham Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Aveley",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Brentwood Town",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Whyteleafe",
+   "away": "Carshalton Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Ramsgate",
+   "away": "Leatherhead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Three Bridges",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Cheshunt",
+   "away": "Stanway Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Lewes",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Wingate and Finchley",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Dulwich Hamlet",
+   "away": "Maldon and Tiptree",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Welling United",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Carshalton Athletic",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Dartford",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Leatherhead",
+   "away": "Welling United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Eastbourne Borough",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Whitehawk",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Burgess Hill Town",
+   "away": "Whyteleafe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Maldon and Tiptree",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Cray Wanderers",
+   "away": "Cheshunt",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Enfield Town",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Chatham Town",
+   "away": "Dulwich Hamlet",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Stanway Rovers",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Eastbourne Borough",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "St Albans City",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Aveley",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Burgess Hill Town",
+   "away": "Leatherhead",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Whyteleafe",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Maldon and Tiptree",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Carshalton Athletic",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Enfield Town",
+   "away": "Ramsgate",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Dulwich Hamlet",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Welling United",
+   "away": "Stanway Rovers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Chatham Town",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Dartford",
+   "away": "Welling United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Leatherhead",
+   "away": "Maldon and Tiptree",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Whitehawk",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Brentwood Town",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Ramsgate",
+   "away": "St Albans City",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Three Bridges",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Cheshunt",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Cray Wanderers",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Lewes",
+   "away": "Whyteleafe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Wingate and Finchley",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Stanway Rovers",
+   "away": "Carshalton Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Burgess Hill Town",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Eastbourne Borough",
+   "away": "Leatherhead",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "St Albans City",
+   "away": "Stanway Rovers",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Aveley",
+   "away": "Lewes",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Whyteleafe",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Carshalton Athletic",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Enfield Town",
+   "away": "Whitehawk",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Dulwich Hamlet",
+   "away": "Three Bridges",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Welling United",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Chatham Town",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Dartford",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Leatherhead",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Whitehawk",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Ramsgate",
+   "away": "Whyteleafe",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Three Bridges",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Cheshunt",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Cray Wanderers",
+   "away": "Welling United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Lewes",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Wingate and Finchley",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Stanway Rovers",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Eastbourne Borough",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "St Albans City",
+   "away": "Three Bridges",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Aveley",
+   "away": "Leatherhead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Burgess Hill Town",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Whyteleafe",
+   "away": "Stanway Rovers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Maldon and Tiptree",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Carshalton Athletic",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Enfield Town",
+   "away": "Cray Wanderers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Dulwich Hamlet",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Welling United",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Chatham Town",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Aveley",
+   "away": "Wingate and Finchley",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Leatherhead",
+   "away": "Whyteleafe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Eastbourne Borough",
+   "away": "Chatham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Whitehawk",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Brentwood Town",
+   "away": "Stanway Rovers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Ramsgate",
+   "away": "Maldon and Tiptree",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Cray Wanderers",
+   "away": "St Albans City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Enfield Town",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Lewes",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Welling United",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Cheshunt",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Maldon and Tiptree",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Brentwood Town",
+   "away": "Maldon and Tiptree",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Three Bridges",
+   "away": "Leatherhead",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Maldon and Tiptree",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Dartford",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Dulwich Hamlet",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Whyteleafe",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Burgess Hill Town",
+   "away": "Maldon and Tiptree",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Ramsgate",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Welling United",
+   "away": "Whyteleafe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Lewes",
+   "away": "Whitehawk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Carshalton Athletic",
+   "away": "Eastbourne Borough",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Dartford",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Maldon and Tiptree",
+   "away": "Welling United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Cheshunt",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Stanway Rovers",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Dartford",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Leatherhead",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Eastbourne Borough",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Whitehawk",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Burgess Hill Town",
+   "away": "Aveley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Maldon and Tiptree",
+   "away": "Whyteleafe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Carshalton Athletic",
+   "away": "St Albans City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Cray Wanderers",
+   "away": "Lewes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Enfield Town",
+   "away": "Dulwich Hamlet",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Chatham Town",
+   "away": "Brentwood Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Stanway Rovers",
+   "away": "Three Bridges",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Carshalton Athletic",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Burgess Hill Town",
+   "away": "Dulwich Hamlet",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Wingate and Finchley",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Three Bridges",
+   "away": "Lewes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Whyteleafe",
+   "away": "Whitehawk",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Aveley",
+   "away": "Chatham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Whyteleafe",
+   "away": "Dartford",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Three Bridges",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Cheshunt",
+   "away": "Whitehawk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Lewes",
+   "away": "Maldon and Tiptree",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Wingate and Finchley",
+   "away": "Stanway Rovers",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Dulwich Hamlet",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Welling United",
+   "away": "Burgess Hill Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Aveley",
+   "away": "Maldon and Tiptree",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Brentwood Town",
+   "away": "Dartford",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Ramsgate",
+   "away": "Stanway Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Three Bridges",
+   "away": "Eastbourne Borough",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Wingate and Finchley",
+   "away": "Carshalton Athletic",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Dulwich Hamlet",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Whyteleafe",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Chatham Town",
+   "away": "Welling United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Dartford",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Maldon and Tiptree",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Stanway Rovers",
+   "away": "Cheshunt",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "St Albans City",
+   "away": "Burgess Hill Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Maldon and Tiptree",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Whitehawk",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Brentwood Town",
+   "away": "Cheshunt",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Enfield Town",
+   "away": "Chatham Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Welling United",
+   "away": "Leatherhead",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Leatherhead",
+   "away": "Stanway Rovers",
+   "hg": 7,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Eastbourne Borough",
+   "away": "Ramsgate",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Whitehawk",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Aveley",
+   "away": "Dartford",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Brentwood Town",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Burgess Hill Town",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Whyteleafe",
+   "away": "Dulwich Hamlet",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Maldon and Tiptree",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Cheshunt",
+   "away": "Chatham Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Lewes",
+   "away": "Wingate and Finchley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Welling United",
+   "away": "Carshalton Athletic",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Aveley",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Eastbourne Borough",
+   "away": "Stanway Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Lewes",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Wingate and Finchley",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Brentwood Town",
+   "away": "Leatherhead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Dartford",
+   "away": "Eastbourne Borough",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "St Albans City",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Ramsgate",
+   "away": "Aveley",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Three Bridges",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Carshalton Athletic",
+   "away": "Cheshunt",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Enfield Town",
+   "away": "Whyteleafe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Wingate and Finchley",
+   "away": "Maldon and Tiptree",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Dulwich Hamlet",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Chatham Town",
+   "away": "Burgess Hill Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Stanway Rovers",
+   "away": "Whitehawk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Cray Wanderers",
+   "away": "Three Bridges",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Chatham Town",
+   "away": "Leatherhead",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Whitehawk",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Enfield Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Eastbourne Borough",
+   "away": "Dulwich Hamlet",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Leatherhead",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Brentwood Town",
+   "away": "Ramsgate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Whyteleafe",
+   "away": "Chatham Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Lewes",
+   "away": "Stanway Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Welling United",
+   "away": "Three Bridges",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Leatherhead",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Ramsgate",
+   "away": "Cray Wanderers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Burgess Hill Town",
+   "away": "Brentwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Dartford",
+   "away": "Three Bridges",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Dartford",
+   "away": "Leatherhead",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "St Albans City",
+   "away": "Whyteleafe",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Ramsgate",
+   "away": "Lewes",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Three Bridges",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Carshalton Athletic",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Cray Wanderers",
+   "away": "Whitehawk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Enfield Town",
+   "away": "Eastbourne Borough",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Wingate and Finchley",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Dulwich Hamlet",
+   "away": "Welling United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Chatham Town",
+   "away": "Maldon and Tiptree",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Stanway Rovers",
+   "away": "Burgess Hill Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Leatherhead",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Eastbourne Borough",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Cray Wanderers",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Dartford",
+   "away": "Cray Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Brentwood Town",
+   "away": "Whitehawk",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Burgess Hill Town",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Whyteleafe",
+   "away": "Aveley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Maldon and Tiptree",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Three Bridges",
+   "away": "Wingate and Finchley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Cheshunt",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Dulwich Hamlet",
+   "away": "Stanway Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Welling United",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Chatham Town",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Carshalton Athletic",
+   "away": "Whyteleafe",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Chatham Town",
+   "away": "St Albans City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Cheshunt",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Eastbourne Borough",
+   "away": "Whyteleafe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "St Albans City",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Whitehawk",
+   "away": "Leatherhead",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aveley",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Ramsgate",
+   "away": "Three Bridges",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Carshalton Athletic",
+   "away": "Burgess Hill Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Cray Wanderers",
+   "away": "Chatham Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Enfield Town",
+   "away": "Maldon and Tiptree",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Lewes",
+   "away": "Brentwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Wingate and Finchley",
+   "away": "Cheshunt",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Stanway Rovers",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "St Albans City",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Whitehawk",
+   "away": "Wingate and Finchley",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Whitehawk",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Brentwood Town",
+   "away": "Carshalton Athletic",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ramsgate",
+   "away": "Welling United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Three Bridges",
+   "away": "Dulwich Hamlet",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cheshunt",
+   "away": "Whyteleafe",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Lewes",
+   "away": "Aveley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Wingate and Finchley",
+   "away": "Chatham Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Stanway Rovers",
+   "away": "St Albans City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Aveley",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-15",
+   "home": "St Albans City",
+   "away": "Brentwood Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Cray Wanderers",
+   "away": "Leatherhead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Welling United",
+   "away": "Brentwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Eastbourne Borough",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "St Albans City",
+   "away": "Dartford",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Aveley",
+   "away": "Cray Wanderers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Burgess Hill Town",
+   "away": "Lewes",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Whyteleafe",
+   "away": "Three Bridges",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Maldon and Tiptree",
+   "away": "Cheshunt",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Carshalton Athletic",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Enfield Town",
+   "away": "Leatherhead",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Dulwich Hamlet",
+   "away": "Ramsgate",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Chatham Town",
+   "away": "Stanway Rovers",
+   "hg": 1,
+   "ag": 0
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2542655",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Stanway Rovers",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542674",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542701",
+   "t": "2027-01-05T19:45:00Z",
+   "home": "St Albans City",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542705",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Cheshunt",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542738",
+   "t": "2027-01-05T19:45:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542756",
+   "t": "2027-01-05T19:45:00Z",
+   "home": "Leatherhead",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542777",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Dartford",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542778",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Leatherhead",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542784",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Cray Wanderers",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542799",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Dartford",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542800",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542801",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542802",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542803",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542804",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542805",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542806",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542807",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Lewes",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542808",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542809",
+   "t": "2026-12-28T13:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542810",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542811",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542812",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Aveley",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542813",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542814",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542815",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542816",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542817",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542818",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542819",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Welling United",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542820",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542821",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Dartford",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542822",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542823",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542824",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542825",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542826",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542827",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542828",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542829",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542830",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542831",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542832",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542834",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542835",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Aveley",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542836",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542837",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542838",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542839",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542840",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542841",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Lewes",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542842",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Welling United",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542833",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542843",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Dartford",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542844",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542845",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542846",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542847",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542848",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542849",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542850",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542851",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542852",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542853",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542854",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542855",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542856",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542857",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Aveley",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542858",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542859",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542860",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542861",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542862",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542863",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Lewes",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542864",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Welling United",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542865",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Dartford",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542866",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542867",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542868",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542869",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542870",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542871",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542872",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542873",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542874",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542875",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542876",
+   "t": "2027-02-08T19:45:00Z",
+   "home": "Aveley",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542877",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Leatherhead",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542878",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542879",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Whitehawk",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542880",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Brentwood Town",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542881",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542882",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Ramsgate",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542883",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Cray Wanderers",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542884",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Enfield Town",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542885",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Lewes",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542886",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Welling United",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542887",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542888",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542889",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542890",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Aveley",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542891",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542892",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542893",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542894",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542895",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542896",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Lewes",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542897",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Welling United",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542898",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Dartford",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542899",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542900",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542901",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542902",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542903",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542904",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542905",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542906",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542907",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542908",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542909",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542910",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542911",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542912",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Aveley",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542913",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542914",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542915",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542916",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542917",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Lewes",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542918",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542919",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542920",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Dartford",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542921",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542922",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542923",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542924",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542925",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542926",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542927",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542928",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542929",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Welling United",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542930",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542931",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Dartford",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542932",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542933",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542934",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542935",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542936",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542937",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542938",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542939",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Lewes",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542940",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542941",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542942",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542943",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "St Albans City",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542944",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Aveley",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542945",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542946",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542947",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542948",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542949",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Enfield Town",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542950",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542951",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Welling United",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542952",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Chatham Town",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542956",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542953",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Dartford",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542954",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Leatherhead",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542955",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Whitehawk",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542957",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Ramsgate",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542958",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Three Bridges",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542959",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Cheshunt",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542960",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542961",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Lewes",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542962",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542963",
+   "t": "2027-03-27T15:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542964",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542965",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "St Albans City",
+   "away": "Wingate and Finchley"
+  },
+  {
+   "id": "2542966",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Aveley",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542967",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2542968",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542969",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542970",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542971",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Enfield Town",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2542972",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542973",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Welling United",
+   "away": "Lewes"
+  },
+  {
+   "id": "2542974",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Chatham Town",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2542975",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Dartford",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542976",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Leatherhead",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542977",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Whitehawk",
+   "away": "Aveley"
+  },
+  {
+   "id": "2542978",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542979",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Ramsgate",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542980",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Three Bridges",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542981",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Cheshunt",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2542982",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542983",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Lewes",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2542984",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542985",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Welling United"
+  },
+  {
+   "id": "2542986",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "St Albans City",
+   "away": "Carshalton Athletic"
+  },
+  {
+   "id": "2542987",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Aveley",
+   "away": "Burgess Hill Town"
+  },
+  {
+   "id": "2542988",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Brentwood Town",
+   "away": "Chatham Town"
+  },
+  {
+   "id": "2542989",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Whyteleafe",
+   "away": "Maldon and Tiptree"
+  },
+  {
+   "id": "2542990",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Ramsgate",
+   "away": "Whitehawk"
+  },
+  {
+   "id": "2542991",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Three Bridges",
+   "away": "Stanway Rovers"
+  },
+  {
+   "id": "2542992",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Cheshunt",
+   "away": "Leatherhead"
+  },
+  {
+   "id": "2542993",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Lewes",
+   "away": "Cray Wanderers"
+  },
+  {
+   "id": "2542994",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Wingate and Finchley",
+   "away": "Dartford"
+  },
+  {
+   "id": "2542995",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Dulwich Hamlet",
+   "away": "Enfield Town"
+  },
+  {
+   "id": "2542996",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Welling United",
+   "away": "Eastbourne Borough"
+  },
+  {
+   "id": "2542997",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Dartford",
+   "away": "Whyteleafe"
+  },
+  {
+   "id": "2542998",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Leatherhead",
+   "away": "Brentwood Town"
+  },
+  {
+   "id": "2542999",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Eastbourne Borough",
+   "away": "St Albans City"
+  },
+  {
+   "id": "2543000",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Whitehawk",
+   "away": "Cheshunt"
+  },
+  {
+   "id": "2543001",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Burgess Hill Town",
+   "away": "Welling United"
+  },
+  {
+   "id": "2543002",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Maldon and Tiptree",
+   "away": "Lewes"
+  },
+  {
+   "id": "2543003",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Carshalton Athletic",
+   "away": "Dulwich Hamlet"
+  },
+  {
+   "id": "2543004",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Cray Wanderers",
+   "away": "Ramsgate"
+  },
+  {
+   "id": "2543005",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Enfield Town",
+   "away": "Three Bridges"
+  },
+  {
+   "id": "2543006",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Chatham Town",
+   "away": "Aveley"
+  },
+  {
+   "id": "2543007",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Stanway Rovers",
+   "away": "Wingate and Finchley"
+  }
+ ]
+}

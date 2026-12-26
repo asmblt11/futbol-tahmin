@@ -5,9 +5,11 @@ const IST = window.ISTATISTIK || { ligler: {}, atama: [] };
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const LIG_AD = { 'super-lig':'Süper Lig', 'premier-league':'Premier League', 'la-liga':'La Liga', 'serie-a':'Serie A', 'bundesliga':'Bundesliga',
   'eredivisie':'Eredivisie', 'champions-league':'Şampiyonlar Ligi', 'portekiz-premier':'Portekiz', 'ingiltere-championship':'Championship',
-  'tff-1-lig':'TFF 1. Lig', 'ingiltere-league-one':'League One', 'ispanya-segunda':'La Liga 2', 'belcika-pro-lig':'Belçika Pro Lig' };
+  'tff-1-lig':'TFF 1. Lig', 'ingiltere-league-one':'League One', 'ispanya-segunda':'La Liga 2', 'belcika-pro-lig':'Belçika Pro Lig',
+  'ingiltere-national':'National League', 'ingiltere-national-north':'National League North', 'ingiltere-national-south':'National League South', 'ingiltere-isthmian':'Isthmian Premier',
+  'italya-serie-b':'Serie B', 'italya-serie-c-a':'Serie C Grup A', 'italya-serie-c-b':'Serie C Grup B', 'italya-serie-c-c':'Serie C Grup C' };
 const ESPN_KOD = { 'super-lig':'tur.1', 'premier-league':'eng.1', 'la-liga':'esp.1', 'serie-a':'ita.1', 'bundesliga':'ger.1', 'eredivisie':'ned.1',
-  'champions-league':'uefa.champions', 'portekiz-premier':'por.1', 'ingiltere-championship':'eng.2', 'tff-1-lig':'tur.2', 'ingiltere-league-one':'eng.3', 'ispanya-segunda':'esp.2', 'belcika-pro-lig':'bel.1' };
+  'champions-league':'uefa.champions', 'portekiz-premier':'por.1', 'ingiltere-championship':'eng.2', 'tff-1-lig':'tur.2', 'ingiltere-league-one':'eng.3', 'ispanya-segunda':'esp.2', 'belcika-pro-lig':'bel.1', 'ingiltere-national':'eng.5', 'italya-serie-b':'ita.2' };
 const el = id => document.getElementById(id);
 const ort = (a) => a.length ? a.reduce((p, c) => p + c, 0) / a.length : null;
 const f1 = x => x == null ? '–' : x.toFixed(1);
@@ -130,7 +132,7 @@ const saat = t => t.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-di
 async function macOrani(home, away, r) {
   const kutu = el('ekOran'); if (!kutu) return;
   const lig = takimIst(home).lig || takimIst(away).lig;
-  if (!lig) return;
+  if (!lig || !ESPN_KOD[lig]) return; // ESPN'de olmayan lig: oran yok
   kutu.innerHTML = '<div class="mut">Piyasa oranı aranıyor…</div>';
   const gunler = Array.from({ length: 11 }, (_, i) => yerelGun(new Date(Date.now() + i * 864e5)));
   const ligler = [...new Set([lig, 'champions-league'])];

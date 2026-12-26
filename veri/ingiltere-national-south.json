@@ -1,0 +1,7440 @@
+{
+ "lig": "İngiltere National League South",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-09",
+   "home": "Chelmsford City",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Chippenham Town",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Dagenham and Redbridge",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Dover Athletic",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Farnborough",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Hampton and Richmond Borough",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Hemel Hempstead Town",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Hornchurch",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Maidenhead United",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Tonbridge Angels",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Torquay United",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Worthing",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "AFC Totton",
+   "away": "Tonbridge Angels",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Bath City",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Chesham United",
+   "away": "Farnborough",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Dorking Wanderers",
+   "away": "Hampton and Richmond Borough",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Eastbourne Borough",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Ebbsfleet United",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Enfield Town",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Horsham",
+   "away": "Worthing",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Maidstone United",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Salisbury",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Slough Town",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Weston-super-Mare",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Chesham United",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Chippenham Town",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Dagenham and Redbridge",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Dorking Wanderers",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Eastbourne Borough",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Ebbsfleet United",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Enfield Town",
+   "away": "Hornchurch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Maidenhead United",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Maidstone United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Salisbury",
+   "away": "Bath City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Torquay United",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Farnborough",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "AFC Totton",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Bath City",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Chelmsford City",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Dover Athletic",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hemel Hempstead Town",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hornchurch",
+   "away": "Farnborough",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Horsham",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Slough Town",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Tonbridge Angels",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Weston-super-Mare",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Worthing",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Chesham United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Chippenham Town",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Dagenham and Redbridge",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Dorking Wanderers",
+   "away": "Tonbridge Angels",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Eastbourne Borough",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Ebbsfleet United",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Enfield Town",
+   "away": "AFC Totton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Farnborough",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Maidenhead United",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Maidstone United",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Salisbury",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Torquay United",
+   "away": "Dover Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "AFC Totton",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bath City",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Chelmsford City",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Dover Athletic",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hampton and Richmond Borough",
+   "away": "Ebbsfleet United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hemel Hempstead Town",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hornchurch",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Horsham",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Slough Town",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Tonbridge Angels",
+   "away": "Farnborough",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Weston-super-Mare",
+   "away": "Dagenham and Redbridge",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Worthing",
+   "away": "Maidstone United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Chelmsford City",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-02",
+   "home": "AFC Totton",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Bath City",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Dover Athletic",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Hampton and Richmond Borough",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Hemel Hempstead Town",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Hornchurch",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Horsham",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Slough Town",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Tonbridge Angels",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Weston-super-Mare",
+   "away": "Maidstone United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Worthing",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chesham United",
+   "away": "Bath City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chippenham Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Dagenham and Redbridge",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Dorking Wanderers",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Eastbourne Borough",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Ebbsfleet United",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Enfield Town",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Farnborough",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Maidenhead United",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Maidstone United",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Salisbury",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Torquay United",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bath City",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Dorking Wanderers",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Dover Athletic",
+   "away": "Hampton and Richmond Borough",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Eastbourne Borough",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Enfield Town",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Hemel Hempstead Town",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Horsham",
+   "away": "AFC Totton",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Maidstone United",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Slough Town",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Torquay United",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Weston-super-Mare",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Worthing",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Hornchurch",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "AFC Totton",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chelmsford City",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chesham United",
+   "away": "Enfield Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chippenham Town",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Dagenham and Redbridge",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Ebbsfleet United",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Farnborough",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Hampton and Richmond Borough",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Hornchurch",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Maidenhead United",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Salisbury",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Tonbridge Angels",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Maidstone United",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Torquay United",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Dover Athletic",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "AFC Totton",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chelmsford City",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chesham United",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chippenham Town",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Dagenham and Redbridge",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Ebbsfleet United",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Farnborough",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Hampton and Richmond Borough",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Hornchurch",
+   "away": "Bath City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Maidenhead United",
+   "away": "Eastbourne Borough",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Salisbury",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Tonbridge Angels",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Bath City",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Chesham United",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Dagenham and Redbridge",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Dover Athletic",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Enfield Town",
+   "away": "Ebbsfleet United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Hampton and Richmond Borough",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Maidenhead United",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Maidstone United",
+   "away": "Eastbourne Borough",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Salisbury",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Torquay United",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Weston-super-Mare",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "AFC Totton",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Chippenham Town",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Dorking Wanderers",
+   "away": "Torquay United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Eastbourne Borough",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ebbsfleet United",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Farnborough",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Hemel Hempstead Town",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Hornchurch",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Horsham",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Slough Town",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Tonbridge Angels",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Worthing",
+   "away": "Dover Athletic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Dorking Wanderers",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Dover Athletic",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Bath City",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Chesham United",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Dagenham and Redbridge",
+   "away": "Farnborough",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Enfield Town",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Maidstone United",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Salisbury",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Torquay United",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Worthing",
+   "away": "Hampton and Richmond Borough",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "AFC Totton",
+   "away": "Maidenhead United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Chippenham Town",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Dorking Wanderers",
+   "away": "Enfield Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Eastbourne Borough",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Ebbsfleet United",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Hemel Hempstead Town",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Hornchurch",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Horsham",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Slough Town",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Tonbridge Angels",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Farnborough",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "AFC Totton",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Bath City",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Chelmsford City",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Chesham United",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dover Athletic",
+   "away": "Enfield Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Eastbourne Borough",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Farnborough",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Horsham",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Maidenhead United",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Maidstone United",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Tonbridge Angels",
+   "away": "Hornchurch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Worthing",
+   "away": "Hemel Hempstead Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Chelmsford City",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Bath City",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Eastbourne Borough",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Enfield Town",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Horsham",
+   "away": "Hampton and Richmond Borough",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Worthing",
+   "away": "AFC Totton",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Slough Town",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Weston-super-Mare",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Chippenham Town",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dagenham and Redbridge",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dorking Wanderers",
+   "away": "Maidstone United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Ebbsfleet United",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Enfield Town",
+   "away": "Farnborough",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Hampton and Richmond Borough",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Hemel Hempstead Town",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Hornchurch",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Salisbury",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Slough Town",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Torquay United",
+   "away": "Eastbourne Borough",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Weston-super-Mare",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Chippenham Town",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Dagenham and Redbridge",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Ebbsfleet United",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Enfield Town",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Hampton and Richmond Borough",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Hemel Hempstead Town",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Salisbury",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Slough Town",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Torquay United",
+   "away": "Worthing",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Weston-super-Mare",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "AFC Totton",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Bath City",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Chelmsford City",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Chesham United",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Dover Athletic",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Eastbourne Borough",
+   "away": "Hampton and Richmond Borough",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Farnborough",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Horsham",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Maidenhead United",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Maidstone United",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Tonbridge Angels",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Worthing",
+   "away": "Hornchurch",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Hemel Hempstead Town",
+   "away": "Hornchurch",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Hampton and Richmond Borough",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Dorking Wanderers",
+   "away": "Eastbourne Borough",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Chesham United",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Chippenham Town",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ebbsfleet United",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Farnborough",
+   "away": "AFC Totton",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Maidenhead United",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Maidstone United",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Salisbury",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Torquay United",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Eastbourne Borough",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Hampton and Richmond Borough",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Farnborough",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Dagenham and Redbridge",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Dorking Wanderers",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "AFC Totton",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Bath City",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Chelmsford City",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dover Athletic",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Hampton and Richmond Borough",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Hemel Hempstead Town",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Hornchurch",
+   "away": "Enfield Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Horsham",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Slough Town",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Tonbridge Angels",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Weston-super-Mare",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Worthing",
+   "away": "Farnborough",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Chesham United",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Chippenham Town",
+   "away": "Bath City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Dagenham and Redbridge",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Dorking Wanderers",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Eastbourne Borough",
+   "away": "Worthing",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Ebbsfleet United",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Enfield Town",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Farnborough",
+   "away": "Hampton and Richmond Borough",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Maidenhead United",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Maidstone United",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Salisbury",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Torquay United",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Chelmsford City",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-30",
+   "home": "AFC Totton",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Bath City",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Dover Athletic",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Hemel Hempstead Town",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Hornchurch",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Horsham",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Slough Town",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Tonbridge Angels",
+   "away": "Eastbourne Borough",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Weston-super-Mare",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Worthing",
+   "away": "Dorking Wanderers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "AFC Totton",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Hemel Hempstead Town",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Horsham",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Slough Town",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Tonbridge Angels",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Weston-super-Mare",
+   "away": "Farnborough",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Worthing",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Eastbourne Borough",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Dover Athletic",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Enfield Town",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Salisbury",
+   "away": "Worthing",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Torquay United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-13",
+   "home": "Chippenham Town",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Chelmsford City",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Chippenham Town",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dagenham and Redbridge",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dover Athletic",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Farnborough",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hemel Hempstead Town",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hornchurch",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Maidenhead United",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Tonbridge Angels",
+   "away": "AFC Totton",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Torquay United",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Worthing",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Hampton and Richmond Borough",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Dagenham and Redbridge",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "AFC Totton",
+   "away": "Dover Athletic",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Bath City",
+   "away": "Worthing",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Chesham United",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Dorking Wanderers",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Eastbourne Borough",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Ebbsfleet United",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Enfield Town",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Horsham",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Maidstone United",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Salisbury",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Slough Town",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Weston-super-Mare",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Chelmsford City",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Dagenham and Redbridge",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Hampton and Richmond Borough",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Maidstone United",
+   "away": "Ebbsfleet United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chippenham Town",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dorking Wanderers",
+   "away": "Salisbury",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Eastbourne Borough",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Ebbsfleet United",
+   "away": "Maidenhead United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Hemel Hempstead Town",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Hornchurch",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Slough Town",
+   "away": "Chelmsford City",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Tonbridge Angels",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Worthing",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Dover Athletic",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Ebbsfleet United",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Dagenham and Redbridge",
+   "away": "Chippenham Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Dover Athletic",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Hampton and Richmond Borough",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Maidenhead United",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Maidstone United",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Salisbury",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Chippenham Town",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Dorking Wanderers",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Eastbourne Borough",
+   "away": "Maidstone United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Ebbsfleet United",
+   "away": "Enfield Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Hemel Hempstead Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Horsham",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Slough Town",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Tonbridge Angels",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Chippenham Town",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Dagenham and Redbridge",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Dorking Wanderers",
+   "away": "Farnborough",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Ebbsfleet United",
+   "away": "AFC Totton",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hampton and Richmond Borough",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hemel Hempstead Town",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hornchurch",
+   "away": "Tonbridge Angels",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Salisbury",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Slough Town",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Torquay United",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Weston-super-Mare",
+   "away": "Eastbourne Borough",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Chelmsford City",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Bath City",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Dorking Wanderers",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Salisbury",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "AFC Totton",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Chesham United",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Enfield Town",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "AFC Totton",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Bath City",
+   "away": "Hampton and Richmond Borough",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Chelmsford City",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Chesham United",
+   "away": "Ebbsfleet United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Dover Athletic",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Eastbourne Borough",
+   "away": "Torquay United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Farnborough",
+   "away": "Enfield Town",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Horsham",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Maidenhead United",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Maidstone United",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Tonbridge Angels",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Worthing",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Chelmsford City",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "AFC Totton",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Bath City",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Chesham United",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Dover Athletic",
+   "away": "Hornchurch",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Eastbourne Borough",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Horsham",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Maidenhead United",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Maidstone United",
+   "away": "Enfield Town",
+   "hg": 8,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Tonbridge Angels",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Worthing",
+   "away": "Torquay United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Farnborough",
+   "away": "Chippenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Chippenham Town",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dagenham and Redbridge",
+   "away": "AFC Totton",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dorking Wanderers",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ebbsfleet United",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Enfield Town",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hampton and Richmond Borough",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hemel Hempstead Town",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Hornchurch",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Salisbury",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Slough Town",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Torquay United",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Enfield Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Hornchurch",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Maidstone United",
+   "away": "Weston-super-Mare",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Bath City",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Maidenhead United",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Torquay United",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Worthing",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "AFC Totton",
+   "away": "Horsham",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chelmsford City",
+   "away": "Bath City",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chesham United",
+   "away": "Weston-super-Mare",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chippenham Town",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Dagenham and Redbridge",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Ebbsfleet United",
+   "away": "Torquay United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Farnborough",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Hornchurch",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Maidenhead United",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Salisbury",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Tonbridge Angels",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Bath City",
+   "away": "Farnborough",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Dorking Wanderers",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Dover Athletic",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Eastbourne Borough",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Hemel Hempstead Town",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Horsham",
+   "away": "Hornchurch",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Maidstone United",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Slough Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Torquay United",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Weston-super-Mare",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Worthing",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Bath City",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Dorking Wanderers",
+   "away": "Ebbsfleet United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Dover Athletic",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Eastbourne Borough",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Enfield Town",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hemel Hempstead Town",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Horsham",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Maidstone United",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Slough Town",
+   "away": "Salisbury",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Torquay United",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Weston-super-Mare",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Worthing",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Chelmsford City",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Maidenhead United",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Chesham United",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Enfield Town",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Farnborough",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Horsham",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Weston-super-Mare",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "AFC Totton",
+   "away": "Worthing",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Chelmsford City",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Chesham United",
+   "away": "Maidstone United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Chippenham Town",
+   "away": "Eastbourne Borough",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Dagenham and Redbridge",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ebbsfleet United",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Farnborough",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Hampton and Richmond Borough",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Hornchurch",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Maidenhead United",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Salisbury",
+   "away": "Enfield Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Tonbridge Angels",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Weston-super-Mare",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Chesham United",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Bath City",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Torquay United",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Enfield Town",
+   "away": "Dover Athletic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Farnborough",
+   "away": "Chelmsford City",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Chesham United",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Chippenham Town",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Dagenham and Redbridge",
+   "away": "Hampton and Richmond Borough",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Dorking Wanderers",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Eastbourne Borough",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Ebbsfleet United",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Enfield Town",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Farnborough",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Maidenhead United",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Maidstone United",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Salisbury",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Torquay United",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Chelmsford City",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Maidenhead United",
+   "away": "Bath City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Weston-super-Mare",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Enfield Town",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-03",
+   "home": "AFC Totton",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bath City",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Chelmsford City",
+   "away": "Enfield Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Dover Athletic",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Hampton and Richmond Borough",
+   "away": "Farnborough",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Hemel Hempstead Town",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Hornchurch",
+   "away": "Dagenham and Redbridge",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Horsham",
+   "away": "Dorking Wanderers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Slough Town",
+   "away": "Maidenhead United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Tonbridge Angels",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Weston-super-Mare",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Worthing",
+   "away": "Eastbourne Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Chesham United",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Chippenham Town",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Dagenham and Redbridge",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Dorking Wanderers",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Eastbourne Borough",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Ebbsfleet United",
+   "away": "Dover Athletic",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Enfield Town",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Farnborough",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Maidenhead United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Maidstone United",
+   "away": "Hornchurch",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Salisbury",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Torquay United",
+   "away": "Bath City",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "AFC Totton",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Bath City",
+   "away": "Chesham United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chelmsford City",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Dover Athletic",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Hampton and Richmond Borough",
+   "away": "Chippenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Hemel Hempstead Town",
+   "away": "Eastbourne Borough",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Hornchurch",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Horsham",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Slough Town",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tonbridge Angels",
+   "away": "Salisbury",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Weston-super-Mare",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Worthing",
+   "away": "Dagenham and Redbridge",
+   "hg": 7,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "AFC Totton",
+   "away": "Bath City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Hornchurch",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Weston-super-Mare",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Chesham United",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Chippenham Town",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Dagenham and Redbridge",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Dorking Wanderers",
+   "away": "Bath City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Eastbourne Borough",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Ebbsfleet United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Enfield Town",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Farnborough",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Maidenhead United",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Maidstone United",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Salisbury",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Torquay United",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "AFC Totton",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Bath City",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Chelmsford City",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Dover Athletic",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Hampton and Richmond Borough",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Hemel Hempstead Town",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Hornchurch",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Horsham",
+   "away": "Chippenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Slough Town",
+   "away": "Dagenham and Redbridge",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Tonbridge Angels",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Weston-super-Mare",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Worthing",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Maidstone United",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Torquay United",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Braintree Town",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Billericay Town",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Weston-super-Mare",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Truro City",
+   "away": "Maidenhead United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Folkestone Invicta",
+   "away": "Walton and Hersham",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Salisbury",
+   "away": "Hampton and Richmond Borough",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Dorking Wanderers",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Hemel Hempstead Town",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Farnham Town",
+   "away": "AFC Totton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Dagenham and Redbridge",
+   "away": "Farnham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Dover Athletic",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Braintree Town",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Maidenhead United",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Weston-super-Mare",
+   "away": "Hampton and Richmond Borough",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Chelmsford City",
+   "away": "Truro City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "AFC Totton",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Farnborough",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Horsham",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Tonbridge Angels",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Walton and Hersham",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Maidstone United",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Torquay United",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Dover Athletic",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Slough Town",
+   "away": "Farnham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "AFC Totton",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Horsham",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Hemel Hempstead Town",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Walton and Hersham",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Farnborough",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Dagenham and Redbridge",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Braintree Town",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Maidenhead United",
+   "away": "Farnborough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Hampton and Richmond Borough",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Weston-super-Mare",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Chesham United",
+   "away": "Walton and Hersham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Folkestone Invicta",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Salisbury",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Dorking Wanderers",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Tonbridge Angels",
+   "away": "Truro City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Farnham Town",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Maidstone United",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Torquay United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Dover Athletic",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Billericay Town",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Slough Town",
+   "away": "Folkestone Invicta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Chelmsford City",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Truro City",
+   "away": "Dagenham and Redbridge",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "AFC Totton",
+   "away": "Chesham United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Horsham",
+   "away": "Farnham Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Hemel Hempstead Town",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Walton and Hersham",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Dagenham and Redbridge",
+   "away": "Slough Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Braintree Town",
+   "away": "Farnborough",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Maidenhead United",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Hampton and Richmond Borough",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Weston-super-Mare",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Chesham United",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Folkestone Invicta",
+   "away": "Hemel Hempstead Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Salisbury",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Dorking Wanderers",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Tonbridge Angels",
+   "away": "Walton and Hersham",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Farnham Town",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Maidstone United",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Torquay United",
+   "away": "Folkestone Invicta",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Dover Athletic",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Billericay Town",
+   "away": "Dorking Wanderers",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Slough Town",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Chelmsford City",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Truro City",
+   "away": "Chesham United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "AFC Totton",
+   "away": "Hampton and Richmond Borough",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Farnborough",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Horsham",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hemel Hempstead Town",
+   "away": "Farnham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Walton and Hersham",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Dagenham and Redbridge",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Maidenhead United",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Ebbsfleet United",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Hampton and Richmond Borough",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Weston-super-Mare",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Chesham United",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Folkestone Invicta",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Salisbury",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Dorking Wanderers",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Tonbridge Angels",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Torquay United",
+   "away": "Dorking Wanderers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Braintree Town",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Maidenhead United",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Ebbsfleet United",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hampton and Richmond Borough",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Weston-super-Mare",
+   "away": "Dagenham and Redbridge",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Truro City",
+   "away": "Walton and Hersham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "AFC Totton",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Farnborough",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Folkestone Invicta",
+   "away": "Farnham Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Horsham",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hemel Hempstead Town",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Billericay Town",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Truro City",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Dagenham and Redbridge",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Maidstone United",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Dover Athletic",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Billericay Town",
+   "away": "Torquay United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Slough Town",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Chelmsford City",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Chesham United",
+   "away": "Maidenhead United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Salisbury",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Dorking Wanderers",
+   "away": "Braintree Town",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Tonbridge Angels",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Farnham Town",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Walton and Hersham",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Slough Town",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Ebbsfleet United",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Braintree Town",
+   "away": "Walton and Hersham",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Farnham Town",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Dagenham and Redbridge",
+   "away": "Hemel Hempstead Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Torquay United",
+   "away": "Slough Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Dover Athletic",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Braintree Town",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Maidenhead United",
+   "away": "Tonbridge Angels",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Billericay Town",
+   "away": "Farnborough",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Hampton and Richmond Borough",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Weston-super-Mare",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Chesham United",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-10",
+   "home": "AFC Totton",
+   "away": "Walton and Hersham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Horsham",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Farnham Town",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Ebbsfleet United",
+   "away": "AFC Totton",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Maidstone United",
+   "away": "Maidenhead United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Ebbsfleet United",
+   "away": "Weston-super-Mare",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Slough Town",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Farnborough",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Folkestone Invicta",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Tonbridge Angels",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Ebbsfleet United",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Dagenham and Redbridge",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Torquay United",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Ebbsfleet United",
+   "away": "Maidenhead United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hampton and Richmond Borough",
+   "away": "Truro City",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Slough Town",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Chelmsford City",
+   "away": "Tonbridge Angels",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Folkestone Invicta",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Horsham",
+   "away": "Walton and Hersham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Salisbury",
+   "away": "Dover Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hemel Hempstead Town",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Farnham Town",
+   "away": "Braintree Town",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Maidstone United",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Dover Athletic",
+   "away": "Chelmsford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Braintree Town",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Maidenhead United",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Billericay Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Truro City",
+   "away": "Slough Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Chesham United",
+   "away": "Farnham Town",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-27",
+   "home": "AFC Totton",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Dorking Wanderers",
+   "away": "Hemel Hempstead Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Tonbridge Angels",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Walton and Hersham",
+   "away": "Salisbury",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Farnborough",
+   "away": "Weston-super-Mare",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Maidstone United",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Dover Athletic",
+   "away": "Farnham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Braintree Town",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Maidenhead United",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Billericay Town",
+   "away": "Hemel Hempstead Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Truro City",
+   "away": "Ebbsfleet United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Chesham United",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "AFC Totton",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Farnborough",
+   "away": "Horsham",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Dorking Wanderers",
+   "away": "Weston-super-Mare",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Tonbridge Angels",
+   "away": "Salisbury",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Walton and Hersham",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Chelmsford City",
+   "away": "Farnham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Farnborough",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Dorking Wanderers",
+   "away": "Hampton and Richmond Borough",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Dagenham and Redbridge",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Ebbsfleet United",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Hampton and Richmond Borough",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Slough Town",
+   "away": "Walton and Hersham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Weston-super-Mare",
+   "away": "Braintree Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Chelmsford City",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Horsham",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Hemel Hempstead Town",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Farnham Town",
+   "away": "Tonbridge Angels",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Chelmsford City",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Salisbury",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Hemel Hempstead Town",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Truro City",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-17",
+   "home": "Tonbridge Angels",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Maidstone United",
+   "away": "Farnham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Dover Athletic",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Braintree Town",
+   "away": "Torquay United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Maidenhead United",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Billericay Town",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Truro City",
+   "away": "Hemel Hempstead Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Chesham United",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "AFC Totton",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Farnborough",
+   "away": "Salisbury",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Dorking Wanderers",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tonbridge Angels",
+   "away": "Weston-super-Mare",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Walton and Hersham",
+   "away": "Chelmsford City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Chelmsford City",
+   "away": "Maidstone United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Dagenham and Redbridge",
+   "away": "Tonbridge Angels",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Torquay United",
+   "away": "Chesham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Ebbsfleet United",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Slough Town",
+   "away": "Farnborough",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Weston-super-Mare",
+   "away": "Walton and Hersham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Horsham",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Salisbury",
+   "away": "AFC Totton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Farnham Town",
+   "away": "Maidenhead United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Maidstone United",
+   "away": "Chesham United",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Torquay United",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Braintree Town",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Billericay Town",
+   "away": "Horsham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Slough Town",
+   "away": "Tonbridge Angels",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Weston-super-Mare",
+   "away": "Maidenhead United",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Truro City",
+   "away": "Dover Athletic",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Folkestone Invicta",
+   "away": "Hampton and Richmond Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Salisbury",
+   "away": "Dagenham and Redbridge",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Dorking Wanderers",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Hemel Hempstead Town",
+   "away": "Walton and Hersham",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Farnham Town",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Dagenham and Redbridge",
+   "away": "Folkestone Invicta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Maidenhead United",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Ebbsfleet United",
+   "away": "Torquay United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Hampton and Richmond Borough",
+   "away": "Farnham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Chelmsford City",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "AFC Totton",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Farnborough",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Horsham",
+   "away": "Weston-super-Mare",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Tonbridge Angels",
+   "away": "Dorking Wanderers",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Walton and Hersham",
+   "away": "Billericay Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Chelmsford City",
+   "away": "Hemel Hempstead Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Dagenham and Redbridge",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Maidenhead United",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Ebbsfleet United",
+   "away": "Slough Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Chesham United",
+   "away": "Weston-super-Mare",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Horsham",
+   "away": "Torquay United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Tonbridge Angels",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Walton and Hersham",
+   "away": "Folkestone Invicta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Folkestone Invicta",
+   "away": "Dorking Wanderers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Hemel Hempstead Town",
+   "away": "Braintree Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "AFC Totton",
+   "away": "Farnham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Farnborough",
+   "away": "Maidstone United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Weston-super-Mare",
+   "away": "Billericay Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Torquay United",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Maidstone United",
+   "away": "Walton and Hersham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Torquay United",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Billericay Town",
+   "away": "AFC Totton",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Hampton and Richmond Borough",
+   "away": "Weston-super-Mare",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Slough Town",
+   "away": "Dover Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Truro City",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Chesham United",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Folkestone Invicta",
+   "away": "Ebbsfleet United",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Salisbury",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Dorking Wanderers",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Hemel Hempstead Town",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Maidstone United",
+   "away": "Billericay Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Ebbsfleet United",
+   "away": "Dagenham and Redbridge",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Slough Town",
+   "away": "Maidenhead United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Chelmsford City",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Farnborough",
+   "away": "Farnham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Folkestone Invicta",
+   "away": "Dover Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Salisbury",
+   "away": "Weston-super-Mare",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Dorking Wanderers",
+   "away": "Horsham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Hemel Hempstead Town",
+   "away": "Chesham United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Tonbridge Angels",
+   "away": "AFC Totton",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Walton and Hersham",
+   "away": "Hampton and Richmond Borough",
+   "hg": 2,
+   "ag": 1
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2529636",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Walton and Hersham",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529680",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529682",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Salisbury",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529727",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Chesham United",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529722",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Dover Athletic",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529735",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Dover Athletic",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529738",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529769",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529770",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529771",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529772",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529773",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529774",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529775",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529776",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529777",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529778",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529779",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Horsham",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529780",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529781",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529782",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529783",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529784",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529785",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529786",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529787",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529788",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529789",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529790",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529791",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Horsham",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529792",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529793",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529794",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529795",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529796",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529797",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Truro City",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529798",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529799",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529800",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529801",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529802",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529803",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529804",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529806",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529807",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529810",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529812",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529813",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529814",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529815",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Horsham",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529816",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529808",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529811",
+   "t": "2027-02-02T19:45:00Z",
+   "home": "Truro City",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529805",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Torquay United",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529809",
+   "t": "2027-03-02T19:45:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529817",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529818",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529819",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529820",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529821",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Slough Town",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529822",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529823",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529824",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529825",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529827",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529828",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529829",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Maidstone United",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529830",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Dover Athletic",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529831",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Braintree Town",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529832",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Maidenhead United",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529833",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Billericay Town",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529834",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Truro City",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529835",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Chesham United",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529836",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "AFC Totton",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529837",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529838",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529839",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Walton and Hersham",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529840",
+   "t": "2027-01-27T19:45:00Z",
+   "home": "Farnborough",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529841",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529842",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529843",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529844",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529845",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529846",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529847",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529848",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529849",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Horsham",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529850",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529851",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529852",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529853",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529854",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529855",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529856",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529857",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529858",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Truro City",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529859",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529860",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529861",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529862",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529863",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529864",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529865",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529866",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529867",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529868",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529869",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529870",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529871",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529872",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529873",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Horsham",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529874",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529875",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529876",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529877",
+   "t": "2027-02-15T19:45:00Z",
+   "home": "Chelmsford City",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529878",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529879",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Torquay United",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529880",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529881",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529882",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Slough Town",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529883",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529884",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529885",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Horsham",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529886",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Salisbury",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529887",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529888",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Farnham Town",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529889",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529890",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529891",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529892",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529893",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529894",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Truro City",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529895",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529896",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529897",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529898",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529899",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529900",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529903",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529901",
+   "t": "2027-02-22T19:45:00Z",
+   "home": "Chelmsford City",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529902",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Maidstone United",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529904",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Dover Athletic",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529905",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Billericay Town",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529906",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Slough Town",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529907",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Truro City",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529908",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "AFC Totton",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529909",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Horsham",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529910",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529911",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Walton and Hersham",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529912",
+   "t": "2027-02-24T19:45:00Z",
+   "home": "Farnborough",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529913",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529914",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529915",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529916",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529917",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529918",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529919",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Chesham United",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529920",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529921",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529922",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529923",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529924",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529925",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529926",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529927",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529928",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529929",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529930",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529931",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Truro City",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529932",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529933",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529934",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Horsham",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529935",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529936",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529937",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529938",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Braintree Town",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529939",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Maidenhead United",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529940",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529941",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529942",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529943",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Chesham United",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529944",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529945",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Salisbury",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529946",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Dorking Wanderers",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529947",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529948",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Farnham Town",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529949",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529950",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Braintree Town",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529951",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529952",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529953",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529954",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529955",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Chesham United",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529956",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529957",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529958",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529959",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529960",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529961",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529962",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Torquay United",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529963",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529964",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Billericay Town",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529965",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529966",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529967",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Truro City",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529968",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "AFC Totton",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529969",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Farnborough",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529970",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Horsham",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529971",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529972",
+   "t": "2027-03-20T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529973",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Maidstone United",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2529974",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529975",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Slough Town",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2529976",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2529977",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Truro City",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2529978",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Farnborough",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2529979",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529980",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Salisbury",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2529981",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2529982",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2529983",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Horsham"
+  },
+  {
+   "id": "2529984",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2529985",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2529986",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Torquay United",
+   "away": "Truro City"
+  },
+  {
+   "id": "2529987",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2529988",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Braintree Town",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2529989",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2529990",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Billericay Town",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2529991",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2529992",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2529993",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Chesham United",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2529994",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "AFC Totton",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2529995",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Horsham",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2529996",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Farnham Town",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2529997",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Maidstone United",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2529998",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2529999",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Slough Town",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2530000",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Chelmsford City",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2530001",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Truro City",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2530002",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Farnborough",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2530003",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2530004",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Salisbury",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2530005",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2530006",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Horsham"
+  },
+  {
+   "id": "2530007",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2530008",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Walton and Hersham",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2530009",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2530010",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Torquay United",
+   "away": "Hemel Hempstead Town"
+  },
+  {
+   "id": "2530011",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Dover Athletic",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2530012",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Braintree Town",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2530013",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Maidenhead United",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2530014",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Billericay Town",
+   "away": "Truro City"
+  },
+  {
+   "id": "2530015",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2530016",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2530017",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Chesham United",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2530018",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "AFC Totton",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2530019",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Horsham",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2530020",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Farnham Town",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2530021",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Maidstone United",
+   "away": "AFC Totton"
+  },
+  {
+   "id": "2530022",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Torquay United",
+   "away": "Ebbsfleet United"
+  },
+  {
+   "id": "2530023",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Braintree Town",
+   "away": "Maidenhead United"
+  },
+  {
+   "id": "2530024",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Billericay Town",
+   "away": "Walton and Hersham"
+  },
+  {
+   "id": "2530025",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Slough Town",
+   "away": "Chelmsford City"
+  },
+  {
+   "id": "2530026",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Weston-super-Mare",
+   "away": "Horsham"
+  },
+  {
+   "id": "2530027",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Truro City",
+   "away": "Farnborough"
+  },
+  {
+   "id": "2530028",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Folkestone Invicta",
+   "away": "Dagenham and Redbridge"
+  },
+  {
+   "id": "2530029",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Salisbury",
+   "away": "Chesham United"
+  },
+  {
+   "id": "2530030",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Dorking Wanderers",
+   "away": "Tonbridge Angels"
+  },
+  {
+   "id": "2530031",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Hemel Hempstead Town",
+   "away": "Dover Athletic"
+  },
+  {
+   "id": "2530032",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Farnham Town",
+   "away": "Hampton and Richmond Borough"
+  },
+  {
+   "id": "2530033",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Dagenham and Redbridge",
+   "away": "Salisbury"
+  },
+  {
+   "id": "2530034",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Dover Athletic",
+   "away": "Truro City"
+  },
+  {
+   "id": "2530035",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Maidenhead United",
+   "away": "Weston-super-Mare"
+  },
+  {
+   "id": "2530036",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Ebbsfleet United",
+   "away": "Farnham Town"
+  },
+  {
+   "id": "2530037",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Hampton and Richmond Borough",
+   "away": "Folkestone Invicta"
+  },
+  {
+   "id": "2530038",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Chelmsford City",
+   "away": "Torquay United"
+  },
+  {
+   "id": "2530039",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Chesham United",
+   "away": "Maidstone United"
+  },
+  {
+   "id": "2530040",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "AFC Totton",
+   "away": "Braintree Town"
+  },
+  {
+   "id": "2530041",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Farnborough",
+   "away": "Dorking Wanderers"
+  },
+  {
+   "id": "2530042",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Horsham",
+   "away": "Billericay Town"
+  },
+  {
+   "id": "2530043",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Tonbridge Angels",
+   "away": "Slough Town"
+  },
+  {
+   "id": "2530044",
+   "t": "2027-04-24T16:30:00Z",
+   "home": "Walton and Hersham",
+   "away": "Hemel Hempstead Town"
+  }
+ ]
+}

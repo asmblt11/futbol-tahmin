@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
+    paths: ['fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -20,7 +20,7 @@ permissions:
 jobs:
   guncelle:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     environment:
       name: github-pages
     steps:
@@ -32,29 +32,35 @@ jobs:
           node-version: 22
 
       - name: Güncel sezon sonuçlarını çek
+        if: github.event_name != 'push'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node fetch.mjs --guncel
 
       - name: Korner, kart ve hakem istatistiği
+        if: github.event_name != 'push'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node istatistik.mjs
         continue-on-error: true
 
       - name: Günün maçları bülteni
+        if: github.event_name != 'push'
         run: node bulten.mjs
         continue-on-error: true
 
       - name: xG, şut ve oran istatistikleri
+        if: github.event_name != 'push'
         run: node analiz.mjs
         continue-on-error: true
 
       - name: Tahminler, günün kuponu ve tutma karnesi
+        if: github.event_name != 'push'
         run: node tahmin.mjs
         continue-on-error: true
 
       - name: Değişen veriyi depoya kaydet
+        if: github.event_name != 'push'
         run: |
           git config user.name "veri-botu"
           git config user.email "veri-botu@users.noreply.github.com"

@@ -1,0 +1,5147 @@
+{
+ "lig": "İtalya Serie C Grup C",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-24",
+   "home": "Latina",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Sorrento",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Giugliano",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Casarano",
+   "away": "Trapani",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Catania",
+   "away": "Foggia",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Monopoli",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Salernitana",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Crotone",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Casertana",
+   "away": "Team Altamura",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Audace Cerignola",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Atalanta U23",
+   "away": "Casarano",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Cavese",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Foggia",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Trapani",
+   "away": "Latina",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Potenza",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Picerno",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Team Altamura",
+   "away": "Crotone",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Siracusa",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Benevento",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Cosenza",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Sorrento",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Giugliano",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Casarano",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Casertana",
+   "away": "Potenza",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Catania",
+   "away": "Monopoli",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Crotone",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Latina",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Audace Cerignola",
+   "away": "Siracusa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Team Altamura",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Monopoli",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Foggia",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Potenza",
+   "away": "Crotone",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Siracusa",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Picerno",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Cosenza",
+   "away": "Catania",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Atalanta U23",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Trapani",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Salernitana",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Cavese",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Salernitana",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Casertana",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Catania",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Crotone",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Audace Cerignola",
+   "away": "Foggia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Latina",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Casarano",
+   "away": "Cavese",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Team Altamura",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Benevento",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Giugliano",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Potenza",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Siracusa",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Cosenza",
+   "away": "Giugliano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Sorrento",
+   "away": "Casarano",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Cavese",
+   "away": "Latina",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Salernitana",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Foggia",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Trapani",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Picerno",
+   "away": "Benevento",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Monopoli",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Atalanta U23",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Potenza",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Benevento",
+   "away": "Trapani",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Crotone",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Casarano",
+   "away": "Salernitana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Audace Cerignola",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Siracusa",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Latina",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Monopoli",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Picerno",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Giugliano",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Latina",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Atalanta U23",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Crotone",
+   "away": "Picerno",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Audace Cerignola",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Casertana",
+   "away": "Casarano",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sorrento",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Catania",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Trapani",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Salernitana",
+   "away": "Cavese",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Team Altamura",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Foggia",
+   "away": "Crotone",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Giugliano",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Picerno",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cavese",
+   "away": "Trapani",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cosenza",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Benevento",
+   "away": "Team Altamura",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Siracusa",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Monopoli",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Casarano",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Potenza",
+   "away": "Latina",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Latina",
+   "away": "Giugliano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Sorrento",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Casarano",
+   "away": "Foggia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Crotone",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Casertana",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Team Altamura",
+   "away": "Picerno",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Audace Cerignola",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Catania",
+   "away": "Salernitana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Benevento",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Atalanta U23",
+   "away": "Trapani",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Foggia",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Siracusa",
+   "away": "Casarano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Atalanta U23",
+   "away": "Picerno",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cavese",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Salernitana",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Monopoli",
+   "away": "Giugliano",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Catania",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Trapani",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sorrento",
+   "away": "Latina",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Cosenza",
+   "away": "Potenza",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Casertana",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Picerno",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Casarano",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Team Altamura",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Audace Cerignola",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Latina",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Benevento",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Crotone",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Potenza",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Giugliano",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Cavese",
+   "away": "Potenza",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Trapani",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Cosenza",
+   "away": "Casarano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Atalanta U23",
+   "away": "Giugliano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Foggia",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Siracusa",
+   "away": "Latina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Monopoli",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sorrento",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Catania",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Salernitana",
+   "away": "Crotone",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Latina",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Casarano",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Crotone",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Picerno",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Team Altamura",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Benevento",
+   "away": "Monopoli",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Giugliano",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Potenza",
+   "away": "Trapani",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Foggia",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Audace Cerignola",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Monopoli",
+   "away": "Picerno",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Siracusa",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Sorrento",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Giugliano",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Trapani",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Salernitana",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Catania",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cosenza",
+   "away": "Benevento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cavese",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Picerno",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Casertana",
+   "away": "Cavese",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Crotone",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Team Altamura",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Latina",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Potenza",
+   "away": "Casarano",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Trapani",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Atalanta U23",
+   "away": "Siracusa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Foggia",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Benevento",
+   "away": "Salernitana",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Casertana",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Catania",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Sorrento",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Siracusa",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Giugliano",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Casarano",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Cavese",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Salernitana",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Monopoli",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Cosenza",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Audace Cerignola",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Picerno",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Trapani",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Cavese",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Team Altamura",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Casertana",
+   "away": "Latina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Atalanta U23",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Potenza",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Benevento",
+   "away": "Giugliano",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Foggia",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Crotone",
+   "away": "Casarano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Audace Cerignola",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Cosenza",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Giugliano",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Salernitana",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Sorrento",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Monopoli",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Latina",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Casarano",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Catania",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Siracusa",
+   "away": "Trapani",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Picerno",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Cavese",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Trapani",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Foggia",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Potenza",
+   "away": "Giugliano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Siracusa",
+   "away": "Salernitana",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Atalanta U23",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Cosenza",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Team Altamura",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Benevento",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Audace Cerignola",
+   "away": "Potenza",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Crotone",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Sorrento",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Latina",
+   "away": "Trapani",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Casarano",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Catania",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Monopoli",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Casertana",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Salernitana",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Giugliano",
+   "away": "Picerno",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Cavese",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Benevento",
+   "away": "Casarano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Siracusa",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Trapani",
+   "away": "Sorrento",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Atalanta U23",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Monopoli",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Potenza",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Foggia",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Picerno",
+   "away": "Latina",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Cosenza",
+   "away": "Crotone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Giugliano",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Latina",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Crotone",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Casarano",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Benevento",
+   "away": "Siracusa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Sorrento",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Casertana",
+   "away": "Trapani",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Audace Cerignola",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Team Altamura",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Catania",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cavese",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sorrento",
+   "away": "Catania",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Picerno",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Cosenza",
+   "away": "Casertana",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Siracusa",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Atalanta U23",
+   "away": "Benevento",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Monopoli",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Foggia",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Trapani",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Salernitana",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Latina",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Benevento",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Team Altamura",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Audace Cerignola",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Casarano",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Giugliano",
+   "away": "Cosenza",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Crotone",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Potenza",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Casertana",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Team Altamura",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Sorrento",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Trapani",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Cavese",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Catania",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Foggia",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Salernitana",
+   "away": "Casarano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Cosenza",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Casertana",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Atalanta U23",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Siracusa",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Giugliano",
+   "away": "Trapani",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Casarano",
+   "away": "Casertana",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Foggia",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Benevento",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cosenza",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Picerno",
+   "away": "Crotone",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cavese",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Monopoli",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Potenza",
+   "away": "Team Altamura",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Catania",
+   "away": "Trapani",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Audace Cerignola",
+   "away": "Casarano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Trapani",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Latina",
+   "away": "Potenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Casertana",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Sorrento",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Crotone",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Salernitana",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Atalanta U23",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Catania",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Team Altamura",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Trapani",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Foggia",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Picerno",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Cavese",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Potenza",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Salernitana",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Giugliano",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Monopoli",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cosenza",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Siracusa",
+   "away": "Casertana",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Audace Cerignola",
+   "away": "Trapani",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Benevento",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Latina",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Potenza",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Casertana",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Casarano",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Crotone",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Team Altamura",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Picerno",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Giugliano",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sorrento",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Cosenza",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Siracusa",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Foggia",
+   "away": "Potenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Cavese",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Salernitana",
+   "away": "Latina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Trapani",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Monopoli",
+   "away": "Casarano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Catania",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Atalanta U23",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Potenza",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Giugliano",
+   "away": "Atalanta U23",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Casarano",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Latina",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Picerno",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Crotone",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Benevento",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Casertana",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Audace Cerignola",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Team Altamura",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Atalanta U23",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Audace Cerignola",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Siracusa",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Cosenza",
+   "away": "Latina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sorrento",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Trapani",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Cavese",
+   "away": "Foggia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Catania",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Salernitana",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Monopoli",
+   "away": "Benevento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Potenza",
+   "away": "Salernitana",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Latina",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Crotone",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Picerno",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Team Altamura",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Benevento",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Foggia",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Casarano",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Casertana",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Siracusa",
+   "away": "Atalanta U23",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Monopoli",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cavese",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cosenza",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Catania",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Salernitana",
+   "away": "Benevento",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Audace Cerignola",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sorrento",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Giugliano",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Casarano",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Atalanta U23",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Latina",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Trapani",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Atalanta U23",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Team Altamura",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Foggia",
+   "away": "Siracusa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Potenza",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Casertana",
+   "away": "Audace Cerignola",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Picerno",
+   "away": "Cosenza",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Benevento",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Crotone",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Cosenza",
+   "away": "Trapani",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Giugliano",
+   "away": "Benevento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Latina",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Salernitana",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Audace Cerignola",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Siracusa",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Sorrento",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Monopoli",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Catania",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Casarano",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Potenza",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Trapani",
+   "away": "Siracusa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Casertana",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Atalanta U23",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Foggia",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Cavese",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Picerno",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Benevento",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Crotone",
+   "away": "Latina",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Team Altamura",
+   "away": "Casarano",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Bari",
+   "away": "Cavese",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Potenza",
+   "away": "Casarano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Giugliano",
+   "away": "Scafatese",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Casertana",
+   "away": "Barletta",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Audace Cerignola",
+   "away": "Cosenza",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Catania",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Picerno",
+   "away": "Savoia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Crotone",
+   "away": "Foggia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Salernitana",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Team Altamura",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Cavese",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Casarano",
+   "away": "Giugliano",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Barletta",
+   "away": "Bari",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Scafatese",
+   "away": "Picerno",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Foggia",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Sorrento",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Savoia",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Cosenza",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Monopoli",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Inter Milan U23",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Crotone",
+   "away": "Barletta",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Bari",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Potenza",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Giugliano",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Salernitana",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Foggia",
+   "away": "Audace Cerignola",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Casertana",
+   "away": "Scafatese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Team Altamura",
+   "away": "Savoia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Catania",
+   "away": "Cosenza",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Picerno",
+   "away": "Inter Milan U23",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Salernitana",
+   "away": "Potenza",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Audace Cerignola",
+   "away": "Giugliano",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Casarano",
+   "away": "Barletta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Team Altamura",
+   "away": "Bari",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Catania",
+   "away": "Scafatese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Sorrento",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Savoia",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Cosenza",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Monopoli",
+   "away": "Foggia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Inter Milan U23",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Crotone",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Bari",
+   "away": "Potenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Foggia",
+   "away": "Savoia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Casertana",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Picerno",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Cavese",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Casarano",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Giugliano",
+   "away": "Cosenza",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Barletta",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Scafatese",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Salernitana",
+   "away": "Giugliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Catania",
+   "away": "Barletta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sorrento",
+   "away": "Bari",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Audace Cerignola",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Team Altamura",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Savoia",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Cosenza",
+   "away": "Scafatese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Potenza",
+   "away": "Cavese",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Monopoli",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Inter Milan U23",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Crotone",
+   "away": "Salernitana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Bari",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Picerno",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cavese",
+   "away": "Savoia",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Foggia",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Casertana",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Casarano",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Barletta",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Scafatese",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Catania",
+   "away": "Crotone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Cavese",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Sorrento",
+   "away": "Casarano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Giugliano",
+   "away": "Barletta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Monopoli",
+   "away": "Savoia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Salernitana",
+   "away": "Bari",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Potenza",
+   "away": "Picerno",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Audace Cerignola",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Cosenza",
+   "away": "Foggia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Crotone",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Bari",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Casertana",
+   "away": "Monopoli",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Savoia",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Foggia",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Casarano",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Team Altamura",
+   "away": "Catania",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Scafatese",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Picerno",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Barletta",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Giugliano",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Salernitana",
+   "away": "Scafatese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Potenza",
+   "away": "Catania",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Inter Milan U23",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Bari",
+   "away": "Crotone",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cavese",
+   "away": "Casarano",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sorrento",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Audace Cerignola",
+   "away": "Savoia",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cosenza",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Barletta",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Giugliano",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Casertana",
+   "away": "Bari",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Team Altamura",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Savoia",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Scafatese",
+   "away": "Barletta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Inter Milan U23",
+   "away": "Sorrento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Foggia",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Catania",
+   "away": "Giugliano",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Monopoli",
+   "away": "Audace Cerignola",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Crotone",
+   "away": "Casarano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Picerno",
+   "away": "Salernitana",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Inter Milan U23",
+   "away": "Scafatese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Bari",
+   "away": "Scafatese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Cavese",
+   "away": "Picerno",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Sorrento",
+   "away": "Team Altamura",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Audace Cerignola",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Giugliano",
+   "away": "Casertana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Barletta",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Salernitana",
+   "away": "Savoia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Potenza",
+   "away": "Crotone",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cosenza",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Casarano",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Crotone",
+   "away": "Giugliano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Casertana",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Scafatese",
+   "away": "Audace Cerignola",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Inter Milan U23",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Catania",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Savoia",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Monopoli",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Foggia",
+   "away": "Barletta",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Picerno",
+   "away": "Bari",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Team Altamura",
+   "away": "Cavese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Bari",
+   "away": "Foggia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Casarano",
+   "away": "Picerno",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Salernitana",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Potenza",
+   "away": "Scafatese",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Cavese",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Giugliano",
+   "away": "Savoia",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Cosenza",
+   "away": "Casertana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Barletta",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-16",
+   "home": "Sorrento",
+   "away": "Monopoli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Casertana",
+   "away": "Salernitana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Crotone",
+   "away": "Cosenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Audace Cerignola",
+   "away": "Barletta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Savoia",
+   "away": "Sorrento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Monopoli",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Inter Milan U23",
+   "away": "Potenza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Catania",
+   "away": "Bari",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Picerno",
+   "away": "Giugliano",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Team Altamura",
+   "away": "Casarano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Scafatese",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Audace Cerignola",
+   "away": "Inter Milan U23",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Foggia",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Cavese",
+   "away": "Scafatese",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Salernitana",
+   "away": "Monopoli",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Sorrento",
+   "away": "Cosenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Giugliano",
+   "away": "Team Altamura",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Crotone",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Bari",
+   "away": "Savoia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Potenza",
+   "away": "Audace Cerignola",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Casarano",
+   "away": "Catania",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Barletta",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Audace Cerignola",
+   "away": "Sorrento",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Casertana",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Team Altamura",
+   "away": "Crotone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Savoia",
+   "away": "Barletta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Inter Milan U23",
+   "away": "Bari",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Catania",
+   "away": "Cavese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Picerno",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Cosenza",
+   "away": "Salernitana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Scafatese",
+   "away": "Casarano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Monopoli",
+   "away": "Giugliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Crotone",
+   "away": "Scafatese",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Salernitana",
+   "away": "Audace Cerignola",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Foggia",
+   "away": "Team Altamura",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Picerno",
+   "away": "Casertana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cavese",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Casarano",
+   "away": "Cosenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Bari",
+   "away": "Monopoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Potenza",
+   "away": "Giugliano",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Savoia",
+   "away": "Catania",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Barletta",
+   "away": "Sorrento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Team Altamura",
+   "away": "Salernitana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Monopoli",
+   "away": "Picerno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Scafatese",
+   "away": "Savoia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Casertana",
+   "away": "Crotone",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sorrento",
+   "away": "Potenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Audace Cerignola",
+   "away": "Bari",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Cosenza",
+   "away": "Barletta",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Catania",
+   "away": "Foggia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Giugliano",
+   "away": "Cavese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Inter Milan U23",
+   "away": "Casarano",
+   "hg": 4,
+   "ag": 0
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2555177",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Sorrento",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555179",
+   "t": "2027-01-02T16:30:00Z",
+   "home": "Savoia",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555180",
+   "t": "2027-01-02T16:30:00Z",
+   "home": "Cosenza",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555181",
+   "t": "2027-01-02T16:30:00Z",
+   "home": "Monopoli",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555175",
+   "t": "2027-01-03T11:30:00Z",
+   "home": "Foggia",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555176",
+   "t": "2027-01-03T11:30:00Z",
+   "home": "Cavese",
+   "away": "Bari"
+  },
+  {
+   "id": "2555184",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Catania"
+  },
+  {
+   "id": "2555178",
+   "t": "2027-01-04T19:30:00Z",
+   "home": "Casarano",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555182",
+   "t": "2027-01-04T19:30:00Z",
+   "home": "Barletta",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555183",
+   "t": "2027-01-04T19:30:00Z",
+   "home": "Scafatese",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555185",
+   "t": "2027-01-08T19:30:00Z",
+   "home": "Crotone",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555191",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Potenza",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555193",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Team Altamura",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555186",
+   "t": "2027-01-10T16:00:00Z",
+   "home": "Bari",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555188",
+   "t": "2027-01-10T16:30:00Z",
+   "home": "Casertana",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555189",
+   "t": "2027-01-10T11:30:00Z",
+   "home": "Catania",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555190",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Picerno",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555194",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Giugliano",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555187",
+   "t": "2027-01-11T19:45:00Z",
+   "home": "Salernitana",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555192",
+   "t": "2027-01-11T19:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555203",
+   "t": "2027-01-15T19:30:00Z",
+   "home": "Scafatese",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555196",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Sorrento",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555198",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Casarano",
+   "away": "Bari"
+  },
+  {
+   "id": "2555202",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Barletta",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555195",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Cavese",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555197",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555199",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Savoia",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555200",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Cosenza",
+   "away": "Catania"
+  },
+  {
+   "id": "2555204",
+   "t": "2027-01-17T11:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555201",
+   "t": "2027-01-18T19:45:00Z",
+   "home": "Monopoli",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555213",
+   "t": "2027-01-22T19:30:00Z",
+   "home": "Barletta",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555205",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Crotone",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555206",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Bari",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555210",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Potenza",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555212",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Giugliano",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555207",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Foggia",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555208",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "Casertana",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555209",
+   "t": "2027-01-24T11:30:00Z",
+   "home": "Picerno",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555211",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Cavese",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555214",
+   "t": "2027-01-24T11:30:00Z",
+   "home": "Scafatese",
+   "away": "Catania"
+  },
+  {
+   "id": "2555219",
+   "t": "2027-01-29T19:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555216",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Catania",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555218",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Sorrento",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555222",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Cosenza",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555224",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555215",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Salernitana",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555217",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Potenza",
+   "away": "Bari"
+  },
+  {
+   "id": "2555220",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Team Altamura",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555221",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Savoia",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555223",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Monopoli",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555228",
+   "t": "2027-02-06T19:30:00Z",
+   "home": "Casertana",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555230",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Cavese",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555231",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Casarano",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555233",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "Barletta",
+   "away": "Catania"
+  },
+  {
+   "id": "2555225",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Crotone",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555226",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Bari",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555227",
+   "t": "2027-02-07T11:30:00Z",
+   "home": "Foggia",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555229",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Picerno",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555232",
+   "t": "2027-02-07T16:30:00Z",
+   "home": "Giugliano",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555234",
+   "t": "2027-02-07T16:30:00Z",
+   "home": "Scafatese",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555235",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Salernitana",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555236",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Catania",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555237",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Potenza",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555238",
+   "t": "2027-02-10T17:00:00Z",
+   "home": "Sorrento",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555239",
+   "t": "2027-02-10T17:00:00Z",
+   "home": "Audace Cerignola",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555240",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Team Altamura",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555241",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Savoia",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555242",
+   "t": "2027-02-10T17:00:00Z",
+   "home": "Cosenza",
+   "away": "Bari"
+  },
+  {
+   "id": "2555243",
+   "t": "2027-02-10T19:30:00Z",
+   "home": "Monopoli",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555244",
+   "t": "2027-02-10T17:00:00Z",
+   "home": "Inter Milan U23",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555245",
+   "t": "2027-02-14T11:30:00Z",
+   "home": "Crotone",
+   "away": "Catania"
+  },
+  {
+   "id": "2555246",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Bari",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555247",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Foggia",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555248",
+   "t": "2027-02-14T16:30:00Z",
+   "home": "Casertana",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555250",
+   "t": "2027-02-14T11:30:00Z",
+   "home": "Casarano",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555252",
+   "t": "2027-02-14T16:30:00Z",
+   "home": "Savoia",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555253",
+   "t": "2027-02-14T11:30:00Z",
+   "home": "Barletta",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555254",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Scafatese",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555249",
+   "t": "2027-02-15T19:45:00Z",
+   "home": "Picerno",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555251",
+   "t": "2027-02-15T19:30:00Z",
+   "home": "Team Altamura",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555259",
+   "t": "2027-02-20T16:30:00Z",
+   "home": "Sorrento",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555260",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555255",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Salernitana",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555256",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Catania",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555257",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Potenza",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555258",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Cavese",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555261",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Giugliano",
+   "away": "Bari"
+  },
+  {
+   "id": "2555263",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Monopoli",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555264",
+   "t": "2027-02-21T11:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555262",
+   "t": "2027-02-22T19:30:00Z",
+   "home": "Cosenza",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555265",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Crotone",
+   "away": "Bari"
+  },
+  {
+   "id": "2555266",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Foggia",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555267",
+   "t": "2027-02-28T19:30:00Z",
+   "home": "Casertana",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555268",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Catania",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555269",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Picerno",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555270",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Casarano",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555271",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Team Altamura",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555272",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Savoia",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555273",
+   "t": "2027-02-28T11:30:00Z",
+   "home": "Monopoli",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555274",
+   "t": "2027-02-28T19:30:00Z",
+   "home": "Scafatese",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555275",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Bari",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555276",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Salernitana",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555277",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Potenza",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555278",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Cavese",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555279",
+   "t": "2027-03-04T17:00:00Z",
+   "home": "Sorrento",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555280",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555281",
+   "t": "2027-03-04T17:00:00Z",
+   "home": "Casarano",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555282",
+   "t": "2027-03-04T17:00:00Z",
+   "home": "Giugliano",
+   "away": "Catania"
+  },
+  {
+   "id": "2555283",
+   "t": "2027-03-04T17:00:00Z",
+   "home": "Cosenza",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555284",
+   "t": "2027-03-04T19:30:00Z",
+   "home": "Barletta",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555288",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Catania",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555289",
+   "t": "2027-03-07T16:30:00Z",
+   "home": "Picerno",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555290",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Team Altamura",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555291",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Savoia",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555292",
+   "t": "2027-03-07T16:30:00Z",
+   "home": "Monopoli",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555294",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555285",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Crotone",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555286",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Foggia",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555287",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Casertana",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555293",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Scafatese",
+   "away": "Bari"
+  },
+  {
+   "id": "2555295",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Bari",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555296",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Salernitana",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555297",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Potenza",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555298",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Cavese",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555299",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Sorrento",
+   "away": "Catania"
+  },
+  {
+   "id": "2555300",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Audace Cerignola",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555301",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Casarano",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555302",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Giugliano",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555303",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Cosenza",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555304",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Barletta",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555305",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Crotone",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555306",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Foggia",
+   "away": "Bari"
+  },
+  {
+   "id": "2555307",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Casertana",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555308",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Catania",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555309",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Picerno",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555310",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Team Altamura",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555311",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Savoia",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555312",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Monopoli",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555313",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Scafatese",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555314",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Inter Milan U23",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555315",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Bari",
+   "away": "Catania"
+  },
+  {
+   "id": "2555316",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Salernitana",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555317",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Foggia",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555318",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Potenza",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555319",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Cavese",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555320",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Sorrento",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555321",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Casarano",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555322",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Giugliano",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555323",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Cosenza",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555324",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Barletta",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555325",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Casertana",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555326",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Catania",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555327",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Picerno",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555328",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Audace Cerignola",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555329",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Team Altamura",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555330",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Savoia",
+   "away": "Bari"
+  },
+  {
+   "id": "2555331",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Cosenza",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555332",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Monopoli",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555333",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Scafatese",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555334",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Inter Milan U23",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555335",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Crotone",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555336",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Bari",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555337",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Salernitana",
+   "away": "Cosenza"
+  },
+  {
+   "id": "2555338",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Foggia",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555339",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Potenza",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555340",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Cavese",
+   "away": "Catania"
+  },
+  {
+   "id": "2555341",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Sorrento",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555342",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Casarano",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555343",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Giugliano",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555344",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Barletta",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555345",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Casertana",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555346",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Catania",
+   "away": "Savoia"
+  },
+  {
+   "id": "2555347",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Sorrento",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555348",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Audace Cerignola",
+   "away": "Salernitana"
+  },
+  {
+   "id": "2555349",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Team Altamura",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555350",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Giugliano",
+   "away": "Potenza"
+  },
+  {
+   "id": "2555351",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Cosenza",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555352",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Monopoli",
+   "away": "Bari"
+  },
+  {
+   "id": "2555353",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Scafatese",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555354",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Inter Milan U23",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555355",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Crotone",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555356",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Bari",
+   "away": "Audace Cerignola"
+  },
+  {
+   "id": "2555357",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Salernitana",
+   "away": "Team Altamura"
+  },
+  {
+   "id": "2555358",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Foggia",
+   "away": "Catania"
+  },
+  {
+   "id": "2555359",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Picerno",
+   "away": "Monopoli"
+  },
+  {
+   "id": "2555360",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Potenza",
+   "away": "Sorrento"
+  },
+  {
+   "id": "2555361",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Cavese",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555362",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Casarano",
+   "away": "Inter Milan U23"
+  },
+  {
+   "id": "2555363",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Savoia",
+   "away": "Scafatese"
+  },
+  {
+   "id": "2555364",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Barletta",
+   "away": "Cosenza"
+  }
+ ],
+ "tur": {
+  "sezon": 2026,
+  "son": 19,
+  "acik": [
+   20,
+   21,
+   22
+  ]
+ }
+}

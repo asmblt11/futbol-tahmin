@@ -10,6 +10,7 @@ export const LIGLER = {
   'super-lig': 'tur.1', 'premier-league': 'eng.1', 'la-liga': 'esp.1', 'serie-a': 'ita.1', 'bundesliga': 'ger.1',
   'eredivisie': 'ned.1', 'champions-league': 'uefa.champions', 'portekiz-premier': 'por.1', 'ingiltere-championship': 'eng.2',
   'tff-1-lig': 'tur.2', 'ingiltere-league-one': 'eng.3', 'ispanya-segunda': 'esp.2', 'belcika-pro-lig': 'bel.1',
+  'italya-serie-b': 'ita.2',
 };
 export const SON = 7;
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';

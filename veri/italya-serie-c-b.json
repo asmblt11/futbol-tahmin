@@ -1,0 +1,4993 @@
+{
+ "lig": "İtalya Serie C Grup B",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-22",
+   "home": "Arezzo",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Livorno",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Pineto",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Perugia",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Sambenedettese",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Torres",
+   "away": "Pontedera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Carpi",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Ascoli",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Rimini",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Ravenna",
+   "away": "Campobasso",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Vis Pesaro",
+   "away": "Rimini",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Pontedera",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Campobasso",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bra",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Juventus Next Gen",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Gubbio",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Pianese",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Ternana",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Forlì",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Guidonia Montecelio",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Gubbio",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Arezzo",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Ascoli",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Torres",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Carpi",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Sambenedettese",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Pineto",
+   "away": "Pontedera",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Ravenna",
+   "away": "Bra",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Rimini",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Livorno",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Forlì",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pontedera",
+   "away": "Rimini",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Campobasso",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pianese",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Guidonia Montecelio",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pianese",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Juventus Next Gen",
+   "away": "Arezzo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Perugia",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Bra",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Vis Pesaro",
+   "away": "Livorno",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Ternana",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Rimini",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Arezzo",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Pontedera",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Ravenna",
+   "away": "Perugia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vis Pesaro",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Torres",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Livorno",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Pineto",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Sambenedettese",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Gubbio",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Guidonia Montecelio",
+   "away": "Rimini",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Ternana",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Campobasso",
+   "away": "Gubbio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Forlì",
+   "away": "Vis Pesaro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Pianese",
+   "away": "Arezzo",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Juventus Next Gen",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Bra",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Perugia",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Carpi",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Ascoli",
+   "away": "Pineto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Torres",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Bra",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Livorno",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Sambenedettese",
+   "away": "Juventus Next Gen",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ravenna",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Pineto",
+   "away": "Rimini",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Arezzo",
+   "away": "Carpi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Pontedera",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Perugia",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Vis Pesaro",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Pianese",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Rimini",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Ascoli",
+   "away": "Bra",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Ternana",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Campobasso",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Torres",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Forlì",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Gubbio",
+   "away": "Pontedera",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Juventus Next Gen",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Carpi",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Arezzo",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Bra",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Forlì",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Guidonia Montecelio",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Pineto",
+   "away": "Livorno",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Perugia",
+   "away": "Rimini",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Ascoli",
+   "away": "Pontedera",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Vis Pesaro",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Sambenedettese",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Torres",
+   "away": "Forlì",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Gubbio",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Pianese",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Livorno",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Pineto",
+   "away": "Perugia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Ravenna",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Campobasso",
+   "away": "Ternana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Rimini",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Carpi",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Pontedera",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Juventus Next Gen",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Campobasso",
+   "away": "Rimini",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Juventus Next Gen",
+   "away": "Pontedera",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Carpi",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ternana",
+   "away": "Arezzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Guidonia Montecelio",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Forlì",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Bra",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Ascoli",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Pianese",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Perugia",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Arezzo",
+   "away": "Campobasso",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Pineto",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Rimini",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sambenedettese",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Pontedera",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Ravenna",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Livorno",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Gubbio",
+   "away": "Ternana",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Torres",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Vis Pesaro",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Campobasso",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Ascoli",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Bra",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Guidonia Montecelio",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Pianese",
+   "away": "Rimini",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Ravenna",
+   "away": "Torres",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Ternana",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Juventus Next Gen",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Carpi",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Perugia",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Arezzo",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Forlì",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Rimini",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Torres",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Vis Pesaro",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Sambenedettese",
+   "away": "Ternana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Pineto",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Pontedera",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Livorno",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Bra",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Pianese",
+   "away": "Forlì",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Carpi",
+   "away": "Rimini",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Ravenna",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Sambenedettese",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Guidonia Montecelio",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Ascoli",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Ternana",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Livorno",
+   "away": "Torres",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Perugia",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Gubbio",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Pineto",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Gubbio",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Forlì",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Arezzo",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Juventus Next Gen",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Pontedera",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Campobasso",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Ternana",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Vis Pesaro",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Bra",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Pianese",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Livorno",
+   "away": "Arezzo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Perugia",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Guidonia Montecelio",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Torres",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Ravenna",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Carpi",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Ascoli",
+   "away": "Forlì",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Juventus Next Gen",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Forlì",
+   "away": "Carpi",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Gubbio",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Campobasso",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Ternana",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Pontedera",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Guidonia Montecelio",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Vis Pesaro",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Arezzo",
+   "away": "Pineto",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Torres",
+   "away": "Arezzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Carpi",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Sambenedettese",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Pineto",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Livorno",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Perugia",
+   "away": "Forlì",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Pianese",
+   "away": "Ternana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Ascoli",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Bra",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Pontedera",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Forlì",
+   "away": "Arezzo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Vis Pesaro",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Juventus Next Gen",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Pianese",
+   "away": "Ascoli",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Bra",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Campobasso",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Guidonia Montecelio",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Ternana",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Ascoli",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Ravenna",
+   "away": "Forlì",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Torres",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Perugia",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Arezzo",
+   "away": "Pontedera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Carpi",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Pineto",
+   "away": "Guidonia Montecelio",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Livorno",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Sambenedettese",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Vis Pesaro",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Pianese",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Campobasso",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Guidonia Montecelio",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Juventus Next Gen",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Pontedera",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Bra",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Forlì",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Perugia",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Ravenna",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Sambenedettese",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Carpi",
+   "away": "Ternana",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Torres",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Livorno",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Gubbio",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Pineto",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Ascoli",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Arezzo",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Perugia",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Guidonia Montecelio",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Ascoli",
+   "away": "Livorno",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Carpi",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Campobasso",
+   "away": "Pontedera",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Bra",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Pianese",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Juventus Next Gen",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Ternana",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Ravenna",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Torres",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Pontedera",
+   "away": "Ternana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Arezzo",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Gubbio",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Vis Pesaro",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Pineto",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Livorno",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sambenedettese",
+   "away": "Perugia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Campobasso",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Ternana",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Carpi",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Gubbio",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Juventus Next Gen",
+   "away": "Sambenedettese",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Pianese",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Ascoli",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Guidonia Montecelio",
+   "away": "Bra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Forlì",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Bra",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Perugia",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Pontedera",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sambenedettese",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Livorno",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Guidonia Montecelio",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Ravenna",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Pineto",
+   "away": "Ternana",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Vis Pesaro",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Pianese",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Livorno",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Torres",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Gubbio",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Ravenna",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Carpi",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Pontedera",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Campobasso",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Ternana",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Perugia",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Sambenedettese",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ascoli",
+   "away": "Carpi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Forlì",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Guidonia Montecelio",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Arezzo",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Bra",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Ternana",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Vis Pesaro",
+   "away": "Pontedera",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Gubbio",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Livorno",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Torres",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Pontedera",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Vis Pesaro",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Ravenna",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Pineto",
+   "away": "Forlì",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Arezzo",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Sambenedettese",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Ternana",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Pianese",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Juventus Next Gen",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Carpi",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Guidonia Montecelio",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Forlì",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Campobasso",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Perugia",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Ascoli",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Torres",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Livorno",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sambenedettese",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Pontedera",
+   "away": "Guidonia Montecelio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Pineto",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Vis Pesaro",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Gubbio",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Forlì",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Arezzo",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Perugia",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Ternana",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Bra",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Guidonia Montecelio",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Campobasso",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Carpi",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Pianese",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ravenna",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Juventus Next Gen",
+   "away": "Gubbio",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Torres",
+   "away": "Livorno",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Gubbio",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Pontedera",
+   "away": "Bra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Campobasso",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Pineto",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Forlì",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Vis Pesaro",
+   "away": "Perugia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Arezzo",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Livorno",
+   "away": "Gubbio",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Carpi",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Perugia",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sambenedettese",
+   "away": "Arezzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ravenna",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Pianese",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Guidonia Montecelio",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Bra",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ascoli",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Juventus Next Gen",
+   "away": "Ternana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Campobasso",
+   "away": "Bra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Gubbio",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Pineto",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Forlì",
+   "away": "Ascoli",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Vis Pesaro",
+   "away": "Carpi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Juventus Next Gen",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Pontedera",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Ternana",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Arezzo",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Bra",
+   "away": "Ternana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Ascoli",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Perugia",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sambenedettese",
+   "away": "Pontedera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Torres",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Pineto",
+   "away": "Arezzo",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Ravenna",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Carpi",
+   "away": "Forlì",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Pianese",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Juventus Next Gen",
+   "away": "Bra",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Guidonia Montecelio",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Gubbio",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Campobasso",
+   "away": "Ascoli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Pontedera",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Forlì",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Arezzo",
+   "away": "Torres",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Ternana",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Vis Pesaro",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Vado",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Pescara",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Guidonia Montecelio",
+   "away": "Gubbio",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Perugia",
+   "away": "Ostiamare",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Latina",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sambenedettese",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Grosseto",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Campobasso",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Livorno",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Reggiana",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Pianese",
+   "away": "Vado",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Spezia",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Forlì",
+   "away": "Pescara",
+   "hg": 6,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Ravenna",
+   "away": "Latina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Pineto",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Ostiamare",
+   "away": "Grosseto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Torres",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Gubbio",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Vis Pesaro",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Atalanta U23",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Latina",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Guidonia Montecelio",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Vis Pesaro",
+   "away": "Ostiamare",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Campobasso",
+   "away": "Gubbio",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Perugia",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Pescara",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Livorno",
+   "away": "Atalanta U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Sambenedettese",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Reggiana",
+   "away": "Vado",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Grosseto",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Spezia",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Gubbio",
+   "away": "Latina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Guidonia Montecelio",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Forlì",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Pianese",
+   "away": "Grosseto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Vado",
+   "away": "Campobasso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Pineto",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Atalanta U23",
+   "away": "Pescara",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Ravenna",
+   "away": "Perugia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Torres",
+   "away": "Ostiamare",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Perugia",
+   "away": "Spezia",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Pescara",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Latina",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Livorno",
+   "away": "Vado",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Sambenedettese",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Vis Pesaro",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Grosseto",
+   "away": "Campobasso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Pineto",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Ostiamare",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Torres",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Forlì",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Gubbio",
+   "away": "Ostiamare",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Reggiana",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Vado",
+   "away": "Pescara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Grosseto",
+   "away": "Perugia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Campobasso",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Atalanta U23",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Spezia",
+   "away": "Vis Pesaro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Guidonia Montecelio",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Pianese",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Livorno",
+   "away": "Pianese",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Sambenedettese",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Pineto",
+   "away": "Grosseto",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Torres",
+   "away": "Vado",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Perugia",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Pescara",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Ravenna",
+   "away": "Gubbio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Vis Pesaro",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Ostiamare",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Gubbio",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Livorno",
+   "away": "Pescara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Vado",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Grosseto",
+   "away": "Sambenedettese",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Latina",
+   "away": "Ostiamare",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Reggiana",
+   "away": "Spezia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Guidonia Montecelio",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Pianese",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Campobasso",
+   "away": "Torres",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Spezia",
+   "away": "Gubbio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Vis Pesaro",
+   "away": "Grosseto",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Ostiamare",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Perugia",
+   "away": "Vado",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Sambenedettese",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Forlì",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Ravenna",
+   "away": "Campobasso",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Torres",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Pescara",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Latina",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Livorno",
+   "away": "Grosseto",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Reggiana",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Guidonia Montecelio",
+   "away": "Forlì",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Pianese",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Vado",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Pescara",
+   "away": "Ostiamare",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Latina",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Gubbio",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Ravenna",
+   "away": "Spezia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Campobasso",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Pineto",
+   "away": "Reggiana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Perugia",
+   "away": "Pescara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Pineto",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Ostiamare",
+   "away": "Vado",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Spezia",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sambenedettese",
+   "away": "Livorno",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Vis Pesaro",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Atalanta U23",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Forlì",
+   "away": "Pianese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Grosseto",
+   "away": "Reggiana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Torres",
+   "away": "Guidonia Montecelio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Atalanta U23",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Reggiana",
+   "away": "Sambenedettese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Pescara",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Guidonia Montecelio",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Vado",
+   "away": "Grosseto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Spezia",
+   "away": "Atalanta U23",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Latina",
+   "away": "Pianese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Gubbio",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Livorno",
+   "away": "Ostiamare",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Ravenna",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Campobasso",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Forlì",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Vado",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Ostiamare",
+   "away": "Spezia",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Atalanta U23",
+   "away": "Reggiana",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sambenedettese",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Pianese",
+   "away": "Perugia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Grosseto",
+   "away": "Pescara",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Campobasso",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Torres",
+   "away": "Latina",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Pineto",
+   "away": "Vis Pesaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Latina",
+   "away": "Campobasso",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Gubbio",
+   "away": "Grosseto",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Reggiana",
+   "away": "Livorno",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Vis Pesaro",
+   "away": "Pianese",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Spezia",
+   "away": "Vado",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Pescara",
+   "away": "Sambenedettese",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Guidonia Montecelio",
+   "away": "Ostiamare",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Ravenna",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-16",
+   "home": "Perugia",
+   "away": "Torres",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Vado",
+   "away": "Latina",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Campobasso",
+   "away": "Vis Pesaro",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Pineto",
+   "away": "Pescara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Ostiamare",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Livorno",
+   "away": "Ravenna",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sambenedettese",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Forlì",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Pianese",
+   "away": "Gubbio",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Torres",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Grosseto",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Atalanta U23",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Pescara",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Gubbio",
+   "away": "Vado",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Guidonia Montecelio",
+   "away": "Campobasso",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Spezia",
+   "away": "Pineto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Perugia",
+   "away": "Livorno",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Ravenna",
+   "away": "Torres",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Vis Pesaro",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Atalanta U23",
+   "away": "Forlì",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Latina",
+   "away": "Grosseto",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Reggiana",
+   "away": "Ostiamare",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Livorno",
+   "away": "Vis Pesaro",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Perugia",
+   "away": "Latina",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sambenedettese",
+   "away": "Ravenna",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Forlì",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Campobasso",
+   "away": "Pescara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Torres",
+   "away": "Gubbio",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Pianese",
+   "away": "Reggiana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Vado",
+   "away": "Guidonia Montecelio",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Grosseto",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Ostiamare",
+   "away": "Pineto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Forlì",
+   "away": "Perugia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Pineto",
+   "away": "Torres",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ostiamare",
+   "away": "Campobasso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Atalanta U23",
+   "away": "Pianese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Spezia",
+   "away": "Guidonia Montecelio",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Gubbio",
+   "away": "Sambenedettese",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Reggiana",
+   "away": "Pescara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Ravenna",
+   "away": "Grosseto",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Vis Pesaro",
+   "away": "Vado",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Latina",
+   "away": "Livorno",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Sambenedettese",
+   "away": "Ostiamare",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Grosseto",
+   "away": "Forlì",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Pescara",
+   "away": "Latina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Livorno",
+   "away": "Gubbio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Pianese",
+   "away": "Spezia",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Vado",
+   "away": "Pineto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Campobasso",
+   "away": "Reggiana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Torres",
+   "away": "Vis Pesaro",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Perugia",
+   "away": "Atalanta U23",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Guidonia Montecelio",
+   "away": "Ravenna",
+   "hg": 2,
+   "ag": 2
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2556567",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Spezia",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556569",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Forlì",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556572",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Pianese",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556573",
+   "t": "2027-01-02T16:30:00Z",
+   "home": "Pineto",
+   "away": "Latina"
+  },
+  {
+   "id": "2556575",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Torres",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556568",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "Gubbio",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556570",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Ravenna",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556576",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Vado"
+  },
+  {
+   "id": "2556571",
+   "t": "2027-01-04T19:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556574",
+   "t": "2027-01-04T19:30:00Z",
+   "home": "Ostiamare",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556584",
+   "t": "2027-01-09T16:30:00Z",
+   "home": "Vado",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556586",
+   "t": "2027-01-09T16:30:00Z",
+   "home": "Campobasso",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556577",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Perugia",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556578",
+   "t": "2027-01-10T16:30:00Z",
+   "home": "Pescara",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556579",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Latina",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556580",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Livorno",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556581",
+   "t": "2027-01-10T11:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Torres"
+  },
+  {
+   "id": "2556582",
+   "t": "2027-01-10T16:30:00Z",
+   "home": "Reggiana",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556583",
+   "t": "2027-01-10T13:30:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556585",
+   "t": "2027-01-11T19:30:00Z",
+   "home": "Grosseto",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556592",
+   "t": "2027-01-15T19:30:00Z",
+   "home": "Vado",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556590",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Ravenna",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556591",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Pianese",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556593",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Pineto",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556594",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Ostiamare",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556596",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556587",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Spezia",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556588",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Gubbio",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556589",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Forlì",
+   "away": "Latina"
+  },
+  {
+   "id": "2556595",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Torres",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556601",
+   "t": "2027-01-22T19:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556599",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Latina",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556600",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Livorno",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556603",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556605",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Campobasso",
+   "away": "Vado"
+  },
+  {
+   "id": "2556597",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Perugia",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556598",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "Pescara",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556602",
+   "t": "2027-01-24T11:30:00Z",
+   "home": "Reggiana",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556604",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Grosseto",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556606",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "Ostiamare",
+   "away": "Torres"
+  },
+  {
+   "id": "2556609",
+   "t": "2027-01-29T19:30:00Z",
+   "home": "Reggiana",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556610",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Latina"
+  },
+  {
+   "id": "2556611",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Forlì",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556613",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Pianese",
+   "away": "Torres"
+  },
+  {
+   "id": "2556614",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Vado",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556607",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Spezia",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556608",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Gubbio",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556612",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Ravenna",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556615",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Campobasso",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556616",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556617",
+   "t": "2027-02-07T17:15:00Z",
+   "home": "Perugia",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556618",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Pescara",
+   "away": "Vado"
+  },
+  {
+   "id": "2556619",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Latina",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556620",
+   "t": "2027-02-07T16:30:00Z",
+   "home": "Livorno",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556621",
+   "t": "2027-02-07T13:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556622",
+   "t": "2027-02-07T16:30:00Z",
+   "home": "Ravenna",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556623",
+   "t": "2027-02-07T11:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556624",
+   "t": "2027-02-07T19:30:00Z",
+   "home": "Pineto",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556625",
+   "t": "2027-02-07T16:30:00Z",
+   "home": "Ostiamare",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556626",
+   "t": "2027-02-07T11:30:00Z",
+   "home": "Torres",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556627",
+   "t": "2027-02-11T19:30:00Z",
+   "home": "Spezia",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556628",
+   "t": "2027-02-11T19:30:00Z",
+   "home": "Gubbio",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556629",
+   "t": "2027-02-11T19:30:00Z",
+   "home": "Reggiana",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556630",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556631",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Forlì",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556632",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Pianese",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556633",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Vado",
+   "away": "Torres"
+  },
+  {
+   "id": "2556634",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Grosseto",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556635",
+   "t": "2027-02-11T19:30:00Z",
+   "home": "Campobasso",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556636",
+   "t": "2027-02-11T17:00:00Z",
+   "home": "Atalanta U23",
+   "away": "Latina"
+  },
+  {
+   "id": "2556638",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Perugia",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556640",
+   "t": "2027-02-14T16:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556641",
+   "t": "2027-02-14T16:30:00Z",
+   "home": "Forlì",
+   "away": "Vado"
+  },
+  {
+   "id": "2556642",
+   "t": "2027-02-14T16:30:00Z",
+   "home": "Ravenna",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556643",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556646",
+   "t": "2027-02-14T13:30:00Z",
+   "home": "Torres",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556637",
+   "t": "2027-02-15T19:30:00Z",
+   "home": "Spezia",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556639",
+   "t": "2027-02-15T19:30:00Z",
+   "home": "Pescara",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556644",
+   "t": "2027-02-15T19:30:00Z",
+   "home": "Pineto",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556645",
+   "t": "2027-02-15T19:30:00Z",
+   "home": "Ostiamare",
+   "away": "Latina"
+  },
+  {
+   "id": "2556647",
+   "t": "2027-02-20T16:30:00Z",
+   "home": "Latina",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556648",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Gubbio",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556653",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Vado",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556655",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Campobasso",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556656",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Torres"
+  },
+  {
+   "id": "2556649",
+   "t": "2027-02-21T11:30:00Z",
+   "home": "Livorno",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556651",
+   "t": "2027-02-21T11:30:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556652",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Pianese",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556654",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Grosseto",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556650",
+   "t": "2027-02-22T19:30:00Z",
+   "home": "Reggiana",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556657",
+   "t": "2027-02-27T17:45:00Z",
+   "home": "Spezia",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556658",
+   "t": "2027-02-27T16:30:00Z",
+   "home": "Perugia",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556659",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Vado"
+  },
+  {
+   "id": "2556660",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Forlì",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556661",
+   "t": "2027-02-27T16:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Latina"
+  },
+  {
+   "id": "2556662",
+   "t": "2027-02-27T16:30:00Z",
+   "home": "Grosseto",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556663",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Pineto",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556664",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Ostiamare",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556665",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Torres",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556666",
+   "t": "2027-02-27T13:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556667",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Pescara",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556668",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Latina",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556669",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Gubbio",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556670",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Livorno",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556671",
+   "t": "2027-03-02T17:00:00Z",
+   "home": "Reggiana",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556672",
+   "t": "2027-03-02T17:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Torres"
+  },
+  {
+   "id": "2556673",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Ravenna",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556674",
+   "t": "2027-03-02T17:00:00Z",
+   "home": "Pianese",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556675",
+   "t": "2027-03-02T19:30:00Z",
+   "home": "Vado",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556676",
+   "t": "2027-03-02T17:00:00Z",
+   "home": "Campobasso",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556677",
+   "t": "2027-03-06T16:30:00Z",
+   "home": "Perugia",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556678",
+   "t": "2027-03-06T13:30:00Z",
+   "home": "Sambenedettese",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556679",
+   "t": "2027-03-06T16:30:00Z",
+   "home": "Forlì",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556680",
+   "t": "2027-03-06T16:30:00Z",
+   "home": "Vis Pesaro",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556681",
+   "t": "2027-03-06T16:30:00Z",
+   "home": "Pianese",
+   "away": "Latina"
+  },
+  {
+   "id": "2556682",
+   "t": "2027-03-06T13:30:00Z",
+   "home": "Grosseto",
+   "away": "Vado"
+  },
+  {
+   "id": "2556683",
+   "t": "2027-03-06T13:30:00Z",
+   "home": "Pineto",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556684",
+   "t": "2027-03-06T16:30:00Z",
+   "home": "Ostiamare",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556685",
+   "t": "2027-03-06T13:30:00Z",
+   "home": "Torres",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556686",
+   "t": "2027-03-06T13:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556687",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Spezia",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556688",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Perugia",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556689",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Pescara",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556690",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Latina",
+   "away": "Torres"
+  },
+  {
+   "id": "2556691",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Gubbio",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556692",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Livorno",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556693",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Reggiana",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556694",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556695",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Ravenna",
+   "away": "Vado"
+  },
+  {
+   "id": "2556696",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Vis Pesaro",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556697",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Livorno",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556698",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Sambenedettese",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556699",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Forlì",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556700",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Pianese",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556701",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Vado",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556702",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Grosseto",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556703",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Campobasso",
+   "away": "Latina"
+  },
+  {
+   "id": "2556704",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Pineto",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556705",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Ostiamare",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556706",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Torres",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556707",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Spezia",
+   "away": "Torres"
+  },
+  {
+   "id": "2556708",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Perugia",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556709",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Pescara",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556710",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Latina",
+   "away": "Vado"
+  },
+  {
+   "id": "2556711",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Gubbio",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556712",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Reggiana",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556713",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556714",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Ravenna",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556715",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Vis Pesaro",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556716",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Atalanta U23",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556717",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Livorno",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556718",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Sambenedettese",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556719",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Forlì",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556720",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Pianese",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556721",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Vado",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556722",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Grosseto",
+   "away": "Latina"
+  },
+  {
+   "id": "2556723",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Campobasso",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556724",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Pineto",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556725",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Ostiamare",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556726",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Torres",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556727",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Spezia",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556728",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Pescara",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556729",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Latina",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556730",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Gubbio",
+   "away": "Torres"
+  },
+  {
+   "id": "2556731",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Reggiana",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556732",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Vado"
+  },
+  {
+   "id": "2556733",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Ravenna",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556734",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Vis Pesaro",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556735",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Pineto",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556736",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Atalanta U23",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556737",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Perugia",
+   "away": "Forlì"
+  },
+  {
+   "id": "2556738",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Pescara",
+   "away": "Reggiana"
+  },
+  {
+   "id": "2556739",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Livorno",
+   "away": "Latina"
+  },
+  {
+   "id": "2556740",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Sambenedettese",
+   "away": "Gubbio"
+  },
+  {
+   "id": "2556741",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Spezia"
+  },
+  {
+   "id": "2556742",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Pianese",
+   "away": "Atalanta U23"
+  },
+  {
+   "id": "2556743",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Vado",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556744",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Grosseto",
+   "away": "Ravenna"
+  },
+  {
+   "id": "2556745",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Campobasso",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556746",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Torres",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556747",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Spezia",
+   "away": "Pianese"
+  },
+  {
+   "id": "2556748",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Latina",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556749",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Gubbio",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556750",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Reggiana",
+   "away": "Campobasso"
+  },
+  {
+   "id": "2556751",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Forlì",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556752",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Ravenna",
+   "away": "Guidonia Montecelio"
+  },
+  {
+   "id": "2556753",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Vis Pesaro",
+   "away": "Torres"
+  },
+  {
+   "id": "2556754",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Pineto",
+   "away": "Vado"
+  },
+  {
+   "id": "2556755",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Ostiamare",
+   "away": "Sambenedettese"
+  },
+  {
+   "id": "2556756",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Atalanta U23",
+   "away": "Perugia"
+  }
+ ],
+ "tur": {
+  "sezon": 2026,
+  "son": 19,
+  "acik": [
+   20,
+   21,
+   22
+  ]
+ }
+}

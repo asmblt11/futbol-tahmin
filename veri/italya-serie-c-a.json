@@ -1,0 +1,5147 @@
+{
+ "lig": "İtalya Serie C Grup A",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-23",
+   "home": "Alcione Milano",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Giana Erminio",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Lecco",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Union Brescia",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "AlbinoLeffe",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Pergolettese",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Virtus Verona",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Vicenza",
+   "away": "Lumezzane",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Pro Patria",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Novara",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Cittadella",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Pro Vercelli",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Triestina",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Renate",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Inter Milan U23",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Dolomiti Bellunesi",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Lumezzane",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Trento",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Arzignano Valchiampo",
+   "away": "Virtus Verona",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Ospitaletto",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Alcione Milano",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "AlbinoLeffe",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Pergolettese",
+   "away": "Cittadella",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Union Brescia",
+   "away": "Pro Vercelli",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Lecco",
+   "away": "Dolomiti Bellunesi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Novara",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Triestina",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Vicenza",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Giana Erminio",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Ospitaletto",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Arzignano Valchiampo",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Renate",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Dolomiti Bellunesi",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Lumezzane",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pro Vercelli",
+   "away": "Virtus Verona",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Trento",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Inter Milan U23",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Pro Patria",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Cittadella",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Virtus Verona",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Pergolettese",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Alcione Milano",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Vicenza",
+   "away": "Pro Patria",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Lecco",
+   "away": "Trento",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Novara",
+   "away": "Pro Vercelli",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Lumezzane",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Triestina",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Virtus Verona",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "AlbinoLeffe",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Union Brescia",
+   "away": "Giana Erminio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Renate",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Pro Patria",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Arzignano Valchiampo",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Giana Erminio",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Trento",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Cittadella",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Inter Milan U23",
+   "away": "Triestina",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Dolomiti Bellunesi",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Pro Vercelli",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Union Brescia",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Trento",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Triestina",
+   "away": "Renate",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "AlbinoLeffe",
+   "away": "Novara",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Virtus Verona",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Pergolettese",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Lecco",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Lumezzane",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Ospitaletto",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Cittadella",
+   "away": "Pro Patria",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Vicenza",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Renate",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Giana Erminio",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Virtus Verona",
+   "away": "Lecco",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Union Brescia",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Pro Patria",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Alcione Milano",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Inter Milan U23",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Novara",
+   "away": "Triestina",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Pro Vercelli",
+   "away": "Dolomiti Bellunesi",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Arzignano Valchiampo",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Giana Erminio",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Vicenza",
+   "away": "Virtus Verona",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Pergolettese",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cittadella",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "AlbinoLeffe",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Pro Patria",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Ospitaletto",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Trento",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Dolomiti Bellunesi",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Novara",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Alcione Milano",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Ospitaletto",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Renate",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Triestina",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Lumezzane",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Vicenza",
+   "away": "AlbinoLeffe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Virtus Verona",
+   "away": "Pro Patria",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Pro Vercelli",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Lecco",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Inter Milan U23",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Novara",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Arzignano Valchiampo",
+   "away": "Lumezzane",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Renate",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Union Brescia",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Giana Erminio",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Trento",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Pro Patria",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Pro Vercelli",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Dolomiti Bellunesi",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Inter Milan U23",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Pergolettese",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Virtus Verona",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Vicenza",
+   "away": "Giana Erminio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Triestina",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Cittadella",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Lecco",
+   "away": "Arzignano Valchiampo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Lumezzane",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Alcione Milano",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Ospitaletto",
+   "away": "Dolomiti Bellunesi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "AlbinoLeffe",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Pro Patria",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Renate",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Arzignano Valchiampo",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dolomiti Bellunesi",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Giana Erminio",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Novara",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Trento",
+   "away": "Ospitaletto",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Inter Milan U23",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Union Brescia",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Pro Vercelli",
+   "away": "Triestina",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Lumezzane",
+   "away": "Pro Vercelli",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Cittadella",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Triestina",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Lecco",
+   "away": "Pro Patria",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Vicenza",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Alcione Milano",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Ospitaletto",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "AlbinoLeffe",
+   "away": "Virtus Verona",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Pergolettese",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Pro Patria",
+   "away": "Pergolettese",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Arzignano Valchiampo",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Pro Vercelli",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Virtus Verona",
+   "away": "Triestina",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "AlbinoLeffe",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Lecco",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Novara",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Giana Erminio",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Union Brescia",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Trento",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Triestina",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Lumezzane",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Ospitaletto",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Renate",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Pergolettese",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Inter Milan U23",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Vicenza",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Dolomiti Bellunesi",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Alcione Milano",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Cittadella",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Dolomiti Bellunesi",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Trento",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Pro Vercelli",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Union Brescia",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Pro Patria",
+   "away": "Dolomiti Bellunesi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Arzignano Valchiampo",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Novara",
+   "away": "Vicenza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Giana Erminio",
+   "away": "Triestina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Lecco",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "AlbinoLeffe",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Virtus Verona",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Alcione Milano",
+   "away": "Virtus Verona",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Lumezzane",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Renate",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Ospitaletto",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Arzignano Valchiampo",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Cittadella",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Inter Milan U23",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Dolomiti Bellunesi",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Triestina",
+   "away": "AlbinoLeffe",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Pergolettese",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Trento",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "AlbinoLeffe",
+   "away": "Alcione Milano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Pro Patria",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Virtus Verona",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Novara",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Pro Vercelli",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Lecco",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Giana Erminio",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Vicenza",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Union Brescia",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Ospitaletto",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Cittadella",
+   "away": "Virtus Verona",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Trento",
+   "away": "Giana Erminio",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Pro Vercelli",
+   "away": "Pro Patria",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Renate",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Inter Milan U23",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Dolomiti Bellunesi",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Arzignano Valchiampo",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Lumezzane",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Triestina",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Vicenza",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Giana Erminio",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Pergolettese",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Pro Patria",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "AlbinoLeffe",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Union Brescia",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Virtus Verona",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Alcione Milano",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Novara",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Lecco",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Cittadella",
+   "away": "Pergolettese",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Ospitaletto",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Lumezzane",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dolomiti Bellunesi",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Trento",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Pro Patria",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Arzignano Valchiampo",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Renate",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Pro Vercelli",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Inter Milan U23",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Triestina",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Virtus Verona",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Union Brescia",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "AlbinoLeffe",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Giana Erminio",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Novara",
+   "away": "Pro Patria",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Alcione Milano",
+   "away": "Dolomiti Bellunesi",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Pergolettese",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Vicenza",
+   "away": "Cittadella",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Lecco",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Inter Milan U23",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Arzignano Valchiampo",
+   "away": "Triestina",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Trento",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dolomiti Bellunesi",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Ospitaletto",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Cittadella",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Pro Vercelli",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Pro Patria",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Giana Erminio",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Renate",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Novara",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Virtus Verona",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Lumezzane",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Pergolettese",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Alcione Milano",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Lecco",
+   "away": "Pro Vercelli",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "AlbinoLeffe",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Ospitaletto",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Vicenza",
+   "away": "Dolomiti Bellunesi",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Triestina",
+   "away": "Inter Milan U23",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Giana Erminio",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Alcione Milano",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Novara",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Inter Milan U23",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Pro Patria",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Union Brescia",
+   "away": "Virtus Verona",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Arzignano Valchiampo",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Pro Vercelli",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Renate",
+   "away": "Triestina",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Dolomiti Bellunesi",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Vicenza",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Trento",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "AlbinoLeffe",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Lecco",
+   "away": "Virtus Verona",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Lumezzane",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Dolomiti Bellunesi",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Triestina",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Cittadella",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Pergolettese",
+   "away": "Union Brescia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Ospitaletto",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Alcione Milano",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Triestina",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Renate",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Novara",
+   "away": "Giana Erminio",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Pro Vercelli",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Lecco",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Arzignano Valchiampo",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Union Brescia",
+   "away": "Pro Patria",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Lumezzane",
+   "away": "Dolomiti Bellunesi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Virtus Verona",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Arzignano Valchiampo",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Cittadella",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Giana Erminio",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Pergolettese",
+   "away": "Triestina",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Union Brescia",
+   "away": "Lecco",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "AlbinoLeffe",
+   "away": "Vicenza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Inter Milan U23",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Pro Patria",
+   "away": "Virtus Verona",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dolomiti Bellunesi",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Trento",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Ospitaletto",
+   "away": "Pro Patria",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Cittadella",
+   "away": "Inter Milan U23",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Triestina",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Lumezzane",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Pergolettese",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "AlbinoLeffe",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Virtus Verona",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Alcione Milano",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Lecco",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Vicenza",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Dolomiti Bellunesi",
+   "away": "Ospitaletto",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Novara",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Pro Patria",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Giana Erminio",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Pro Vercelli",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Union Brescia",
+   "away": "Triestina",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Renate",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Inter Milan U23",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Arzignano Valchiampo",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Trento",
+   "away": "Virtus Verona",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Alcione Milano",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Pergolettese",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "AlbinoLeffe",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Ospitaletto",
+   "away": "Trento",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Triestina",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Cittadella",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Virtus Verona",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Lumezzane",
+   "away": "Pro Patria",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Lecco",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Vicenza",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Virtus Verona",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Trento",
+   "away": "Triestina",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Pro Vercelli",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Giana Erminio",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Renate",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Union Brescia",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Arzignano Valchiampo",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Pro Patria",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Novara",
+   "away": "Alcione Milano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Inter Milan U23",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Renate",
+   "away": "Novara",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Lumezzane",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Triestina",
+   "away": "Virtus Verona",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Dolomiti Bellunesi",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Alcione Milano",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Ospitaletto",
+   "away": "Giana Erminio",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Pergolettese",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Vicenza",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Cittadella",
+   "away": "Lecco",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Lecco",
+   "away": "Vicenza",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Novara",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Arzignano Valchiampo",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Union Brescia",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Pro Vercelli",
+   "away": "Inter Milan U23",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Trento",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Virtus Verona",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Giana Erminio",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "AlbinoLeffe",
+   "away": "Pergolettese",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Pro Patria",
+   "away": "Triestina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Inter Milan U23",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Alcione Milano",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Vicenza",
+   "away": "Novara",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Lumezzane",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Triestina",
+   "away": "Giana Erminio",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Pergolettese",
+   "away": "Virtus Verona",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Ospitaletto",
+   "away": "AlbinoLeffe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Inter Milan U23",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Cittadella",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Dolomiti Bellunesi",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Renate",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Lecco",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "AlbinoLeffe",
+   "away": "Triestina",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Vicenza",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Pro Patria",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Giana Erminio",
+   "away": "Inter Milan U23",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Virtus Verona",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Pro Vercelli",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Novara",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Trento",
+   "away": "Renate",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Union Brescia",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Renate",
+   "away": "Pro Patria",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Dolomiti Bellunesi",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Alcione Milano",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Lumezzane",
+   "away": "Virtus Verona",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Ospitaletto",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Cittadella",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Triestina",
+   "away": "Vicenza",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Inter Milan U23",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Pergolettese",
+   "away": "Lecco",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Arzignano Valchiampo",
+   "away": "Pro Vercelli",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Alcione Milano",
+   "away": "Renate",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Union Brescia",
+   "away": "Carpi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Cittadella",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Giana Erminio",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Juventus Next Gen",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Lecco",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Ospitaletto",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Pro Vercelli",
+   "away": "Desenzano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Trento",
+   "away": "Treviso",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Folgore Caratese",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Lumezzane",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Arzignano Valchiampo",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Pergolettese",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Dolomiti Bellunesi",
+   "away": "Alcione Milano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Carpi",
+   "away": "Juventus Next Gen",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Novara",
+   "away": "Folgore Caratese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Renate",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "AlbinoLeffe",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Desenzano",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Treviso",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Cittadella",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Giana Erminio",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "AlbinoLeffe",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Juventus Next Gen",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Ospitaletto",
+   "away": "Arzignano Valchiampo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Union Brescia",
+   "away": "Desenzano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Pro Vercelli",
+   "away": "Folgore Caratese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Renate",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Trento",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Alcione Milano",
+   "away": "Treviso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Novara",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Lumezzane",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Arzignano Valchiampo",
+   "away": "Desenzano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Lecco",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Folgore Caratese",
+   "away": "Alcione Milano",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Trento",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Dolomiti Bellunesi",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Carpi",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Treviso",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Ospitaletto",
+   "away": "Juventus Next Gen",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Cittadella",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Pro Vercelli",
+   "away": "Alcione Milano",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Giana Erminio",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Renate",
+   "away": "Dolomiti Bellunesi",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "AlbinoLeffe",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Lumezzane",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Pergolettese",
+   "away": "Folgore Caratese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Desenzano",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Carpi",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Union Brescia",
+   "away": "Treviso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Novara",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Juventus Next Gen",
+   "away": "AlbinoLeffe",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Arzignano Valchiampo",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Lecco",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Folgore Caratese",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Alcione Milano",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Ospitaletto",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Trento",
+   "away": "Pro Vercelli",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Dolomiti Bellunesi",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Treviso",
+   "away": "Desenzano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cittadella",
+   "away": "Lecco",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Novara",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Giana Erminio",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Lumezzane",
+   "away": "Folgore Caratese",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Pergolettese",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Desenzano",
+   "away": "Juventus Next Gen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Renate",
+   "away": "Treviso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "AlbinoLeffe",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Carpi",
+   "away": "Arzignano Valchiampo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Union Brescia",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Cittadella",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Pro Vercelli",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Arzignano Valchiampo",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Folgore Caratese",
+   "away": "Desenzano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Ospitaletto",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Lecco",
+   "away": "Union Brescia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Dolomiti Bellunesi",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Alcione Milano",
+   "away": "Trento",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Treviso",
+   "away": "Giana Erminio",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Union Brescia",
+   "away": "Pro Vercelli",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Novara",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Lumezzane",
+   "away": "AlbinoLeffe",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Arzignano Valchiampo",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Pergolettese",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Desenzano",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Renate",
+   "away": "Giana Erminio",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Lecco",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Trento",
+   "away": "Folgore Caratese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Treviso",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Juventus Next Gen",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Pro Vercelli",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Folgore Caratese",
+   "away": "Treviso",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Carpi",
+   "away": "Lumezzane",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "AlbinoLeffe",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Alcione Milano",
+   "away": "Desenzano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Ospitaletto",
+   "away": "Pergolettese",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Cittadella",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Giana Erminio",
+   "away": "Union Brescia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Juventus Next Gen",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Dolomiti Bellunesi",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Alcione Milano",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Treviso",
+   "away": "Dolomiti Bellunesi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Union Brescia",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Pro Vercelli",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Renate",
+   "away": "AlbinoLeffe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Arzignano Valchiampo",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Lecco",
+   "away": "Folgore Caratese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Pergolettese",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Trento",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Desenzano",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "AlbinoLeffe",
+   "away": "Pergolettese",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Giana Erminio",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Ospitaletto",
+   "away": "Trento",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cittadella",
+   "away": "Treviso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lumezzane",
+   "away": "Arzignano Valchiampo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Folgore Caratese",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Dolomiti Bellunesi",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Carpi",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Novara",
+   "away": "Desenzano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Juventus Next Gen",
+   "away": "Pro Vercelli",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Alcione Milano",
+   "away": "Lumezzane",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Union Brescia",
+   "away": "Arzignano Valchiampo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Pro Vercelli",
+   "away": "Dolomiti Bellunesi",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Pergolettese",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Trento",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Giana Erminio",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Lecco",
+   "away": "Juventus Next Gen",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Folgore Caratese",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Desenzano",
+   "away": "Ospitaletto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Treviso",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Ospitaletto",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Renate",
+   "away": "Desenzano",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-14",
+   "home": "AlbinoLeffe",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Lumezzane",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Arzignano Valchiampo",
+   "away": "Alcione Milano",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Carpi",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Cittadella",
+   "away": "Folgore Caratese",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Novara",
+   "away": "Lecco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Juventus Next Gen",
+   "away": "Treviso",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Pergolettese",
+   "away": "Pro Vercelli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Trento",
+   "away": "Cittadella",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Giana Erminio",
+   "away": "Juventus Next Gen",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Folgore Caratese",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Treviso",
+   "away": "Pergolettese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Pro Vercelli",
+   "away": "Novara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Desenzano",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Dolomiti Bellunesi",
+   "away": "Carpi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Alcione Milano",
+   "away": "Ospitaletto",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Union Brescia",
+   "away": "Renate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Lecco",
+   "away": "Lumezzane",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Novara",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Lumezzane",
+   "away": "Desenzano",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Pergolettese",
+   "away": "Giana Erminio",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Carpi",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Ospitaletto",
+   "away": "Union Brescia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Cittadella",
+   "away": "Pro Vercelli",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Renate",
+   "away": "Folgore Caratese",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "AlbinoLeffe",
+   "away": "Treviso",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Juventus Next Gen",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Arzignano Valchiampo",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Pro Vercelli",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Desenzano",
+   "away": "Carpi",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Dolomiti Bellunesi",
+   "away": "Cittadella",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Giana Erminio",
+   "away": "Novara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Lecco",
+   "away": "Ospitaletto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Folgore Caratese",
+   "away": "AlbinoLeffe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Trento",
+   "away": "Renate",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Alcione Milano",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Treviso",
+   "away": "Arzignano Valchiampo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Union Brescia",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Renate",
+   "away": "Pro Vercelli",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "AlbinoLeffe",
+   "away": "Lecco",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Lumezzane",
+   "away": "Treviso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ospitaletto",
+   "away": "Giana Erminio",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Cittadella",
+   "away": "Alcione Milano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Novara",
+   "away": "Union Brescia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Juventus Next Gen",
+   "away": "Folgore Caratese",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Arzignano Valchiampo",
+   "away": "Dolomiti Bellunesi",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Pergolettese",
+   "away": "Desenzano",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Carpi",
+   "away": "Trento",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Trento",
+   "away": "Novara",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Alcione Milano",
+   "away": "Juventus Next Gen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Pro Vercelli",
+   "away": "AlbinoLeffe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Giana Erminio",
+   "away": "Arzignano Valchiampo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Lecco",
+   "away": "Renate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Folgore Caratese",
+   "away": "Ospitaletto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Desenzano",
+   "away": "Cittadella",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Dolomiti Bellunesi",
+   "away": "Pergolettese",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Treviso",
+   "away": "Carpi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Union Brescia",
+   "away": "Lumezzane",
+   "hg": 2,
+   "ag": 1
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2556985",
+   "t": "2027-01-02T13:30:00Z",
+   "home": "Novara",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2556986",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Renate",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2556987",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2556988",
+   "t": "2027-01-03T11:30:00Z",
+   "home": "Lumezzane",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2556989",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Lecco"
+  },
+  {
+   "id": "2556990",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Pergolettese",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2556991",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Desenzano",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2556992",
+   "t": "2027-01-03T13:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2556993",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Carpi",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2556994",
+   "t": "2027-01-03T16:30:00Z",
+   "home": "Treviso",
+   "away": "Trento"
+  },
+  {
+   "id": "2556995",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Cittadella",
+   "away": "Renate"
+  },
+  {
+   "id": "2556996",
+   "t": "2027-01-09T16:30:00Z",
+   "home": "Pro Vercelli",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2556997",
+   "t": "2027-01-09T16:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2556998",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Carpi"
+  },
+  {
+   "id": "2556999",
+   "t": "2027-01-09T16:30:00Z",
+   "home": "Lecco",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557000",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Novara"
+  },
+  {
+   "id": "2557001",
+   "t": "2027-01-09T13:30:00Z",
+   "home": "Trento",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557002",
+   "t": "2027-01-10T11:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557003",
+   "t": "2027-01-10T16:30:00Z",
+   "home": "Ospitaletto",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557004",
+   "t": "2027-01-10T16:30:00Z",
+   "home": "Union Brescia",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557005",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Novara",
+   "away": "Renate"
+  },
+  {
+   "id": "2557007",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557009",
+   "t": "2027-01-16T13:30:00Z",
+   "home": "Pergolettese",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557014",
+   "t": "2027-01-16T16:30:00Z",
+   "home": "Treviso",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557006",
+   "t": "2027-01-17T13:30:00Z",
+   "home": "Lumezzane",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557008",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Lecco",
+   "away": "Trento"
+  },
+  {
+   "id": "2557010",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557011",
+   "t": "2027-01-17T11:30:00Z",
+   "home": "Desenzano",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557012",
+   "t": "2027-01-17T11:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557013",
+   "t": "2027-01-17T16:30:00Z",
+   "home": "Carpi",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557015",
+   "t": "2027-01-23T13:30:00Z",
+   "home": "Cittadella",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557016",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Pro Vercelli",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557018",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Renate",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557023",
+   "t": "2027-01-23T16:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557017",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557019",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557020",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557021",
+   "t": "2027-01-24T13:30:00Z",
+   "home": "Pergolettese",
+   "away": "Novara"
+  },
+  {
+   "id": "2557022",
+   "t": "2027-01-24T16:30:00Z",
+   "home": "Desenzano",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557024",
+   "t": "2027-01-25T19:45:00Z",
+   "home": "Union Brescia",
+   "away": "Trento"
+  },
+  {
+   "id": "2557029",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557030",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Trento",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557031",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Renate"
+  },
+  {
+   "id": "2557032",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557025",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Novara",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557027",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557028",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Lecco",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557033",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Treviso",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557034",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Ospitaletto",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557026",
+   "t": "2027-02-01T19:45:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557035",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Cittadella",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557036",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "Pro Vercelli",
+   "away": "Trento"
+  },
+  {
+   "id": "2557037",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557038",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Renate",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557039",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557040",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "Lumezzane",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557041",
+   "t": "2027-02-06T19:30:00Z",
+   "home": "Pergolettese",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557042",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "Desenzano",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557043",
+   "t": "2027-02-06T13:30:00Z",
+   "home": "Carpi",
+   "away": "Novara"
+  },
+  {
+   "id": "2557044",
+   "t": "2027-02-06T16:30:00Z",
+   "home": "Union Brescia",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557045",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557046",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Trento",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557047",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557048",
+   "t": "2027-02-09T17:00:00Z",
+   "home": "Treviso",
+   "away": "Renate"
+  },
+  {
+   "id": "2557049",
+   "t": "2027-02-09T17:00:00Z",
+   "home": "Ospitaletto",
+   "away": "Novara"
+  },
+  {
+   "id": "2557050",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Pro Vercelli",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557051",
+   "t": "2027-02-09T17:00:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557052",
+   "t": "2027-02-09T17:00:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557053",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Lecco",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557054",
+   "t": "2027-02-09T19:30:00Z",
+   "home": "Alcione Milano",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557055",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Novara",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557056",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557057",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Renate",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557058",
+   "t": "2027-02-13T16:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557059",
+   "t": "2027-02-13T16:30:00Z",
+   "home": "Lumezzane",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557060",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Pergolettese",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557061",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Trento",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557062",
+   "t": "2027-02-13T16:30:00Z",
+   "home": "Desenzano",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557063",
+   "t": "2027-02-13T16:30:00Z",
+   "home": "Carpi",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557064",
+   "t": "2027-02-13T13:30:00Z",
+   "home": "Union Brescia",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557074",
+   "t": "2027-02-19T19:30:00Z",
+   "home": "Ospitaletto",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557068",
+   "t": "2027-02-20T16:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557069",
+   "t": "2027-02-20T16:30:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557071",
+   "t": "2027-02-20T13:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557067",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Renate"
+  },
+  {
+   "id": "2557070",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Trento"
+  },
+  {
+   "id": "2557072",
+   "t": "2027-02-21T16:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557073",
+   "t": "2027-02-21T13:30:00Z",
+   "home": "Carpi",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557065",
+   "t": "2027-02-22T19:30:00Z",
+   "home": "Cittadella",
+   "away": "Novara"
+  },
+  {
+   "id": "2557066",
+   "t": "2027-02-22T19:45:00Z",
+   "home": "Pro Vercelli",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557075",
+   "t": "2027-02-27T19:30:00Z",
+   "home": "Novara",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557078",
+   "t": "2027-02-27T16:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557084",
+   "t": "2027-02-27T16:30:00Z",
+   "home": "Union Brescia",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557076",
+   "t": "2027-02-28T11:30:00Z",
+   "home": "Renate",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557077",
+   "t": "2027-02-28T11:30:00Z",
+   "home": "Lumezzane",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557079",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Lecco",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557080",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Pergolettese",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557081",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Trento",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557082",
+   "t": "2027-02-28T16:30:00Z",
+   "home": "Desenzano",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557083",
+   "t": "2027-02-28T13:30:00Z",
+   "home": "Treviso",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557085",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Cittadella",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557086",
+   "t": "2027-03-03T17:00:00Z",
+   "home": "Novara",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557087",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Giana Erminio",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557088",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Renate"
+  },
+  {
+   "id": "2557089",
+   "t": "2027-03-03T17:00:00Z",
+   "home": "Lumezzane",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557090",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Trento"
+  },
+  {
+   "id": "2557091",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557092",
+   "t": "2027-03-03T17:00:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557093",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Carpi",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557094",
+   "t": "2027-03-03T19:30:00Z",
+   "home": "Ospitaletto",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557096",
+   "t": "2027-03-07T16:30:00Z",
+   "home": "Renate",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557097",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557098",
+   "t": "2027-03-07T13:30:00Z",
+   "home": "Lecco",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557100",
+   "t": "2027-03-07T11:30:00Z",
+   "home": "Trento",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557101",
+   "t": "2027-03-07T16:30:00Z",
+   "home": "Desenzano",
+   "away": "Novara"
+  },
+  {
+   "id": "2557102",
+   "t": "2027-03-07T16:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557103",
+   "t": "2027-03-07T11:30:00Z",
+   "home": "Treviso",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557104",
+   "t": "2027-03-07T11:30:00Z",
+   "home": "Union Brescia",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557095",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Pro Vercelli",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557099",
+   "t": "2027-03-08T19:30:00Z",
+   "home": "Pergolettese",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557105",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Cittadella",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557106",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Novara",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557107",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Renate",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557108",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Trento"
+  },
+  {
+   "id": "2557109",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Lumezzane",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557110",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557111",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557112",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557113",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Carpi",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557114",
+   "t": "2027-03-14T14:00:00Z",
+   "home": "Ospitaletto",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557115",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Pro Vercelli",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557116",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Giana Erminio",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557117",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Lecco",
+   "away": "Novara"
+  },
+  {
+   "id": "2557118",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Folgore Caratese",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557119",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Trento",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557120",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Desenzano",
+   "away": "Renate"
+  },
+  {
+   "id": "2557121",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557122",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Alcione Milano",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557123",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Treviso",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557124",
+   "t": "2027-03-21T14:00:00Z",
+   "home": "Union Brescia",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557125",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Cittadella",
+   "away": "Trento"
+  },
+  {
+   "id": "2557126",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Novara",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557127",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Renate",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557128",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557129",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Lumezzane",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557130",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557131",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557132",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Pergolettese",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557133",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Carpi",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557134",
+   "t": "2027-03-27T14:00:00Z",
+   "home": "Ospitaletto",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557135",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Pro Vercelli",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557136",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Giana Erminio",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557137",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Lecco",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557138",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Folgore Caratese",
+   "away": "Renate"
+  },
+  {
+   "id": "2557139",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Trento",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557140",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Desenzano",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557141",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557142",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Alcione Milano",
+   "away": "Novara"
+  },
+  {
+   "id": "2557143",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Treviso",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557144",
+   "t": "2027-04-04T13:00:00Z",
+   "home": "Union Brescia",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557145",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Cittadella",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557146",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Novara",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557147",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Renate",
+   "away": "Trento"
+  },
+  {
+   "id": "2557148",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Folgore Caratese"
+  },
+  {
+   "id": "2557149",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Lumezzane",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557150",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557151",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557152",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Pergolettese",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557153",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Carpi",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557154",
+   "t": "2027-04-11T13:00:00Z",
+   "home": "Ospitaletto",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557155",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Pro Vercelli",
+   "away": "Renate"
+  },
+  {
+   "id": "2557156",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Giana Erminio",
+   "away": "Ospitaletto"
+  },
+  {
+   "id": "2557157",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Lecco",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557158",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Folgore Caratese",
+   "away": "Juventus Next Gen"
+  },
+  {
+   "id": "2557159",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Trento",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557160",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Desenzano",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557161",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Arzignano Valchiampo"
+  },
+  {
+   "id": "2557162",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Alcione Milano",
+   "away": "Cittadella"
+  },
+  {
+   "id": "2557163",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Treviso",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557164",
+   "t": "2027-04-18T13:00:00Z",
+   "home": "Union Brescia",
+   "away": "Novara"
+  },
+  {
+   "id": "2557165",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Cittadella",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557166",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Novara",
+   "away": "Trento"
+  },
+  {
+   "id": "2557167",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Renate",
+   "away": "Lecco"
+  },
+  {
+   "id": "2557168",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "AlbinoLeffe",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557169",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Lumezzane",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557170",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Alcione Milano"
+  },
+  {
+   "id": "2557171",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557172",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Pergolettese",
+   "away": "Dolomiti Bellunesi"
+  },
+  {
+   "id": "2557173",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Carpi",
+   "away": "Treviso"
+  },
+  {
+   "id": "2557174",
+   "t": "2027-04-25T13:00:00Z",
+   "home": "Ospitaletto",
+   "away": "Folgore Caratese"
+  }
+ ],
+ "tur": {
+  "sezon": 2026,
+  "son": 19,
+  "acik": [
+   20,
+   21,
+   22
+  ]
+ }
+}

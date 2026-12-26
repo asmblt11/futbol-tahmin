@@ -1,0 +1,7457 @@
+{
+ "lig": "İngiltere National League (5. seviye)",
+ "cekildi": "2026-12-26",
+ "matches": [
+  {
+   "date": "2025-08-09",
+   "home": "Altrincham",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Brackley Town",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Solihull Moors",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Tamworth",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Woking",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Yeovil Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Boreham Wood",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Braintree Town",
+   "away": "Halifax Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Gateshead",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Wealdstone",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "York City",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Aldershot Town",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Carlisle United",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Eastleigh",
+   "away": "Gateshead",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Halifax Town",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Forest Green Rovers",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Hartlepool United",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Rochdale",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Scunthorpe United",
+   "away": "Woking",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Southend United",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Sutton United",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Truro City",
+   "away": "York City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Wealdstone",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Altrincham",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Boston United",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Carlisle United",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Tamworth",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Woking",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Aldershot Town",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Boreham Wood",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Forest Green Rovers",
+   "away": "Sutton United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Rochdale",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Southend United",
+   "away": "York City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Yeovil Town",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Brackley Town",
+   "away": "Rochdale",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Braintree Town",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Eastleigh",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Halifax Town",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Gateshead",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hartlepool United",
+   "away": "Woking",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Morecambe",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Solihull Moors",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Sutton United",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Truro City",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Wealdstone",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Aldershot Town",
+   "away": "Morecambe",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Altrincham",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Boreham Wood",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Boston United",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Carlisle United",
+   "away": "Braintree Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Forest Green Rovers",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Rochdale",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Scunthorpe United",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Southend United",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Tamworth",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Woking",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Yeovil Town",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Brackley Town",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Braintree Town",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Eastleigh",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Halifax Town",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Gateshead",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Hartlepool United",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Morecambe",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Solihull Moors",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Sutton United",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Truro City",
+   "away": "Boston United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Wealdstone",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Braintree Town",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Morecambe",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Solihull Moors",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Wealdstone",
+   "away": "Southend United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Brackley Town",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Halifax Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Gateshead",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Hartlepool United",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Sutton United",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Truro City",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Aldershot Town",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Altrincham",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Boreham Wood",
+   "away": "Morecambe",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Boston United",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Carlisle United",
+   "away": "Truro City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Forest Green Rovers",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Rochdale",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Southend United",
+   "away": "Halifax Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Tamworth",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Woking",
+   "away": "Gateshead",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Yeovil Town",
+   "away": "York City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-09",
+   "home": "York City",
+   "away": "Tamworth",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Boreham Wood",
+   "away": "Altrincham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Braintree Town",
+   "away": "York City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Carlisle United",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Halifax Town",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Forest Green Rovers",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Hartlepool United",
+   "away": "Brackley Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Solihull Moors",
+   "away": "Morecambe",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Southend United",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Sutton United",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Truro City",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Wealdstone",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Yeovil Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Aldershot Town",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Altrincham",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Boston United",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Brackley Town",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Eastleigh",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Gateshead",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Morecambe",
+   "away": "Wealdstone",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Scunthorpe United",
+   "away": "Truro City",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Tamworth",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Woking",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "York City",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Altrincham",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Brackley Town",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Gateshead",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Rochdale",
+   "away": "Solihull Moors",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Woking",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "York City",
+   "away": "Carlisle United",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Aldershot Town",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Boston United",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Eastleigh",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Morecambe",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Scunthorpe United",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Tamworth",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Boreham Wood",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Braintree Town",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Carlisle United",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Halifax Town",
+   "away": "Aldershot Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Forest Green Rovers",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Hartlepool United",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Solihull Moors",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Southend United",
+   "away": "Scunthorpe United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Sutton United",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Truro City",
+   "away": "Morecambe",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Wealdstone",
+   "away": "Eastleigh",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Yeovil Town",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Aldershot Town",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Boreham Wood",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Morecambe",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Solihull Moors",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Sutton United",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Truro City",
+   "away": "Eastleigh",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Altrincham",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Boston United",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Brackley Town",
+   "away": "Wealdstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Carlisle United",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Rochdale",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "York City",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Braintree Town",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Eastleigh",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Halifax Town",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Forest Green Rovers",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Gateshead",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Hartlepool United",
+   "away": "York City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Scunthorpe United",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Southend United",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Tamworth",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Wealdstone",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Woking",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Yeovil Town",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-07",
+   "home": "Scunthorpe United",
+   "away": "Morecambe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Aldershot Town",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Altrincham",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Boreham Wood",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Boston United",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Brackley Town",
+   "away": "Gateshead",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Carlisle United",
+   "away": "Forest Green Rovers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Morecambe",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Rochdale",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Solihull Moors",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Sutton United",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Truro City",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "York City",
+   "away": "Wealdstone",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Boston United",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Eastleigh",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "York City",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Braintree Town",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Eastleigh",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Halifax Town",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Forest Green Rovers",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Gateshead",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Hartlepool United",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Scunthorpe United",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Southend United",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Tamworth",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Wealdstone",
+   "away": "Sutton United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Woking",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Yeovil Town",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Boreham Wood",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Carlisle United",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Hartlepool United",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Yeovil Town",
+   "away": "Wealdstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Altrincham",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Braintree Town",
+   "away": "Brackley Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Solihull Moors",
+   "away": "Truro City",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Sutton United",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Woking",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "York City",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Aldershot Town",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Boston United",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Brackley Town",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Eastleigh",
+   "away": "York City",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Halifax Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Gateshead",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Morecambe",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Scunthorpe United",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Southend United",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Tamworth",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Truro City",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Wealdstone",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "York City",
+   "away": "Rochdale",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Forest Green Rovers",
+   "away": "Tamworth",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Altrincham",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Boreham Wood",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Braintree Town",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Carlisle United",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Forest Green Rovers",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Hartlepool United",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Rochdale",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Solihull Moors",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Sutton United",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Woking",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Yeovil Town",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "York City",
+   "away": "Morecambe",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Morecambe",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Aldershot Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Boston United",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Brackley Town",
+   "away": "York City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Eastleigh",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Halifax Town",
+   "away": "Solihull Moors",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Gateshead",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Morecambe",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Scunthorpe United",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Southend United",
+   "away": "Altrincham",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Tamworth",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Truro City",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Wealdstone",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Altrincham",
+   "away": "Scunthorpe United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Boreham Wood",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Braintree Town",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Carlisle United",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Forest Green Rovers",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Hartlepool United",
+   "away": "Truro City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Rochdale",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Solihull Moors",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Sutton United",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Woking",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Yeovil Town",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "York City",
+   "away": "Aldershot Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Aldershot Town",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Halifax Town",
+   "away": "Braintree Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Forest Green Rovers",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Hartlepool United",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Morecambe",
+   "away": "Boston United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Scunthorpe United",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Carlisle United",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Truro City",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Altrincham",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Boston United",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Tamworth",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Woking",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Yeovil Town",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "York City",
+   "away": "Truro City",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Boreham Wood",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Brackley Town",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Braintree Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Gateshead",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Solihull Moors",
+   "away": "Sutton United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Wealdstone",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Halifax Town",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Brackley Town",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Braintree Town",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Eastleigh",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Halifax Town",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Gateshead",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Hartlepool United",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Morecambe",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Solihull Moors",
+   "away": "Tamworth",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Sutton United",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Truro City",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Wealdstone",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-26",
+   "home": "York City",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Aldershot Town",
+   "away": "Wealdstone",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Altrincham",
+   "away": "York City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Boreham Wood",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Boston United",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Carlisle United",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Forest Green Rovers",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Rochdale",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Scunthorpe United",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Southend United",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Tamworth",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Woking",
+   "away": "Braintree Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Yeovil Town",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Boston United",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Carlisle United",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Forest Green Rovers",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Tamworth",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Yeovil Town",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Sutton United",
+   "away": "York City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Aldershot Town",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Woking",
+   "away": "Hartlepool United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Braintree Town",
+   "away": "Boston United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Brackley Town",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Braintree Town",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Eastleigh",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Halifax Town",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Gateshead",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Hartlepool United",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Morecambe",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Solihull Moors",
+   "away": "Carlisle United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Sutton United",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Truro City",
+   "away": "Tamworth",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Wealdstone",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "York City",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Hartlepool United",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Southend United",
+   "away": "Eastleigh",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Truro City",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Boreham Wood",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Carlisle United",
+   "away": "York City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Halifax Town",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Forest Green Rovers",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "Solihull Moors",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Altrincham",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Boston United",
+   "away": "Southend United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Brackley Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Eastleigh",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Morecambe",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Rochdale",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Scunthorpe United",
+   "away": "Forest Green Rovers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Tamworth",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "York City",
+   "away": "Braintree Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Rochdale",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Boreham Wood",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Braintree Town",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Carlisle United",
+   "away": "Altrincham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Hartlepool United",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Solihull Moors",
+   "away": "York City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sutton United",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Rochdale",
+   "away": "Boreham Wood",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Altrincham",
+   "away": "Morecambe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Forest Green Rovers",
+   "away": "Woking",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Aldershot Town",
+   "away": "Halifax Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Altrincham",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Boston United",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Eastleigh",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Morecambe",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Rochdale",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Scunthorpe United",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Tamworth",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "York City",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Altrincham",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Boston United",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Morecambe",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Solihull Moors",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Truro City",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Carlisle United",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Boreham Wood",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Brackley Town",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Rochdale",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Sutton United",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "York City",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Braintree Town",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Eastleigh",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Halifax Town",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Forest Green Rovers",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Gateshead",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Scunthorpe United",
+   "away": "Boston United",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Southend United",
+   "away": "Morecambe",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Tamworth",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Wealdstone",
+   "away": "York City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Yeovil Town",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Rochdale",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Sutton United",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Yeovil Town",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Halifax Town",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Aldershot Town",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Altrincham",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Boreham Wood",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Boston United",
+   "away": "Tamworth",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Brackley Town",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Carlisle United",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Morecambe",
+   "away": "Eastleigh",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Rochdale",
+   "away": "Woking",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Solihull Moors",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Sutton United",
+   "away": "Wealdstone",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Truro City",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "York City",
+   "away": "Halifax Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Halifax Town",
+   "away": "Rochdale",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Forest Green Rovers",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Scunthorpe United",
+   "away": "York City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Southend United",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Tamworth",
+   "away": "Altrincham",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Wealdstone",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Braintree Town",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Eastleigh",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Gateshead",
+   "away": "Morecambe",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Hartlepool United",
+   "away": "Carlisle United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Yeovil Town",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Aldershot Town",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Brackley Town",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Eastleigh",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Halifax Town",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Gateshead",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Morecambe",
+   "away": "York City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Scunthorpe United",
+   "away": "Solihull Moors",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Tamworth",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Truro City",
+   "away": "Braintree Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Boreham Wood",
+   "away": "York City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Rochdale",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Southend United",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Wealdstone",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Yeovil Town",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Hartlepool United",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Boston United",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Gateshead",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Altrincham",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Boreham Wood",
+   "away": "Brackley Town",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Braintree Town",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Carlisle United",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Forest Green Rovers",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Hartlepool United",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Rochdale",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Solihull Moors",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Sutton United",
+   "away": "Morecambe",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Woking",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Yeovil Town",
+   "away": "Scunthorpe United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "York City",
+   "away": "Eastleigh",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Eastleigh",
+   "away": "Brackley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Southend United",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Scunthorpe United",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Wealdstone",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Aldershot Town",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Woking",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Aldershot Town",
+   "away": "York City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Boston United",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Brackley Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Eastleigh",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Halifax Town",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Gateshead",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Morecambe",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Scunthorpe United",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Southend United",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Tamworth",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Truro City",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Wealdstone",
+   "away": "Solihull Moors",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Gateshead",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Woking",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Southend United",
+   "away": "Rochdale",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Truro City",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Brackley Town",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Altrincham",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Boreham Wood",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Braintree Town",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Carlisle United",
+   "away": "Boston United",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Forest Green Rovers",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Hartlepool United",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Rochdale",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Solihull Moors",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Sutton United",
+   "away": "Truro City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Woking",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Yeovil Town",
+   "away": "Morecambe",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "York City",
+   "away": "Brackley Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Aldershot Town",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Boston United",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Brackley Town",
+   "away": "Braintree Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Eastleigh",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Halifax Town",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Gateshead",
+   "away": "York City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Morecambe",
+   "away": "Hartlepool United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Scunthorpe United",
+   "away": "Rochdale",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Southend United",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Tamworth",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Truro City",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Wealdstone",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Brackley Town",
+   "away": "Tamworth",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Braintree Town",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Eastleigh",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Halifax Town",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Gateshead",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Morecambe",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Solihull Moors",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Sutton United",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Truro City",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "York City",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Woking",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Southend United",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Wealdstone",
+   "away": "Hartlepool United",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Aldershot Town",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Altrincham",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Boston United",
+   "away": "York City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Carlisle United",
+   "away": "Gateshead",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Forest Green Rovers",
+   "away": "Brackley Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Rochdale",
+   "away": "Morecambe",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Scunthorpe United",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Southend United",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Tamworth",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Woking",
+   "away": "Eastleigh",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Yeovil Town",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Brackley Town",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Braintree Town",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Eastleigh",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Halifax Town",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Gateshead",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Hartlepool United",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Morecambe",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Solihull Moors",
+   "away": "Boreham Wood",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sutton United",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Truro City",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Wealdstone",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "York City",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Aldershot Town",
+   "away": "Gateshead",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Altrincham",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Boreham Wood",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Boston United",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Carlisle United",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Forest Green Rovers",
+   "away": "Braintree Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Rochdale",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Scunthorpe United",
+   "away": "Brackley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Southend United",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tamworth",
+   "away": "York City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Woking",
+   "away": "Morecambe",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Yeovil Town",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Aldershot Town",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Woking",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Wealdstone",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Brackley Town",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Braintree Town",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Eastleigh",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Halifax Town",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gateshead",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hartlepool United",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Morecambe",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Solihull Moors",
+   "away": "Boston United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sutton United",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Truro City",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Wealdstone",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "York City",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Hartlepool United",
+   "away": "Southend United",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Aldershot Town",
+   "away": "Truro City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Altrincham",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Boreham Wood",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Boston United",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Carlisle United",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Forest Green Rovers",
+   "away": "Morecambe",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Rochdale",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Scunthorpe United",
+   "away": "Eastleigh",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Southend United",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Tamworth",
+   "away": "Braintree Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Woking",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Yeovil Town",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Scunthorpe United",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Hartlepool United",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Carlisle United",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Forest Green Rovers",
+   "away": "Halifax Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Eastleigh",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Boreham Wood",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Woking",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "AFC Fylde",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Harrogate Town",
+   "away": "Solihull Moors",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Altrincham",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Hornchurch",
+   "away": "Kidderminster Harriers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Boston United",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Southend United",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Yeovil Town",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Aldershot Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Barrow",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Gateshead",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Solihull Moors",
+   "away": "Boston United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sutton United",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Halifax Town",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Kidderminster Harriers",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Tamworth",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Worthing",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Wealdstone",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Carlisle United",
+   "away": "Hornchurch",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Yeovil Town",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Forest Green Rovers",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Eastleigh",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Solihull Moors",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sutton United",
+   "away": "Hartlepool United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Woking",
+   "away": "AFC Fylde",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Halifax Town",
+   "away": "Tamworth",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Harrogate Town",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Kidderminster Harriers",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Worthing",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Boston United",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Boreham Wood",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Scunthorpe United",
+   "away": "Solihull Moors",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Southend United",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Hartlepool United",
+   "away": "Eastleigh",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Aldershot Town",
+   "away": "Harrogate Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Barrow",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Gateshead",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "AFC Fylde",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Altrincham",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Hornchurch",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Tamworth",
+   "away": "Worthing",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Wealdstone",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Carlisle United",
+   "away": "Scunthorpe United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Yeovil Town",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Forest Green Rovers",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Eastleigh",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Solihull Moors",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Sutton United",
+   "away": "Wealdstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Woking",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Harrogate Town",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Kidderminster Harriers",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Worthing",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Boston United",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Halifax Town",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Altrincham",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Southend United",
+   "away": "Yeovil Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Aldershot Town",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Scunthorpe United",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hartlepool United",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Barrow",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Gateshead",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "AFC Fylde",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Hornchurch",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Tamworth",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Wealdstone",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Boreham Wood",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Kidderminster Harriers",
+   "away": "Hartlepool United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Harrogate Town",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Worthing",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Yeovil Town",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Forest Green Rovers",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Eastleigh",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Solihull Moors",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Sutton United",
+   "away": "Scunthorpe United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Woking",
+   "away": "Altrincham",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Halifax Town",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Boston United",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Carlisle United",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Southend United",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Carlisle United",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Aldershot Town",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Solihull Moors",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Sutton United",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Harrogate Town",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Worthing",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Boston United",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Wealdstone",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Scunthorpe United",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Kidderminster Harriers",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Altrincham",
+   "away": "Hartlepool United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Yeovil Town",
+   "away": "Solihull Moors",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Hartlepool United",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Tamworth",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Forest Green Rovers",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Barrow",
+   "away": "Aldershot Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Eastleigh",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Gateshead",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Boreham Wood",
+   "away": "Harrogate Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Woking",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "AFC Fylde",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Halifax Town",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Hornchurch",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Scunthorpe United",
+   "away": "Hartlepool United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Southend United",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Carlisle United",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Aldershot Town",
+   "away": "Tamworth",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Solihull Moors",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Sutton United",
+   "away": "Forest Green Rovers",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Harrogate Town",
+   "away": "Eastleigh",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Kidderminster Harriers",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Altrincham",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Worthing",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Boston United",
+   "away": "AFC Fylde",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Wealdstone",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Hartlepool United",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Yeovil Town",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Forest Green Rovers",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Barrow",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Gateshead",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Woking",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-29",
+   "home": "AFC Fylde",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Halifax Town",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Hornchurch",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Boreham Wood",
+   "away": "Kidderminster Harriers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Eastleigh",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Tamworth",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Southend United",
+   "away": "AFC Fylde",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Hartlepool United",
+   "away": "Tamworth",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Yeovil Town",
+   "away": "Boston United",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Aldershot Town",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Barrow",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Eastleigh",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Gateshead",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Boreham Wood",
+   "away": "Altrincham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Solihull Moors",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Harrogate Town",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Kidderminster Harriers",
+   "away": "Sutton United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Sutton United",
+   "away": "Boreham Wood",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Carlisle United",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Altrincham",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Woking",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "AFC Fylde",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Halifax Town",
+   "away": "Gateshead",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Hornchurch",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tamworth",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Worthing",
+   "away": "Solihull Moors",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Boston United",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Wealdstone",
+   "away": "Yeovil Town",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Forest Green Rovers",
+   "away": "Hartlepool United",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Eastleigh",
+   "away": "Boston United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Harrogate Town",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Scunthorpe United",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Southend United",
+   "away": "Halifax Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hartlepool United",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Yeovil Town",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Aldershot Town",
+   "away": "Wealdstone",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Boreham Wood",
+   "away": "AFC Fylde",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Solihull Moors",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Kidderminster Harriers",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Woking",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "AFC Fylde",
+   "away": "Hartlepool United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Halifax Town",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Altrincham",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Hornchurch",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Tamworth",
+   "away": "Scunthorpe United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Worthing",
+   "away": "Southend United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Boston United",
+   "away": "Gateshead",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Wealdstone",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Carlisle United",
+   "away": "Harrogate Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Forest Green Rovers",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Sutton United",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "AFC Fylde",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Forest Green Rovers",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Halifax Town",
+   "away": "Yeovil Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Aldershot Town",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Barrow",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Boreham Wood",
+   "away": "Hartlepool United",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Solihull Moors",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Altrincham",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Tamworth",
+   "away": "Woking",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Worthing",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Wealdstone",
+   "away": "Southend United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Boston United",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Scunthorpe United",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Southend United",
+   "away": "Aldershot Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Hartlepool United",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Carlisle United",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Yeovil Town",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Eastleigh",
+   "away": "AFC Fylde",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Gateshead",
+   "away": "Barrow",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Sutton United",
+   "away": "Solihull Moors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Harrogate Town",
+   "away": "Altrincham",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Kidderminster Harriers",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Hornchurch",
+   "away": "Tamworth",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Southend United",
+   "away": "Boreham Wood",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Solihull Moors",
+   "away": "Altrincham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tamworth",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Aldershot Town",
+   "away": "Scunthorpe United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Barrow",
+   "away": "Carlisle United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Gateshead",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Sutton United",
+   "away": "Boston United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Halifax Town",
+   "away": "Woking",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Kidderminster Harriers",
+   "away": "AFC Fylde",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Worthing",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Wealdstone",
+   "away": "Hornchurch",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Yeovil Town",
+   "away": "Forest Green Rovers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Scunthorpe United",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Carlisle United",
+   "away": "Tamworth",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Forest Green Rovers",
+   "away": "Southend United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Eastleigh",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Woking",
+   "away": "Worthing",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-24",
+   "home": "AFC Fylde",
+   "away": "Halifax Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Altrincham",
+   "away": "Wealdstone",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Hornchurch",
+   "away": "Sutton United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Boston United",
+   "away": "Barrow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Boreham Wood",
+   "away": "Aldershot Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Hartlepool United",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Harrogate Town",
+   "away": "Kidderminster Harriers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Scunthorpe United",
+   "away": "Wealdstone",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Woking",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "AFC Fylde",
+   "away": "Aldershot Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Carlisle United",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Forest Green Rovers",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Eastleigh",
+   "away": "Halifax Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Boreham Wood",
+   "away": "Gateshead",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Altrincham",
+   "away": "Worthing",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Hornchurch",
+   "away": "Solihull Moors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Boston United",
+   "away": "Kidderminster Harriers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Hartlepool United",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Wealdstone",
+   "away": "Woking",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Gateshead",
+   "away": "Hornchurch",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Southend United",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Yeovil Town",
+   "away": "Hartlepool United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aldershot Town",
+   "away": "Forest Green Rovers",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Solihull Moors",
+   "away": "Eastleigh",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Tamworth",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Worthing",
+   "away": "Boston United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Southend United",
+   "away": "Boston United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Hartlepool United",
+   "away": "Forest Green Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Aldershot Town",
+   "away": "Altrincham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Eastleigh",
+   "away": "Hornchurch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Solihull Moors",
+   "away": "Worthing",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Harrogate Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Kidderminster Harriers",
+   "away": "Carlisle United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Boreham Wood",
+   "away": "Sutton United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Scunthorpe United",
+   "away": "AFC Fylde",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Yeovil Town",
+   "away": "Wealdstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Barrow",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Gateshead",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "AFC Fylde",
+   "away": "Southend United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sutton United",
+   "away": "Kidderminster Harriers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Woking",
+   "away": "Eastleigh",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Hornchurch",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Boston United",
+   "away": "Yeovil Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Forest Green Rovers",
+   "away": "Scunthorpe United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Altrincham",
+   "away": "Boreham Wood",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Worthing",
+   "away": "Gateshead",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Tamworth",
+   "away": "Hartlepool United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Halifax Town",
+   "away": "Solihull Moors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Wealdstone",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Carlisle United",
+   "away": "Aldershot Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Scunthorpe United",
+   "away": "Altrincham",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Southend United",
+   "away": "Hornchurch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Hartlepool United",
+   "away": "Boston United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Yeovil Town",
+   "away": "Sutton United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Aldershot Town",
+   "away": "Woking",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Gateshead",
+   "away": "Carlisle United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Solihull Moors",
+   "away": "Tamworth",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Harrogate Town",
+   "away": "Halifax Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Kidderminster Harriers",
+   "away": "Forest Green Rovers",
+   "hg": 0,
+   "ag": 4
+  }
+ ],
+ "fikstur": [
+  {
+   "id": "2528291",
+   "t": "2027-01-05T19:45:00Z",
+   "home": "Scunthorpe United",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528315",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Gateshead",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528359",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Woking",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528394",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Harrogate Town",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528410",
+   "t": "2027-01-05T19:45:00Z",
+   "home": "Halifax Town",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528407",
+   "t": "2027-01-12T19:45:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528406",
+   "t": "2027-01-16T15:00:00Z",
+   "home": "Sutton United",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528400",
+   "t": "2027-01-19T19:45:00Z",
+   "home": "Barrow",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528447",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528449",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Sutton United",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528450",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Woking",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528451",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528452",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Halifax Town",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528453",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Altrincham",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528454",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Hornchurch",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528455",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Tamworth",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528456",
+   "t": "2026-12-28T15:00:00Z",
+   "home": "Worthing",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528448",
+   "t": "2026-12-29T19:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528457",
+   "t": "2026-12-29T19:45:00Z",
+   "home": "Boston United",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528458",
+   "t": "2026-12-29T19:45:00Z",
+   "home": "Wealdstone",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528459",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528460",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528461",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Sutton United",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528462",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Woking",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528463",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528464",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Halifax Town",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528465",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Altrincham",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528466",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Hornchurch",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528467",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Tamworth",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528468",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Worthing",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528469",
+   "t": "2027-01-02T15:00:00Z",
+   "home": "Boston United",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528470",
+   "t": "2027-01-02T13:00:00Z",
+   "home": "Wealdstone",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528471",
+   "t": "2027-01-08T19:45:00Z",
+   "home": "Aldershot Town",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528472",
+   "t": "2027-01-09T12:30:00Z",
+   "home": "Hartlepool United",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528473",
+   "t": "2027-01-09T12:30:00Z",
+   "home": "Boreham Wood",
+   "away": "Woking"
+  },
+  {
+   "id": "2528474",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528475",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Southend United",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528476",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Yeovil Town",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528477",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528478",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Gateshead",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528479",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Solihull Moors",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528480",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528481",
+   "t": "2027-01-09T15:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528482",
+   "t": "2027-02-09T19:45:00Z",
+   "home": "Barrow",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528483",
+   "t": "2027-01-22T19:45:00Z",
+   "home": "Eastleigh",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528484",
+   "t": "2027-01-23T12:30:00Z",
+   "home": "Woking",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528485",
+   "t": "2027-01-23T12:30:00Z",
+   "home": "Boston United",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528486",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528487",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528488",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528489",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528490",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528491",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528492",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Altrincham",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528493",
+   "t": "2027-01-23T15:00:00Z",
+   "home": "Hornchurch",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528494",
+   "t": "2027-01-23T17:30:00Z",
+   "home": "Scunthorpe United",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528495",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Yeovil Town",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528496",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Aldershot Town",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528497",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Barrow",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528498",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Gateshead",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528499",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Solihull Moors",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528500",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Sutton United",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528501",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528502",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Tamworth",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528503",
+   "t": "2027-01-26T19:45:00Z",
+   "home": "Worthing",
+   "away": "Woking"
+  },
+  {
+   "id": "2528504",
+   "t": "2027-01-27T19:45:00Z",
+   "home": "Southend United",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528505",
+   "t": "2027-01-27T19:45:00Z",
+   "home": "Halifax Town",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528506",
+   "t": "2027-01-27T19:45:00Z",
+   "home": "Wealdstone",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528507",
+   "t": "2027-01-29T19:45:00Z",
+   "home": "Solihull Moors",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528508",
+   "t": "2027-01-30T12:30:00Z",
+   "home": "Yeovil Town",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528509",
+   "t": "2027-01-30T12:30:00Z",
+   "home": "Wealdstone",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528510",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Southend United",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528511",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Aldershot Town",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528512",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Barrow",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528513",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Gateshead",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528514",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Sutton United",
+   "away": "Woking"
+  },
+  {
+   "id": "2528515",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Halifax Town",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528516",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528517",
+   "t": "2027-01-30T15:00:00Z",
+   "home": "Tamworth",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528518",
+   "t": "2027-01-30T17:30:00Z",
+   "home": "Worthing",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528528",
+   "t": "2027-02-05T19:45:00Z",
+   "home": "Altrincham",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528519",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528520",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528521",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528522",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528523",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528524",
+   "t": "2027-02-06T17:30:00Z",
+   "home": "Boreham Wood",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528525",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Woking",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528526",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528527",
+   "t": "2027-02-06T12:30:00Z",
+   "home": "Harrogate Town",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528529",
+   "t": "2027-02-06T12:30:00Z",
+   "home": "Hornchurch",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528530",
+   "t": "2027-02-06T15:00:00Z",
+   "home": "Boston United",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528531",
+   "t": "2027-02-12T19:45:00Z",
+   "home": "Hartlepool United",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528532",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Yeovil Town",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528533",
+   "t": "2027-02-13T12:30:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528534",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Barrow",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528535",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528536",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Gateshead",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528537",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528538",
+   "t": "2027-02-13T17:30:00Z",
+   "home": "Woking",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528539",
+   "t": "2027-02-13T12:30:00Z",
+   "home": "AFC Fylde",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528540",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Halifax Town",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528541",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Hornchurch",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528542",
+   "t": "2027-02-13T15:00:00Z",
+   "home": "Tamworth",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528543",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Scunthorpe United",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528544",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Southend United",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528545",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Carlisle United",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528546",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Sutton United",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528547",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Harrogate Town",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528548",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528549",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Altrincham",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528550",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Boston United",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528551",
+   "t": "2027-02-16T19:45:00Z",
+   "home": "Wealdstone",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528552",
+   "t": "2027-02-17T19:45:00Z",
+   "home": "Aldershot Town",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528553",
+   "t": "2027-02-17T19:45:00Z",
+   "home": "Solihull Moors",
+   "away": "Woking"
+  },
+  {
+   "id": "2528554",
+   "t": "2027-02-17T19:45:00Z",
+   "home": "Worthing",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528566",
+   "t": "2027-02-19T19:45:00Z",
+   "home": "Wealdstone",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528555",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528556",
+   "t": "2027-02-20T12:30:00Z",
+   "home": "Southend United",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528557",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528558",
+   "t": "2027-02-20T12:30:00Z",
+   "home": "Aldershot Town",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528559",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Solihull Moors",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528560",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Sutton United",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528561",
+   "t": "2027-02-20T17:30:00Z",
+   "home": "Harrogate Town",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528562",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Woking"
+  },
+  {
+   "id": "2528563",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Altrincham",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528564",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Worthing",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528565",
+   "t": "2027-02-20T15:00:00Z",
+   "home": "Boston United",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528567",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Hartlepool United",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528568",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Yeovil Town",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528569",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528570",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Barrow",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528571",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Eastleigh",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528572",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Gateshead",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528573",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "AFC Fylde",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528574",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Halifax Town",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528575",
+   "t": "2027-02-23T19:45:00Z",
+   "home": "Tamworth",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528576",
+   "t": "2027-02-23T19:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528577",
+   "t": "2027-02-24T19:45:00Z",
+   "home": "Woking",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528578",
+   "t": "2027-02-24T19:45:00Z",
+   "home": "Hornchurch",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528589",
+   "t": "2027-02-26T19:45:00Z",
+   "home": "Tamworth",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528579",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528580",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Southend United",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528581",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528582",
+   "t": "2027-02-27T12:30:00Z",
+   "home": "Aldershot Town",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528583",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Barrow",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528584",
+   "t": "2027-02-27T17:30:00Z",
+   "home": "Gateshead",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528585",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528586",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Woking"
+  },
+  {
+   "id": "2528587",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Altrincham",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528588",
+   "t": "2027-02-27T12:30:00Z",
+   "home": "Hornchurch",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528590",
+   "t": "2027-02-27T15:00:00Z",
+   "home": "Wealdstone",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528598",
+   "t": "2027-03-05T19:45:00Z",
+   "home": "Halifax Town",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528591",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Carlisle United",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528592",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Yeovil Town",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528593",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528594",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528595",
+   "t": "2027-03-06T12:30:00Z",
+   "home": "Solihull Moors",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528596",
+   "t": "2027-03-06T12:30:00Z",
+   "home": "Sutton United",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528597",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Woking",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528599",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528600",
+   "t": "2027-03-06T17:30:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528601",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Worthing",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528602",
+   "t": "2027-03-06T15:00:00Z",
+   "home": "Boston United",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528603",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Scunthorpe United",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528604",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Southend United",
+   "away": "Woking"
+  },
+  {
+   "id": "2528605",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Barrow",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528606",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Gateshead",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528607",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "AFC Fylde",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528608",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Altrincham",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528609",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Hornchurch",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528610",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Tamworth",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528611",
+   "t": "2027-03-09T19:45:00Z",
+   "home": "Wealdstone",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528612",
+   "t": "2027-03-09T19:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528613",
+   "t": "2027-03-10T19:45:00Z",
+   "home": "Hartlepool United",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528614",
+   "t": "2027-03-10T19:45:00Z",
+   "home": "Aldershot Town",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528616",
+   "t": "2027-03-12T19:45:00Z",
+   "home": "Yeovil Town",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528615",
+   "t": "2027-03-13T17:30:00Z",
+   "home": "Carlisle United",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528617",
+   "t": "2027-03-13T12:30:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528618",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528619",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Solihull Moors",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528620",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Sutton United",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528621",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Woking",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528622",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Halifax Town",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528623",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528624",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528625",
+   "t": "2027-03-13T12:30:00Z",
+   "home": "Worthing",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528626",
+   "t": "2027-03-13T15:00:00Z",
+   "home": "Boston United",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528627",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Scunthorpe United",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528628",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Southend United",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528629",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Hartlepool United",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528630",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Aldershot Town",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528631",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Barrow",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528632",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Gateshead",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528633",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Boreham Wood",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528634",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "AFC Fylde",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528635",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Altrincham",
+   "away": "Woking"
+  },
+  {
+   "id": "2528636",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Hornchurch",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528637",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Tamworth",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528638",
+   "t": "2027-03-20T12:30:00Z",
+   "home": "Wealdstone",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528639",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528640",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Southend United",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528641",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528642",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Yeovil Town",
+   "away": "Woking"
+  },
+  {
+   "id": "2528643",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Aldershot Town",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528644",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Barrow",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528645",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Eastleigh",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528646",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Gateshead",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528647",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528648",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Solihull Moors",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528649",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528650",
+   "t": "2027-03-26T15:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528651",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Carlisle United",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528652",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528653",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Sutton United",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528654",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Woking",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528655",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528656",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Halifax Town",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528657",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Altrincham",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528658",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Hornchurch",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528659",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Tamworth",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528660",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Worthing",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528661",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Boston United",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528662",
+   "t": "2027-03-29T14:00:00Z",
+   "home": "Wealdstone",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528663",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528664",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Southend United",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528665",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528666",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Carlisle United",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528667",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Yeovil Town",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528668",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Eastleigh",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528669",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Gateshead",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528670",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Sutton United",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528671",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Woking",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528672",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528673",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528674",
+   "t": "2027-04-03T14:00:00Z",
+   "home": "Hornchurch",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528675",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Woking"
+  },
+  {
+   "id": "2528676",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Aldershot Town",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528677",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Barrow",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528678",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528679",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Solihull Moors",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528680",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528681",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Halifax Town",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528682",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Altrincham",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528683",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Tamworth",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528684",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Worthing",
+   "away": "Scunthorpe United"
+  },
+  {
+   "id": "2528685",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Boston United",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528686",
+   "t": "2027-04-10T14:00:00Z",
+   "home": "Wealdstone",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528687",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Scunthorpe United",
+   "away": "Kidderminster Harriers"
+  },
+  {
+   "id": "2528688",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Hartlepool United",
+   "away": "Yeovil Town"
+  },
+  {
+   "id": "2528689",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Carlisle United",
+   "away": "Halifax Town"
+  },
+  {
+   "id": "2528690",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Forest Green Rovers",
+   "away": "Aldershot Town"
+  },
+  {
+   "id": "2528691",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Eastleigh",
+   "away": "Solihull Moors"
+  },
+  {
+   "id": "2528692",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Boreham Wood",
+   "away": "Barrow"
+  },
+  {
+   "id": "2528693",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Woking",
+   "away": "Wealdstone"
+  },
+  {
+   "id": "2528694",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "AFC Fylde",
+   "away": "Sutton United"
+  },
+  {
+   "id": "2528695",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Harrogate Town",
+   "away": "Southend United"
+  },
+  {
+   "id": "2528696",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Altrincham",
+   "away": "Tamworth"
+  },
+  {
+   "id": "2528697",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Hornchurch",
+   "away": "Gateshead"
+  },
+  {
+   "id": "2528698",
+   "t": "2027-04-17T14:00:00Z",
+   "home": "Boston United",
+   "away": "Worthing"
+  },
+  {
+   "id": "2528699",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Southend United",
+   "away": "Hartlepool United"
+  },
+  {
+   "id": "2528700",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Yeovil Town",
+   "away": "Harrogate Town"
+  },
+  {
+   "id": "2528701",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Aldershot Town",
+   "away": "AFC Fylde"
+  },
+  {
+   "id": "2528702",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Barrow",
+   "away": "Woking"
+  },
+  {
+   "id": "2528703",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Gateshead",
+   "away": "Boreham Wood"
+  },
+  {
+   "id": "2528704",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Solihull Moors",
+   "away": "Hornchurch"
+  },
+  {
+   "id": "2528705",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Sutton United",
+   "away": "Carlisle United"
+  },
+  {
+   "id": "2528706",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Halifax Town",
+   "away": "Eastleigh"
+  },
+  {
+   "id": "2528707",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Kidderminster Harriers",
+   "away": "Boston United"
+  },
+  {
+   "id": "2528708",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Tamworth",
+   "away": "Forest Green Rovers"
+  },
+  {
+   "id": "2528709",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Worthing",
+   "away": "Altrincham"
+  },
+  {
+   "id": "2528710",
+   "t": "2027-04-24T11:30:00Z",
+   "home": "Wealdstone",
+   "away": "Scunthorpe United"
+  }
+ ]
+}
