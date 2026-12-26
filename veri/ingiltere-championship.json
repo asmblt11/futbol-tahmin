@@ -7388,6 +7388,114 @@
    "ag": 2,
    "hh": 1,
    "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Bolton",
+   "away": "Burnley",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Sheffield Utd",
+   "away": "Middlesbrough",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "hg": 4,
+   "ag": 4,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Blackburn",
+   "away": "Birmingham",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "West Ham",
+   "away": "Norwich",
+   "hg": 1,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Wolverhampton",
+   "away": "Swansea",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "QPR",
+   "away": "Bristol City",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Cardiff",
+   "away": "Millwall",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Lincoln City",
+   "away": "West Brom",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Preston NE",
+   "away": "Derby County",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Charlton",
+   "away": "Southampton",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 1
   }
  ]
 }
