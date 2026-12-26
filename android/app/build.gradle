@@ -1,0 +1,39 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.asmblt11.futboltahmin'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'io.github.asmblt11.futboltahmin'
+        minSdk 26          // Android 8 ve üzeri
+        targetSdk 34
+        versionCode((System.getenv('SURUM') ?: '1') as int)
+        versionName "1.${System.getenv('SURUM') ?: '1'}"
+    }
+
+    // İmza anahtarı depoda tutulmaz; derleme sırasında GitHub secret'ından gelir
+    signingConfigs {
+        release {
+            if (System.getenv('KEYSTORE_PATH')) {
+                storeFile file(System.getenv('KEYSTORE_PATH'))
+                storeType 'pkcs12'
+                storePassword System.getenv('KEYSTORE_PASS')
+                keyAlias 'futbol'
+                keyPassword System.getenv('KEYSTORE_PASS')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
