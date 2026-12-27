@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere National League South",
- "cekildi": "2026-12-26",
+ "cekildi": "2026-12-27",
  "matches": [
   {
    "date": "2025-08-09",
@@ -7436,5 +7436,25 @@
    "home": "Walton and Hersham",
    "away": "Hemel Hempstead Town"
   }
- ]
+ ],
+ "tur": {
+  "sezon": 2026,
+  "son": 28,
+  "acik": [
+   12,
+   16,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ]
+ }
 }

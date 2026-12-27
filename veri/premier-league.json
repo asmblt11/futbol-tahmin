@@ -1,6 +1,6 @@
 {
  "lig": "Premier League",
- "cekildi": "2026-12-26",
+ "cekildi": "2026-12-27",
  "matches": [
   {
    "date": "2025-08-15",
@@ -4906,6 +4906,24 @@
    "ag": 0,
    "hh": 0,
    "ha": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Newcastle",
+   "away": "Man City",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
   }
  ]
 }

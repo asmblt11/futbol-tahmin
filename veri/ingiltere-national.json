@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere National League (5. seviye)",
- "cekildi": "2026-12-26",
+ "cekildi": "2026-12-27",
  "matches": [
   {
    "date": "2025-08-09",
@@ -7453,5 +7453,20 @@
    "home": "Wealdstone",
    "away": "Scunthorpe United"
   }
- ]
+ ],
+ "tur": {
+  "sezon": 2026,
+  "son": 24,
+  "acik": [
+   12,
+   14,
+   17,
+   20,
+   21,
+   24,
+   25,
+   26,
+   27
+  ]
+ }
 }
