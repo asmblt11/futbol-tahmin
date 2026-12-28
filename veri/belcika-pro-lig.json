@@ -1,6 +1,6 @@
 {
  "lig": "Belçika Pro Lig",
- "cekildi": "2026-12-27",
+ "cekildi": "2026-12-28",
  "matches": [
   {
    "date": "2025-07-25",
@@ -3165,16 +3165,42 @@
    "away": "Beveren",
    "hg": 0,
    "ag": 1
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Mechelen",
+   "away": "Zulte Waregem",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Anderlecht",
+   "away": "Sint-Truiden",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Gent",
+   "away": "Antwerp",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Genk",
+   "away": "Lommel",
+   "hg": 0,
+   "ag": 1
   }
  ],
  "tur": {
   "sezon": 2026,
   "son": 16,
   "acik": [
-   16,
    17,
-   18,
-   19
+   18
   ]
  }
 }
