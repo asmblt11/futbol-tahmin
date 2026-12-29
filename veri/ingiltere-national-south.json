@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere National League South",
- "cekildi": "2026-12-28",
+ "cekildi": "2026-12-29",
  "matches": [
   {
    "date": "2025-08-09",
@@ -5741,6 +5741,90 @@
    "away": "Hampton and Richmond Borough",
    "hg": 2,
    "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Dagenham and Redbridge",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Torquay United",
+   "away": "Salisbury",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Dover Athletic",
+   "away": "Ebbsfleet United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Braintree Town",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Maidenhead United",
+   "away": "Walton and Hersham",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Billericay Town",
+   "away": "Chelmsford City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Hampton and Richmond Borough",
+   "away": "Hemel Hempstead Town",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Weston-super-Mare",
+   "away": "Truro City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Chesham United",
+   "away": "Slough Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "AFC Totton",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Horsham",
+   "away": "Tonbridge Angels",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Farnham Town",
+   "away": "Dorking Wanderers",
+   "hg": 0,
+   "ag": 2
   }
  ],
  "fikstur": [
@@ -5785,78 +5869,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Hampton and Richmond Borough",
    "away": "Salisbury"
-  },
-  {
-   "id": "2529769",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Dagenham and Redbridge",
-   "away": "Maidstone United"
-  },
-  {
-   "id": "2529770",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Torquay United",
-   "away": "Salisbury"
-  },
-  {
-   "id": "2529771",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Dover Athletic",
-   "away": "Ebbsfleet United"
-  },
-  {
-   "id": "2529772",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Braintree Town",
-   "away": "Folkestone Invicta"
-  },
-  {
-   "id": "2529773",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Maidenhead United",
-   "away": "Walton and Hersham"
-  },
-  {
-   "id": "2529774",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Billericay Town",
-   "away": "Chelmsford City"
-  },
-  {
-   "id": "2529775",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Hampton and Richmond Borough",
-   "away": "Hemel Hempstead Town"
-  },
-  {
-   "id": "2529776",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Weston-super-Mare",
-   "away": "Truro City"
-  },
-  {
-   "id": "2529777",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Chesham United",
-   "away": "Slough Town"
-  },
-  {
-   "id": "2529778",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "AFC Totton",
-   "away": "Farnborough"
-  },
-  {
-   "id": "2529779",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Horsham",
-   "away": "Tonbridge Angels"
-  },
-  {
-   "id": "2529780",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Farnham Town",
-   "away": "Dorking Wanderers"
   },
   {
    "id": "2529781",
@@ -6295,7 +6307,6 @@
    21,
    22,
    23,
-   24,
    25,
    26,
    27,

@@ -1,6 +1,6 @@
 {
  "lig": "Premier League",
- "cekildi": "2026-12-28",
+ "cekildi": "2026-12-29",
  "matches": [
   {
    "date": "2025-08-15",
@@ -4924,6 +4924,33 @@
    "ag": 2,
    "hh": 1,
    "ha": 2
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "hg": 1,
+   "ag": 3,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Man United",
+   "away": "Nottingham",
+   "hg": 2,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
   }
  ]
 }

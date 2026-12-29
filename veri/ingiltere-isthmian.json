@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere Isthmian League Premier",
- "cekildi": "2026-12-28",
+ "cekildi": "2026-12-29",
  "matches": [
   {
    "date": "2025-08-08",
@@ -4985,6 +4985,83 @@
    "away": "Stanway Rovers",
    "hg": 1,
    "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Dartford",
+   "away": "Dulwich Hamlet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Leatherhead",
+   "away": "Carshalton Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Whitehawk",
+   "away": "Eastbourne Borough",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Brentwood Town",
+   "away": "Aveley",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Ramsgate",
+   "away": "Chatham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Three Bridges",
+   "away": "Burgess Hill Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Cheshunt",
+   "away": "Enfield Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Cray Wanderers",
+   "away": "Whyteleafe",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Lewes",
+   "away": "Welling United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Wingate and Finchley",
+   "away": "St Albans City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Stanway Rovers",
+   "away": "Maldon and Tiptree",
+   "hg": 2,
+   "ag": 0
   }
  ],
  "fikstur": [
@@ -5040,72 +5117,6 @@
    "id": "2542784",
    "t": "2027-01-26T19:45:00Z",
    "home": "Cray Wanderers",
-   "away": "Maldon and Tiptree"
-  },
-  {
-   "id": "2542799",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Dartford",
-   "away": "Dulwich Hamlet"
-  },
-  {
-   "id": "2542800",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Leatherhead",
-   "away": "Carshalton Athletic"
-  },
-  {
-   "id": "2542801",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Whitehawk",
-   "away": "Eastbourne Borough"
-  },
-  {
-   "id": "2542802",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Brentwood Town",
-   "away": "Aveley"
-  },
-  {
-   "id": "2542803",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Ramsgate",
-   "away": "Chatham Town"
-  },
-  {
-   "id": "2542804",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Three Bridges",
-   "away": "Burgess Hill Town"
-  },
-  {
-   "id": "2542805",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Cheshunt",
-   "away": "Enfield Town"
-  },
-  {
-   "id": "2542806",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Cray Wanderers",
-   "away": "Whyteleafe"
-  },
-  {
-   "id": "2542807",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Lewes",
-   "away": "Welling United"
-  },
-  {
-   "id": "2542808",
-   "t": "2026-12-28T15:00:00Z",
-   "home": "Wingate and Finchley",
-   "away": "St Albans City"
-  },
-  {
-   "id": "2542809",
-   "t": "2026-12-28T13:00:00Z",
-   "home": "Stanway Rovers",
    "away": "Maldon and Tiptree"
   },
   {
@@ -5241,6 +5252,12 @@
    "away": "Leatherhead"
   },
   {
+   "id": "2542838",
+   "t": "2027-01-15T19:45:00Z",
+   "home": "Whyteleafe",
+   "away": "Enfield Town"
+  },
+  {
    "id": "2542832",
    "t": "2027-01-16T15:00:00Z",
    "home": "Leatherhead",
@@ -5269,12 +5286,6 @@
    "t": "2027-01-16T15:00:00Z",
    "home": "Burgess Hill Town",
    "away": "Chatham Town"
-  },
-  {
-   "id": "2542838",
-   "t": "2027-01-16T15:00:00Z",
-   "home": "Whyteleafe",
-   "away": "Enfield Town"
   },
   {
    "id": "2542839",
@@ -5375,7 +5386,7 @@
  ],
  "tur": {
   "sezon": 2026,
-  "son": 23,
+  "son": 24,
   "acik": [
    9,
    11,
@@ -5383,9 +5394,9 @@
    18,
    20,
    22,
-   24,
    25,
-   26
+   26,
+   27
   ]
  }
 }
