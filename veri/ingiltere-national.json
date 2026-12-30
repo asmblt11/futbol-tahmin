@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere National League (5. seviye)",
- "cekildi": "2026-12-29",
+ "cekildi": "2026-12-30",
  "matches": [
   {
    "date": "2025-08-09",
@@ -5881,6 +5881,27 @@
    "away": "Aldershot Town",
    "hg": 3,
    "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Forest Green Rovers",
+   "away": "Solihull Moors",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Boston United",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Wealdstone",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 1
   }
  ],
  "fikstur": [
@@ -5931,24 +5952,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Barrow",
    "away": "Boreham Wood"
-  },
-  {
-   "id": "2528448",
-   "t": "2026-12-29T19:00:00Z",
-   "home": "Forest Green Rovers",
-   "away": "Solihull Moors"
-  },
-  {
-   "id": "2528457",
-   "t": "2026-12-29T19:45:00Z",
-   "home": "Boston United",
-   "away": "Harrogate Town"
-  },
-  {
-   "id": "2528458",
-   "t": "2026-12-29T19:45:00Z",
-   "home": "Wealdstone",
-   "away": "Eastleigh"
   },
   {
    "id": "2528459",
@@ -6249,7 +6252,6 @@
    20,
    21,
    24,
-   25,
    26,
    27,
    28

@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere National League North",
- "cekildi": "2026-12-29",
+ "cekildi": "2026-12-30",
  "matches": [
   {
    "date": "2025-08-09",
@@ -5867,6 +5867,13 @@
    "away": "Worksop Town",
    "hg": 0,
    "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "South Shields",
+   "away": "Darlington",
+   "hg": 2,
+   "ag": 1
   }
  ],
  "fikstur": [
@@ -5887,12 +5894,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Southport",
    "away": "Hebburn Town"
-  },
-  {
-   "id": "2530341",
-   "t": "2026-12-29T19:45:00Z",
-   "home": "South Shields",
-   "away": "Darlington"
   },
   {
    "id": "2530342",
@@ -6833,7 +6834,6 @@
    14,
    21,
    23,
-   24,
    25,
    26,
    27,

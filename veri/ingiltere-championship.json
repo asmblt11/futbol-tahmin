@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere Championship (2. seviye)",
- "cekildi": "2026-12-29",
+ "cekildi": "2026-12-30",
  "matches": [
   {
    "date": "2025-08-08",
@@ -7496,6 +7496,114 @@
    "ag": 1,
    "hh": 1,
    "ha": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "West Brom",
+   "away": "Preston NE",
+   "hg": 0,
+   "ag": 6,
+   "hh": 0,
+   "ha": 4
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Derby County",
+   "away": "Sheffield Utd",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Swansea",
+   "away": "QPR",
+   "hg": 2,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Watford",
+   "away": "Wolverhampton",
+   "hg": 0,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Norwich",
+   "away": "Charlton",
+   "hg": 1,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Burnley",
+   "away": "Lincoln City",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "hg": 3,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "hg": 4,
+   "ag": 2,
+   "hh": 1,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Birmingham",
+   "away": "Cardiff",
+   "hg": 3,
+   "ag": 4,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Southampton",
+   "away": "West Ham",
+   "hg": 0,
+   "ag": 3,
+   "hh": 0,
+   "ha": 0
   }
  ]
 }
