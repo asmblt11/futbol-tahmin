@@ -1,0 +1,2897 @@
+{
+ "lig": "ABD USL League One",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-02",
+   "home": "Portland Hearts of Pine",
+   "away": "AV Alta FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-02",
+   "home": "Westchester SC",
+   "away": "Greenville Triumph",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-03",
+   "home": "Spokane Velocity FC",
+   "away": "Texoma FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Chattanooga Red Wolves",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Texoma FC",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "AV Alta FC",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Portland Hearts of Pine",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Charlotte Independence",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Richmond Kickers",
+   "away": "Chattanooga Red Wolves",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "FC Naples",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "South Georgia Tormenta FC",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Forward Madison FC",
+   "away": "Greenville Triumph",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Texoma FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-16",
+   "home": "Portland Hearts of Pine",
+   "away": "Greenville Triumph",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-16",
+   "home": "Chattanooga Red Wolves",
+   "away": "Texoma FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-16",
+   "home": "One Knoxville",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-16",
+   "home": "Westchester SC",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-17",
+   "home": "Forward Madison FC",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Union Omaha",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Charlotte Independence",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Chattanooga Red Wolves",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "One Knoxville",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "AV Alta FC",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Greenville Triumph",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Forward Madison FC",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-30",
+   "home": "One Knoxville",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Westchester SC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Forward Madison FC",
+   "away": "AV Alta FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Charlotte Independence",
+   "away": "Texoma FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "One Knoxville",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Richmond Kickers",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "South Georgia Tormenta FC",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Spokane Velocity FC",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Chattanooga Red Wolves",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-07",
+   "home": "FC Naples",
+   "away": "South Georgia Tormenta FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-07",
+   "home": "Union Omaha",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Portland Hearts of Pine",
+   "away": "Richmond Kickers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Charlotte Independence",
+   "away": "Greenville Triumph",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Union Omaha",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "FC Naples",
+   "away": "Texoma FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Forward Madison FC",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Spokane Velocity FC",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Westchester SC",
+   "away": "South Georgia Tormenta FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Charlotte Independence",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "One Knoxville",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Richmond Kickers",
+   "away": "South Georgia Tormenta FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Forward Madison FC",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Texoma FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "AV Alta FC",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "One Knoxville",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-21",
+   "home": "Texoma FC",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-21",
+   "home": "Union Omaha",
+   "away": "Charlotte Independence",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Forward Madison FC",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Chattanooga Red Wolves",
+   "away": "South Georgia Tormenta FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Greenville Triumph",
+   "away": "Texoma FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Richmond Kickers",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Union Omaha",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Westchester SC",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-27",
+   "home": "One Knoxville",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-28",
+   "home": "Forward Madison FC",
+   "away": "Texoma FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "One Knoxville",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Portland Hearts of Pine",
+   "away": "Charlotte Independence",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Chattanooga Red Wolves",
+   "away": "AV Alta FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "FC Naples",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "South Georgia Tormenta FC",
+   "away": "Forward Madison FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Greenville Triumph",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Westchester SC",
+   "away": "Richmond Kickers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Union Omaha",
+   "away": "Texoma FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Chattanooga Red Wolves",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "FC Naples",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "South Georgia Tormenta FC",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "AV Alta FC",
+   "away": "Forward Madison FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Spokane Velocity FC",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Charlotte Independence",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Portland Hearts of Pine",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Forward Madison FC",
+   "away": "Richmond Kickers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Greenville Triumph",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Westchester SC",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Texoma FC",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "AV Alta FC",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Richmond Kickers",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Union Omaha",
+   "away": "Spokane Velocity FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Greenville Triumph",
+   "away": "Forward Madison FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Richmond Kickers",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "AV Alta FC",
+   "away": "South Georgia Tormenta FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Portland Hearts of Pine",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Union Omaha",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Spokane Velocity FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Westchester SC",
+   "away": "Texoma FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "One Knoxville",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Portland Hearts of Pine",
+   "away": "Texoma FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Chattanooga Red Wolves",
+   "away": "Union Omaha",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "FC Naples",
+   "away": "AV Alta FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "South Georgia Tormenta FC",
+   "away": "Richmond Kickers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Spokane Velocity FC",
+   "away": "Greenville Triumph",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Westchester SC",
+   "away": "Forward Madison FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Union Omaha",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "One Knoxville",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Charlotte Independence",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "South Georgia Tormenta FC",
+   "away": "Westchester SC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Portland Hearts of Pine",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Richmond Kickers",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chattanooga Red Wolves",
+   "away": "Greenville Triumph",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Texoma FC",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Union Omaha",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "One Knoxville",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Charlotte Independence",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Greenville Triumph",
+   "away": "Union Omaha",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Forward Madison FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Texoma FC",
+   "away": "Richmond Kickers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Spokane Velocity FC",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Westchester SC",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Charlotte Independence",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "AV Alta FC",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Portland Hearts of Pine",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "FC Naples",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Greenville Triumph",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Union Omaha",
+   "away": "Forward Madison FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "One Knoxville",
+   "away": "Texoma FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Portland Hearts of Pine",
+   "away": "Spokane Velocity FC",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Portland Hearts of Pine",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Richmond Kickers",
+   "away": "Forward Madison FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Chattanooga Red Wolves",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "FC Naples",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "One Knoxville",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "South Georgia Tormenta FC",
+   "away": "Texoma FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Union Omaha",
+   "away": "Spokane Velocity FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Chattanooga Red Wolves",
+   "away": "Portland Hearts of Pine",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "FC Naples",
+   "away": "Union Omaha",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "One Knoxville",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Spokane Velocity FC",
+   "away": "South Georgia Tormenta FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "One Knoxville",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Spokane Velocity FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "One Knoxville",
+   "away": "Spokane Velocity FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "FC Naples",
+   "away": "Fort Wayne",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Westchester SC",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sarasota Paradise",
+   "away": "Athletic Club Boise",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "AV Alta FC",
+   "away": "Richmond Kickers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "New York Cosmos",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "FC Naples",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Greenville Triumph",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "One Knoxville",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Westchester SC",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sarasota Paradise",
+   "away": "Fort Wayne",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Spokane Velocity FC",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Spokane Velocity FC",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Richmond Kickers",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "AV Alta FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Union Omaha",
+   "away": "Athletic Club Boise",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "One Knoxville",
+   "away": "Corpus Christi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Greenville Triumph",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-27",
+   "home": "One Knoxville",
+   "away": "Richmond Kickers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Charlotte Independence",
+   "away": "Spokane Velocity FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "New York Cosmos",
+   "away": "Fort Wayne",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Union Omaha",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "FC Naples",
+   "away": "Forward Madison FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Sarasota Paradise",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "AV Alta FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Greenville Triumph",
+   "away": "Westchester SC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "New York Cosmos",
+   "away": "Charlotte Independence",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "FC Naples",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Westchester SC",
+   "away": "Corpus Christi FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sarasota Paradise",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Athletic Club Boise",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "AV Alta FC",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Spokane Velocity FC",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Westchester SC",
+   "away": "Sarasota Paradise",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Union Omaha",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Portland Hearts of Pine",
+   "away": "One Knoxville",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chattanooga Red Wolves",
+   "away": "Fort Wayne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "FC Naples",
+   "away": "Sarasota Paradise",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Spokane Velocity FC",
+   "away": "Richmond Kickers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "AV Alta FC",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Richmond Kickers",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "One Knoxville",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Athletic Club Boise",
+   "away": "Westchester SC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "New York Cosmos",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Portland Hearts of Pine",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Sarasota Paradise",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Richmond Kickers",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Portland Hearts of Pine",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "FC Naples",
+   "away": "One Knoxville",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Fort Wayne",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Sarasota Paradise",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Union Omaha",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Corpus Christi FC",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Athletic Club Boise",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Charlotte Independence",
+   "away": "Athletic Club Boise",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Fort Wayne",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Chattanooga Red Wolves",
+   "away": "Sarasota Paradise",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Greenville Triumph",
+   "away": "Richmond Kickers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Fort Wayne",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Union Omaha",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Corpus Christi FC",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-10",
+   "home": "AV Alta FC",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Spokane Velocity FC",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "One Knoxville",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Athletic Club Boise",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Sarasota Paradise",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-20",
+   "home": "Fort Wayne",
+   "away": "Corpus Christi FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Portland Hearts of Pine",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Charlotte Independence",
+   "away": "Forward Madison FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "FC Naples",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Union Omaha",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Corpus Christi FC",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Athletic Club Boise",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-24",
+   "home": "AV Alta FC",
+   "away": "New York Cosmos",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Spokane Velocity FC",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-27",
+   "home": "Chattanooga Red Wolves",
+   "away": "Richmond Kickers",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-27",
+   "home": "New York Cosmos",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-28",
+   "home": "Athletic Club Boise",
+   "away": "Sarasota Paradise",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-29",
+   "home": "One Knoxville",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Forward Madison FC",
+   "away": "Corpus Christi FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Portland Hearts of Pine",
+   "away": "Spokane Velocity FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Chattanooga Red Wolves",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Richmond Kickers",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Fort Wayne",
+   "away": "AV Alta FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Sarasota Paradise",
+   "away": "New York Cosmos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Union Omaha",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-03",
+   "home": "FC Naples",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-06-03",
+   "home": "Greenville Triumph",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-04",
+   "home": "Corpus Christi FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-10",
+   "home": "Westchester SC",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-10",
+   "home": "Charlotte Independence",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Athletic Club Boise",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-11",
+   "home": "AV Alta FC",
+   "away": "Sarasota Paradise",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Portland Hearts of Pine",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Charlotte Independence",
+   "away": "FC Naples",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-13",
+   "home": "One Knoxville",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Sarasota Paradise",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Forward Madison FC",
+   "away": "Athletic Club Boise",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Corpus Christi FC",
+   "away": "Richmond Kickers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "AV Alta FC",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Westchester SC",
+   "away": "Greenville Triumph",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-18",
+   "home": "Forward Madison FC",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-19",
+   "home": "Westchester SC",
+   "away": "Portland Hearts of Pine",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Chattanooga Red Wolves",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Greenville Triumph",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Richmond Kickers",
+   "away": "Fort Wayne",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Forward Madison FC",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Corpus Christi FC",
+   "away": "Sarasota Paradise",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Spokane Velocity FC",
+   "away": "One Knoxville",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Athletic Club Boise",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-24",
+   "home": "Portland Hearts of Pine",
+   "away": "Richmond Kickers",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Corpus Christi FC",
+   "away": "AV Alta FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Spokane Velocity FC",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-01",
+   "home": "Charlotte Independence",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-01",
+   "home": "Chattanooga Red Wolves",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-02",
+   "home": "Spokane Velocity FC",
+   "away": "Forward Madison FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-02",
+   "home": "Union Omaha",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-03",
+   "home": "Athletic Club Boise",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-03",
+   "home": "FC Naples",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-03",
+   "home": "Richmond Kickers",
+   "away": "Sarasota Paradise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "New York Cosmos",
+   "away": "Greenville Triumph",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Corpus Christi FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Fort Wayne",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Westchester SC",
+   "away": "Athletic Club Boise",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-06",
+   "home": "AV Alta FC",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Greenville Triumph",
+   "away": "Sarasota Paradise",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-08",
+   "home": "New York Cosmos",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-15",
+   "home": "One Knoxville",
+   "away": "Fort Wayne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Chattanooga Red Wolves",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Forward Madison FC",
+   "away": "Richmond Kickers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Athletic Club Boise",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Charlotte Independence",
+   "away": "Chattanooga Red Wolves",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-18",
+   "home": "New York Cosmos",
+   "away": "Corpus Christi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Union Omaha",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Fort Wayne",
+   "away": "Greenville Triumph",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "One Knoxville",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Richmond Kickers",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Portland Hearts of Pine",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Westchester SC",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Spokane Velocity FC",
+   "away": "Charlotte Independence",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Charlotte Independence",
+   "away": "Richmond Kickers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Chattanooga Red Wolves",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Forward Madison FC",
+   "away": "FC Naples",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "New York Cosmos",
+   "away": "Athletic Club Boise",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Corpus Christi FC",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Spokane Velocity FC",
+   "away": "Fort Wayne",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "AV Alta FC",
+   "away": "Westchester SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Greenville Triumph",
+   "away": "Athletic Club Boise",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Forward Madison FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Charlotte Independence",
+   "away": "One Knoxville",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Greenville Triumph",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Richmond Kickers",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Fort Wayne",
+   "away": "Union Omaha",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Forward Madison FC",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Athletic Club Boise",
+   "away": "Corpus Christi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Richmond Kickers",
+   "away": "New York Cosmos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "FC Naples",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Charlotte Independence",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Chattanooga Red Wolves",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Portland Hearts of Pine",
+   "away": "Corpus Christi FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "One Knoxville",
+   "away": "Sarasota Paradise",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Athletic Club Boise",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "AV Alta FC",
+   "away": "Fort Wayne",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-13",
+   "home": "Forward Madison FC",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "New York Cosmos",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Westchester SC",
+   "away": "FC Naples",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Charlotte Independence",
+   "away": "Sarasota Paradise",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Fort Wayne",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Greenville Triumph",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Spokane Velocity FC",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Portland Hearts of Pine",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Union Omaha",
+   "away": "Richmond Kickers",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-19",
+   "home": "One Knoxville",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Corpus Christi FC",
+   "away": "New York Cosmos",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Sarasota Paradise",
+   "away": "Chattanooga Red Wolves",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Chattanooga Red Wolves",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Richmond Kickers",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Union Omaha",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "One Knoxville",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Forward Madison FC",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Corpus Christi FC",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Spokane Velocity FC",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "AV Alta FC",
+   "away": "FC Naples",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-26",
+   "home": "FC Naples",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Charlotte Independence",
+   "away": "AV Alta FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Chattanooga Red Wolves",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Greenville Triumph",
+   "away": "FC Naples",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Portland Hearts of Pine",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Richmond Kickers",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Westchester SC",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Union Omaha",
+   "away": "New York Cosmos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Westchester SC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Charlotte Independence",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Fort Wayne",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "New York Cosmos",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Forward Madison FC",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Chattanooga Red Wolves",
+   "away": "Greenville Triumph",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Fort Wayne",
+   "away": "New York Cosmos",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sarasota Paradise",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Union Omaha",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "FC Naples",
+   "away": "Athletic Club Boise",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Corpus Christi FC",
+   "away": "Forward Madison FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "AV Alta FC",
+   "away": "One Knoxville",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Portland Hearts of Pine",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "One Knoxville",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Athletic Club Boise",
+   "away": "New York Cosmos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Forward Madison FC",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Greenville Triumph",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Richmond Kickers",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Charlotte Independence",
+   "away": "Westchester SC",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Corpus Christi FC",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Portland Hearts of Pine",
+   "away": "AV Alta FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Greenville Triumph",
+   "away": "Corpus Christi FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Union Omaha",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Chattanooga Red Wolves",
+   "away": "Forward Madison FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Westchester SC",
+   "away": "Richmond Kickers",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Fort Wayne",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Athletic Club Boise",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Richmond Kickers",
+   "away": "Charlotte Independence",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Chattanooga Red Wolves",
+   "away": "Portland Hearts of Pine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Forward Madison FC",
+   "away": "AV Alta FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "New York Cosmos",
+   "away": "Westchester SC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Fort Wayne",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Union Omaha",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sarasota Paradise",
+   "away": "Greenville Triumph",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Spokane Velocity FC",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Charlotte Independence",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Portland Hearts of Pine",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Forward Madison FC",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "FC Naples",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Greenville Triumph",
+   "away": "Union Omaha",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Corpus Christi FC",
+   "away": "Athletic Club Boise",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "New York Cosmos",
+   "away": "Richmond Kickers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "One Knoxville",
+   "away": "Westchester SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Chattanooga Red Wolves",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Athletic Club Boise",
+   "away": "Greenville Triumph",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Chattanooga Red Wolves",
+   "away": "Corpus Christi FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Richmond Kickers",
+   "away": "One Knoxville",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "FC Naples",
+   "away": "New York Cosmos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Westchester SC",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Fort Wayne",
+   "away": "Forward Madison FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Sarasota Paradise",
+   "away": "Charlotte Independence",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Spokane Velocity FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-07",
+   "home": "FC Naples",
+   "away": "Richmond Kickers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-07",
+   "home": "One Knoxville",
+   "away": "Chattanooga Red Wolves",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Corpus Christi FC",
+   "away": "Fort Wayne",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Portland Hearts of Pine",
+   "away": "Athletic Club Boise",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Union Omaha",
+   "away": "Fort Wayne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Charlotte Independence",
+   "away": "New York Cosmos",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Westchester SC",
+   "away": "Forward Madison FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Sarasota Paradise",
+   "away": "Richmond Kickers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Corpus Christi FC",
+   "away": "FC Naples",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "AV Alta FC",
+   "away": "Greenville Triumph",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "One Knoxville",
+   "away": "Spokane Velocity FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Greenville Triumph",
+   "away": "Spokane Velocity FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "New York Cosmos",
+   "away": "One Knoxville",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Forward Madison FC",
+   "away": "Portland Hearts of Pine",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Richmond Kickers",
+   "away": "Corpus Christi FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Greenville Triumph",
+   "away": "Charlotte Independence",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Westchester SC",
+   "away": "Union Omaha",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Fort Wayne",
+   "away": "Sarasota Paradise",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Athletic Club Boise",
+   "away": "AV Alta FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Spokane Velocity FC",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Sarasota Paradise",
+   "away": "FC Naples",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-21",
+   "home": "New York Cosmos",
+   "away": "Spokane Velocity FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "New York Cosmos",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Portland Hearts of Pine",
+   "away": "Charlotte Independence",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Forward Madison FC",
+   "away": "Union Omaha",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Richmond Kickers",
+   "away": "Greenville Triumph",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "FC Naples",
+   "away": "Spokane Velocity FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Fort Wayne",
+   "away": "Athletic Club Boise",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sarasota Paradise",
+   "away": "Westchester SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "AV Alta FC",
+   "away": "Corpus Christi FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Union Omaha",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Forward Madison FC",
+   "away": "Spokane Velocity FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Charlotte Independence",
+   "away": "FC Naples",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Athletic Club Boise",
+   "away": "One Knoxville",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Athletic Club Boise",
+   "away": "Chattanooga Red Wolves",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Charlotte Independence",
+   "away": "Forward Madison FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Charlotte Independence",
+   "away": "Athletic Club Boise",
+   "hg": 4,
+   "ag": 2
+  }
+ ]
+}

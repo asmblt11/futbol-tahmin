@@ -1,0 +1,3436 @@
+{
+ "lig": "Peru Liga 1",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-02",
+   "home": "Juan Pablo II",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-04",
+   "home": "Sport Huancayo",
+   "away": "UTC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-04",
+   "home": "Los Chankas",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Comerciantes Unidos",
+   "away": "Ayacucho FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Cienciano del Cusco",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Alianza Universidad",
+   "away": "Alianza Atlético",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Alianza Lima",
+   "away": "Deportivo Binacional",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Sport Boys",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Atlético Grau",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Deportivo Garcilaso",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-11",
+   "home": "ADT",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Deportivo Binacional",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Universitario",
+   "away": "Los Chankas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "UTC",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Alianza Atlético",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Sporting Cristal",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Ayacucho FC",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Juan Pablo II",
+   "away": "Alianza Universidad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Cusco FC",
+   "away": "Sport Huancayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Alianza Atlético",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Deportivo Garcilaso",
+   "away": "Los Chankas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Universitario",
+   "away": "Comerciantes Unidos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "UTC",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "ADT",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Cusco FC",
+   "away": "Alianza Lima",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Sporting Cristal",
+   "away": "Alianza Universidad",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Ayacucho FC",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Juan Pablo II",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Sport Huancayo",
+   "away": "Juan Pablo II",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Deportivo Binacional",
+   "away": "UTC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Alianza Universidad",
+   "away": "Ayacucho FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Sport Boys",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Cienciano del Cusco",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Melgar",
+   "away": "Cusco FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Comerciantes Unidos",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Alianza Lima",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Ayacucho FC",
+   "away": "Sport Boys",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Sporting Cristal",
+   "away": "Sport Huancayo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-31",
+   "home": "ADT",
+   "away": "Alianza Universidad",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-31",
+   "home": "Cusco FC",
+   "away": "Deportivo Binacional",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Juan Pablo II",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Universitario",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Los Chankas",
+   "away": "Comerciantes Unidos",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Alianza Atlético",
+   "away": "Melgar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Deportivo Garcilaso",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Sport Huancayo",
+   "away": "Ayacucho FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-04",
+   "home": "UTC",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Sport Boys",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Cienciano del Cusco",
+   "away": "Los Chankas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Alianza Universidad",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Melgar",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Alianza Lima",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Atlético Grau",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Deportivo Binacional",
+   "away": "Alianza Atlético",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Comerciantes Unidos",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Ayacucho FC",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "ADT",
+   "away": "Sport Huancayo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Universitario",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Sporting Cristal",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Los Chankas",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Juan Pablo II",
+   "away": "Deportivo Binacional",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Alianza Atlético",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Deportivo Garcilaso",
+   "away": "Alianza Universidad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Atlético Grau",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Sport Boys",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "UTC",
+   "away": "Juan Pablo II",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Deportivo Binacional",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Alianza Lima",
+   "away": "ADT",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sport Huancayo",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Melgar",
+   "away": "Ayacucho FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Cusco FC",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Juan Pablo II",
+   "away": "Cusco FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Sporting Cristal",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Los Chankas",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Comerciantes Unidos",
+   "away": "Alianza Universidad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Deportivo Garcilaso",
+   "away": "Sport Huancayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "ADT",
+   "away": "Melgar",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cienciano del Cusco",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Universitario",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Alianza Universidad",
+   "away": "Los Chankas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Atlético Grau",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "UTC",
+   "away": "Ayacucho FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Sport Huancayo",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Sport Boys",
+   "away": "Comerciantes Unidos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Alianza Atlético",
+   "away": "Juan Pablo II",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Alianza Lima",
+   "away": "Deportivo Garcilaso",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Alianza Universidad",
+   "away": "Cienciano del Cusco",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Melgar",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Cusco FC",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-16",
+   "home": "ADT",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Sporting Cristal",
+   "away": "Alianza Atlético",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Comerciantes Unidos",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Cienciano del Cusco",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Ayacucho FC",
+   "away": "Cusco FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Atlético Grau",
+   "away": "Alianza Universidad",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Deportivo Garcilaso",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "UTC",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Melgar",
+   "away": "Los Chankas",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Juan Pablo II",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Sport Huancayo",
+   "away": "Cienciano del Cusco",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Alianza Lima",
+   "away": "Comerciantes Unidos",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Alianza Atlético",
+   "away": "Ayacucho FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Cusco FC",
+   "away": "ADT",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Sport Boys",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Ayacucho FC",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Deportivo Garcilaso",
+   "away": "UTC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Alianza Universidad",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-26",
+   "home": "ADT",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Atlético Grau",
+   "away": "Sport Huancayo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Comerciantes Unidos",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Universitario",
+   "away": "Cusco FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Cienciano del Cusco",
+   "away": "Alianza Lima",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "UTC",
+   "away": "Los Chankas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Sporting Cristal",
+   "away": "Ayacucho FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Sport Huancayo",
+   "away": "Alianza Universidad",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Juan Pablo II",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Cusco FC",
+   "away": "Deportivo Garcilaso",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Alianza Atlético",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-02",
+   "home": "Alianza Lima",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Melgar",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Comerciantes Unidos",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Los Chankas",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "ADT",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sport Boys",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Alianza Universidad",
+   "away": "Alianza Lima",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Atlético Grau",
+   "away": "Melgar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Deportivo Garcilaso",
+   "away": "Alianza Atlético",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Universitario",
+   "away": "Juan Pablo II",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Ayacucho FC",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Alianza Atlético",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cusco FC",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-13",
+   "home": "UTC",
+   "away": "Cienciano del Cusco",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Juan Pablo II",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Melgar",
+   "away": "Alianza Universidad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Alianza Lima",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Los Chankas",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Comerciantes Unidos",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Cienciano del Cusco",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Atlético Grau",
+   "away": "UTC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Deportivo Garcilaso",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Sport Huancayo",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Sport Boys",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Universitario",
+   "away": "Ayacucho FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Sporting Cristal",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Juan Pablo II",
+   "away": "Comerciantes Unidos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ayacucho FC",
+   "away": "Deportivo Garcilaso",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Alianza Atlético",
+   "away": "Cienciano del Cusco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cusco FC",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sporting Cristal",
+   "away": "Los Chankas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "UTC",
+   "away": "Alianza Universidad",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "ADT",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Melgar",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Alianza Lima",
+   "away": "Melgar",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Los Chankas",
+   "away": "Ayacucho FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Comerciantes Unidos",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Deportivo Garcilaso",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Alianza Universidad",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Atlético Grau",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Cienciano del Cusco",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sport Boys",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Los Chankas",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Cusco FC",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Sporting Cristal",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Universitario",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Juan Pablo II",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "UTC",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Alianza Atlético",
+   "away": "Alianza Universidad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-10",
+   "home": "ADT",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Sport Boys",
+   "away": "Alianza Atlético",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-19",
+   "home": "Atlético Grau",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Los Chankas",
+   "away": "Universitario",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Alianza Lima",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Alianza Universidad",
+   "away": "Juan Pablo II",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cienciano del Cusco",
+   "away": "Ayacucho FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Comerciantes Unidos",
+   "away": "ADT",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Sport Huancayo",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Sporting Cristal",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Alianza Lima",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-11",
+   "home": "Sporting Cristal",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Cusco FC",
+   "away": "Sporting Cristal",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Sport Huancayo",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "UTC",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sport Boys",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Juan Pablo II",
+   "away": "FC Cajamarca",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Melgar",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Deportivo Garcilaso",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Alianza Atlético",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Universitario",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Comerciantes Unidos",
+   "away": "Deportivo Moquegua",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Deportivo Moquegua",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "ADT",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Atlético Grau",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Cusco FC",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sporting Cristal",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Los Chankas",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Cienciano del Cusco",
+   "away": "Juan Pablo II",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Alianza Lima",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "FC Cajamarca",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "UTC",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Universitario",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Deportivo Garcilaso",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Juan Pablo II",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sport Boys",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Alianza Atlético",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sport Huancayo",
+   "away": "FC Cajamarca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Comerciantes Unidos",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Melgar",
+   "away": "Deportivo Moquegua",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Alianza Lima",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "FC Cajamarca",
+   "away": "Melgar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Sporting Cristal",
+   "away": "Universitario",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Cienciano del Cusco",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "ADT",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Los Chankas",
+   "away": "Sport Huancayo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Atlético Grau",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Cusco FC",
+   "away": "Comerciantes Unidos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Deportivo Moquegua",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Alianza Atlético",
+   "away": "ADT",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Melgar",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Deportivo Garcilaso",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Sport Huancayo",
+   "away": "Sporting Cristal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "UTC",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Sport Boys",
+   "away": "Deportivo Moquegua",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Comerciantes Unidos",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Juan Pablo II",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Universitario",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Atlético Grau",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Deportivo Moquegua",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Comerciantes Unidos",
+   "away": "UTC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Sporting Cristal",
+   "away": "Alianza Atlético",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Cusco FC",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "ADT",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Los Chankas",
+   "away": "Universitario",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Cienciano del Cusco",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Alianza Lima",
+   "away": "Melgar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "FC Cajamarca",
+   "away": "Comerciantes Unidos",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sport Huancayo",
+   "away": "ADT",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Juan Pablo II",
+   "away": "Los Chankas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Deportivo Garcilaso",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Universitario",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sporting Cristal",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Melgar",
+   "away": "Atlético Grau",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Alianza Atlético",
+   "away": "Deportivo Moquegua",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Cusco FC",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "ADT",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cienciano del Cusco",
+   "away": "FC Cajamarca",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Deportivo Moquegua",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Comerciantes Unidos",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Los Chankas",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Alianza Lima",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "UTC",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Atlético Grau",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sport Boys",
+   "away": "Sport Huancayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Sporting Cristal",
+   "away": "Deportivo Moquegua",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Alianza Atlético",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Cienciano del Cusco",
+   "away": "ADT",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Deportivo Garcilaso",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Melgar",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Universitario",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Sport Huancayo",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Juan Pablo II",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "FC Cajamarca",
+   "away": "Los Chankas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Deportivo Moquegua",
+   "away": "Juan Pablo II",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "ADT",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Sport Boys",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-15",
+   "home": "UTC",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Los Chankas",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "FC Cajamarca",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Juan Pablo II",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sport Huancayo",
+   "away": "Deportivo Garcilaso",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Alianza Lima",
+   "away": "Cusco FC",
+   "hg": 8,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Sporting Cristal",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Alianza Atlético",
+   "away": "Sport Boys",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Melgar",
+   "away": "Universitario",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Cienciano del Cusco",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Comerciantes Unidos",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Atlético Grau",
+   "away": "Sporting Cristal",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Cusco FC",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Universitario",
+   "away": "Deportivo Garcilaso",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Los Chankas",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Deportivo Moquegua",
+   "away": "FC Cajamarca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Comerciantes Unidos",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sport Boys",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "UTC",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Cusco FC",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Atlético Grau",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Universitario",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-27",
+   "home": "ADT",
+   "away": "Los Chankas",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-28",
+   "home": "Deportivo Garcilaso",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "FC Cajamarca",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "ADT",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Cienciano del Cusco",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Alianza Lima",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sporting Cristal",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Juan Pablo II",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Alianza Atlético",
+   "away": "Sport Huancayo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Melgar",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Los Chankas",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-08",
+   "home": "UTC",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Deportivo Moquegua",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Atlético Grau",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Alianza Lima",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sport Huancayo",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Comerciantes Unidos",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Cusco FC",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Deportivo Garcilaso",
+   "away": "Alianza Atlético",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Sport Boys",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-15",
+   "home": "FC Cajamarca",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Universitario",
+   "away": "Atlético Grau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Melgar",
+   "away": "Sport Huancayo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Juan Pablo II",
+   "away": "Alianza Atlético",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Cienciano del Cusco",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sport Boys",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "ADT",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Deportivo Garcilaso",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Los Chankas",
+   "away": "Deportivo Moquegua",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Juan Pablo II",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Deportivo Moquegua",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "UTC",
+   "away": "Sport Boys",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Cusco FC",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Alianza Lima",
+   "away": "Los Chankas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Sporting Cristal",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Sport Huancayo",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Alianza Atlético",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Comerciantes Unidos",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Atlético Grau",
+   "away": "Deportivo Moquegua",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "ADT",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Deportivo Garcilaso",
+   "away": "Juan Pablo II",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Sport Boys",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Universitario",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Melgar",
+   "away": "Alianza Atlético",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "FC Cajamarca",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Los Chankas",
+   "away": "UTC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Cienciano del Cusco",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-17",
+   "home": "FC Cajamarca",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Sporting Cristal",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Cienciano del Cusco",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Deportivo Moquegua",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "ADT",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Atlético Grau",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Cusco FC",
+   "away": "Alianza Atlético",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Los Chankas",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Alianza Lima",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Alianza Atlético",
+   "away": "Los Chankas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Universitario",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Sport Boys",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Sport Huancayo",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Juan Pablo II",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Melgar",
+   "away": "Sporting Cristal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "UTC",
+   "away": "Deportivo Moquegua",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Comerciantes Unidos",
+   "away": "Alianza Lima",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Deportivo Garcilaso",
+   "away": "FC Cajamarca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Los Chankas",
+   "away": "Comerciantes Unidos",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "FC Cajamarca",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Atlético Grau",
+   "away": "Sport Boys",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Cusco FC",
+   "away": "UTC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Alianza Lima",
+   "away": "Alianza Atlético",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Sporting Cristal",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "ADT",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Deportivo Moquegua",
+   "away": "Melgar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Cienciano del Cusco",
+   "away": "Universitario",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Alianza Atlético",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Sport Huancayo",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Comerciantes Unidos",
+   "away": "Cusco FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Universitario",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "UTC",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Juan Pablo II",
+   "away": "Atlético Grau",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Sport Boys",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Deportivo Garcilaso",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Melgar",
+   "away": "FC Cajamarca",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Atlético Grau",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Cusco FC",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "ADT",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Los Chankas",
+   "away": "Melgar",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Alianza Lima",
+   "away": "UTC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Sporting Cristal",
+   "away": "Sport Huancayo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Deportivo Moquegua",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "FC Cajamarca",
+   "away": "Universitario",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Cienciano del Cusco",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "FC Cajamarca",
+   "away": "Atlético Grau",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Alianza Atlético",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sport Huancayo",
+   "away": "Deportivo Moquegua",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "UTC",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Juan Pablo II",
+   "away": "ADT",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Deportivo Garcilaso",
+   "away": "Cusco FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sport Boys",
+   "away": "Cienciano del Cusco",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Melgar",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Universitario",
+   "away": "Los Chankas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Comerciantes Unidos",
+   "away": "FC Cajamarca",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Los Chankas",
+   "away": "Juan Pablo II",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "UTC",
+   "away": "Universitario",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Alianza Lima",
+   "away": "Deportivo Garcilaso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Deportivo Moquegua",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "ADT",
+   "away": "Sport Huancayo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Sport Boys",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Cienciano del Cusco",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Atlético Grau",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "FC Cajamarca",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Alianza Atlético",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sport Huancayo",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Cusco FC",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Universitario",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Sporting Cristal",
+   "away": "Los Chankas",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Deportivo Garcilaso",
+   "away": "Atlético Grau",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Juan Pablo II",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Melgar",
+   "away": "ADT",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "UTC",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Cusco FC",
+   "away": "Melgar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Los Chankas",
+   "away": "FC Cajamarca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Comerciantes Unidos",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Alianza Lima",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Deportivo Moquegua",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sport Boys",
+   "away": "Deportivo Garcilaso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Atlético Grau",
+   "away": "Alianza Atlético",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Alianza Atlético",
+   "away": "Comerciantes Unidos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Alianza Lima",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "FC Cajamarca",
+   "away": "Cusco FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sporting Cristal",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Deportivo Garcilaso",
+   "away": "Universitario",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Melgar",
+   "away": "Sport Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sport Huancayo",
+   "away": "UTC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Juan Pablo II",
+   "away": "Deportivo Moquegua",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-23",
+   "home": "ADT",
+   "away": "Cienciano del Cusco",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Cienciano del Cusco",
+   "away": "Los Chankas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Deportivo Moquegua",
+   "away": "Cienciano del Cusco",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Atlético Grau",
+   "away": "Los Chankas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Deportivo Garcilaso",
+   "away": "Sport Huancayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "ADT",
+   "away": "FC Cajamarca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Comerciantes Unidos",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Universitario",
+   "away": "Melgar",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "UTC",
+   "away": "Sporting Cristal",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Sport Boys",
+   "away": "Alianza Atlético",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Cusco FC",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Sport Huancayo",
+   "away": "Cusco FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Los Chankas",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Juan Pablo II",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Melgar",
+   "away": "Deportivo Garcilaso",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Alianza Lima",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sporting Cristal",
+   "away": "Comerciantes Unidos",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "FC Cajamarca",
+   "away": "Deportivo Moquegua",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Alianza Atlético",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cienciano del Cusco",
+   "away": "UTC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "UTC",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Atlético Grau",
+   "away": "ADT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sport Huancayo",
+   "away": "Alianza Atlético",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Cusco FC",
+   "away": "Sporting Cristal",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Universitario",
+   "away": "Juan Pablo II",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Comerciantes Unidos",
+   "away": "Cienciano del Cusco",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Deportivo Moquegua",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sport Boys",
+   "away": "FC Cajamarca",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Deportivo Garcilaso",
+   "away": "Los Chankas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Juan Pablo II",
+   "away": "Sport Huancayo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "ADT",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "FC Cajamarca",
+   "away": "UTC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Alianza Atlético",
+   "away": "Deportivo Garcilaso",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Cienciano del Cusco",
+   "away": "Atlético Grau",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Los Chankas",
+   "away": "Cusco FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Sporting Cristal",
+   "away": "Alianza Lima",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Melgar",
+   "away": "Comerciantes Unidos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Alianza Atlético",
+   "away": "Juan Pablo II",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Deportivo Moquegua",
+   "away": "Los Chankas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cusco FC",
+   "away": "Sport Boys",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Atlético Grau",
+   "away": "Universitario",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Sport Huancayo",
+   "away": "Melgar",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "UTC",
+   "away": "Deportivo Garcilaso",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Sporting Cristal",
+   "away": "FC Cajamarca",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Comerciantes Unidos",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Alianza Lima",
+   "away": "Cienciano del Cusco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Universitario",
+   "away": "Sport Boys",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Atlético Grau",
+   "away": "Cusco FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "ADT",
+   "away": "Sporting Cristal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "FC Cajamarca",
+   "away": "Alianza Atlético",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Melgar",
+   "away": "Juan Pablo II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Cienciano del Cusco",
+   "away": "Sport Huancayo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Los Chankas",
+   "away": "Alianza Lima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sport Boys",
+   "away": "UTC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Deportivo Garcilaso",
+   "away": "Comerciantes Unidos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Universitario",
+   "away": "Deportivo Moquegua",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Comerciantes Unidos",
+   "away": "Sport Boys",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Juan Pablo II",
+   "away": "Deportivo Garcilaso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-16",
+   "home": "UTC",
+   "away": "Los Chankas",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-16",
+   "home": "Cusco FC",
+   "away": "ADT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-16",
+   "home": "Deportivo Moquegua",
+   "away": "Atlético Grau",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-18",
+   "home": "Alianza Atlético",
+   "away": "Melgar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Alianza Lima",
+   "away": "FC Cajamarca",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sport Huancayo",
+   "away": "Universitario",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sporting Cristal",
+   "away": "Cienciano del Cusco",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sport Huancayo",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Universitario",
+   "away": "Sport Huancayo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Universitario",
+   "away": "Alianza Lima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Alianza Lima",
+   "away": "Universitario",
+   "hg": 0,
+   "ag": 1
+  }
+ ]
+}

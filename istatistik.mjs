@@ -1,6 +1,5 @@
-// Maç maç korner / sarı / kırmızı kart (ESPN açık uçları) + hakem adı (football-data.org) toplar.
-// Kullanım: node istatistik.mjs      -> veri\istatistik.json (önbellek) ve veri\istatistik.js (site)
-// Yalnızca güncel sezon; daha önce çekilen maçlar tekrar istenmez.
+// Sitenin maç maç şut / korner / kart listesi (analiz.mjs'in topladığı veriden) + hakem adı (football-data.org).
+// Kullanım: node istatistik.mjs   (önce analiz.mjs çalışmış olmalı)  -> veri\istatistik.js
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,7 +17,10 @@ const LIGLER = {
   'ingiltere-league-one': ['eng.3'], 'ispanya-segunda': ['esp.2'], 'belcika-pro-lig': ['bel.1'],
   'italya-serie-b': ['ita.2'],
 };
-const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
+await import('./ligler.js');
+for (const l of globalThis.EK_LIGLER) LIGLER[l.id] = [l.kod];
+LIGLER['fransa-1'].push('FL1');
+LIGLER['brezilya-a'].push('BSA');
 const now = new Date();
 const sezon = now.getUTCMonth() >= 6 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -35,11 +37,6 @@ async function getJson(url, headers = { 'User-Agent': 'futbol-tahmin' }, tries =
   }
   return null;
 }
-async function havuz(liste, n, is) {
-  let i = 0;
-  await Promise.all(Array.from({ length: n }, async () => { while (i < liste.length) { await is(liste[i++]); await sleep(80); } }));
-}
-
 // ---------- takım adı eşleştirme ----------
 const AT = new Set(['fc', 'cf', 'afc', 'sc', 'ac', 'sk', 'as', 'fk', 'cd', 'ud', 'sv', 'club', 'de', 'the', 'fbk', 'jk']);
 const sade = (s) => s.toLowerCase().replace(/ı/g, 'i').replace(/ø/g, 'o').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -66,43 +63,13 @@ function eslestir(m, adaylar) {
   return iyi;
 }
 
-// ---------- ESPN ----------
-const onbellek = await readFile(veri('istatistik.json'), 'utf8').then(JSON.parse).catch(() => ({ sezon, maclar: {}, gunler: {} }));
-if (onbellek.sezon !== sezon) Object.assign(onbellek, { sezon, maclar: {}, gunler: {} });
-
-for (const [lig, [kod]] of Object.entries(LIGLER)) {
-  const kayit = (onbellek.maclar[lig] ||= {});
-  const bitti = new Set((onbellek.gunler[lig] ||= []));
-  const ilk = await getJson(`${ESPN}/${kod}/scoreboard`);
-  const takvim = ilk?.leagues?.[0]?.calendar || [];
-  let gunler = takvim.filter((x) => typeof x === 'string').map(gun);
-  if (!gunler.length) for (let t = Date.UTC(sezon, 6, 1); t <= +now; t += 864e5) gunler.push(gun(t));
-  const bugun = gun(now), eski = gun(+now - 3 * 864e5);
-  gunler = [...new Set(gunler)].filter((d) => d >= `${sezon}-07-01` && d <= bugun && !bitti.has(d));
-  const yeni = [];
-  await havuz(gunler, 4, async (d) => {
-    const j = await getJson(`${ESPN}/${kod}/scoreboard?dates=${d.replaceAll('-', '')}`);
-    if (!j) return;
-    for (const e of j.events || []) if (e.status?.type?.completed && !kayit[e.id]) yeni.push(e);
-    if (d < eski) bitti.add(d);
-  });
-  let hata = 0;
-  await havuz(yeni, 4, async (e) => {
-    const s = await getJson(`${ESPN}/${kod}/summary?event=${e.id}`);
-    const c = e.competitions[0].competitors, ev = c.find((x) => x.homeAway === 'home'), dep = c.find((x) => x.homeAway === 'away');
-    const ist = (takim) => {
-      const t = s?.boxscore?.teams?.find((x) => x.team?.id === takim.team.id);
-      const v = Object.fromEntries((t?.statistics || []).map((a) => [a.name, Number(a.displayValue)]));
-      return [v.wonCorners, v.yellowCards, v.redCards];
-    };
-    const [ch, yh, rh] = ist(ev), [ca, ya, ra] = ist(dep);
-    if (![ch, yh, rh, ca, ya, ra].every(Number.isFinite)) { hata++; return; }
-    kayit[e.id] = { d: gun(e.date), h: ev.team.displayName, a: dep.team.displayName, hg: +ev.score, ag: +dep.score, ch, ca, yh, ya, rh, ra };
-  });
-  // istatistiği henüz gelmemiş maçların günü tekrar taransın
-  if (hata) for (const e of yeni) if (!kayit[e.id] && gun(e.date) >= eski) bitti.delete(gun(e.date));
-  onbellek.gunler[lig] = [...bitti];
-  console.log(`${lig}: ${Object.keys(kayit).length} maç istatistiği (+${yeni.length - hata} yeni${hata ? `, ${hata} maçta veri yok` : ''})`);
+// ---------- maçlar ----------
+const HAM = JSON.parse(await readFile(veri('analiz.json'), 'utf8'));
+const onbellek = { maclar: Object.fromEntries(Object.keys(LIGLER).map((l) => [l, []])) };
+for (const m of Object.values(HAM.maclar)) {
+  const { h, a } = m;
+  if (h.k == null || a.k == null || h.sk == null || a.sk == null) continue;
+  onbellek.maclar[m.lig]?.push({ d: gun(m.t), h: h.ad, a: a.ad, hg: h.g, ag: a.g, ch: h.k, ca: a.k, yh: h.sk, ya: a.sk, rh: h.kk || 0, ra: a.kk || 0, sh: h.s, sa: a.s, ih: h.si, ia: a.si });
 }
 
 // ---------- hakemler (football-data.org) ----------
@@ -111,7 +78,7 @@ if (FD_KEY) {
   for (const [lig, [, fd]] of Object.entries(LIGLER)) {
     if (!fd) continue;
     const j = await getJson(`https://api.football-data.org/v4/competitions/${fd}/matches?season=${sezon}`, { 'X-Auth-Token': FD_KEY });
-    const liste = Object.values(onbellek.maclar[lig]);
+    const liste = onbellek.maclar[lig];
     let n = 0;
     for (const f of j?.matches || []) {
       const hakem = f.referees?.find((r) => r.type === 'REFEREE')?.name || f.referees?.[0]?.name;
@@ -131,7 +98,7 @@ for (const [lig, [kod]] of Object.entries(LIGLER)) {
   const site = await readFile(veri(`${lig}.json`), 'utf8').then(JSON.parse).catch(() => ({ matches: [] }));
   const adaylar = site.matches.map((m) => ({ d: m.date, h: m.home, a: m.away, hg: m.hg, ag: m.ag }));
   const oy = {};
-  const liste = Object.values(onbellek.maclar[lig] || {});
+  const liste = onbellek.maclar[lig];
   for (const m of liste) {
     const s = eslestir(m, adaylar);
     if (!s) continue;
@@ -139,7 +106,7 @@ for (const [lig, [kod]] of Object.entries(LIGLER)) {
   }
   const takim = Object.fromEntries(Object.entries(oy).map(([e, o]) => [e, Object.entries(o).sort((a, b) => b[1] - a[1])[0][0]]));
   const ad = (e) => takim[e] || e;
-  cikti.ligler[lig] = { espn: kod, takim, maclar: liste.sort((a, b) => a.d.localeCompare(b.d)).map((m) => [m.d, ad(m.h), ad(m.a), m.ch, m.ca, m.yh, m.ya, m.rh, m.ra, m.ref || '']) };
+  cikti.ligler[lig] = { espn: kod, takim, maclar: liste.sort((a, b) => a.d.localeCompare(b.d)).map((m) => [m.d, ad(m.h), ad(m.a), m.ch, m.ca, m.yh, m.ya, m.rh, m.ra, m.ref || '', m.sh, m.sa, m.ih, m.ia]) };
   // hakem atamalarını da sitedeki adlara çevir
   const siteAdlari = [...new Set(site.matches.flatMap((m) => [m.home, m.away]))];
   const yakin = (x) => siteAdlari.map((s) => [benzer(x, s), s]).sort((a, b) => b[0] - a[0])[0];
@@ -148,6 +115,5 @@ for (const [lig, [kod]] of Object.entries(LIGLER)) {
     cikti.atama.push({ lig, d: a.d, h: h?.[0] ? h[1] : a.h, a: d?.[0] ? d[1] : a.a, ref: a.ref });
   }
 }
-await writeFile(veri('istatistik.json'), JSON.stringify(onbellek));
 await writeFile(veri('istatistik.js'), `window.ISTATISTIK=${JSON.stringify(cikti)};\n`);
 console.log('yazıldı: veri/istatistik.js');

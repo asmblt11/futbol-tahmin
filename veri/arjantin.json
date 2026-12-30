@@ -1,0 +1,5361 @@
+{
+ "lig": "Arjantin Liga Profesional",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-11",
+   "home": "Aldosivi",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-11",
+   "home": "Talleres (Córdoba)",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Rosario Central",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Gimnasia La Plata",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Huracán",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Racing Club",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Sarmiento (Junín)",
+   "away": "Independiente",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Atlético Tucumán",
+   "away": "San Martín (San Juan)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Independiente Rivadavia",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Argentinos Juniors",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-14",
+   "home": "River Plate",
+   "away": "Platense",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Deportivo Riestra",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Banfield",
+   "away": "Defensa y Justicia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-15",
+   "home": "Unión (Santa Fe)",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-15",
+   "home": "Vélez Sarsfield",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Boca Juniors",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Atlético Tucumán",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "San Lorenzo",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Lanús",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Sarmiento (Junín)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Platense",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Instituto (Córdoba)",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Barracas Central",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Newell's Old Boys",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Tigre",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Belgrano (Córdoba)",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Independiente",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Estudiantes de La Plata",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Defensa y Justicia",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-22",
+   "home": "San Martín (San Juan)",
+   "away": "Deportivo Riestra",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Sarmiento (Junín)",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Independiente Rivadavia",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Unión (Santa Fe)",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Aldosivi",
+   "away": "Newell's Old Boys",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Rosario Central",
+   "away": "San Martín (San Juan)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Platense",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Vélez Sarsfield",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Racing Club",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Gimnasia La Plata",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Talleres (Córdoba)",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Huracán",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "River Plate",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Deportivo Riestra",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Banfield",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-07",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-07",
+   "home": "San Lorenzo",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Estudiantes de La Plata",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Tigre",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Newell's Old Boys",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Lanús",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "San Martín (San Juan)",
+   "away": "Sarmiento (Junín)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Boca Juniors",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Independiente",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Atlético Tucumán",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Belgrano (Córdoba)",
+   "away": "Banfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Barracas Central",
+   "away": "Aldosivi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Instituto (Córdoba)",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Argentinos Juniors",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Defensa y Justicia",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Aldosivi",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Instituto (Córdoba)",
+   "away": "Unión (Santa Fe)",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Racing Club",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Platense",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Huracán",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Rosario Central",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Vélez Sarsfield",
+   "away": "Independiente",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Defensa y Justicia",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Gimnasia La Plata",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Banfield",
+   "away": "Estudiantes de La Plata",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "River Plate",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Independiente Rivadavia",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Sarmiento (Junín)",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Talleres (Córdoba)",
+   "away": "San Martín (San Juan)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Barracas Central",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Tigre",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "San Lorenzo",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Rosario Central",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Atlético Tucumán",
+   "away": "Talleres (Córdoba)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "San Martín (San Juan)",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Unión (Santa Fe)",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Argentinos Juniors",
+   "away": "Racing Club",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Boca Juniors",
+   "away": "Banfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Deportivo Riestra",
+   "away": "Sarmiento (Junín)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Belgrano (Córdoba)",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Estudiantes de La Plata",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Lanús",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Banfield",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Newell's Old Boys",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Instituto (Córdoba)",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "San Lorenzo",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Estudiantes de La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Independiente Rivadavia",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Vélez Sarsfield",
+   "away": "Lanús",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Aldosivi",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Defensa y Justicia",
+   "away": "Belgrano (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Talleres (Córdoba)",
+   "away": "Deportivo Riestra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "River Plate",
+   "away": "San Martín (San Juan)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Racing Club",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Gimnasia La Plata",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Platense",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-11",
+   "home": "Belgrano (Córdoba)",
+   "away": "San Martín (San Juan)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Deportivo Riestra",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Huracán",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Racing Club",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Lanús",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Newell's Old Boys",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Independiente",
+   "away": "Banfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Estudiantes de La Plata",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sarmiento (Junín)",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Gimnasia La Plata",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Instituto (Córdoba)",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Rosario Central",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Defensa y Justicia",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Tigre",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Deportivo Riestra",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Huracán",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "San Martín (San Juan)",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Lanús",
+   "away": "Platense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Barracas Central",
+   "away": "Sarmiento (Junín)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Unión (Santa Fe)",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Atlético Tucumán",
+   "away": "River Plate",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Tigre",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Independiente",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Argentinos Juniors",
+   "away": "Banfield",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Rosario Central",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Boca Juniors",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Estudiantes de La Plata",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Belgrano (Córdoba)",
+   "away": "Newell's Old Boys",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Banfield",
+   "away": "Unión (Santa Fe)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Platense",
+   "away": "San Martín (San Juan)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Aldosivi",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Gimnasia La Plata",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "San Lorenzo",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Defensa y Justicia",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Talleres (Córdoba)",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Racing Club",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "River Plate",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Independiente Rivadavia",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Instituto (Córdoba)",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Barracas Central",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Vélez Sarsfield",
+   "away": "Atlético Tucumán",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Newell's Old Boys",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Tigre",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Argentinos Juniors",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Unión (Santa Fe)",
+   "away": "Aldosivi",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Sarmiento (Junín)",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "San Martín (San Juan)",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Atlético Tucumán",
+   "away": "Platense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Huracán",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Lanús",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Estudiantes de La Plata",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Talleres (Córdoba)",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Boca Juniors",
+   "away": "Newell's Old Boys",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Rosario Central",
+   "away": "River Plate",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Deportivo Riestra",
+   "away": "Vélez Sarsfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-07",
+   "home": "Racing Club",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "San Lorenzo",
+   "away": "San Martín (San Juan)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Defensa y Justicia",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Unión (Santa Fe)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Newell's Old Boys",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Gimnasia La Plata",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Banfield",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Belgrano (Córdoba)",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Vélez Sarsfield",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Aldosivi",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Independiente Rivadavia",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Instituto (Córdoba)",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "River Plate",
+   "away": "Sarmiento (Junín)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Independiente",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Platense",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Racing Club",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Argentinos Juniors",
+   "away": "Newell's Old Boys",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Lanús",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Independiente Rivadavia",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Boca Juniors",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Talleres (Córdoba)",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Estudiantes de La Plata",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Sarmiento (Junín)",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Rosario Central",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "San Martín (San Juan)",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Deportivo Riestra",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Tigre",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Atlético Tucumán",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Unión (Santa Fe)",
+   "away": "Defensa y Justicia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Huracán",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Sarmiento (Junín)",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Independiente",
+   "away": "Platense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Barracas Central",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-31",
+   "home": "San Lorenzo",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Instituto (Córdoba)",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Newell's Old Boys",
+   "away": "Unión (Santa Fe)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Aldosivi",
+   "away": "Independiente Rivadavia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Barracas Central",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Vélez Sarsfield",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Independiente",
+   "away": "Atlético Tucumán",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Estudiantes de La Plata",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "San Martín (San Juan)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "River Plate",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Defensa y Justicia",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Platense",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Banfield",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Belgrano (Córdoba)",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Rosario Central",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Huracán",
+   "away": "Newell's Old Boys",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Racing Club",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Talleres (Córdoba)",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "San Martín (San Juan)",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Unión (Santa Fe)",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Boca Juniors",
+   "away": "River Plate",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Banfield",
+   "away": "Aldosivi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sarmiento (Junín)",
+   "away": "Instituto (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Atlético Tucumán",
+   "away": "Godoy Cruz Antonio Tomba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Tigre",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Gimnasia La Plata",
+   "away": "Vélez Sarsfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Deportivo Riestra",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Argentinos Juniors",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Independiente Rivadavia",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Lanús",
+   "away": "Atlético Tucumán",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Aldosivi",
+   "away": "San Martín (San Juan)",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Godoy Cruz Antonio Tomba",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "San Lorenzo",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Independiente",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Instituto (Córdoba)",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Vélez Sarsfield",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Boca Juniors",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Estudiantes de La Plata",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Newell's Old Boys",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Barracas Central",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Belgrano (Córdoba)",
+   "away": "Unión (Santa Fe)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Defensa y Justicia",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Platense",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Vélez Sarsfield",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Rosario Central",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Boca Juniors",
+   "away": "Talleres (Córdoba)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Deportivo Riestra",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Racing Club",
+   "away": "River Plate",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Unión (Santa Fe)",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Lanús",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Boca Juniors",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Barracas Central",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Racing Club",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Boca Juniors",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Gimnasia La Plata",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Racing Club",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-22",
+   "home": "Aldosivi",
+   "away": "Defensa y Justicia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-22",
+   "home": "Banfield",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-22",
+   "home": "Unión (Santa Fe)",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Instituto (Córdoba)",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "San Lorenzo",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Independiente",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Independiente Rivadavia",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Talleres (Córdoba)",
+   "away": "Newell's Old Boys",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Barracas Central",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Gimnasia La Plata",
+   "away": "Racing Club",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Rosario Central",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Boca Juniors",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Argentinos Juniors",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Tigre",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Platense",
+   "away": "Instituto (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Vélez Sarsfield",
+   "away": "Talleres (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Gimnasia (Mendoza)",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Huracán",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Atlético Tucumán",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Newell's Old Boys",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Aldosivi",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Racing Club",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-28",
+   "home": "River Plate",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Estudiantes de La Plata",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Deportivo Riestra",
+   "away": "Defensa y Justicia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Belgrano (Córdoba)",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Lanús",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Sarmiento (Junín)",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "San Lorenzo",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Independiente",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Atlético Tucumán",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Talleres (Córdoba)",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Barracas Central",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Boca Juniors",
+   "away": "Newell's Old Boys",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Rosario Central",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Gimnasia La Plata",
+   "away": "Aldosivi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Defensa y Justicia",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Tigre",
+   "away": "Racing Club",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Argentinos Juniors",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Unión (Santa Fe)",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Banfield",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-04",
+   "home": "Independiente Rivadavia",
+   "away": "Sarmiento (Junín)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-04",
+   "home": "Instituto (Córdoba)",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Aldosivi",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Racing Club",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "River Plate",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Belgrano (Córdoba)",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Newell's Old Boys",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Platense",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Sarmiento (Junín)",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Huracán",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Vélez Sarsfield",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Barracas Central",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Estudiantes de La Plata",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Lanús",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Tigre",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Argentinos Juniors",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Independiente",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Defensa y Justicia",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Unión (Santa Fe)",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Banfield",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Huracán",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Talleres (Córdoba)",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Atlético Tucumán",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Independiente Rivadavia",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Gimnasia La Plata",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Boca Juniors",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Instituto (Córdoba)",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Rosario Central",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Deportivo Riestra",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Defensa y Justicia",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Estudiantes de La Plata",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Boca Juniors",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Instituto (Córdoba)",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Rosario Central",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Independiente Rivadavia",
+   "away": "Independiente",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Platense",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Banfield",
+   "away": "Newell's Old Boys",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Deportivo Riestra",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "San Lorenzo",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Vélez Sarsfield",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Unión (Santa Fe)",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Platense",
+   "away": "Defensa y Justicia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "San Lorenzo",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Talleres (Córdoba)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Belgrano (Córdoba)",
+   "away": "Atlético Tucumán",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Barracas Central",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Gimnasia La Plata",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Newell's Old Boys",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Vélez Sarsfield",
+   "away": "Deportivo Riestra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Racing Club",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Sarmiento (Junín)",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-26",
+   "home": "River Plate",
+   "away": "Banfield",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Boca Juniors",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Independiente",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Talleres (Córdoba)",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Newell's Old Boys",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Argentinos Juniors",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Instituto (Córdoba)",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Defensa y Justicia",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Tigre",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Deportivo Riestra",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Estudiantes de La Plata",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Banfield",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Independiente Rivadavia",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Sarmiento (Junín)",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Huracán",
+   "away": "Belgrano (Córdoba)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Atlético Tucumán",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Lanús",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Independiente",
+   "away": "Unión (Santa Fe)",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Tigre",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Newell's Old Boys",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Sarmiento (Junín)",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Argentinos Juniors",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Banfield",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Boca Juniors",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Atlético Tucumán",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Independiente Rivadavia",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Defensa y Justicia",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Deportivo Riestra",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-12",
+   "home": "Talleres (Córdoba)",
+   "away": "Instituto (Córdoba)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Huracán",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Estudiantes de La Plata",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Platense",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Rosario Central",
+   "away": "Banfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Gimnasia La Plata",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Belgrano (Córdoba)",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "River Plate",
+   "away": "Sarmiento (Junín)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Tigre",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Unión (Santa Fe)",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Aldosivi",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Barracas Central",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "San Lorenzo",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Racing Club",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Instituto (Córdoba)",
+   "away": "Independiente",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Lanús",
+   "away": "Newell's Old Boys",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Atlético Tucumán",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Banfield",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Vélez Sarsfield",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Defensa y Justicia",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Newell's Old Boys",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Independiente",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Belgrano (Córdoba)",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sarmiento (Junín)",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Boca Juniors",
+   "away": "Instituto (Córdoba)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Argentinos Juniors",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Independiente Rivadavia",
+   "away": "Rosario Central",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Estudiantes de La Plata",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Huracán",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Deportivo Riestra",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Argentinos Juniors",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Aldosivi",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Lanús",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Barracas Central",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Tigre",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Talleres (Córdoba)",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Vélez Sarsfield",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Unión (Santa Fe)",
+   "away": "Deportivo Riestra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "San Lorenzo",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Aldosivi",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Independiente",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Rosario Central",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Gimnasia La Plata",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-05",
+   "home": "River Plate",
+   "away": "Belgrano (Córdoba)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Argentinos Juniors",
+   "away": "Banfield",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Instituto (Córdoba)",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Belgrano (Córdoba)",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Deportivo Riestra",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Independiente Rivadavia",
+   "away": "Argentinos Juniors",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Estudiantes de La Plata",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Boca Juniors",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Newell's Old Boys",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Platense",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Atlético Tucumán",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Huracán",
+   "away": "Rosario Central",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Racing Club",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Defensa y Justicia",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Sarmiento (Junín)",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Lanús",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Vélez Sarsfield",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Unión (Santa Fe)",
+   "away": "Newell's Old Boys",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gimnasia La Plata",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Instituto (Córdoba)",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Independiente",
+   "away": "Defensa y Justicia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Argentinos Juniors",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Aldosivi",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "River Plate",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Rosario Central",
+   "away": "Sarmiento (Junín)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Talleres (Córdoba)",
+   "away": "Deportivo Riestra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Barracas Central",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Banfield",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Platense",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-20",
+   "home": "San Lorenzo",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Tigre",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Defensa y Justicia",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Deportivo Riestra",
+   "away": "Independiente",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Lanús",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Platense",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Racing Club",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Estudiantes de La Plata",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Sarmiento (Junín)",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "River Plate",
+   "away": "Aldosivi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Independiente Rivadavia",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Belgrano (Córdoba)",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Newell's Old Boys",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Atlético Tucumán",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Vélez Sarsfield",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-28",
+   "home": "Huracán",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Barracas Central",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Lanús",
+   "away": "Deportivo Riestra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "San Lorenzo",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Unión (Santa Fe)",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Platense",
+   "away": "Estudiantes de La Plata",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Aldosivi",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Belgrano (Córdoba)",
+   "away": "Sarmiento (Junín)",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Gimnasia La Plata",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Racing Club",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Rosario Central",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "River Plate",
+   "away": "Atlético Tucumán",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Vélez Sarsfield",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Talleres (Córdoba)",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Boca Juniors",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Independiente Rivadavia",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Argentinos Juniors",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Rosario Central",
+   "away": "Independiente",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Estudiantes de La Plata",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "River Plate",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Vélez Sarsfield",
+   "away": "Gimnasia La Plata",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Belgrano (Córdoba)",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Argentinos Juniors",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Rosario Central",
+   "away": "Racing Club",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-14",
+   "home": "River Plate",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "River Plate",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Argentinos Juniors",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "River Plate",
+   "away": "Belgrano (Córdoba)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Belgrano (Córdoba)",
+   "away": "Rosario Central",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Sarmiento (Junín)",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Defensa y Justicia",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Racing Club",
+   "away": "Gimnasia La Plata",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Vélez Sarsfield",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Huracán",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Platense",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Newell's Old Boys",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "River Plate",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Lanús",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Atlético Tucumán",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Estudiantes de La Plata",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Deportivo Riestra",
+   "away": "Boca Juniors",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-28",
+   "home": "Banfield",
+   "away": "Sarmiento (Junín)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-28",
+   "home": "San Lorenzo",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Argentinos Juniors",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Rosario Central",
+   "away": "Racing Club",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Barracas Central",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Defensa y Justicia",
+   "away": "Deportivo Riestra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Gimnasia La Plata",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Instituto (Córdoba)",
+   "away": "Platense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Independiente Rivadavia",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Talleres (Córdoba)",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Atlético Tucumán",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Independiente",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Banfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Belgrano (Córdoba)",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Estudiantes de La Plata",
+   "away": "Defensa y Justicia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Racing Club",
+   "away": "Tigre",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Aldosivi",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Deportivo Riestra",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Newell's Old Boys",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "River Plate",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Lanús",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Sarmiento (Junín)",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Platense",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Vélez Sarsfield",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Huracán",
+   "away": "Atlético Tucumán",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Boca Juniors",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Tigre",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Unión (Santa Fe)",
+   "away": "Lanús",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Rosario Central",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Independiente Rivadavia",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Atlético Tucumán",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Deportivo Riestra",
+   "away": "Estudiantes de La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Tigre",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Boca Juniors",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Independiente",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Instituto (Córdoba)",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "San Lorenzo",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Defensa y Justicia",
+   "away": "Newell's Old Boys",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Gimnasia La Plata",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Argentinos Juniors",
+   "away": "Racing Club",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Banfield",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Unión (Santa Fe)",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-12",
+   "home": "Talleres (Córdoba)",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Racing Club",
+   "away": "Banfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Aldosivi",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "San Lorenzo",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Estudiantes de La Plata",
+   "away": "Gimnasia La Plata",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Belgrano (Córdoba)",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Newell's Old Boys",
+   "away": "Deportivo Riestra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Platense",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Sarmiento (Junín)",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "River Plate",
+   "away": "Argentinos Juniors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Barracas Central",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Atlético Tucumán",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Lanús",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Vélez Sarsfield",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Talleres (Córdoba)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Aldosivi",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "San Lorenzo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Atlético Tucumán",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Gimnasia La Plata",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Independiente",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Huracán",
+   "away": "Deportivo Riestra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Newell's Old Boys",
+   "away": "Banfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Barracas Central",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sarmiento (Junín)",
+   "away": "Estudiantes de La Plata",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Belgrano (Córdoba)",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "River Plate",
+   "away": "Vélez Sarsfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Racing Club",
+   "away": "Boca Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Tigre",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Lanús",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Talleres (Córdoba)",
+   "away": "Rosario Central",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Unión (Santa Fe)",
+   "away": "Sarmiento (Junín)",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Boca Juniors",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Deportivo Riestra",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Rosario Central",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Huracán",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Atlético Tucumán",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Talleres (Córdoba)",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Banfield",
+   "away": "River Plate",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Argentinos Juniors",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Independiente",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Independiente Rivadavia",
+   "away": "Racing Club",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Defensa y Justicia",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Estudiantes de La Plata",
+   "away": "Newell's Old Boys",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Instituto (Córdoba)",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Tigre",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Sarmiento (Junín)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Belgrano (Córdoba)",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Platense",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Aldosivi",
+   "away": "Banfield",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Gimnasia La Plata",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "San Lorenzo",
+   "away": "Talleres (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Vélez Sarsfield",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Rosario Central",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Lanús",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "River Plate",
+   "away": "Independiente Rivadavia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Racing Club",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Barracas Central",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Unión (Santa Fe)",
+   "away": "Instituto (Córdoba)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Newell's Old Boys",
+   "away": "Vélez Sarsfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Defensa y Justicia",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Boca Juniors",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Estudiantes de La Plata",
+   "away": "Platense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Independiente Rivadavia",
+   "away": "Aldosivi",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Atlético Tucumán",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Talleres (Córdoba)",
+   "away": "Unión (Santa Fe)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sarmiento (Junín)",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Tigre",
+   "away": "Rosario Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Argentinos Juniors",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Independiente",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Huracán",
+   "away": "Racing Club",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Banfield",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Deportivo Riestra",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Instituto (Córdoba)",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Defensa y Justicia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Racing Club",
+   "away": "Sarmiento (Junín)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Deportivo Riestra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Gimnasia La Plata",
+   "away": "Banfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Unión (Santa Fe)",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "River Plate",
+   "away": "Huracán",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Instituto (Córdoba)",
+   "away": "Talleres (Córdoba)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "San Lorenzo",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Platense",
+   "away": "Newell's Old Boys",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Rosario Central",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Belgrano (Córdoba)",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Vélez Sarsfield",
+   "away": "Tigre",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Aldosivi",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Barracas Central",
+   "away": "Independiente Rivadavia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Lanús",
+   "away": "Estudiantes de La Plata",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Independiente",
+   "away": "Instituto (Córdoba)",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Boca Juniors",
+   "away": "Unión (Santa Fe)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Independiente Rivadavia",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Defensa y Justicia",
+   "away": "San Lorenzo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Atlético Tucumán",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Newell's Old Boys",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Huracán",
+   "away": "Aldosivi",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Talleres (Córdoba)",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Argentinos Juniors",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Deportivo Riestra",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Estudiantes de La Plata",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Vélez Sarsfield",
+   "away": "Platense",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Banfield",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Aldosivi",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Gimnasia La Plata",
+   "away": "Atlético Tucumán",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Instituto (Córdoba)",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Unión (Santa Fe)",
+   "away": "Defensa y Justicia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Barracas Central",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Estudiantes de La Plata",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tigre",
+   "away": "Banfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "River Plate",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "San Lorenzo",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Platense",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Rosario Central",
+   "away": "Independiente Rivadavia",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Racing Club",
+   "away": "Belgrano (Córdoba)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Talleres (Córdoba)",
+   "away": "Independiente",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Lanús",
+   "away": "Vélez Sarsfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Newell's Old Boys",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Sarmiento (Junín)",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-15",
+   "home": "Huracán",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Defensa y Justicia",
+   "away": "Instituto (Córdoba)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Boca Juniors",
+   "away": "Talleres (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Banfield",
+   "away": "Argentinos Juniors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Independiente Rivadavia",
+   "away": "Tigre",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Platense",
+   "away": "Lanús",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Atlético Tucumán",
+   "away": "Rosario Central",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Vélez Sarsfield",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Racing Club",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Estudiantes de La Plata",
+   "away": "San Lorenzo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Belgrano (Córdoba)",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Newell's Old Boys",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Sarmiento (Junín)",
+   "away": "Barracas Central",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Deportivo Riestra",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Gimnasia La Plata",
+   "away": "Sarmiento (Junín)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Platense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Tigre",
+   "away": "Atlético Tucumán",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Banfield",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Talleres (Córdoba)",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "San Lorenzo",
+   "away": "Newell's Old Boys",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Rosario Central",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Aldosivi",
+   "away": "Belgrano (Córdoba)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Independiente",
+   "away": "Boca Juniors",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "River Plate",
+   "away": "Racing Club",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Barracas Central",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Vélez Sarsfield",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Unión (Santa Fe)",
+   "away": "Estudiantes de La Plata",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Instituto (Córdoba)",
+   "away": "Deportivo Riestra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Argentinos Juniors",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Estudiantes de Río Cuarto",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Huracán",
+   "away": "Tigre",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Racing Club",
+   "away": "Aldosivi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Sarmiento (Junín)",
+   "away": "Rosario Central",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Deportivo Riestra",
+   "away": "Talleres (Córdoba)",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Vélez Sarsfield",
+   "away": "San Lorenzo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Estudiantes de La Plata",
+   "away": "Instituto (Córdoba)",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Boca Juniors",
+   "away": "River Plate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Belgrano (Córdoba)",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Newell's Old Boys",
+   "away": "Unión (Santa Fe)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lanús",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Defensa y Justicia",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Platense",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Atlético Tucumán",
+   "away": "Argentinos Juniors",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Independiente Rivadavia",
+   "away": "Banfield",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Aldosivi",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Gimnasia La Plata",
+   "away": "Belgrano (Córdoba)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Barracas Central",
+   "away": "Racing Club",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Independiente",
+   "away": "Deportivo Riestra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "San Lorenzo",
+   "away": "Platense",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Unión (Santa Fe)",
+   "away": "Vélez Sarsfield",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Banfield",
+   "away": "Atlético Tucumán",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Tigre",
+   "away": "Sarmiento (Junín)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Gimnasia (Mendoza)",
+   "away": "Independiente Rivadavia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Talleres (Córdoba)",
+   "away": "Estudiantes de La Plata",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Argentinos Juniors",
+   "away": "Huracán",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Boca Juniors",
+   "away": "Defensa y Justicia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Rosario Central",
+   "away": "Estudiantes de Río Cuarto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Instituto (Córdoba)",
+   "away": "Newell's Old Boys",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Lanús",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Vélez Sarsfield",
+   "away": "Belgrano (Córdoba)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Defensa y Justicia",
+   "away": "Barracas Central",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Argentinos Juniors",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Rosario Central",
+   "away": "Gimnasia (Mendoza)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "River Plate",
+   "away": "Lanús",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Instituto (Córdoba)",
+   "away": "Huracán",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Gimnasia La Plata",
+   "away": "Newell's Old Boys",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-26",
+   "home": "Boca Juniors",
+   "away": "Independiente Rivadavia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Vélez Sarsfield",
+   "away": "Independiente",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Instituto (Córdoba)",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Rosario Central",
+   "away": "Barracas Central",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Boca Juniors",
+   "away": "Gimnasia La Plata",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "River Plate",
+   "away": "Independiente",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Rosario Central",
+   "away": "Boca Juniors",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Rosario Central",
+   "away": "River Plate",
+   "hg": 0,
+   "ag": 0
+  }
+ ]
+}

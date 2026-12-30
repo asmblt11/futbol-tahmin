@@ -1,0 +1,3534 @@
+{
+ "lig": "Meksika Liga MX",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-12",
+   "home": "Puebla",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-12",
+   "home": "FC Juárez",
+   "away": "América",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Tijuana",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Santos (Meksika)",
+   "away": "Pumas UNAM",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Toluca",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Cruz Azul",
+   "away": "Mazatlán FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Pachuca",
+   "away": "Monterrey",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-14",
+   "home": "León",
+   "away": "Atlético de San Luis",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-17",
+   "home": "América",
+   "away": "Tijuana",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-17",
+   "home": "Santos (Meksika)",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Necaxa",
+   "away": "Querétaro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Atlético de San Luis",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Mazatlán FC",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "León",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Tigres UANL",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Atlas",
+   "away": "Cruz Azul",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Pumas UNAM",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Puebla",
+   "away": "Santos (Meksika)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Querétaro",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Tijuana",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Pachuca",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Guadalajara",
+   "away": "Atlético de San Luis",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Cruz Azul",
+   "away": "León",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Monterrey",
+   "away": "Atlas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Toluca",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Necaxa",
+   "away": "América",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Tigres UANL",
+   "away": "Puebla",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "América",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Mazatlán FC",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Atlas",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Pumas UNAM",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Santos (Meksika)",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-12",
+   "home": "León",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-12",
+   "home": "FC Juárez",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Atlético de San Luis",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Puebla",
+   "away": "Atlético de San Luis",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Necaxa",
+   "away": "León",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Guadalajara",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Cruz Azul",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Pachuca",
+   "away": "Tijuana",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Tigres UANL",
+   "away": "América",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Toluca",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Querétaro",
+   "away": "Atlas",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Monterrey",
+   "away": "Mazatlán FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "FC Juárez",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Querétaro",
+   "away": "Atlético de San Luis",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Tijuana",
+   "away": "Guadalajara",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "León",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Mazatlán FC",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Monterrey",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Pumas UNAM",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Atlas",
+   "away": "América",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Atlético de San Luis",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "FC Juárez",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Puebla",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-30",
+   "home": "León",
+   "away": "Querétaro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Santos (Meksika)",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "América",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Pumas UNAM",
+   "away": "Atlas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Tijuana",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Necaxa",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Mazatlán FC",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pachuca",
+   "away": "Cruz Azul",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Atlas",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Tigres UANL",
+   "away": "León",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Toluca",
+   "away": "Puebla",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "América",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Querétaro",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Atlético de San Luis",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Guadalajara",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cruz Azul",
+   "away": "FC Juárez",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Necaxa",
+   "away": "Puebla",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Mazatlán FC",
+   "away": "Atlas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Tijuana",
+   "away": "León",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Pachuca",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Pumas UNAM",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Guadalajara",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Monterrey",
+   "away": "América",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Santos (Meksika)",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Puebla",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Guadalajara",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "FC Juárez",
+   "away": "Pumas UNAM",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "León",
+   "away": "Mazatlán FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Cruz Azul",
+   "away": "Querétaro",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Tigres UANL",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Toluca",
+   "away": "Monterrey",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Atlético de San Luis",
+   "away": "América",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Santos (Meksika)",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "FC Juárez",
+   "away": "León",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Atlas",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Pachuca",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Puebla",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Monterrey",
+   "away": "Santos (Meksika)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Toluca",
+   "away": "Mazatlán FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "América",
+   "away": "Pumas UNAM",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Querétaro",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Tijuana",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Necaxa",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Mazatlán FC",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Atlas",
+   "away": "FC Juárez",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Querétaro",
+   "away": "Puebla",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "León",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Tigres UANL",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "América",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Pumas UNAM",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Tijuana",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Puebla",
+   "away": "Tijuana",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Atlético de San Luis",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Tigres UANL",
+   "away": "Necaxa",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "FC Juárez",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Santos (Meksika)",
+   "away": "León",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Toluca",
+   "away": "Querétaro",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Monterrey",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Guadalajara",
+   "away": "Mazatlán FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Cruz Azul",
+   "away": "América",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "América",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Necaxa",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Mazatlán FC",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Monterrey",
+   "away": "FC Juárez",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Pachuca",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Querétaro",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Atlas",
+   "away": "León",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Tijuana",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Pumas UNAM",
+   "away": "Atlético de San Luis",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "FC Juárez",
+   "away": "Puebla",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Mazatlán FC",
+   "away": "América",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Tigres UANL",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "León",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Guadalajara",
+   "away": "Atlas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Cruz Azul",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Santos (Meksika)",
+   "away": "Querétaro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Atlético de San Luis",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Toluca",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Necaxa",
+   "away": "Santos (Meksika)",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Atlético de San Luis",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Puebla",
+   "away": "Cruz Azul",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Atlas",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Monterrey",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "América",
+   "away": "León",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Pumas UNAM",
+   "away": "Tijuana",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Querétaro",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Pachuca",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "FC Juárez",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Mazatlán FC",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Tijuana",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Tigres UANL",
+   "away": "Atlético de San Luis",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "León",
+   "away": "Puebla",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Toluca",
+   "away": "América",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Cruz Azul",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Santos (Meksika)",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Pachuca",
+   "away": "Pumas UNAM",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Tijuana",
+   "away": "FC Juárez",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "FC Juárez",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-27",
+   "home": "FC Juárez",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Monterrey",
+   "away": "América",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Tijuana",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "América",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Toluca",
+   "away": "FC Juárez",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Tigres UANL",
+   "away": "Tijuana",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Cruz Azul",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Monterrey",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Toluca",
+   "away": "Monterrey",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Tigres UANL",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Tigres UANL",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Toluca",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Mazatlán FC",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Atlas",
+   "away": "Puebla",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Tijuana",
+   "away": "América",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Guadalajara",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "León",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Santos (Meksika)",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Monterrey",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Pumas UNAM",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Atlético de San Luis",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-13",
+   "home": "Puebla",
+   "away": "Mazatlán FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Necaxa",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Pachuca",
+   "away": "León",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-14",
+   "home": "FC Juárez",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Cruz Azul",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Querétaro",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-15",
+   "home": "América",
+   "away": "Atlético de San Luis",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Tigres UANL",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-15",
+   "home": "Toluca",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Mazatlán FC",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Necaxa",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Guadalajara",
+   "away": "Querétaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Tigres UANL",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Cruz Azul",
+   "away": "Puebla",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Tijuana",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Pumas UNAM",
+   "away": "León",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Santos (Meksika)",
+   "away": "FC Juárez",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Pachuca",
+   "away": "América",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Puebla",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Pumas UNAM",
+   "away": "Santos (Meksika)",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "FC Juárez",
+   "away": "Cruz Azul",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-31",
+   "home": "América",
+   "away": "Necaxa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Atlas",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Atlético de San Luis",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Monterrey",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "León",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Querétaro",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Necaxa",
+   "away": "Atlético de San Luis",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Tigres UANL",
+   "away": "Santos (Meksika)",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Mazatlán FC",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Tijuana",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Querétaro",
+   "away": "León",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Atlas",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Pachuca",
+   "away": "FC Juárez",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "América",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Puebla",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Toluca",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Atlético de San Luis",
+   "away": "Querétaro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Pachuca",
+   "away": "Atlas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Monterrey",
+   "away": "León",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "FC Juárez",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Guadalajara",
+   "away": "América",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Cruz Azul",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Santos (Meksika)",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Tigres UANL",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Puebla",
+   "away": "América",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Atlas",
+   "away": "Atlético de San Luis",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "León",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Necaxa",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Tijuana",
+   "away": "Mazatlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Pumas UNAM",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Mazatlán FC",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Querétaro",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "FC Juárez",
+   "away": "Atlas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Tijuana",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Atlético de San Luis",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Toluca",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Monterrey",
+   "away": "Cruz Azul",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "León",
+   "away": "Necaxa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "América",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Pachuca",
+   "away": "Necaxa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Santos (Meksika)",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Atlético de San Luis",
+   "away": "Mazatlán FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Pumas UNAM",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Monterrey",
+   "away": "Querétaro",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Puebla",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-05",
+   "home": "América",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Atlas",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Mazatlán FC",
+   "away": "León",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Necaxa",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Cruz Azul",
+   "away": "Atlético de San Luis",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Querétaro",
+   "away": "América",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Atlas",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Pachuca",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Tigres UANL",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Toluca",
+   "away": "FC Juárez",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Tijuana",
+   "away": "Santos (Meksika)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Puebla",
+   "away": "Necaxa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "FC Juárez",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Atlético de San Luis",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Guadalajara",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "León",
+   "away": "Tijuana",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Toluca",
+   "away": "Atlas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Pumas UNAM",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Tigres UANL",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "América",
+   "away": "Mazatlán FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Guadalajara",
+   "away": "León",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Necaxa",
+   "away": "Tijuana",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Mazatlán FC",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Atlas",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Atlético de San Luis",
+   "away": "León",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Pumas UNAM",
+   "away": "América",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Pachuca",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Santos (Meksika)",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "FC Juárez",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Puebla",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Necaxa",
+   "away": "Mazatlán FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Tijuana",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Monterrey",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Querétaro",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "León",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Cruz Azul",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Santos (Meksika)",
+   "away": "América",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Guadalajara",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-08",
+   "home": "Querétaro",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Puebla",
+   "away": "León",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "FC Juárez",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Querétaro",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tigres UANL",
+   "away": "Guadalajara",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Atlas",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Pachuca",
+   "away": "Santos (Meksika)",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "América",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Pumas UNAM",
+   "away": "Mazatlán FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Toluca",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Atlético de San Luis",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Mazatlán FC",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cruz Azul",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Necaxa",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Monterrey",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Guadalajara",
+   "away": "Puebla",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "León",
+   "away": "FC Juárez",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "América",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Santos (Meksika)",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Pumas UNAM",
+   "away": "FC Juárez",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Querétaro",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Monterrey",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "León",
+   "away": "América",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Atlas",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Atlético de San Luis",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Mazatlán FC",
+   "away": "Toluca",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Tijuana",
+   "away": "Pachuca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Necaxa",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Puebla",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Pachuca",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Tigres UANL",
+   "away": "Mazatlán FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Toluca",
+   "away": "León",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Guadalajara",
+   "away": "Tijuana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "FC Juárez",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "América",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Santos (Meksika)",
+   "away": "Monterrey",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Cruz Azul",
+   "away": "Necaxa",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Tigres UANL",
+   "away": "Guadalajara",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Atlas",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-03",
+   "home": "América",
+   "away": "Pumas UNAM",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Toluca",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Guadalajara",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Cruz Azul",
+   "away": "Atlas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Pachuca",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Pumas UNAM",
+   "away": "América",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Pachuca",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-18",
+   "home": "Pumas UNAM",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Cruz Azul",
+   "away": "Pumas UNAM",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Pumas UNAM",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Necaxa",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Tijuana",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Atlético de San Luis",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-18",
+   "home": "León",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-18",
+   "home": "FC Juárez",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Pumas UNAM",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Monterrey",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Guadalajara",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Querétaro",
+   "away": "América",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Cruz Azul",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Toluca",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Atlante",
+   "away": "América",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Tijuana",
+   "away": "León",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Guadalajara",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Santos (Meksika)",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Tigres UANL",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Necaxa",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Pachuca",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Puebla",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Atlético de San Luis",
+   "away": "Tijuana",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "FC Juárez",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Querétaro",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Atlas",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "León",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Cruz Azul",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "América",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Toluca",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Atlante",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Monterrey",
+   "away": "FC Juárez",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Atlas",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Pumas UNAM",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "América",
+   "away": "Atlético de San Luis",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Santos (Meksika)",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Tijuana",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Necaxa",
+   "away": "León",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Pachuca",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "León",
+   "away": "Monterrey",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Tigres UANL",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "FC Juárez",
+   "away": "América",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Querétaro",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Guadalajara",
+   "away": "Tijuana",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Puebla",
+   "away": "Santos (Meksika)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Cruz Azul",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Atlético de San Luis",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Pumas UNAM",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Atlante",
+   "away": "León",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Necaxa",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Tijuana",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Atlas",
+   "away": "Querétaro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Pachuca",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "América",
+   "away": "Puebla",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Santos (Meksika)",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Toluca",
+   "away": "FC Juárez",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Monterrey",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "FC Juárez",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Atlético de San Luis",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Tigres UANL",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Atlas",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Cruz Azul",
+   "away": "Santos (Meksika)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Pumas UNAM",
+   "away": "León",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Necaxa",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Atlante",
+   "away": "Pachuca",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Tijuana",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Toluca",
+   "away": "Atlas",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Monterrey",
+   "away": "Tigres UANL",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Cruz Azul",
+   "away": "América",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Santos (Meksika)",
+   "away": "FC Juárez",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Guadalajara",
+   "away": "Pumas UNAM",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "León",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Puebla",
+   "away": "Toluca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Puebla",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "FC Juárez",
+   "away": "Tigres UANL",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Atlas",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Atlético de San Luis",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Monterrey",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "América",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Pachuca",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Toluca",
+   "away": "Santos (Meksika)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Querétaro",
+   "away": "León",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Atlante",
+   "away": "Monterrey",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Tijuana",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Guadalajara",
+   "away": "Querétaro",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Santos (Meksika)",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Tigres UANL",
+   "away": "Puebla",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Pumas UNAM",
+   "away": "Atlético de San Luis",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-28",
+   "home": "León",
+   "away": "FC Juárez",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-28",
+   "home": "Necaxa",
+   "away": "América",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Puebla",
+   "away": "León",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tigres UANL",
+   "away": "Toluca",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "FC Juárez",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Querétaro",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Atlas",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "América",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Atlético de San Luis",
+   "away": "Santos (Meksika)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Pachuca",
+   "away": "Necaxa",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Pumas UNAM",
+   "away": "Cruz Azul",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Necaxa",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Atlante",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Tijuana",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Santos (Meksika)",
+   "away": "Querétaro",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Guadalajara",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "León",
+   "away": "América",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Toluca",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cruz Azul",
+   "away": "FC Juárez",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Monterrey",
+   "away": "Pachuca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Guadalajara",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Atlético de San Luis",
+   "away": "Querétaro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "FC Juárez",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Tigres UANL",
+   "away": "León",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Atlas",
+   "away": "América",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Puebla",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Toluca",
+   "away": "Tijuana",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Pachuca",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Santos (Meksika)",
+   "away": "Pumas UNAM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Necaxa",
+   "away": "FC Juárez",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Atlante",
+   "away": "Atlético de San Luis",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "León",
+   "away": "Toluca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Pumas UNAM",
+   "away": "Tigres UANL",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Atlas",
+   "away": "Puebla",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Querétaro",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-26",
+   "home": "América",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Tijuana",
+   "away": "Santos (Meksika)",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "América",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Atlético de San Luis",
+   "away": "Atlas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "FC Juárez",
+   "away": "Querétaro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Puebla",
+   "away": "Pumas UNAM",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Pachuca",
+   "away": "Tigres UANL",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Monterrey",
+   "away": "Tijuana",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Guadalajara",
+   "away": "Atlante",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "América",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Santos (Meksika)",
+   "away": "Necaxa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Cruz Azul",
+   "away": "León",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Atlético de San Luis",
+   "away": "FC Juárez",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Necaxa",
+   "away": "Tijuana",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Atlante",
+   "away": "Santos (Meksika)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Atlas",
+   "away": "Pachuca",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Tigres UANL",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Toluca",
+   "away": "Monterrey",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Pumas UNAM",
+   "away": "América",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Querétaro",
+   "away": "Puebla",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "León",
+   "away": "Guadalajara",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Querétaro",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Puebla",
+   "away": "Atlético de San Luis",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "FC Juárez",
+   "away": "Atlas",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tijuana",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Pachuca",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Santos (Meksika)",
+   "away": "León",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Pumas UNAM",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Tigres UANL",
+   "away": "América",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Querétaro",
+   "away": "Necaxa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-26",
+   "home": "Toluca",
+   "away": "Atlas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-26",
+   "home": "Monterrey",
+   "away": "América",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Pachuca",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "León",
+   "away": "Cruz Azul",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Atlas",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "América",
+   "away": "Monterrey",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Guadalajara",
+   "away": "Pachuca",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Cruz Azul",
+   "away": "León",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-03",
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Monterrey",
+   "away": "Guadalajara",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Cruz Azul",
+   "away": "Guadalajara",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "hg": 2,
+   "ag": 1
+  }
+ ]
+}

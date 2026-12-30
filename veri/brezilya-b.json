@@ -1,0 +1,4374 @@
+{
+ "lig": "Brezilya Serie B",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-04",
+   "home": "Atlético Goianiense",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-04",
+   "home": "Coritiba",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Remo",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Avaí",
+   "away": "Paysandu",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Amazonas",
+   "away": "Athletico-PR",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Ferroviária",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Botafogo-SP",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-07",
+   "home": "Operário PR",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-08",
+   "home": "América Mineiro",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-08",
+   "home": "Goiás",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-11",
+   "home": "CRB",
+   "away": "Coritiba",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-11",
+   "home": "Vila Nova",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Novorizontino",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Paysandu",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Athletico-PR",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Criciúma",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Chapecoense",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Athletic (Brezilya)",
+   "away": "Avaí",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-15",
+   "home": "Botafogo-SP",
+   "away": "Volta Redonda",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-15",
+   "home": "Cuiabá",
+   "away": "Amazonas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-17",
+   "home": "Operário PR",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Remo",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Atlético Goianiense",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Ferroviária",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Goiás",
+   "away": "Cuiabá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Avaí",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Coritiba",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Volta Redonda",
+   "away": "Athletico-PR",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Amazonas",
+   "away": "Botafogo-SP",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "América Mineiro",
+   "away": "Chapecoense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Operário PR",
+   "away": "Atlético Goianiense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Athletico-PR",
+   "away": "Ferroviária",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Athletic (Brezilya)",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Vila Nova",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Chapecoense",
+   "away": "Volta Redonda",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Novorizontino",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Amazonas",
+   "away": "Paysandu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Cuiabá",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Botafogo-SP",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Remo",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Ferroviária",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "CRB",
+   "away": "Novorizontino",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Coritiba",
+   "away": "Amazonas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Volta Redonda",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "América Mineiro",
+   "away": "Athletico-PR",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Atlético Goianiense",
+   "away": "Chapecoense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Avaí",
+   "away": "Botafogo-SP",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-29",
+   "home": "Paysandu",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-29",
+   "home": "Criciúma",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Goiás",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Vila Nova",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Remo",
+   "away": "Ferroviária",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Operário PR",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Botafogo-SP",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Amazonas",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Chapecoense",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Novorizontino",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Athletico-PR",
+   "away": "Paysandu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Athletic (Brezilya)",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Cuiabá",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Ferroviária",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Coritiba",
+   "away": "Chapecoense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "América Mineiro",
+   "away": "Remo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Goiás",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Volta Redonda",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Avaí",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Atlético Goianiense",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Criciúma",
+   "away": "Athletico-PR",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Paysandu",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "CRB",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Novorizontino",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Amazonas",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Remo",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Vila Nova",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Athletico-PR",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Chapecoense",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Atlético Goianiense",
+   "away": "Ferroviária",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Volta Redonda",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Athletic (Brezilya)",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Operário PR",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Athletic (Brezilya)",
+   "away": "Chapecoense",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Criciúma",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Coritiba",
+   "away": "Remo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Goiás",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "CRB",
+   "away": "Athletico-PR",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Paysandu",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Ferroviária",
+   "away": "Volta Redonda",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cuiabá",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Botafogo-SP",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Avaí",
+   "away": "Amazonas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Remo",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Operário PR",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "CRB",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Goiás",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Athletico-PR",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Atlético Goianiense",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Volta Redonda",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Chapecoense",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Ferroviária",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-02",
+   "home": "América Mineiro",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Amazonas",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Paysandu",
+   "away": "Volta Redonda",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Coritiba",
+   "away": "Ferroviária",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Botafogo-SP",
+   "away": "Athletico-PR",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Criciúma",
+   "away": "Chapecoense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "América Mineiro",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Avaí",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Novorizontino",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Cuiabá",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-09",
+   "home": "Vila Nova",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Volta Redonda",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Coritiba",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Paysandu",
+   "away": "América Mineiro",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Vila Nova",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Operário PR",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Athletic (Brezilya)",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Ferroviária",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-16",
+   "home": "CRB",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Atlético Goianiense",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Chapecoense",
+   "away": "Athletico-PR",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Botafogo-SP",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Novorizontino",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Goiás",
+   "away": "Paysandu",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Amazonas",
+   "away": "Volta Redonda",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Avaí",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Remo",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "América Mineiro",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Criciúma",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Athletico-PR",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Cuiabá",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Paysandu",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Ferroviária",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Athletic (Brezilya)",
+   "away": "Athletico-PR",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-24",
+   "home": "CRB",
+   "away": "Botafogo-SP",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Vila Nova",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Operário PR",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Volta Redonda",
+   "away": "Remo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Coritiba",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Atlético Goianiense",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Chapecoense",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Athletico-PR",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Criciúma",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Novorizontino",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Remo",
+   "away": "CRB",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Botafogo-SP",
+   "away": "Ferroviária",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Cuiabá",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Amazonas",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-29",
+   "home": "América Mineiro",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Avaí",
+   "away": "Coritiba",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Goiás",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-02",
+   "home": "Paysandu",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Vila Nova",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Athletic (Brezilya)",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Coritiba",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "CRB",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Chapecoense",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Volta Redonda",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Ferroviária",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Operário PR",
+   "away": "Remo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Atlético Goianiense",
+   "away": "Athletico-PR",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-07",
+   "home": "Amazonas",
+   "away": "Criciúma",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Goiás",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Botafogo-SP",
+   "away": "Paysandu",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Cuiabá",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Operário PR",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-09",
+   "home": "Avaí",
+   "away": "Volta Redonda",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-09",
+   "home": "América Mineiro",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-09",
+   "home": "Ferroviária",
+   "away": "Chapecoense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-09",
+   "home": "Coritiba",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Remo",
+   "away": "Athletico-PR",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Athletic (Brezilya)",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Novorizontino",
+   "away": "Operário PR",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Criciúma",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Vila Nova",
+   "away": "Amazonas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Cuiabá",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Volta Redonda",
+   "away": "Atlético Goianiense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-14",
+   "home": "CRB",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Chapecoense",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Paysandu",
+   "away": "Remo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-15",
+   "home": "Athletico-PR",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Amazonas",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Atlético Goianiense",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "América Mineiro",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Remo",
+   "away": "Athletic (Brezilya)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Avaí",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Operário PR",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Botafogo-SP",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Coritiba",
+   "away": "Athletico-PR",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Goiás",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Ferroviária",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Novorizontino",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cuiabá",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Athletic (Brezilya)",
+   "away": "América Mineiro",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Volta Redonda",
+   "away": "Coritiba",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Paysandu",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Criciúma",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "CRB",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Vila Nova",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Chapecoense",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Athletico-PR",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Atlético Goianiense",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Coritiba",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Ferroviária",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Goiás",
+   "away": "Athletico-PR",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Avaí",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Amazonas",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Remo",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Operário PR",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-03",
+   "home": "América Mineiro",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Volta Redonda",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Athletic (Brezilya)",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Cuiabá",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Novorizontino",
+   "away": "Remo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Athletico-PR",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Vila Nova",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Criciúma",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "CRB",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Paysandu",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Botafogo-SP",
+   "away": "Amazonas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Chapecoense",
+   "away": "América Mineiro",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Paysandu",
+   "away": "Amazonas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Atlético Goianiense",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Avaí",
+   "away": "Remo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Coritiba",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "CRB",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Volta Redonda",
+   "away": "Chapecoense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "América Mineiro",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Criciúma",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Ferroviária",
+   "away": "Athletico-PR",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Goiás",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-19",
+   "home": "Vila Nova",
+   "away": "Volta Redonda",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Novorizontino",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Amazonas",
+   "away": "Coritiba",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Athletic (Brezilya)",
+   "away": "Paysandu",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Athletico-PR",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Botafogo-SP",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Chapecoense",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cuiabá",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Operário PR",
+   "away": "Ferroviária",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Remo",
+   "away": "Goiás",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Vila Nova",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ceará",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Operário PR",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Botafogo-SP",
+   "away": "Fortaleza",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cuiabá",
+   "away": "Sport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Avaí",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Náutico",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Athletic (Brezilya)",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Goiás",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Novorizontino",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Juventude",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Fortaleza",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-01",
+   "home": "América Mineiro",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Atlético Goianiense",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Londrina",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Sport",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Ponte Preta",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "CRB",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Criciúma",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "São Bernardo",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Fortaleza",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cuiabá",
+   "away": "Ceará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Náutico",
+   "away": "Ponte Preta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Vila Nova",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Londrina",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Avaí",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Novorizontino",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Athletic (Brezilya)",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Botafogo-SP",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Goiás",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Criciúma",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Juventude",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Ponte Preta",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sport",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Ceará",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "América Mineiro",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Operário PR",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "São Bernardo",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "CRB",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Atlético Goianiense",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "América Mineiro",
+   "away": "Sport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Náutico",
+   "away": "São Bernardo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Vila Nova",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Avaí",
+   "away": "Ponte Preta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "CRB",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Botafogo-SP",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Londrina",
+   "away": "Ceará",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Goiás",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Fortaleza",
+   "away": "Criciúma",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Novorizontino",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Cuiabá",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Ponte Preta",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Sport",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Juventude",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "São Bernardo",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Ceará",
+   "away": "Vila Nova",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Operário PR",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Atlético Goianiense",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Criciúma",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Athletic (Brezilya)",
+   "away": "Náutico",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Botafogo-SP",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Cuiabá",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Fortaleza",
+   "away": "Goiás",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Operário PR",
+   "away": "Londrina",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "São Bernardo",
+   "away": "Ponte Preta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sport",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Atlético Goianiense",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "América Mineiro",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Avaí",
+   "away": "Novorizontino",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Vila Nova",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Goiás",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Athletic (Brezilya)",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Ponte Preta",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Ceará",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "CRB",
+   "away": "Operário PR",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Juventude",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Náutico",
+   "away": "América Mineiro",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Avaí",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Novorizontino",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Londrina",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Operário PR",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-05-16",
+   "home": "São Bernardo",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Goiás",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Cuiabá",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Athletic (Brezilya)",
+   "away": "Juventude",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Vila Nova",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Ceará",
+   "away": "Fortaleza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Criciúma",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sport",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-18",
+   "home": "Ponte Preta",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Náutico",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Novorizontino",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Fortaleza",
+   "away": "Londrina",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Juventude",
+   "away": "Sport",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Atlético Goianiense",
+   "away": "São Bernardo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "CRB",
+   "away": "Ponte Preta",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "América Mineiro",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Avaí",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Operário PR",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Botafogo-SP",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Juventude",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Atlético Goianiense",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Avaí",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Athletic (Brezilya)",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Sport",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Londrina",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "São Bernardo",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Ceará",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Cuiabá",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-01",
+   "home": "Ponte Preta",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-05",
+   "home": "Operário PR",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-06",
+   "home": "Criciúma",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-07",
+   "home": "CRB",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-08",
+   "home": "América Mineiro",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-08",
+   "home": "Vila Nova",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-09",
+   "home": "Náutico",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-09",
+   "home": "Ponte Preta",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-10",
+   "home": "Ceará",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-10",
+   "home": "Goiás",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Sport",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-12",
+   "home": "Atlético Goianiense",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Juventude",
+   "away": "Ponte Preta",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "São Bernardo",
+   "away": "Sport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Athletic (Brezilya)",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Cuiabá",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Botafogo-SP",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Novorizontino",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-16",
+   "home": "Criciúma",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-16",
+   "home": "Londrina",
+   "away": "Avaí",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-16",
+   "home": "Fortaleza",
+   "away": "América Mineiro",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-19",
+   "home": "Sport",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Londrina",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Ceará",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Vila Nova",
+   "away": "Náutico",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Avaí",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-21",
+   "home": "CRB",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "São Bernardo",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Goiás",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-22",
+   "home": "Ponte Preta",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-23",
+   "home": "América Mineiro",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Cuiabá",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-26",
+   "home": "Novorizontino",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-27",
+   "home": "Operário PR",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-27",
+   "home": "Criciúma",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Athletic (Brezilya)",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Atlético Goianiense",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Juventude",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Fortaleza",
+   "away": "Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-28",
+   "home": "Náutico",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-30",
+   "home": "Botafogo-SP",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-02",
+   "home": "Cuiabá",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-03",
+   "home": "Fortaleza",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Criciúma",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Londrina",
+   "away": "CRB",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Novorizontino",
+   "away": "Atlético Goianiense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Goiás",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Náutico",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-06",
+   "home": "Botafogo-SP",
+   "away": "Avaí",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-06",
+   "home": "Vila Nova",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-07",
+   "home": "Athletic (Brezilya)",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Ponte Preta",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Juventude",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Sport",
+   "away": "Botafogo-SP",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Operário PR",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Avaí",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "São Bernardo",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Atlético Goianiense",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "CRB",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-13",
+   "home": "América Mineiro",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-13",
+   "home": "Ceará",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-16",
+   "home": "CRB",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-17",
+   "home": "América Mineiro",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Juventude",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-17",
+   "home": "São Bernardo",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Fortaleza",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Londrina",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Criciúma",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Ponte Preta",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Sport",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Atlético Goianiense",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-21",
+   "home": "Avaí",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-21",
+   "home": "Novorizontino",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Vila Nova",
+   "away": "Fortaleza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Ceará",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Operário PR",
+   "away": "Ponte Preta",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Goiás",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Náutico",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Athletic (Brezilya)",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Cuiabá",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Botafogo-SP",
+   "away": "Juventude",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Criciúma",
+   "away": "Náutico",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "São Bernardo",
+   "away": "Ceará",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-26",
+   "home": "América Mineiro",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Londrina",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Atlético Goianiense",
+   "away": "Operário PR",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "CRB",
+   "away": "Vila Nova",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Sport",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-28",
+   "home": "Juventude",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-28",
+   "home": "Ponte Preta",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Fortaleza",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Operário PR",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Ceará",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Vila Nova",
+   "away": "Sport",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Botafogo-SP",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Athletic (Brezilya)",
+   "away": "Criciúma",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Náutico",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Novorizontino",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Cuiabá",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Goiás",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Avaí",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Ponte Preta",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "São Bernardo",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Sport",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Atlético Goianiense",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Ceará",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Criciúma",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Juventude",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Operário PR",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "América Mineiro",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "CRB",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Londrina",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Náutico",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Goiás",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Avaí",
+   "away": "Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Fortaleza",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Cuiabá",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Vila Nova",
+   "away": "Ponte Preta",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Botafogo-SP",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Athletic (Brezilya)",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Novorizontino",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Ceará",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Cuiabá",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Ponte Preta",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "São Bernardo",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Operário PR",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Criciúma",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Athletic (Brezilya)",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Sport",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Atlético Goianiense",
+   "away": "Botafogo-SP",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Juventude",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Goiás",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Náutico",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Novorizontino",
+   "away": "Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Botafogo-SP",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "América Mineiro",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Avaí",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "CRB",
+   "away": "Criciúma",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Vila Nova",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Fortaleza",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Londrina",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Náutico",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Criciúma",
+   "away": "Cuiabá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Athletic (Brezilya)",
+   "away": "Vila Nova",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "CRB",
+   "away": "América Mineiro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Goiás",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Novorizontino",
+   "away": "Avaí",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Juventude",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Ceará",
+   "away": "Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Londrina",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Ponte Preta",
+   "away": "São Bernardo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Cuiabá",
+   "away": "Athletic (Brezilya)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Criciúma",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Botafogo-SP",
+   "away": "Novorizontino",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Fortaleza",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "América Mineiro",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Operário PR",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Atlético Goianiense",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-10",
+   "home": "Vila Nova",
+   "away": "Goiás",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "São Bernardo",
+   "away": "Londrina",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Sport",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Atlético Goianiense",
+   "away": "Criciúma",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Juventude",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Fortaleza",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Novorizontino",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "América Mineiro",
+   "away": "São Bernardo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Botafogo-SP",
+   "away": "Goiás",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Avaí",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Londrina",
+   "away": "Ponte Preta",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Náutico",
+   "away": "Operário PR",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-16",
+   "home": "CRB",
+   "away": "Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Vila Nova",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Ceará",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "São Bernardo",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Sport",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Athletic (Brezilya)",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Ponte Preta",
+   "away": "CRB",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Goiás",
+   "away": "Avaí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Londrina",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Cuiabá",
+   "away": "Náutico",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Criciúma",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Novorizontino",
+   "away": "São Bernardo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Vila Nova",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Náutico",
+   "away": "Sport",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Operário PR",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Goiás",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Criciúma",
+   "away": "Avaí",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "CRB",
+   "away": "Cuiabá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Fortaleza",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-28",
+   "home": "América Mineiro",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Botafogo-SP",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-01",
+   "home": "Athletic (Brezilya)",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Novorizontino",
+   "away": "Goiás",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-02",
+   "home": "São Bernardo",
+   "away": "CRB",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Londrina",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Juventude",
+   "away": "Operário PR",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Fortaleza",
+   "away": "Náutico",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Avaí",
+   "away": "Ceará",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Atlético Goianiense",
+   "away": "América Mineiro",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Cuiabá",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Botafogo-SP",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Sport",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Goiás",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-07",
+   "home": "Ponte Preta",
+   "away": "Juventude",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-07",
+   "home": "Avaí",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-07",
+   "home": "Operário PR",
+   "away": "Botafogo-SP",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-07",
+   "home": "América Mineiro",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-07",
+   "home": "CRB",
+   "away": "Atlético Goianiense",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-07",
+   "home": "Vila Nova",
+   "away": "Cuiabá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Ceará",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Náutico",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Juventude",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Atlético Goianiense",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Náutico",
+   "away": "Vila Nova",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Cuiabá",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Operário PR",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Fortaleza",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Novorizontino",
+   "away": "Ponte Preta",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Criciúma",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Botafogo-SP",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Athletic (Brezilya)",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Ponte Preta",
+   "away": "Atlético Goianiense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Sport",
+   "away": "Fortaleza",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Ceará",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "América Mineiro",
+   "away": "Operário PR",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Avaí",
+   "away": "Athletic (Brezilya)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "CRB",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "São Bernardo",
+   "away": "Criciúma",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Vila Nova",
+   "away": "Novorizontino",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Goiás",
+   "away": "Náutico",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Londrina",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Operário PR",
+   "away": "Athletic (Brezilya)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Sport",
+   "away": "Criciúma",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Avaí",
+   "away": "Botafogo-SP",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Atlético Goianiense",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "São Bernardo",
+   "away": "Vila Nova",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "CRB",
+   "away": "Londrina",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Ponte Preta",
+   "away": "Fortaleza",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-26",
+   "home": "América Mineiro",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Juventude",
+   "away": "Náutico",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Ceará",
+   "away": "Goiás",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Criciúma",
+   "away": "Ponte Preta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Botafogo-SP",
+   "away": "Sport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Vila Nova",
+   "away": "Juventude",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Náutico",
+   "away": "Avaí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Londrina",
+   "away": "América Mineiro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cuiabá",
+   "away": "São Bernardo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Novorizontino",
+   "away": "Operário PR",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Fortaleza",
+   "away": "Atlético Goianiense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Athletic (Brezilya)",
+   "away": "Ceará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Goiás",
+   "away": "CRB",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Botafogo-SP",
+   "away": "Londrina",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Operário PR",
+   "away": "Sport",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Avaí",
+   "away": "São Bernardo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Novorizontino",
+   "away": "Fortaleza",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Cuiabá",
+   "away": "Juventude",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Vila Nova",
+   "away": "Criciúma",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Náutico",
+   "away": "CRB",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Athletic (Brezilya)",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Ceará",
+   "away": "América Mineiro",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Goiás",
+   "away": "Ponte Preta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-11",
+   "home": "Londrina",
+   "away": "Náutico",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-12",
+   "home": "Ponte Preta",
+   "away": "Operário PR",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-12",
+   "home": "São Bernardo",
+   "away": "Athletic (Brezilya)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "América Mineiro",
+   "away": "Avaí",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Atlético Goianiense",
+   "away": "Cuiabá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "CRB",
+   "away": "Ceará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Criciúma",
+   "away": "Novorizontino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Fortaleza",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Juventude",
+   "away": "Botafogo-SP",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Sport",
+   "away": "Goiás",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Criciúma",
+   "away": "Fortaleza",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Atlético Goianiense",
+   "away": "Vila Nova",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Vila Nova",
+   "away": "Atlético Goianiense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Fortaleza",
+   "away": "Criciúma",
+   "hg": 2,
+   "ag": 0
+  }
+ ]
+}

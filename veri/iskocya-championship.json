@@ -1,0 +1,1959 @@
+{
+ "lig": "İskoçya Championship",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-01",
+   "home": "Arbroath",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Airdrieonians",
+   "away": "Ross County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Greenock Morton",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Raith Rovers",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "St Johnstone",
+   "away": "Partick Thistle",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Ross County",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Ayr United",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Dunfermline Athletic",
+   "away": "Airdrieonians",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Partick Thistle",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Queen's Park",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Raith Rovers",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Airdrieonians",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Greenock Morton",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Ross County",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "St Johnstone",
+   "away": "Arbroath",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Arbroath",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Ayr United",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Dunfermline Athletic",
+   "away": "Ross County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Partick Thistle",
+   "away": "Raith Rovers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "St Johnstone",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Greenock Morton",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Ross County",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Partick Thistle",
+   "away": "Airdrieonians",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Arbroath",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Ayr United",
+   "away": "Ross County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Queen's Park",
+   "away": "Greenock Morton",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Raith Rovers",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "St Johnstone",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Airdrieonians",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Arbroath",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Ross County",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Airdrieonians",
+   "away": "St Johnstone",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Dunfermline Athletic",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Ayr United",
+   "away": "Airdrieonians",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Dunfermline Athletic",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Greenock Morton",
+   "away": "Ross County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Queen's Park",
+   "away": "St Johnstone",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Raith Rovers",
+   "away": "Arbroath",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Queen's Park",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Airdrieonians",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Dunfermline Athletic",
+   "away": "Queen's Park",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Partick Thistle",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Ross County",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "St Johnstone",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Arbroath",
+   "away": "Queen's Park",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Greenock Morton",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Raith Rovers",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "St Johnstone",
+   "away": "Ross County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Dunfermline Athletic",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Arbroath",
+   "away": "St Johnstone",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Ayr United",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Partick Thistle",
+   "away": "Ross County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Queen's Park",
+   "away": "Airdrieonians",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Airdrieonians",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Partick Thistle",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Airdrieonians",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Greenock Morton",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Queen's Park",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Raith Rovers",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Ross County",
+   "away": "Dunfermline Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Ayr United",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Arbroath",
+   "away": "Ross County",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Partick Thistle",
+   "away": "Queen's Park",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Raith Rovers",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "St Johnstone",
+   "away": "Airdrieonians",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Airdrieonians",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dunfermline Athletic",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Greenock Morton",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Ross County",
+   "away": "Ayr United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Ayr United",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Raith Rovers",
+   "away": "Airdrieonians",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Ross County",
+   "away": "Greenock Morton",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "St Johnstone",
+   "away": "Queen's Park",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Airdrieonians",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Arbroath",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Partick Thistle",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Partick Thistle",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Greenock Morton",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ayr United",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Dunfermline Athletic",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Ross County",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "St Johnstone",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Ayr United",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Arbroath",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Greenock Morton",
+   "away": "Airdrieonians",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Queen's Park",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Raith Rovers",
+   "away": "Ross County",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Airdrieonians",
+   "away": "Queen's Park",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dunfermline Athletic",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Partick Thistle",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Ross County",
+   "away": "Arbroath",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "St Johnstone",
+   "away": "Greenock Morton",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Arbroath",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Greenock Morton",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Queen's Park",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Raith Rovers",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Ross County",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Airdrieonians",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Partick Thistle",
+   "away": "Greenock Morton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "St Johnstone",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Ross County",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Ayr United",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Raith Rovers",
+   "away": "Arbroath",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Arbroath",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Airdrieonians",
+   "away": "Ross County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Partick Thistle",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Raith Rovers",
+   "away": "Queen's Park",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "St Johnstone",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "St Johnstone",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Ayr United",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dunfermline Athletic",
+   "away": "Airdrieonians",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Greenock Morton",
+   "away": "Ross County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Queen's Park",
+   "away": "Arbroath",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Queen's Park",
+   "away": "Ross County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Airdrieonians",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Greenock Morton",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Ross County",
+   "away": "Queen's Park",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Greenock Morton",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Raith Rovers",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Arbroath",
+   "away": "Dunfermline Athletic",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Ayr United",
+   "away": "Ross County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Partick Thistle",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Queen's Park",
+   "away": "Greenock Morton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Dunfermline Athletic",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Queen's Park",
+   "away": "St Johnstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Airdrieonians",
+   "away": "Greenock Morton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dunfermline Athletic",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Partick Thistle",
+   "away": "Arbroath",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Ross County",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "St Johnstone",
+   "away": "Ayr United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Arbroath",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Dunfermline Athletic",
+   "away": "Ross County",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Queen's Park",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Arbroath",
+   "away": "Ross County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Greenock Morton",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Ayr United",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Greenock Morton",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Airdrieonians",
+   "away": "Arbroath",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Dunfermline Athletic",
+   "away": "Raith Rovers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Queen's Park",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "St Johnstone",
+   "away": "Ross County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Partick Thistle",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Arbroath",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ayr United",
+   "away": "Greenock Morton",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Raith Rovers",
+   "away": "Airdrieonians",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Ross County",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Raith Rovers",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Partick Thistle",
+   "away": "Ross County",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Raith Rovers",
+   "away": "Ayr United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Greenock Morton",
+   "away": "Arbroath",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "St Johnstone",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Arbroath",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ayr United",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Ross County",
+   "away": "Airdrieonians",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Ayr United",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Queen's Park",
+   "away": "Ross County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Ayr United",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Partick Thistle",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Raith Rovers",
+   "away": "Greenock Morton",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "St Johnstone",
+   "away": "Airdrieonians",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Airdrieonians",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Airdrieonians",
+   "away": "Partick Thistle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Arbroath",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Greenock Morton",
+   "away": "Queen's Park",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Ross County",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Dunfermline Athletic",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "St Johnstone",
+   "away": "Raith Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Airdrieonians",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Arbroath",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Queen's Park",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Ross County",
+   "away": "Greenock Morton",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Ayr United",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Dunfermline Athletic",
+   "away": "Arbroath",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Greenock Morton",
+   "away": "Airdrieonians",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Partick Thistle",
+   "away": "Queen's Park",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Raith Rovers",
+   "away": "Ross County",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Ayr United",
+   "away": "Arbroath",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Greenock Morton",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Livingston",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Raith Rovers",
+   "away": "Stenhousemuir",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Partick Thistle",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Arbroath",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Dunfermline Athletic",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Stenhousemuir",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Greenock Morton",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Livingston",
+   "away": "Dunfermline Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Queen's Park",
+   "away": "Stenhousemuir",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Raith Rovers",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Dunfermline Athletic",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Arbroath",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Ayr United",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Partick Thistle",
+   "away": "Queen's Park",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Stenhousemuir",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Livingston",
+   "away": "Stenhousemuir",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Arbroath",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Partick Thistle",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Queen's Park",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Greenock Morton",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Ayr United",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Dunfermline Athletic",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Raith Rovers",
+   "away": "Arbroath",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Stenhousemuir",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Queen's Park",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Greenock Morton",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Livingston",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Partick Thistle",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Stenhousemuir",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Arbroath",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Ayr United",
+   "away": "Stenhousemuir",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Raith Rovers",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Greenock Morton",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Livingston",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Partick Thistle",
+   "away": "Arbroath",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Arbroath",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Ayr United",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Stenhousemuir",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Livingston",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Raith Rovers",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Queen's Park",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Ayr United",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Dunfermline Athletic",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Greenock Morton",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Arbroath",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Stenhousemuir",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Dunfermline Athletic",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Livingston",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Partick Thistle",
+   "away": "Stenhousemuir",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Queen's Park",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Raith Rovers",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Stenhousemuir",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Stenhousemuir",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Arbroath",
+   "away": "Raith Rovers",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Ayr United",
+   "away": "Queen's Park",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Dunfermline Athletic",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Partick Thistle",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Raith Rovers",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Arbroath",
+   "away": "Ayr United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Greenock Morton",
+   "away": "Stenhousemuir",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Queen's Park",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Ayr United",
+   "away": "Raith Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Livingston",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Partick Thistle",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Stenhousemuir",
+   "away": "Queen's Park",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Ayr United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Arbroath",
+   "away": "Stenhousemuir",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Queen's Park",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Raith Rovers",
+   "away": "Partick Thistle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Dunfermline Athletic",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Livingston",
+   "away": "Raith Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Greenock Morton",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Partick Thistle",
+   "away": "Dunfermline Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Queen's Park",
+   "away": "Arbroath",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Stenhousemuir",
+   "away": "Ayr United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Arbroath",
+   "away": "Partick Thistle",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Ayr United",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Dunfermline Athletic",
+   "away": "Stenhousemuir",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Inverness Caledonian Thistle",
+   "away": "Queen's Park",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Raith Rovers",
+   "away": "Greenock Morton",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Greenock Morton",
+   "away": "Arbroath",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Livingston",
+   "away": "Dunfermline Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Partick Thistle",
+   "away": "Ayr United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Stenhousemuir",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-23",
+   "home": "Arbroath",
+   "away": "Inverness Caledonian Thistle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-23",
+   "home": "Ayr United",
+   "away": "Greenock Morton",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Dunfermline Athletic",
+   "away": "Raith Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Livingston",
+   "away": "Stenhousemuir",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Partick Thistle",
+   "away": "Queen's Park",
+   "hg": 3,
+   "ag": 1
+  }
+ ]
+}

@@ -1,0 +1,4066 @@
+{
+ "lig": "Hollanda 2. Lig",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-08",
+   "home": "De Graafschap",
+   "away": "VVV-Venlo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-08",
+   "home": "FC Den Bosch",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "FC Dordrecht",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "FC Eindhoven",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-08",
+   "home": "TOP Oss",
+   "away": "MVV Maastricht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Helmond Sport",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "ADO Den Haag",
+   "away": "Willem II",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Jong AZ",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Jong PSV",
+   "away": "FC Emmen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "RKC Waalwijk",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Roda JC Kerkrade",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "SC Cambuur",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "VVV-Venlo",
+   "away": "Jong PSV",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "MVV Maastricht",
+   "away": "FC Dordrecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "FC Emmen",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Willem II",
+   "away": "FC Eindhoven",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Jong Ajax",
+   "away": "Jong AZ",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Jong FC Utrecht",
+   "away": "ADO Den Haag",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Almere City",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "De Graafschap",
+   "away": "MVV Maastricht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "FC Eindhoven",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Helmond Sport",
+   "away": "FC Emmen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "FC Dordrecht",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "VVV-Venlo",
+   "away": "Roda JC Kerkrade",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "FC Den Bosch",
+   "away": "TOP Oss",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Jong AZ",
+   "away": "SC Cambuur",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Jong FC Utrecht",
+   "away": "Jong Ajax",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-29",
+   "home": "ADO Den Haag",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "FC Emmen",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Jong Ajax",
+   "away": "MVV Maastricht",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Jong PSV",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Eindhoven",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "TOP Oss",
+   "away": "FC Dordrecht",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Willem II",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "RKC Waalwijk",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "SC Cambuur",
+   "away": "VVV-Venlo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-05",
+   "home": "De Graafschap",
+   "away": "FC Emmen",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "SC Cambuur",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Almere City",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-12",
+   "home": "De Graafschap",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "FC Den Bosch",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-12",
+   "home": "FC Eindhoven",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "FC Emmen",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Jong AZ",
+   "away": "Vitesse",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Jong FC Utrecht",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "MVV Maastricht",
+   "away": "SC Cambuur",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong Ajax",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "VVV-Venlo",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Almere City",
+   "away": "FC Eindhoven",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "FC Dordrecht",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Jong Ajax",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Jong PSV",
+   "away": "Roda JC Kerkrade",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Helmond Sport",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-16",
+   "home": "MVV Maastricht",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-16",
+   "home": "RKC Waalwijk",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-16",
+   "home": "TOP Oss",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "ADO Den Haag",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "FC Eindhoven",
+   "away": "TOP Oss",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-19",
+   "home": "FC Emmen",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Roda JC Kerkrade",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Willem II",
+   "away": "Jong Ajax",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vitesse",
+   "away": "Helmond Sport",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "VVV-Venlo",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Jong AZ",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Jong FC Utrecht",
+   "away": "SC Cambuur",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Jong PSV",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Almere City",
+   "away": "Jong FC Utrecht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "FC Den Bosch",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-26",
+   "home": "FC Dordrecht",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Helmond Sport",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Jong Ajax",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-26",
+   "home": "MVV Maastricht",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "RKC Waalwijk",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-26",
+   "home": "SC Cambuur",
+   "away": "Jong PSV",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-26",
+   "home": "TOP Oss",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Vitesse",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "ADO Den Haag",
+   "away": "TOP Oss",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "De Graafschap",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Jong PSV",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "RKC Waalwijk",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Roda JC Kerkrade",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "FC Eindhoven",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-30",
+   "home": "FC Emmen",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Jong FC Utrecht",
+   "away": "Jong AZ",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "VVV-Venlo",
+   "away": "FC Den Bosch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Willem II",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "FC Den Bosch",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "FC Dordrecht",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Helmond Sport",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Jong Ajax",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Jong AZ",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-03",
+   "home": "MVV Maastricht",
+   "away": "FC Eindhoven",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "SC Cambuur",
+   "away": "FC Emmen",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "TOP Oss",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Vitesse",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Willem II",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Vitesse",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Almere City",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "FC Emmen",
+   "away": "FC Eindhoven",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "SC Cambuur",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "RKC Waalwijk",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-17",
+   "home": "ADO Den Haag",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Almere City",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "FC Eindhoven",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Helmond Sport",
+   "away": "Jong AZ",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Jong Ajax",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Jong FC Utrecht",
+   "away": "MVV Maastricht",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Den Bosch",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "VVV-Venlo",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "De Graafschap",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "FC Dordrecht",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Jong AZ",
+   "away": "Willem II",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Jong PSV",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Roda JC Kerkrade",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "FC Den Bosch",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "MVV Maastricht",
+   "away": "Vitesse",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "TOP Oss",
+   "away": "Jong Ajax",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "VVV-Venlo",
+   "away": "Jong FC Utrecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Almere City",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-24",
+   "home": "De Graafschap",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "FC Eindhoven",
+   "away": "VVV-Venlo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Helmond Sport",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Jong Ajax",
+   "away": "FC Emmen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Jong FC Utrecht",
+   "away": "TOP Oss",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "RKC Waalwijk",
+   "away": "SC Cambuur",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Vitesse",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "ADO Den Haag",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Willem II",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "FC Den Bosch",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "TOP Oss",
+   "away": "Helmond Sport",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-31",
+   "home": "VVV-Venlo",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "SC Cambuur",
+   "away": "Jong Ajax",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "FC Emmen",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "MVV Maastricht",
+   "away": "ADO Den Haag",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-03",
+   "home": "FC Dordrecht",
+   "away": "Almere City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Jong AZ",
+   "away": "FC Eindhoven",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Jong PSV",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "ADO Den Haag",
+   "away": "Roda JC Kerkrade",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Almere City",
+   "away": "MVV Maastricht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "FC Eindhoven",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Jong Ajax",
+   "away": "FC Dordrecht",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Jong AZ",
+   "away": "VVV-Venlo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Jong FC Utrecht",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Vitesse",
+   "away": "SC Cambuur",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Willem II",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Helmond Sport",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "RKC Waalwijk",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-15",
+   "home": "FC Eindhoven",
+   "away": "SC Cambuur",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Willem II",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "De Graafschap",
+   "away": "Helmond Sport",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "FC Den Bosch",
+   "away": "Almere City",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-21",
+   "home": "FC Dordrecht",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Jong Ajax",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Jong PSV",
+   "away": "Jong FC Utrecht",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "MVV Maastricht",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "SC Cambuur",
+   "away": "ADO Den Haag",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "TOP Oss",
+   "away": "RKC Waalwijk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "VVV-Venlo",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "FC Emmen",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Almere City",
+   "away": "VVV-Venlo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Helmond Sport",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Jong AZ",
+   "away": "TOP Oss",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Jong FC Utrecht",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "ADO Den Haag",
+   "away": "De Graafschap",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "RKC Waalwijk",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Vitesse",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "FC Den Bosch",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "FC Dordrecht",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "FC Emmen",
+   "away": "Jong AZ",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "SC Cambuur",
+   "away": "Helmond Sport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-28",
+   "home": "VVV-Venlo",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "TOP Oss",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "MVV Maastricht",
+   "away": "Roda JC Kerkrade",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "De Graafschap",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Jong Ajax",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Jong PSV",
+   "away": "RKC Waalwijk",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Vitesse",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "ADO Den Haag",
+   "away": "FC Emmen",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Almere City",
+   "away": "Jong Ajax",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "FC Eindhoven",
+   "away": "Jong PSV",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Helmond Sport",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-05",
+   "home": "RKC Waalwijk",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-05",
+   "home": "SC Cambuur",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Willem II",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Vitesse",
+   "away": "TOP Oss",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Jong FC Utrecht",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Vitesse",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "De Graafschap",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-12",
+   "home": "FC Den Bosch",
+   "away": "VVV-Venlo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "FC Dordrecht",
+   "away": "FC Eindhoven",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-12",
+   "home": "FC Emmen",
+   "away": "Helmond Sport",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Jong AZ",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Jong PSV",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-12",
+   "home": "MVV Maastricht",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "TOP Oss",
+   "away": "ADO Den Haag",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Willem II",
+   "away": "SC Cambuur",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "ADO Den Haag",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-19",
+   "home": "FC Eindhoven",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-19",
+   "home": "SC Cambuur",
+   "away": "MVV Maastricht",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "VVV-Venlo",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "TOP Oss",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Almere City",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-21",
+   "home": "FC Den Bosch",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Helmond Sport",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Jong Ajax",
+   "away": "RKC Waalwijk",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-22",
+   "home": "Jong FC Utrecht",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-12",
+   "home": "Jong AZ",
+   "away": "Jong Ajax",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-16",
+   "home": "ADO Den Haag",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Helmond Sport",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-16",
+   "home": "VVV-Venlo",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "TOP Oss",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "FC Den Bosch",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Almere City",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "RKC Waalwijk",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "FC Eindhoven",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Jong Ajax",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Jong FC Utrecht",
+   "away": "Jong PSV",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-23",
+   "home": "De Graafschap",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-23",
+   "home": "FC Dordrecht",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "MVV Maastricht",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Roda JC Kerkrade",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Vitesse",
+   "away": "ADO Den Haag",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Willem II",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "ADO Den Haag",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "De Graafschap",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Jong AZ",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Jong PSV",
+   "away": "Helmond Sport",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "RKC Waalwijk",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Roda JC Kerkrade",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "ADO Den Haag",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Almere City",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "FC Den Bosch",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "FC Eindhoven",
+   "away": "MVV Maastricht",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "RKC Waalwijk",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Vitesse",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Helmond Sport",
+   "away": "De Graafschap",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Jong Ajax",
+   "away": "Willem II",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Jong FC Utrecht",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Jong PSV",
+   "away": "SC Cambuur",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-02",
+   "home": "MVV Maastricht",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Vitesse",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "FC Dordrecht",
+   "away": "Helmond Sport",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "De Graafschap",
+   "away": "Jong Ajax",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Helmond Sport",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "MVV Maastricht",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Roda JC Kerkrade",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-06",
+   "home": "TOP Oss",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "VVV-Venlo",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Willem II",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Jong AZ",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Jong PSV",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-12",
+   "home": "FC Den Bosch",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "ADO Den Haag",
+   "away": "MVV Maastricht",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Almere City",
+   "away": "Helmond Sport",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "FC Dordrecht",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Jong PSV",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "RKC Waalwijk",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "TOP Oss",
+   "away": "Jong AZ",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Vitesse",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Jong Ajax",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Jong FC Utrecht",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "De Graafschap",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "FC Dordrecht",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "FC Emmen",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Helmond Sport",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-20",
+   "home": "SC Cambuur",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "VVV-Venlo",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Willem II",
+   "away": "Vitesse",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "FC Eindhoven",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Roda JC Kerkrade",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "FC Emmen",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Jong AZ",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "SC Cambuur",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Willem II",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "ADO Den Haag",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "FC Den Bosch",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "FC Emmen",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Jong Ajax",
+   "away": "Helmond Sport",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Jong FC Utrecht",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Jong PSV",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "MVV Maastricht",
+   "away": "De Graafschap",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-27",
+   "home": "RKC Waalwijk",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "TOP Oss",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Vitesse",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "FC Emmen",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "SC Cambuur",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "FC Dordrecht",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "FC Eindhoven",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Helmond Sport",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong PSV",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Almere City",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "De Graafschap",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Willem II",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "SC Cambuur",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Jong AZ",
+   "away": "FC Emmen",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-13",
+   "home": "FC Emmen",
+   "away": "ADO Den Haag",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Jong Ajax",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Jong FC Utrecht",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Jong PSV",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "MVV Maastricht",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "RKC Waalwijk",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "SC Cambuur",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "TOP Oss",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Vitesse",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "De Graafschap",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "FC Den Bosch",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Helmond Sport",
+   "away": "SC Cambuur",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Jong AZ",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Roda JC Kerkrade",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "ADO Den Haag",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Almere City",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "FC Dordrecht",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "VVV-Venlo",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "FC Emmen",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Jong Ajax",
+   "away": "Almere City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Jong FC Utrecht",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Jong PSV",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Roda JC Kerkrade",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "SC Cambuur",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-20",
+   "home": "TOP Oss",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "RKC Waalwijk",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "De Graafschap",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "MVV Maastricht",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-24",
+   "home": "FC Emmen",
+   "away": "SC Cambuur",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Willem II",
+   "away": "De Graafschap",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "FC Eindhoven",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "ADO Den Haag",
+   "away": "Jong Ajax",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Almere City",
+   "away": "TOP Oss",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "FC Dordrecht",
+   "away": "Roda JC Kerkrade",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "FC Eindhoven",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Jong AZ",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "MVV Maastricht",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Vitesse",
+   "away": "FC Emmen",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "VVV-Venlo",
+   "away": "SC Cambuur",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Willem II",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Helmond Sport",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Almere City",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "ADO Den Haag",
+   "away": "FC Eindhoven",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "De Graafschap",
+   "away": "Jong AZ",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "FC Emmen",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Roda JC Kerkrade",
+   "away": "Willem II",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "SC Cambuur",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "TOP Oss",
+   "away": "Jong FC Utrecht",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Vitesse",
+   "away": "Jong Ajax",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Jong PSV",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "FC Den Bosch",
+   "away": "SC Cambuur",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "FC Eindhoven",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-10",
+   "home": "MVV Maastricht",
+   "away": "Helmond Sport",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "RKC Waalwijk",
+   "away": "FC Emmen",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "VVV-Venlo",
+   "away": "De Graafschap",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "FC Dordrecht",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Willem II",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Jong Ajax",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Jong AZ",
+   "away": "Jong PSV",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Jong FC Utrecht",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-17",
+   "home": "ADO Den Haag",
+   "away": "RKC Waalwijk",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Almere City",
+   "away": "FC Dordrecht",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "De Graafschap",
+   "away": "SC Cambuur",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Helmond Sport",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Jong FC Utrecht",
+   "away": "FC Eindhoven",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Jong PSV",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Emmen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-17",
+   "home": "TOP Oss",
+   "away": "FC Den Bosch",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Vitesse",
+   "away": "MVV Maastricht",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Willem II",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "FC Den Bosch",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "FC Den Bosch",
+   "away": "ADO Den Haag",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-24",
+   "home": "FC Dordrecht",
+   "away": "Willem II",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "FC Eindhoven",
+   "away": "Helmond Sport",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "FC Emmen",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Jong Ajax",
+   "away": "Jong FC Utrecht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Jong AZ",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "MVV Maastricht",
+   "away": "TOP Oss",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "RKC Waalwijk",
+   "away": "Jong PSV",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "SC Cambuur",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "VVV-Venlo",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "FC Dordrecht",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "FC Emmen",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-07",
+   "home": "TOP Oss",
+   "away": "NAC Breda",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Vitesse",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "VVV-Venlo",
+   "away": "Heracles Almelo",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "FC Den Bosch",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Helmond Sport",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "MVV Maastricht",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Jong AZ",
+   "away": "FC Eindhoven",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Jong PSV",
+   "away": "FC Volendam",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Almere City",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "FC Eindhoven",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Heracles Almelo",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "NAC Breda",
+   "away": "VVV-Venlo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "RKC Waalwijk",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Roda JC Kerkrade",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "FC Volendam",
+   "away": "TOP Oss",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "De Graafschap",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Jong Ajax",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 6
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Jong FC Utrecht",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "FC Den Bosch",
+   "away": "FC Eindhoven",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-21",
+   "home": "FC Dordrecht",
+   "away": "Roda JC Kerkrade",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "FC Emmen",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Helmond Sport",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "MVV Maastricht",
+   "away": "FC Volendam",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Vitesse",
+   "away": "Almere City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "NAC Breda",
+   "away": "Jong Ajax",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "VVV-Venlo",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Jong FC Utrecht",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Jong PSV",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "FC Den Bosch",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-28",
+   "home": "FC Volendam",
+   "away": "FC Dordrecht",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Jong Ajax",
+   "away": "Helmond Sport",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Jong AZ",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "RKC Waalwijk",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Roda JC Kerkrade",
+   "away": "NAC Breda",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "TOP Oss",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "De Graafschap",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "FC Eindhoven",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "VVV-Venlo",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Jong AZ",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Jong PSV",
+   "away": "Jong Ajax",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Almere City",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "FC Emmen",
+   "away": "FC Volendam",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Helmond Sport",
+   "away": "VVV-Venlo",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Heracles Almelo",
+   "away": "De Graafschap",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "RKC Waalwijk",
+   "away": "NAC Breda",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Vitesse",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "FC Dordrecht",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2026-09-06",
+   "home": "MVV Maastricht",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Jong FC Utrecht",
+   "away": "FC Eindhoven",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Jong PSV",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "FC Eindhoven",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "FC Emmen",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Helmond Sport",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Heracles Almelo",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Jong Ajax",
+   "away": "RKC Waalwijk",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "MVV Maastricht",
+   "away": "Almere City",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-11",
+   "home": "NAC Breda",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-11",
+   "home": "VVV-Venlo",
+   "away": "TOP Oss",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Roda JC Kerkrade",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "FC Volendam",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Jong FC Utrecht",
+   "away": "Jong Ajax",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Jong PSV",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Almere City",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "FC Den Bosch",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "FC Eindhoven",
+   "away": "FC Emmen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Jong Ajax",
+   "away": "Roda JC Kerkrade",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Jong AZ",
+   "away": "FC Volendam",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Jong FC Utrecht",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-18",
+   "home": "RKC Waalwijk",
+   "away": "MVV Maastricht",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "TOP Oss",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Vitesse",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "De Graafschap",
+   "away": "NAC Breda",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-25",
+   "home": "FC Dordrecht",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Heracles Almelo",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "FC Emmen",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "FC Volendam",
+   "away": "VVV-Venlo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "MVV Maastricht",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "NAC Breda",
+   "away": "FC Eindhoven",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Roda JC Kerkrade",
+   "away": "RKC Waalwijk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "De Graafschap",
+   "away": "FC Den Bosch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Helmond Sport",
+   "away": "Heracles Almelo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "TOP Oss",
+   "away": "MVV Maastricht",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Vitesse",
+   "away": "NAC Breda",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Almere City",
+   "away": "FC Volendam",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "FC Den Bosch",
+   "away": "FC Dordrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "FC Eindhoven",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "RKC Waalwijk",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "VVV-Venlo",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Almere City",
+   "away": "FC Eindhoven",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "De Graafschap",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "FC Dordrecht",
+   "away": "FC Emmen",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "FC Volendam",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Heracles Almelo",
+   "away": "RKC Waalwijk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Jong Ajax",
+   "away": "VVV-Venlo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Jong AZ",
+   "away": "FC Den Bosch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "NAC Breda",
+   "away": "MVV Maastricht",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "TOP Oss",
+   "away": "Helmond Sport",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "FC Den Bosch",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "FC Eindhoven",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Helmond Sport",
+   "away": "NAC Breda",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "VVV-Venlo",
+   "away": "Jong AZ",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "FC Emmen",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "RKC Waalwijk",
+   "away": "FC Volendam",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "MVV Maastricht",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Jong Ajax",
+   "away": "De Graafschap",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Jong FC Utrecht",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Jong PSV",
+   "away": "FC Dordrecht",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Almere City",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-23",
+   "home": "De Graafschap",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "FC Den Bosch",
+   "away": "MVV Maastricht",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "FC Eindhoven",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "FC Volendam",
+   "away": "Jong FC Utrecht",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Jong AZ",
+   "away": "Helmond Sport",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-23",
+   "home": "NAC Breda",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "TOP Oss",
+   "away": "Jong Ajax",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Vitesse",
+   "away": "FC Emmen",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "FC Dordrecht",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-30",
+   "home": "FC Volendam",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Helmond Sport",
+   "away": "FC Eindhoven",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "RKC Waalwijk",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Roda JC Kerkrade",
+   "away": "Jong AZ",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "MVV Maastricht",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "FC Emmen",
+   "away": "FC Den Bosch",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Heracles Almelo",
+   "away": "TOP Oss",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Jong Ajax",
+   "away": "Vitesse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Jong FC Utrecht",
+   "away": "FC Dordrecht",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Jong PSV",
+   "away": "NAC Breda",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "FC Dordrecht",
+   "away": "NAC Breda",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "FC Eindhoven",
+   "away": "Jong Ajax",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Helmond Sport",
+   "away": "FC Volendam",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Heracles Almelo",
+   "away": "Roda JC Kerkrade",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Jong AZ",
+   "away": "Almere City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "TOP Oss",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "VVV-Venlo",
+   "away": "Jong PSV",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "FC Den Bosch",
+   "away": "Jong FC Utrecht",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "FC Emmen",
+   "away": "MVV Maastricht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "NAC Breda",
+   "away": "FC Emmen",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Almere City",
+   "away": "Helmond Sport",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "De Graafschap",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "FC Dordrecht",
+   "away": "Heracles Almelo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "RKC Waalwijk",
+   "away": "FC Den Bosch",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Volendam",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "VVV-Venlo",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-15",
+   "home": "MVV Maastricht",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Almere City",
+   "away": "NAC Breda",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-20",
+   "home": "De Graafschap",
+   "away": "MVV Maastricht",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "FC Den Bosch",
+   "away": "VVV-Venlo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "FC Volendam",
+   "away": "Jong Ajax",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Helmond Sport",
+   "away": "FC Dordrecht",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Heracles Almelo",
+   "away": "Jong PSV",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Jong FC Utrecht",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "TOP Oss",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Vitesse",
+   "away": "Jong AZ",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "FC Eindhoven",
+   "away": "RKC Waalwijk",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Jong Ajax",
+   "away": "Jong AZ",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Jong PSV",
+   "away": "Jong FC Utrecht",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Vitesse",
+   "away": "De Graafschap",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Jong Ajax",
+   "away": "Heracles Almelo",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-27",
+   "home": "MVV Maastricht",
+   "away": "Jong PSV",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-27",
+   "home": "NAC Breda",
+   "away": "FC Den Bosch",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Roda JC Kerkrade",
+   "away": "De Graafschap",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Helmond Sport",
+   "away": "Jong FC Utrecht",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "MVV Maastricht",
+   "away": "FC Dordrecht",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-04",
+   "home": "RKC Waalwijk",
+   "away": "Jong AZ",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "TOP Oss",
+   "away": "Almere City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Vitesse",
+   "away": "VVV-Venlo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "FC Eindhoven",
+   "away": "Roda JC Kerkrade",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Heracles Almelo",
+   "away": "FC Emmen",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "FC Den Bosch",
+   "away": "Jong Ajax",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "NAC Breda",
+   "away": "FC Volendam",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "FC Dordrecht",
+   "away": "Vitesse",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Jong AZ",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Jong FC Utrecht",
+   "away": "Almere City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Jong PSV",
+   "away": "De Graafschap",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Almere City",
+   "away": "VVV-Venlo",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "De Graafschap",
+   "away": "FC Dordrecht",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "FC Emmen",
+   "away": "Jong PSV",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Heracles Almelo",
+   "away": "FC Volendam",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Jong Ajax",
+   "away": "MVV Maastricht",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Jong AZ",
+   "away": "NAC Breda",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Jong FC Utrecht",
+   "away": "RKC Waalwijk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Den Bosch",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "TOP Oss",
+   "away": "FC Eindhoven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Vitesse",
+   "away": "Helmond Sport",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-14",
+   "home": "FC Emmen",
+   "away": "Helmond Sport",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-14",
+   "home": "FC Volendam",
+   "away": "FC Eindhoven",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "De Graafschap",
+   "away": "Heracles Almelo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-18",
+   "home": "FC Dordrecht",
+   "away": "FC Den Bosch",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "FC Volendam",
+   "away": "FC Emmen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Helmond Sport",
+   "away": "Jong AZ",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Jong PSV",
+   "away": "FC Eindhoven",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-18",
+   "home": "MVV Maastricht",
+   "away": "TOP Oss",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-12-18",
+   "home": "NAC Breda",
+   "away": "Roda JC Kerkrade",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-18",
+   "home": "RKC Waalwijk",
+   "away": "Jong Ajax",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "VVV-Venlo",
+   "away": "Jong FC Utrecht",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Almere City",
+   "away": "Vitesse",
+   "hg": 0,
+   "ag": 1
+  }
+ ]
+}

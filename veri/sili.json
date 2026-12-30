@@ -1,0 +1,2547 @@
+{
+ "lig": "Şili Primera",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-05",
+   "home": "Unión Española",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Universidad Católica",
+   "away": "Colo Colo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Universidad de Chile",
+   "away": "Colo Colo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Everton CD",
+   "away": "Deportes Limache",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Unión Española",
+   "away": "Unión La Calera",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Colo Colo",
+   "away": "La Serena",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Coquimbo Unido",
+   "away": "Deportes Iquique",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Audax Italiano",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Ñublense",
+   "away": "Universidad de Chile",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Huachipato",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Deportes Limache",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "La Serena",
+   "away": "Cobresal",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Everton CD",
+   "away": "Huachipato",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "O'Higgins",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Palestino",
+   "away": "Unión Española",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Universidad Católica",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Deportes Iquique",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Unión La Calera",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Audax Italiano",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Unión Española",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Coquimbo Unido",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Deportes Iquique",
+   "away": "Universidad Católica",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "O'Higgins",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Colo Colo",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Ñublense",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Universidad de Chile",
+   "away": "Cobresal",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Palestino",
+   "away": "Deportes Iquique",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Huachipato",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Universidad de Chile",
+   "away": "Unión Española",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "La Serena",
+   "away": "O'Higgins",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Everton CD",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Cobresal",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Deportes Limache",
+   "away": "Audax Italiano",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Unión Española",
+   "away": "Deportes Iquique",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Unión La Calera",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Ñublense",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Colo Colo",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-16",
+   "home": "O'Higgins",
+   "away": "Cobresal",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Universidad de Chile",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Huachipato",
+   "away": "Deportes Limache",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Coquimbo Unido",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Palestino",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Deportes Limache",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Cobresal",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Audax Italiano",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Universidad Católica",
+   "away": "Unión Española",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "La Serena",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Deportes Iquique",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-28",
+   "home": "Everton CD",
+   "away": "La Serena",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Unión La Calera",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Huachipato",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "O'Higgins",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Universidad Católica",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportes Iquique",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Colo Colo",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Ñublense",
+   "away": "Unión Española",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Cobresal",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Coquimbo Unido",
+   "away": "Ñublense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Unión La Calera",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Unión Española",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Palestino",
+   "away": "O'Higgins",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Cobresal",
+   "away": "Huachipato",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Deportes Limache",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Colo Colo",
+   "away": "Deportes Iquique",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "La Serena",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-09",
+   "home": "Universidad Católica",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Unión Española",
+   "away": "Huachipato",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Universidad de Chile",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Audax Italiano",
+   "away": "Unión La Calera",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Deportes Iquique",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "La Serena",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Deportes Limache",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Coquimbo Unido",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Everton CD",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Palestino",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "La Serena",
+   "away": "Audax Italiano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Huachipato",
+   "away": "Deportes Iquique",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Universidad Católica",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Cobresal",
+   "away": "Unión Española",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "O'Higgins",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Unión La Calera",
+   "away": "Ñublense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Colo Colo",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Audax Italiano",
+   "away": "Cobresal",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Deportes Iquique",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Ñublense",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Huachipato",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Coquimbo Unido",
+   "away": "Unión La Calera",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Universidad Católica",
+   "away": "O'Higgins",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Everton CD",
+   "away": "Unión Española",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Palestino",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Universidad de Chile",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Unión La Calera",
+   "away": "Deportes Iquique",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "La Serena",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Unión Española",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Palestino",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "O'Higgins",
+   "away": "Ñublense",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Huachipato",
+   "away": "Audax Italiano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Universidad de Chile",
+   "away": "Deportes Limache",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Cobresal",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Audax Italiano",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Deportes Iquique",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Deportes Limache",
+   "away": "Unión Española",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Coquimbo Unido",
+   "away": "La Serena",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Universidad Católica",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "O'Higgins",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Colo Colo",
+   "away": "Unión La Calera",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Ñublense",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Cobresal",
+   "away": "Colo Colo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Huachipato",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "La Serena",
+   "away": "Palestino",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Everton CD",
+   "away": "Deportes Iquique",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Unión Española",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Unión La Calera",
+   "away": "Deportes Limache",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Audax Italiano",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Universidad de Chile",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Palestino",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Coquimbo Unido",
+   "away": "Unión Española",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Deportes Iquique",
+   "away": "Universidad de Chile",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Deportes Limache",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "O'Higgins",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Universidad Católica",
+   "away": "Unión La Calera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Colo Colo",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Ñublense",
+   "away": "Cobresal",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Universidad de Chile",
+   "away": "Audax Italiano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Deportes Limache",
+   "away": "Colo Colo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Universidad de Concepción",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cobresal",
+   "away": "Huachipato",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "La Serena",
+   "away": "Universidad Católica",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Palestino",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Everton CD",
+   "away": "Unión La Calera",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "O'Higgins",
+   "away": "Deportes Concepcion",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Audax Italiano",
+   "away": "Universidad de Concepción",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Coquimbo Unido",
+   "away": "Palestino",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "O'Higgins",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Colo Colo",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Huachipato",
+   "away": "Universidad de Chile",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Ñublense",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Universidad Católica",
+   "away": "Deportes Concepcion",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Unión La Calera",
+   "away": "Cobresal",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Everton CD",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Palestino",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "La Serena",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Deportes Limache",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cobresal",
+   "away": "Universidad Católica",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Universidad de Concepción",
+   "away": "Deportes Concepcion",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Ñublense",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Colo Colo",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Unión La Calera",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Deportes Concepcion",
+   "away": "Cobresal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Huachipato",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "O'Higgins",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Universidad Católica",
+   "away": "Coquimbo Unido",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "La Serena",
+   "away": "Universidad de Concepción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Audax Italiano",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Universidad de Chile",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Cobresal",
+   "away": "La Serena",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Unión La Calera",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Coquimbo Unido",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Deportes Limache",
+   "away": "Huachipato",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Palestino",
+   "away": "O'Higgins",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Universidad de Concepción",
+   "away": "Everton CD",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Colo Colo",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Ñublense",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "La Serena",
+   "away": "Unión La Calera",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Deportes Concepcion",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Everton CD",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Huachipato",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Audax Italiano",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "O'Higgins",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Palestino",
+   "away": "Cobresal",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Universidad de Chile",
+   "away": "Universidad de Concepción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Audax Italiano",
+   "away": "Deportes Concepcion",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Coquimbo Unido",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Universidad Católica",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Universidad de Concepción",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Cobresal",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Ñublense",
+   "away": "La Serena",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Unión La Calera",
+   "away": "O'Higgins",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Colo Colo",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Universidad Católica",
+   "away": "Palestino",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Coquimbo Unido",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "O'Higgins",
+   "away": "Audax Italiano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Deportes Limache",
+   "away": "Unión La Calera",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Everton CD",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Deportes Concepcion",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Universidad de Chile",
+   "away": "La Serena",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Huachipato",
+   "away": "Universidad de Concepción",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "O'Higgins",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "La Serena",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Audax Italiano",
+   "away": "Universidad Católica",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Palestino",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Ñublense",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Universidad de Concepción",
+   "away": "Cobresal",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Unión La Calera",
+   "away": "Deportes Concepcion",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Deportes Limache",
+   "away": "Universidad de Concepción",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Everton CD",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Deportes Concepcion",
+   "away": "La Serena",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Coquimbo Unido",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Cobresal",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Colo Colo",
+   "away": "Palestino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Huachipato",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Universidad Católica",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Palestino",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Unión La Calera",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Audax Italiano",
+   "away": "Deportes Limache",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Ñublense",
+   "away": "O'Higgins",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Universidad de Chile",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "La Serena",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Universidad de Concepción",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Everton CD",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Colo Colo",
+   "away": "Coquimbo Unido",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Coquimbo Unido",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Palestino",
+   "away": "La Serena",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "O'Higgins",
+   "away": "Universidad de Concepción",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Deportes Limache",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Huachipato",
+   "away": "Unión La Calera",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Cobresal",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Colo Colo",
+   "away": "Ñublense",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-18",
+   "home": "Deportes Concepcion",
+   "away": "Everton CD",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Everton CD",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Audax Italiano",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Ñublense",
+   "away": "Universidad de Concepción",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Unión La Calera",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Deportes Concepcion",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "La Serena",
+   "away": "Deportes Limache",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Universidad Católica",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Cobresal",
+   "away": "Ñublense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Universidad de Concepción",
+   "away": "Unión La Calera",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "La Serena",
+   "away": "Colo Colo",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Universidad de Chile",
+   "away": "Deportes Concepcion",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Deportes Limache",
+   "away": "Coquimbo Unido",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Huachipato",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-31",
+   "home": "O'Higgins",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-01",
+   "home": "Palestino",
+   "away": "Audax Italiano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Audax Italiano",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Coquimbo Unido",
+   "away": "O'Higgins",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Everton CD",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Colo Colo",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Ñublense",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Deportes Concepcion",
+   "away": "Deportes Limache",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Unión La Calera",
+   "away": "Universidad de Chile",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Universidad Católica",
+   "away": "Universidad de Concepción",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-19",
+   "home": "Universidad de Chile",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Colo Colo",
+   "away": "Deportes Limache",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Huachipato",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Universidad Católica",
+   "away": "La Serena",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Ñublense",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Audax Italiano",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Deportes Concepcion",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Unión La Calera",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Universidad de Concepción",
+   "away": "Audax Italiano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Cobresal",
+   "away": "Unión La Calera",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Everton CD",
+   "away": "Colo Colo",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Palestino",
+   "away": "Coquimbo Unido",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Deportes Concepcion",
+   "away": "Universidad Católica",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "La Serena",
+   "away": "O'Higgins",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Universidad de Chile",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Universidad Católica",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Huachipato",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Coquimbo Unido",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Deportes Concepcion",
+   "away": "Universidad de Concepción",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "O'Higgins",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Unión La Calera",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Universidad de Chile",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Audax Italiano",
+   "away": "Ñublense",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Universidad de Concepción",
+   "away": "La Serena",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Deportes Limache",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Everton CD",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Ñublense",
+   "away": "Unión La Calera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Cobresal",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Colo Colo",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Palestino",
+   "away": "Huachipato",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Audax Italiano",
+   "away": "Unión La Calera",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Huachipato",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Universidad Católica",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Deportes Concepcion",
+   "away": "Coquimbo Unido",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "La Serena",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Universidad de Chile",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "O'Higgins",
+   "away": "Palestino",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Everton CD",
+   "away": "Universidad de Concepción",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Coquimbo Unido",
+   "away": "Universidad Católica",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Cobresal",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Deportes Limache",
+   "away": "Everton CD",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Ñublense",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Universidad de Concepción",
+   "away": "Universidad de Chile",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Colo Colo",
+   "away": "Audax Italiano",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Unión La Calera",
+   "away": "La Serena",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Universidad Católica",
+   "away": "O'Higgins",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Coquimbo Unido",
+   "away": "Universidad de Concepción",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Deportes Limache",
+   "away": "Ñublense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Deportes Concepcion",
+   "away": "Audax Italiano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Everton CD",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Universidad de Chile",
+   "away": "Coquimbo Unido",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "La Serena",
+   "away": "Ñublense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "O'Higgins",
+   "away": "Unión La Calera",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Huachipato",
+   "away": "Colo Colo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Palestino",
+   "away": "Universidad de Concepción",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Deportes Limache",
+   "away": "Cobresal",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Ñublense",
+   "away": "Everton CD",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Cobresal",
+   "away": "Coquimbo Unido",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Palestino",
+   "away": "Universidad Católica",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "La Serena",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Colo Colo",
+   "away": "Deportes Concepcion",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Audax Italiano",
+   "away": "O'Higgins",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Unión La Calera",
+   "away": "Deportes Limache",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Coquimbo Unido",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-02",
+   "home": "Universidad de Concepción",
+   "away": "Huachipato",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Cobresal",
+   "away": "Universidad de Concepción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Huachipato",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Everton CD",
+   "away": "La Serena",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Coquimbo Unido",
+   "away": "Colo Colo",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Deportes Concepcion",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Deportes Limache",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Universidad de Chile",
+   "away": "Ñublense",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Audax Italiano",
+   "away": "Huachipato",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "La Serena",
+   "away": "Deportes Concepcion",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "O'Higgins",
+   "away": "Cobresal",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Ñublense",
+   "away": "Coquimbo Unido",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Unión La Calera",
+   "away": "Universidad Católica",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Palestino",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Universidad de Concepción",
+   "away": "Deportes Limache",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Universidad de Chile",
+   "away": "Everton CD",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Universidad Católica",
+   "away": "Audax Italiano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Colo Colo",
+   "away": "Universidad de Concepción",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Coquimbo Unido",
+   "away": "Unión La Calera",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "O'Higgins",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Huachipato",
+   "away": "La Serena",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Universidad Católica",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cobresal",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Deportes Limache",
+   "away": "Audax Italiano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Deportes Concepcion",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "La Serena",
+   "away": "Palestino",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Everton CD",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Audax Italiano",
+   "away": "Coquimbo Unido",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Universidad Católica",
+   "away": "Deportes Limache",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Ñublense",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Universidad de Chile",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Unión La Calera",
+   "away": "Huachipato",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Universidad de Concepción",
+   "away": "O'Higgins",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Cobresal",
+   "away": "Audax Italiano",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Palestino",
+   "away": "Unión La Calera",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Coquimbo Unido",
+   "away": "Everton CD",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "O'Higgins",
+   "away": "Universidad de Chile",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Universidad de Concepción",
+   "away": "Ñublense",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Huachipato",
+   "away": "Deportes Concepcion",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Colo Colo",
+   "away": "Universidad Católica",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Deportes Limache",
+   "away": "La Serena",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Coquimbo Unido",
+   "away": "Deportes Limache",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Colo Colo",
+   "away": "La Serena",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Deportes Concepcion",
+   "away": "Universidad de Chile",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Universidad Católica",
+   "away": "Huachipato",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Audax Italiano",
+   "away": "Palestino",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Everton CD",
+   "away": "O'Higgins",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Ñublense",
+   "away": "Cobresal",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Unión La Calera",
+   "away": "Universidad de Concepción",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Deportes Limache",
+   "away": "Deportes Concepcion",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Huachipato",
+   "away": "Ñublense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "La Serena",
+   "away": "Audax Italiano",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Palestino",
+   "away": "Everton CD",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Universidad de Concepción",
+   "away": "Universidad Católica",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Cobresal",
+   "away": "Colo Colo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "O'Higgins",
+   "away": "Coquimbo Unido",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Universidad de Chile",
+   "away": "Unión La Calera",
+   "hg": 0,
+   "ag": 1
+  }
+ ]
+}

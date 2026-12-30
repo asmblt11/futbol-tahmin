@@ -12,6 +12,8 @@ export const LIGLER = {
   'tff-1-lig': 'tur.2', 'ingiltere-league-one': 'eng.3', 'ispanya-segunda': 'esp.2', 'belcika-pro-lig': 'bel.1',
   'italya-serie-b': 'ita.2',
 };
+await import('./ligler.js');
+for (const l of globalThis.EK_LIGLER) LIGLER[l.id] = l.kod;
 export const SON = 7;
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const CORE = 'https://sports.core.api.espn.com/v2/sports/soccer/leagues';
@@ -50,7 +52,7 @@ for (const [lig, kod] of Object.entries(LIGLER)) {
     for (const e of j?.events || []) {
       if (!e.status?.type?.completed || onbellek.maclar[e.id]) continue;
       const c = e.competitions[0].competitors;
-      const taraf = (x) => { const t = c.find((y) => y.homeAway === x); return { id: t.team.id, ad: t.team.displayName, g: +t.score }; };
+      const taraf = (x) => { const t = c.find((y) => y.homeAway === x); return { id: t.team.id, ad: takimAdi(kod, t.team.displayName), g: +t.score }; };
       eksik.push({ id: e.id, lig, kod, t: e.date, h: taraf('home'), a: taraf('away') });
     }
   });

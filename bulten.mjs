@@ -12,6 +12,8 @@ const LIGLER = {
   'tff-1-lig': 'tur.2', 'ingiltere-league-one': 'eng.3', 'ispanya-segunda': 'esp.2', 'belcika-pro-lig': 'bel.1',
   'italya-serie-b': 'ita.2',
 };
+await import('./ligler.js');
+for (const l of globalThis.EK_LIGLER) LIGLER[l.id] = l.kod;
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const gun = (t) => new Date(t).toISOString().slice(0, 10).replaceAll('-', '');
 const bas = Date.now() - 864e5, son = Date.now() + 10 * 864e5;
@@ -20,14 +22,14 @@ const aylar = [...new Set([gun(bas).slice(0, 6), gun(son).slice(0, 6)])];
 
 // Sitedeki macOku()'nun okuduğu alanlar dışındakileri at
 const oran = (k) => k && { open: k.open && { odds: k.open.odds, line: k.open.line }, close: k.close && { odds: k.close.odds, line: k.close.line } };
-function kirp(e) {
+function kirp(e, kod) {
   const c = e.competitions[0], o = c.odds?.[0];
   return {
     id: e.id,
     date: e.date,
     status: { type: { state: e.status.type.state } },
     competitions: [{
-      competitors: c.competitors.map((x) => ({ homeAway: x.homeAway, score: x.score, team: { displayName: x.team.displayName } })),
+      competitors: c.competitors.map((x) => ({ homeAway: x.homeAway, score: x.score, team: { displayName: takimAdi(kod, x.team.displayName) } })),
       odds: o ? [{
         moneyline: o.moneyline && { home: oran(o.moneyline.home), draw: oran(o.moneyline.draw), away: oran(o.moneyline.away) },
         total: o.total && { over: oran(o.total.over), under: oran(o.total.under) },
@@ -46,7 +48,7 @@ for (const [lig, kod] of Object.entries(LIGLER)) {
       if (!r.ok) throw new Error(r.status);
       hepsi.push(...((await r.json()).events || []));
     }
-    ligler[lig] = hepsi.filter((e) => +new Date(e.date) >= bas && +new Date(e.date) <= son + 864e5).map(kirp);
+    ligler[lig] = hepsi.filter((e) => +new Date(e.date) >= bas && +new Date(e.date) <= son + 864e5).map((e) => kirp(e, kod));
     console.log(`${lig}: ${ligler[lig].length} maç`);
   } catch (e) {
     hata++;
@@ -75,7 +77,7 @@ for (const [lig, kod] of Object.entries(ALT_LIGLER)) {
       const c = e.competitions[0].competitors, ev = c.find((x) => x.homeAway === 'home'), dep = c.find((x) => x.homeAway === 'away');
       return Math.abs(+new Date(e.date) - +new Date(m.t)) < 864e5 && ayni(ev.team.displayName, m.home) && ayni(dep.team.displayName, m.away);
     });
-    const odds = es ? kirp(es).competitions[0].odds : [];
+    const odds = es ? kirp(es, kod).competitions[0].odds : [];
     if (odds.length) oranli++;
     return { id: 'sdb' + m.id, date: m.t, status: { type: { state: 'pre' } },
       competitions: [{ competitors: [{ homeAway: 'home', team: { displayName: m.home } }, { homeAway: 'away', team: { displayName: m.away } }], odds }] };

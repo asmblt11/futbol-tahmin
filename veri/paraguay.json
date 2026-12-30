@@ -1,0 +1,2778 @@
+{
+ "lig": "Paraguay Primera",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-04",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Cerro Porteño",
+   "away": "General Caballero JLM",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Libertad",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Club Olimpia",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Guaraní",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-07",
+   "home": "Sportivo Ameliano",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-11",
+   "home": "Sportivo Luqueño",
+   "away": "General Caballero JLM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-11",
+   "home": "2 de Mayo",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Sportivo Ameliano",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Nacional Asunción",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Sportivo Trinidense",
+   "away": "Club Olimpia",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Club Atlético Tembetary",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-18",
+   "home": "General Caballero JLM",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Libertad",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Club Olimpia",
+   "away": "Club Atlético Tembetary",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Guaraní",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Ameliano",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Nacional Asunción",
+   "away": "General Caballero JLM",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-25",
+   "home": "2 de Mayo",
+   "away": "Sportivo Luqueño",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Sportivo Trinidense",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Deportivo Recoleta",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Sportivo Ameliano",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Club Atlético Tembetary",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-29",
+   "home": "General Caballero JLM",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-29",
+   "home": "Sportivo Luqueño",
+   "away": "Nacional Asunción",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Cerro Porteño",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Club Olimpia",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-31",
+   "home": "Guaraní",
+   "away": "Sportivo Ameliano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-31",
+   "home": "Libertad",
+   "away": "Club Atlético Tembetary",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Nacional Asunción",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Club Olimpia",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Sportivo Ameliano",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Deportivo Recoleta",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Club Atlético Tembetary",
+   "away": "General Caballero JLM",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "2 de Mayo",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Cerro Porteño",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "General Caballero JLM",
+   "away": "Sportivo Ameliano",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Sportivo Luqueño",
+   "away": "Club Atlético Tembetary",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Guaraní",
+   "away": "Club Olimpia",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Libertad",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Club Atlético Tembetary",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Deportivo Recoleta",
+   "away": "General Caballero JLM",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Guaraní",
+   "away": "Cerro Porteño",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Club Olimpia",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sportivo Trinidense",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Nacional Asunción",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "2 de Mayo",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Sportivo Luqueño",
+   "away": "Deportivo Recoleta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "General Caballero JLM",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Libertad",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Club Atlético Tembetary",
+   "away": "Sportivo Trinidense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Sportivo Ameliano",
+   "away": "Nacional Asunción",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Deportivo Recoleta",
+   "away": "2 de Mayo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Club Olimpia",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Libertad",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Guaraní",
+   "away": "General Caballero JLM",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Sportivo Luqueño",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Nacional Asunción",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "General Caballero JLM",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "2 de Mayo",
+   "away": "Club Olimpia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Club Atlético Tembetary",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-12",
+   "home": "2 de Mayo",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "General Caballero JLM",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Sportivo Luqueño",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Nacional Asunción",
+   "away": "Club Olimpia",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sportivo Trinidense",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Cerro Porteño",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "General Caballero JLM",
+   "away": "Sportivo Luqueño",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Club Olimpia",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Deportivo Recoleta",
+   "away": "Club Atlético Tembetary",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Guaraní",
+   "away": "Nacional Asunción",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Libertad",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Sportivo Trinidense",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Sportivo Luqueño",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Nacional Asunción",
+   "away": "Libertad",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "2 de Mayo",
+   "away": "General Caballero JLM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Sportivo Ameliano",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Club Atlético Tembetary",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Sportivo Luqueño",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Cerro Porteño",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Club Olimpia",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Guaraní",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Libertad",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-06",
+   "home": "General Caballero JLM",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Deportivo Recoleta",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-10",
+   "home": "Sportivo Trinidense",
+   "away": "General Caballero JLM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "2 de Mayo",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Club Atlético Tembetary",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Sportivo Ameliano",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-16",
+   "home": "General Caballero JLM",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "2 de Mayo",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Libertad",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Guaraní",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Cerro Porteño",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Club Atlético Tembetary",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sportivo Trinidense",
+   "away": "2 de Mayo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Club Olimpia",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Deportivo Recoleta",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Sportivo Ameliano",
+   "away": "General Caballero JLM",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Nacional Asunción",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "General Caballero JLM",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-31",
+   "home": "2 de Mayo",
+   "away": "Club Atlético Tembetary",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Libertad",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Ameliano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Cerro Porteño",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Club Olimpia",
+   "away": "General Caballero JLM",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Guaraní",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sportivo Trinidense",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Sportivo Ameliano",
+   "away": "2 de Mayo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Club Atlético Tembetary",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-20",
+   "home": "Sportivo Trinidense",
+   "away": "Club Atlético Tembetary",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-20",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Sportivo Luqueño",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-21",
+   "home": "2 de Mayo",
+   "away": "Deportivo Recoleta",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Cerro Porteño",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "General Caballero JLM",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Club Olimpia",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Libertad",
+   "away": "General Caballero JLM",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Deportivo Recoleta",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Club Atlético Tembetary",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Guaraní",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "2 de Mayo",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Nacional Asunción",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cerro Porteño",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Club Olimpia",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Sportivo Ameliano",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Sportivo Luqueño",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Sportivo San Lorenzo",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Libertad",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-28",
+   "home": "2 de Mayo",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Sportivo Trinidense",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Rubio Ñú",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Nacional Asunción",
+   "away": "2 de Mayo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Club Olimpia",
+   "away": "Sportivo Trinidense",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Guaraní",
+   "away": "Rubio Ñú",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Deportivo Recoleta",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Sportivo San Lorenzo",
+   "away": "Deportivo Recoleta",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Ameliano",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "2 de Mayo",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Libertad",
+   "away": "Guaraní",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Nacional Asunción",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Guaraní",
+   "away": "Sportivo San Lorenzo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Club Olimpia",
+   "away": "Rubio Ñú",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sportivo Ameliano",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sportivo Trinidense",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Cerro Porteño",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Libertad",
+   "away": "Rubio Ñú",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "2 de Mayo",
+   "away": "Deportivo Recoleta",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Cerro Porteño",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Sportivo Luqueño",
+   "away": "Guaraní",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Sportivo Ameliano",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Club Olimpia",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-25",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Rubio Ñú",
+   "away": "Sportivo San Lorenzo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Deportivo Recoleta",
+   "away": "Nacional Asunción",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Sportivo Ameliano",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "2 de Mayo",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Nacional Asunción",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cerro Porteño",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Sportivo Luqueño",
+   "away": "Rubio Ñú",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Sportivo San Lorenzo",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 7
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Guaraní",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Libertad",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Club Olimpia",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Rubio Ñú",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Sportivo Trinidense",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "2 de Mayo",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Deportivo Recoleta",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Nacional Asunción",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Sportivo Ameliano",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Sportivo San Lorenzo",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Club Olimpia",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Rubio Ñú",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Guaraní",
+   "away": "Deportivo Recoleta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Libertad",
+   "away": "Nacional Asunción",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Guaraní",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Libertad",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sportivo San Lorenzo",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sportivo Luqueño",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Sportivo Trinidense",
+   "away": "Deportivo Recoleta",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Guaraní",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-26",
+   "home": "Deportivo Recoleta",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Luqueño",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Sportivo Ameliano",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Club Olimpia",
+   "away": "2 de Mayo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Cerro Porteño",
+   "away": "Sportivo San Lorenzo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Guaraní",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Libertad",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-31",
+   "home": "2 de Mayo",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Sportivo Luqueño",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Rubio Ñú",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Sportivo Trinidense",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Club Olimpia",
+   "away": "Nacional Asunción",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Cerro Porteño",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo San Lorenzo",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Guaraní",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sportivo Trinidense",
+   "away": "Rubio Ñú",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "2 de Mayo",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Sportivo San Lorenzo",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sportivo Luqueño",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Nacional Asunción",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Rubio Ñú",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Libertad",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo San Lorenzo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Guaraní",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Deportivo Recoleta",
+   "away": "2 de Mayo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Club Olimpia",
+   "away": "Cerro Porteño",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Sportivo Ameliano",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Rubio Ñú",
+   "away": "Libertad",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Nacional Asunción",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Libertad",
+   "away": "Club Olimpia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "2 de Mayo",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sportivo San Lorenzo",
+   "away": "Rubio Ñú",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Sportivo Trinidense",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Libertad",
+   "away": "Sportivo San Lorenzo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Club Olimpia",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Deportivo Recoleta",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Guaraní",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "2 de Mayo",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sportivo San Lorenzo",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sportivo Luqueño",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Sportivo Ameliano",
+   "away": "Deportivo Recoleta",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Cerro Porteño",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Libertad",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Club Olimpia",
+   "away": "Deportivo Recoleta",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Rubio Ñú",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Sportivo Trinidense",
+   "away": "Cerro Porteño",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Guaraní",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-22",
+   "home": "2 de Mayo",
+   "away": "Sportivo San Lorenzo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Sportivo Luqueño",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Deportivo Recoleta",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Cerro Porteño",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Nacional Asunción",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-24",
+   "home": "2 de Mayo",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Sportivo Ameliano",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Club Olimpia",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Guaraní",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-28",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-28",
+   "home": "2 de Mayo",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Nacional Asunción",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Sportivo San Lorenzo",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-30",
+   "home": "Libertad",
+   "away": "Deportivo Recoleta",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Sportivo Ameliano",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Luqueño",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Club Olimpia",
+   "away": "Rubio Ñú",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Guaraní",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo San Lorenzo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Deportivo Recoleta",
+   "away": "Nacional Asunción",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Rubio Ñú",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Sportivo Ameliano",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "2 de Mayo",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Nacional Asunción",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Libertad",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Deportivo Recoleta",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Guaraní",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sportivo Trinidense",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Cerro Porteño",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Sportivo Luqueño",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Club Olimpia",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Sportivo Ameliano",
+   "away": "Deportivo Recoleta",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Club Olimpia",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Libertad",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "2 de Mayo",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Sportivo Luqueño",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Sportivo San Lorenzo",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Sportivo Trinidense",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Deportivo Recoleta",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Cerro Porteño",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Guaraní",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Rubio Ñú",
+   "away": "Sportivo San Lorenzo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "2 de Mayo",
+   "away": "Sportivo Luqueño",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Nacional Asunción",
+   "away": "Libertad",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Club Olimpia",
+   "away": "Guaraní",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Deportivo Recoleta",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sportivo San Lorenzo",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Sportivo Trinidense",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Libertad",
+   "away": "Rubio Ñú",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Guaraní",
+   "away": "Deportivo Recoleta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Cerro Porteño",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "2 de Mayo",
+   "away": "Libertad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Guaraní",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Club Olimpia",
+   "away": "Sportivo Luqueño",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Rubio Ñú",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Sportivo Trinidense",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Nacional Asunción",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Libertad",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Cerro Porteño",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sportivo San Lorenzo",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sportivo Luqueño",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Sportivo Luqueño",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Rubio Ñú",
+   "away": "2 de Mayo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Sportivo Trinidense",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-28",
+   "home": "Sportivo San Lorenzo",
+   "away": "Deportivo Recoleta",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-28",
+   "home": "Libertad",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Guaraní",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Deportivo Recoleta",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Luqueño",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Cerro Porteño",
+   "away": "2 de Mayo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Sportivo Ameliano",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Club Olimpia",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Sportivo Luqueño",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Rubio Ñú",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Libertad",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "2 de Mayo",
+   "away": "Sportivo Ameliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Nacional Asunción",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Deportivo Recoleta",
+   "away": "Rubio Ñú",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Guaraní",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Club Olimpia",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cerro Porteño",
+   "away": "Sportivo Ameliano",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sportivo Luqueño",
+   "away": "Sportivo San Lorenzo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sportivo Trinidense",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Rubio Ñú",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Libertad",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Nacional Asunción",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "2 de Mayo",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sportivo Ameliano",
+   "away": "Club Olimpia",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sportivo San Lorenzo",
+   "away": "Cerro Porteño",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Guaraní",
+   "away": "2 de Mayo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Sportivo Trinidense",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Ameliano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Sportivo Luqueño",
+   "away": "Nacional Asunción",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Sportivo San Lorenzo",
+   "away": "Libertad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cerro Porteño",
+   "away": "Club Olimpia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "2 de Mayo",
+   "away": "Sportivo Trinidense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Nacional Asunción",
+   "away": "Sportivo San Lorenzo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Libertad",
+   "away": "Cerro Porteño",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Sportivo Ameliano",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Club Olimpia",
+   "away": "Deportivo Recoleta",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Rubio Ñú",
+   "away": "Sportivo Luqueño",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Guaraní",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Libertad",
+   "away": "Nacional Asunción",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Cerro Porteño",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sportivo Trinidense",
+   "away": "Sportivo Ameliano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Sportivo San Lorenzo",
+   "away": "Rubio Ñú",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Sportivo Luqueño",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Sportivo Ameliano",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Deportivo Recoleta",
+   "away": "Guaraní",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Club Olimpia",
+   "away": "Sportivo Trinidense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Rubio Ñú",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-23",
+   "home": "2 de Mayo",
+   "away": "Sportivo San Lorenzo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Nacional Asunción",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Nacional Asunción",
+   "away": "Rubio Ñú",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Sportivo Luqueño",
+   "away": "Club Olimpia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Sportivo Trinidense",
+   "away": "Deportivo Recoleta",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Cerro Porteño",
+   "away": "Guaraní",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Libertad",
+   "away": "2 de Mayo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sportivo San Lorenzo",
+   "away": "Sportivo Ameliano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Deportivo Recoleta",
+   "away": "Sportivo Luqueño",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-03",
+   "home": "Rubio Ñú",
+   "away": "Cerro Porteño",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Club Olimpia",
+   "away": "Sportivo San Lorenzo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Guaraní",
+   "away": "Sportivo Trinidense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "2 de Mayo",
+   "away": "Nacional Asunción",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sportivo Ameliano",
+   "away": "Libertad",
+   "hg": 1,
+   "ag": 1
+  }
+ ]
+}

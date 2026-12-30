@@ -1,0 +1,1511 @@
+{
+ "lig": "Avustralya A-League",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-10-17",
+   "home": "Adelaide United FC",
+   "away": "Sydney FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Brisbane Roar FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Melbourne City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Melbourne Victory",
+   "away": "Auckland FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Perth Glory FC",
+   "away": "Wellington Phoenix",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Central Coast Mariners FC",
+   "away": "Newcastle Jets",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Newcastle Jets",
+   "away": "Melbourne Victory",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Auckland FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Melbourne City FC",
+   "away": "Perth Glory FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sydney FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Wellington Phoenix",
+   "away": "Brisbane Roar FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Macarthur FC",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Brisbane Roar FC",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Perth Glory FC",
+   "away": "Melbourne Victory",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Newcastle Jets",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Macarthur FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Central Coast Mariners FC",
+   "away": "Wellington Phoenix",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Adelaide United FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Perth Glory FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Melbourne Victory",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Brisbane Roar FC",
+   "away": "Newcastle Jets",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Adelaide United FC",
+   "away": "Melbourne City FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Wellington Phoenix",
+   "away": "Macarthur FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Sydney FC",
+   "away": "Melbourne Victory",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Auckland FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Newcastle Jets",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Brisbane Roar FC",
+   "away": "Melbourne Victory",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Wellington Phoenix",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Central Coast Mariners FC",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Auckland FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Macarthur FC",
+   "away": "Perth Glory FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Macarthur FC",
+   "away": "Melbourne Victory",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Perth Glory FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Auckland FC",
+   "away": "Wellington Phoenix",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Newcastle Jets",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Central Coast Mariners FC",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Adelaide United FC",
+   "away": "Brisbane Roar FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Central Coast Mariners FC",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Brisbane Roar FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Melbourne Victory",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Perth Glory FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Wellington Phoenix",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Macarthur FC",
+   "away": "Brisbane Roar FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Auckland FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Newcastle Jets",
+   "away": "Sydney FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Melbourne City FC",
+   "away": "Melbourne Victory",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Perth Glory FC",
+   "away": "Adelaide United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Wellington Phoenix",
+   "away": "Central Coast Mariners FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-23",
+   "home": "Melbourne City FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Newcastle Jets",
+   "away": "Macarthur FC",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Adelaide United FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-28",
+   "home": "Melbourne City FC",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-31",
+   "home": "Central Coast Mariners FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Auckland FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Macarthur FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Melbourne Victory",
+   "away": "Perth Glory FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Brisbane Roar FC",
+   "away": "Wellington Phoenix",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Melbourne City FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Adelaide United FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Macarthur FC",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Melbourne City FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-09",
+   "home": "Brisbane Roar FC",
+   "away": "Auckland FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Melbourne Victory",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Macarthur FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Perth Glory FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Wellington Phoenix",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Melbourne City FC",
+   "away": "Newcastle Jets",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Melbourne City FC",
+   "away": "Auckland FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Perth Glory FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Adelaide United FC",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Central Coast Mariners FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Sydney FC",
+   "away": "Wellington Phoenix",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Newcastle Jets",
+   "away": "Wellington Phoenix",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Auckland FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Brisbane Roar FC",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Macarthur FC",
+   "away": "Melbourne City FC",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Melbourne Victory",
+   "away": "Sydney FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Wellington Phoenix",
+   "away": "Melbourne City FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Adelaide United FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Newcastle Jets",
+   "away": "Brisbane Roar FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Sydney FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Perth Glory FC",
+   "away": "Auckland FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Central Coast Mariners FC",
+   "away": "Melbourne Victory",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Wellington Phoenix",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Macarthur FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Auckland FC",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Brisbane Roar FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Melbourne City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Adelaide United FC",
+   "away": "Newcastle Jets",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Wellington Phoenix",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Perth Glory FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Melbourne Victory",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Sydney FC",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Sydney FC",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Adelaide United FC",
+   "away": "Perth Glory FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Sydney FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Melbourne City FC",
+   "away": "Melbourne Victory",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Central Coast Mariners FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Newcastle Jets",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Melbourne Victory",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Auckland FC",
+   "away": "Melbourne City FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Central Coast Mariners FC",
+   "away": "Newcastle Jets",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Brisbane Roar FC",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Macarthur FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Wellington Phoenix",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Macarthur FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Adelaide United FC",
+   "away": "Wellington Phoenix",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Newcastle Jets",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Sydney FC",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Auckland FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Brisbane Roar FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Wellington Phoenix",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Central Coast Mariners FC",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Newcastle Jets",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Melbourne Victory",
+   "away": "Macarthur FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Sydney FC",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Auckland FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Brisbane Roar FC",
+   "away": "Wellington Phoenix",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Melbourne Victory",
+   "away": "Central Coast Mariners FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sydney FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Perth Glory FC",
+   "away": "Melbourne City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Macarthur FC",
+   "away": "Newcastle Jets",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Brisbane Roar FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Adelaide United FC",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Central Coast Mariners FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Melbourne City FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Melbourne City FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Central Coast Mariners FC",
+   "away": "Brisbane Roar FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Auckland FC",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Newcastle Jets",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Melbourne City FC",
+   "away": "Wellington Phoenix",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Perth Glory FC",
+   "away": "Macarthur FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Melbourne Victory",
+   "away": "Newcastle Jets",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Wellington Phoenix",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Brisbane Roar FC",
+   "away": "Melbourne City FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sydney FC",
+   "away": "Perth Glory FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Auckland FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Adelaide United FC",
+   "away": "Macarthur FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Macarthur FC",
+   "away": "Wellington Phoenix",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Newcastle Jets",
+   "away": "Central Coast Mariners FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Melbourne Victory",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Perth Glory FC",
+   "away": "Brisbane Roar FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Sydney FC",
+   "away": "Auckland FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Melbourne City FC",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Auckland FC",
+   "away": "Melbourne City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Melbourne Victory",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Sydney FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Adelaide United FC",
+   "away": "Auckland FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Newcastle Jets",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Auckland FC",
+   "away": "Sydney FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Sydney FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Auckland FC",
+   "away": "Melbourne City FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Macarthur FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Central Coast Mariners FC",
+   "away": "Newcastle Jets",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Wellington Phoenix",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Brisbane Roar FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Newcastle Jets",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Auckland FC",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Melbourne Victory",
+   "away": "Melbourne City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Wellington Phoenix",
+   "away": "Central Coast Mariners FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sydney FC",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Brisbane Roar FC",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Newcastle Jets",
+   "away": "Wellington Phoenix",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Melbourne City FC",
+   "away": "Sydney FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Macarthur FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Melbourne Victory",
+   "away": "Central Coast Mariners FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Perth Glory FC",
+   "away": "Adelaide United FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Sydney FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Auckland FC",
+   "away": "Wellington Phoenix",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Melbourne City FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Perth Glory FC",
+   "away": "Newcastle Jets",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Macarthur FC",
+   "away": "Brisbane Roar FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Adelaide United FC",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Adelaide United FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Auckland FC",
+   "away": "Melbourne Victory",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Central Coast Mariners FC",
+   "away": "Perth Glory FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Brisbane Roar FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Wellington Phoenix",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Macarthur FC",
+   "away": "Melbourne City FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Central Coast Mariners FC",
+   "away": "Auckland FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Wellington Phoenix",
+   "away": "Adelaide United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Sydney FC",
+   "away": "Melbourne Victory",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Adelaide United FC",
+   "away": "Macarthur FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Perth Glory FC",
+   "away": "Melbourne City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Auckland FC",
+   "away": "Sydney FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Central Coast Mariners FC",
+   "away": "Brisbane Roar FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Melbourne Victory",
+   "away": "Newcastle Jets",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Wellington Phoenix",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Adelaide United FC",
+   "away": "Brisbane Roar FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-18",
+   "home": "Sydney FC",
+   "away": "Perth Glory FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Brisbane Roar FC",
+   "away": "Western Sydney Wanderers FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Melbourne City FC",
+   "away": "Melbourne Victory",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Adelaide United FC",
+   "away": "Newcastle Jets",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-21",
+   "home": "Macarthur FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Newcastle Jets",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Melbourne City FC",
+   "away": "Auckland FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Adelaide United FC",
+   "away": "Central Coast Mariners FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-28",
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Melbourne Victory",
+   "away": "Wellington Phoenix",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Brisbane Roar FC",
+   "away": "Perth Glory FC",
+   "hg": 1,
+   "ag": 3
+  }
+ ]
+}

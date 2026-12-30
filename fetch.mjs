@@ -36,6 +36,8 @@ const LEAGUES = [
   { id: 'ingiltere-national-south', name: 'İngiltere National League South', src: 'sdb', sdbId: 4682, fikstur: true },
   { id: 'ingiltere-isthmian', name: 'İngiltere Isthmian League Premier', src: 'sdb', sdbId: 4647, fikstur: true },
 ];
+await import('./ligler.js');
+LEAGUES.push(...globalThis.EK_LIGLER.map((l) => ({ id: l.id, name: l.ad, src: 'espn', kod: l.kod })));
 const args = process.argv.slice(2);
 const incr = args.includes('--guncel'); // sadece güncel sezonu çek, mevcut dosyayla birleştir (günlük çalışma için hızlı)
 const only = args.filter((a) => !a.startsWith('--'));
@@ -114,7 +116,7 @@ async function fromESPN(lg, season) {
     for (const e of json?.events || []) {
       if (!e.status?.type?.completed) continue;
       const c = e.competitions[0].competitors, ev = c.find((x) => x.homeAway === 'home'), dep = c.find((x) => x.homeAway === 'away');
-      out.push({ date: e.date.slice(0, 10), home: ev.team.displayName, away: dep.team.displayName, hg: +ev.score, ag: +dep.score });
+      out.push({ date: e.date.slice(0, 10), home: takimAdi(lg.kod, ev.team.displayName), away: takimAdi(lg.kod, dep.team.displayName), hg: +ev.score, ag: +dep.score });
     }
   }
   return out;

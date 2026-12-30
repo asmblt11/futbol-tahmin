@@ -1,0 +1,4220 @@
+{
+ "lig": "ABD USL Championship",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-03",
+   "home": "Birmingham Legion FC",
+   "away": "Charleston Battery",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-03",
+   "home": "Loudoun United FC",
+   "away": "Orange County SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-04",
+   "home": "Pittsburgh Riverhounds",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "El Paso Locomotive FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Las Vegas Lights FC",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Phoenix Rising FC",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Miami FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Rhode Island FC",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Indy Eleven",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Oakland Roots",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Charleston Battery",
+   "away": "North Carolina FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-11",
+   "home": "North Carolina FC",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Monterey Bay",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Detroit City FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Indy Eleven",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Miami FC",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "FC Tulsa",
+   "away": "Las Vegas Lights FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-13",
+   "home": "New Mexico United",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "San Antonio FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Oakland Roots",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Sacramento Republic FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Loudoun United FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-16",
+   "home": "Hartford Athletic",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-17",
+   "home": "FC Tulsa",
+   "away": "Monterey Bay",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Detroit City FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-18",
+   "home": "North Carolina FC",
+   "away": "Indy Eleven",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Rhode Island FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Loudoun United FC",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Charleston Battery",
+   "away": "Miami FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Birmingham Legion FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Louisville City FC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Orange County SC",
+   "away": "Las Vegas Lights FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Sacramento Republic FC",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-29",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-31",
+   "home": "Hartford Athletic",
+   "away": "New Mexico United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-31",
+   "home": "Orange County SC",
+   "away": "Phoenix Rising FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "FC Tulsa",
+   "away": "Loudoun United FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Indy Eleven",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Louisville City FC",
+   "away": "North Carolina FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "El Paso Locomotive FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "San Antonio FC",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Phoenix Rising FC",
+   "away": "Birmingham Legion FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Rhode Island FC",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-06",
+   "home": "Hartford Athletic",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-07",
+   "home": "Monterey Bay",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Lexington",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Detroit City FC",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Miami FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Rhode Island FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "North Carolina FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Birmingham Legion FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Louisville City FC",
+   "away": "Charleston Battery",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "FC Tulsa",
+   "away": "New Mexico United",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Oakland Roots",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Las Vegas Lights FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Sacramento Republic FC",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "North Carolina FC",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Hartford Athletic",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Loudoun United FC",
+   "away": "Indy Eleven",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Miami FC",
+   "away": "Louisville City FC",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-17",
+   "home": "El Paso Locomotive FC",
+   "away": "Monterey Bay",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "New Mexico United",
+   "away": "Las Vegas Lights FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "San Antonio FC",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Orange County SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Tampa Bay Rowdies",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Sacramento Republic FC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Detroit City FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Hartford Athletic",
+   "away": "Rhode Island FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Indy Eleven",
+   "away": "Miami FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Lexington",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Birmingham Legion FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Louisville City FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "FC Tulsa",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "El Paso Locomotive FC",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Monterey Bay",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Las Vegas Lights FC",
+   "away": "North Carolina FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Phoenix Rising FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Charleston Battery",
+   "away": "Loudoun United FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Detroit City FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Indy Eleven",
+   "away": "Louisville City FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Loudoun United FC",
+   "away": "Miami FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Rhode Island FC",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "North Carolina FC",
+   "away": "Hartford Athletic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Tampa Bay Rowdies",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "New Mexico United",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Oakland Roots",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Orange County SC",
+   "away": "Birmingham Legion FC",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Las Vegas Lights FC",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Phoenix Rising FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-03",
+   "home": "Hartford Athletic",
+   "away": "Indy Eleven",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Lexington",
+   "away": "North Carolina FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Phoenix Rising FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Detroit City FC",
+   "away": "Orange County SC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Charleston Battery",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Miami FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Tampa Bay Rowdies",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Rhode Island FC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "FC Tulsa",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "San Antonio FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Monterey Bay",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "El Paso Locomotive FC",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Oakland Roots",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-11",
+   "home": "New Mexico United",
+   "away": "Detroit City FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Lexington",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "North Carolina FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Loudoun United FC",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Rhode Island FC",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Charleston Battery",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Tampa Bay Rowdies",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "New Mexico United",
+   "away": "FC Tulsa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Monterey Bay",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sacramento Republic FC",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Las Vegas Lights FC",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Birmingham Legion FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Miami FC",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Detroit City FC",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Hartford Athletic",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Louisville City FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Tampa Bay Rowdies",
+   "away": "North Carolina FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "San Antonio FC",
+   "away": "Orange County SC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "El Paso Locomotive FC",
+   "away": "Charleston Battery",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Monterey Bay",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Oakland Roots",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Phoenix Rising FC",
+   "away": "Loudoun United FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Indy Eleven",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-26",
+   "home": "North Carolina FC",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "El Paso Locomotive FC",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Detroit City FC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Indy Eleven",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "San Antonio FC",
+   "away": "Birmingham Legion FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Monterey Bay",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Orange County SC",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Phoenix Rising FC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Loudoun United FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "New Mexico United",
+   "away": "Lexington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-01",
+   "home": "El Paso Locomotive FC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-02",
+   "home": "Birmingham Legion FC",
+   "away": "North Carolina FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-02",
+   "home": "Sacramento Republic FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Detroit City FC",
+   "away": "North Carolina FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Loudoun United FC",
+   "away": "Birmingham Legion FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Miami FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Louisville City FC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Tampa Bay Rowdies",
+   "away": "Monterey Bay",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "FC Tulsa",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Orange County SC",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Phoenix Rising FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Rhode Island FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Oakland Roots",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-10",
+   "home": "North Carolina FC",
+   "away": "Phoenix Rising FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Detroit City FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Hartford Athletic",
+   "away": "Sacramento Republic FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Lexington",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Rhode Island FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Louisville City FC",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "FC Tulsa",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "New Mexico United",
+   "away": "Orange County SC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Las Vegas Lights FC",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Charleston Battery",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-16",
+   "home": "Orange County SC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Lexington",
+   "away": "Sacramento Republic FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Charleston Battery",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "North Carolina FC",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Tampa Bay Rowdies",
+   "away": "Hartford Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "El Paso Locomotive FC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Indy Eleven",
+   "away": "Loudoun United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Monterey Bay",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Orange County SC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Phoenix Rising FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Birmingham Legion FC",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "New Mexico United",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-23",
+   "home": "Sacramento Republic FC",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "New Mexico United",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Charleston Battery",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Loudoun United FC",
+   "away": "North Carolina FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Phoenix Rising FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Louisville City FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Tampa Bay Rowdies",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "FC Tulsa",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "San Antonio FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Monterey Bay",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Oakland Roots",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Orange County SC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sacramento Republic FC",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Louisville City FC",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "North Carolina FC",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "FC Tulsa",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "New Mexico United",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "El Paso Locomotive FC",
+   "away": "Phoenix Rising FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Charleston Battery",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Sacramento Republic FC",
+   "away": "Orange County SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "North Carolina FC",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "FC Tulsa",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "New Mexico United",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-16",
+   "home": "FC Tulsa",
+   "away": "New Mexico United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "FC Tulsa",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Lexington",
+   "away": "Louisville City FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Charleston Battery",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sporting JAX",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-08",
+   "home": "San Antonio FC",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "El Paso Locomotive FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Birmingham Legion FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Monterey Bay",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Orange County SC",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Sacramento Republic FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Brooklyn FC",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Birmingham Legion FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Loudoun United FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Detroit City FC",
+   "away": "Brooklyn FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Louisville City FC",
+   "away": "Miami FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Rhode Island FC",
+   "away": "Sporting JAX",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Lexington",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "FC Tulsa",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Monterey Bay",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Oakland Roots",
+   "away": "New Mexico United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Phoenix Rising FC",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Loudoun United FC",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Louisville City FC",
+   "away": "Rhode Island FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Brooklyn FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Charleston Battery",
+   "away": "Birmingham Legion FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Indy Eleven",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Tampa Bay Rowdies",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "FC Tulsa",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "San Antonio FC",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Orange County SC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Phoenix Rising FC",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sacramento Republic FC",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Lexington",
+   "away": "Brooklyn FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Sporting JAX",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-28",
+   "home": "New Mexico United",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Detroit City FC",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Hartford Athletic",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Miami FC",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Sporting JAX",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Brooklyn FC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Tampa Bay Rowdies",
+   "away": "Loudoun United FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "FC Tulsa",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Oakland Roots",
+   "away": "Orange County SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Sacramento Republic FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Las Vegas Lights FC",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "San Antonio FC",
+   "away": "Lexington",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Louisville City FC",
+   "away": "Charleston Battery",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Miami FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Rhode Island FC",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Loudoun United FC",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Indy Eleven",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Sporting JAX",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "El Paso Locomotive FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Monterey Bay",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Orange County SC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Sacramento Republic FC",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-09",
+   "home": "Orange County SC",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Loudoun United FC",
+   "away": "Louisville City FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Detroit City FC",
+   "away": "Sporting JAX",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Brooklyn FC",
+   "away": "Charleston Battery",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Hartford Athletic",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Indy Eleven",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Lexington",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tampa Bay Rowdies",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "FC Tulsa",
+   "away": "Orange County SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "San Antonio FC",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Phoenix Rising FC",
+   "away": "New Mexico United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Las Vegas Lights FC",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Birmingham Legion FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Charleston Battery",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Monterey Bay",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Louisville City FC",
+   "away": "Sporting JAX",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hartford Athletic",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Miami FC",
+   "away": "Phoenix Rising FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "El Paso Locomotive FC",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Oakland Roots",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Orange County SC",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Birmingham Legion FC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Brooklyn FC",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Rhode Island FC",
+   "away": "Charleston Battery",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Oakland Roots",
+   "away": "Las Vegas Lights FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-30",
+   "home": "El Paso Locomotive FC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Loudoun United FC",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Detroit City FC",
+   "away": "Louisville City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Charleston Battery",
+   "away": "Sporting JAX",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Miami FC",
+   "away": "Brooklyn FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Phoenix Rising FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Rhode Island FC",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Tampa Bay Rowdies",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "San Antonio FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sacramento Republic FC",
+   "away": "Orange County SC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Las Vegas Lights FC",
+   "away": "Lexington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Monterey Bay",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-07",
+   "home": "New Mexico United",
+   "away": "El Paso Locomotive FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Birmingham Legion FC",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Lexington",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Brooklyn FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Hartford Athletic",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Indy Eleven",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Louisville City FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Rhode Island FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "New Mexico United",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Oakland Roots",
+   "away": "El Paso Locomotive FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Phoenix Rising FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-21",
+   "home": "Detroit City FC",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-21",
+   "home": "New Mexico United",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "FC Tulsa",
+   "away": "Hartford Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Loudoun United FC",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Indy Eleven",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Miami FC",
+   "away": "Louisville City FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Rhode Island FC",
+   "away": "Brooklyn FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Tampa Bay Rowdies",
+   "away": "Phoenix Rising FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "San Antonio FC",
+   "away": "Sacramento Republic FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "New Mexico United",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Monterey Bay",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Orange County SC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Las Vegas Lights FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-27",
+   "home": "Sporting JAX",
+   "away": "San Antonio FC",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Charleston Battery",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Hartford Athletic",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Indy Eleven",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Louisville City FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Oakland Roots",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "El Paso Locomotive FC",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Monterey Bay",
+   "away": "Loudoun United FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Las Vegas Lights FC",
+   "away": "FC Tulsa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Phoenix Rising FC",
+   "away": "Sacramento Republic FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Sporting JAX",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-04",
+   "home": "Birmingham Legion FC",
+   "away": "Louisville City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Tampa Bay Rowdies",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Detroit City FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Monterey Bay",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-11",
+   "home": "Phoenix Rising FC",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Loudoun United FC",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Lexington",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Charleston Battery",
+   "away": "FC Tulsa",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-13",
+   "home": "Tampa Bay Rowdies",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Birmingham Legion FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Louisville City FC",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "El Paso Locomotive FC",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Sporting JAX",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-06-14",
+   "home": "New Mexico United",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-14",
+   "home": "Oakland Roots",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-17",
+   "home": "Oakland Roots",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-18",
+   "home": "FC Tulsa",
+   "away": "Monterey Bay",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Brooklyn FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-20",
+   "home": "Hartford Athletic",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Birmingham Legion FC",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-21",
+   "home": "FC Tulsa",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Sporting JAX",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Monterey Bay",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Las Vegas Lights FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Phoenix Rising FC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-06-21",
+   "home": "Sacramento Republic FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-24",
+   "home": "Charleston Battery",
+   "away": "Loudoun United FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-24",
+   "home": "Miami FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-06-25",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-03",
+   "home": "Birmingham Legion FC",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-03",
+   "home": "Loudoun United FC",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Indy Eleven",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Tampa Bay Rowdies",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Rhode Island FC",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Louisville City FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Brooklyn FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Phoenix Rising FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-05",
+   "home": "San Antonio FC",
+   "away": "Monterey Bay",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "New Mexico United",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Las Vegas Lights FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Miami FC",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Hartford Athletic",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-09",
+   "home": "Sacramento Republic FC",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Lexington",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Miami FC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Sporting JAX",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Louisville City FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Detroit City FC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Loudoun United FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Sporting JAX",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Charleston Battery",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Rhode Island FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "FC Tulsa",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "San Antonio FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Phoenix Rising FC",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Lexington",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Brooklyn FC",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Detroit City FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Indy Eleven",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Miami FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "FC Tulsa",
+   "away": "Lexington",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "El Paso Locomotive FC",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Monterey Bay",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Oakland Roots",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Phoenix Rising FC",
+   "away": "Hartford Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Pittsburgh Riverhounds",
+   "away": "FC Tulsa",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-29",
+   "home": "Louisville City FC",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "San Antonio FC",
+   "away": "Indy Eleven",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Lexington",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Loudoun United FC",
+   "away": "Hartford Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Charleston Battery",
+   "away": "Brooklyn FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Tampa Bay Rowdies",
+   "away": "Louisville City FC",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Miami FC",
+   "away": "Detroit City FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "New Mexico United",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Oakland Roots",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Orange County SC",
+   "away": "El Paso Locomotive FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Las Vegas Lights FC",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Sacramento Republic FC",
+   "away": "Sporting JAX",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Birmingham Legion FC",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "FC Tulsa",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "El Paso Locomotive FC",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Las Vegas Lights FC",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Lexington",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Loudoun United FC",
+   "away": "Charleston Battery",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Miami FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Rhode Island FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Louisville City FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "FC Tulsa",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "El Paso Locomotive FC",
+   "away": "Oakland Roots",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Monterey Bay",
+   "away": "New Mexico United",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Orange County SC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Indy Eleven",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Detroit City FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Hartford Athletic",
+   "away": "Miami FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Charleston Battery",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sporting JAX",
+   "away": "Indy Eleven",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Tampa Bay Rowdies",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Birmingham Legion FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "San Antonio FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "New Mexico United",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Oakland Roots",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Orange County SC",
+   "away": "Louisville City FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Las Vegas Lights FC",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Sacramento Republic FC",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Phoenix Rising FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Loudoun United FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Brooklyn FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Detroit City FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Indy Eleven",
+   "away": "Louisville City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Lexington",
+   "away": "Las Vegas Lights FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Rhode Island FC",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Birmingham Legion FC",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "San Antonio FC",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Orange County SC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Sacramento Republic FC",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Charleston Battery",
+   "away": "Miami FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-27",
+   "home": "El Paso Locomotive FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-27",
+   "home": "New Mexico United",
+   "away": "Lexington",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Brooklyn FC",
+   "away": "Sporting JAX",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Hartford Athletic",
+   "away": "Birmingham Legion FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Lexington",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Louisville City FC",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Oakland Roots",
+   "away": "Orange County SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "FC Tulsa",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "El Paso Locomotive FC",
+   "away": "Loudoun United FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "New Mexico United",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Monterey Bay",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Las Vegas Lights FC",
+   "away": "Charleston Battery",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Phoenix Rising FC",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Charleston Battery",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Loudoun United FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Detroit City FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Indy Eleven",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sporting JAX",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rhode Island FC",
+   "away": "Louisville City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Tampa Bay Rowdies",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "San Antonio FC",
+   "away": "FC Tulsa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Orange County SC",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Monterey Bay",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Las Vegas Lights FC",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Miami FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "New Mexico United",
+   "away": "Indy Eleven",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Birmingham Legion FC",
+   "away": "Charleston Battery",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Brooklyn FC",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Hartford Athletic",
+   "away": "Tampa Bay Rowdies",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Louisville City FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Sporting JAX",
+   "away": "Rhode Island FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Oakland Roots",
+   "away": "Lexington",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Orange County SC",
+   "away": "Las Vegas Lights FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Phoenix Rising FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Sacramento Republic FC",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Indy Eleven",
+   "away": "Brooklyn FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Hartford Athletic",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Birmingham Legion FC",
+   "away": "New Mexico United",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Brooklyn FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Charleston Battery",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Detroit City FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Lexington",
+   "away": "Orange County SC",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Louisville City FC",
+   "away": "Loudoun United FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Rhode Island FC",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Tampa Bay Rowdies",
+   "away": "Birmingham Legion FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Phoenix Rising FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Las Vegas Lights FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Indy Eleven",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sacramento Republic FC",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-23",
+   "home": "Birmingham Legion FC",
+   "away": "Brooklyn FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Hartford Athletic",
+   "away": "Louisville City FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Sporting JAX",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-26",
+   "home": "El Paso Locomotive FC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Charleston Battery",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Detroit City FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Indy Eleven",
+   "away": "Miami FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "San Antonio FC",
+   "away": "Tampa Bay Rowdies",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "New Mexico United",
+   "away": "Sacramento Republic FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Monterey Bay",
+   "away": "Lexington",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Oakland Roots",
+   "away": "Phoenix Rising FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Orange County SC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Brooklyn FC",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Miami FC",
+   "away": "Sporting JAX",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Rhode Island FC",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-01",
+   "home": "FC Tulsa",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-01",
+   "home": "Sacramento Republic FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Loudoun United FC",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Brooklyn FC",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Detroit City FC",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Lexington",
+   "away": "El Paso Locomotive FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Tampa Bay Rowdies",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "FC Tulsa",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "Oakland Roots",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Orange County SC",
+   "away": "Monterey Bay",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Las Vegas Lights FC",
+   "away": "San Antonio FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "New Mexico United",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Lexington",
+   "away": "FC Tulsa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Charleston Battery",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Detroit City FC",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Indy Eleven",
+   "away": "Tampa Bay Rowdies",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Miami FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Hartford Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "El Paso Locomotive FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "New Mexico United",
+   "away": "Monterey Bay",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Oakland Roots",
+   "away": "San Antonio FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Phoenix Rising FC",
+   "away": "Las Vegas Lights FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Sacramento Republic FC",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Hartford Athletic",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Sporting JAX",
+   "away": "Birmingham Legion FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Rhode Island FC",
+   "away": "Loudoun United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Hartford Athletic",
+   "away": "Brooklyn FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Louisville City FC",
+   "away": "Indy Eleven",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Miami FC",
+   "away": "Charleston Battery",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Rhode Island FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Tampa Bay Rowdies",
+   "away": "Detroit City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "FC Tulsa",
+   "away": "Oakland Roots",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-18",
+   "home": "San Antonio FC",
+   "away": "New Mexico United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "El Paso Locomotive FC",
+   "away": "Sacramento Republic FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Monterey Bay",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Orange County SC",
+   "away": "Phoenix Rising FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Las Vegas Lights FC",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Birmingham Legion FC",
+   "away": "Loudoun United FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Brooklyn FC",
+   "away": "Birmingham Legion FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Sporting JAX",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Loudoun United FC",
+   "away": "Brooklyn FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Charleston Battery",
+   "away": "Indy Eleven",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hartford Athletic",
+   "away": "Rhode Island FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Louisville City FC",
+   "away": "Detroit City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Pittsburgh Riverhounds",
+   "away": "Birmingham Legion FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Tampa Bay Rowdies",
+   "away": "Sporting JAX",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "San Antonio FC",
+   "away": "Orange County SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Colorado Springs Switchbacks FC",
+   "away": "FC Tulsa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "El Paso Locomotive FC",
+   "away": "New Mexico United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Monterey Bay",
+   "away": "Las Vegas Lights FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Phoenix Rising FC",
+   "away": "Lexington",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sacramento Republic FC",
+   "away": "Oakland Roots",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Louisville City FC",
+   "away": "Pittsburgh Riverhounds",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Charleston Battery",
+   "away": "Rhode Island FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Tampa Bay Rowdies",
+   "away": "Miami FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Detroit City FC",
+   "away": "Hartford Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "El Paso Locomotive FC",
+   "away": "San Antonio FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lexington",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "New Mexico United",
+   "away": "Phoenix Rising FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Sacramento Republic FC",
+   "away": "FC Tulsa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Louisville City FC",
+   "away": "Miami FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Charleston Battery",
+   "away": "Hartford Athletic",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "New Mexico United",
+   "away": "Colorado Springs Switchbacks FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sacramento Republic FC",
+   "away": "El Paso Locomotive FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Charleston Battery",
+   "away": "Louisville City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-17",
+   "home": "New Mexico United",
+   "away": "Sacramento Republic FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Sacramento Republic FC",
+   "away": "Louisville City FC",
+   "hg": 1,
+   "ag": 1
+  }
+ ]
+}

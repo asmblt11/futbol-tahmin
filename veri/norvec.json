@@ -1,0 +1,2708 @@
+{
+ "lig": "Norveç Eliteserien",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-05",
+   "home": "Hamarkameratene",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Viking FK",
+   "away": "Stromsgodset",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Vålerenga",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Kristiansund BK",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Tromso",
+   "away": "Molde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "KFUM Oslo",
+   "away": "Bryne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Sandefjord",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Sarpsborg FK",
+   "away": "Haugesund",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Bodo/Glimt",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Fredrikstad",
+   "away": "Molde",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Bryne",
+   "away": "Vålerenga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Haugesund",
+   "away": "KFUM Oslo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Kristiansund BK",
+   "away": "Sarpsborg FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Rosenborg",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Stromsgodset",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-13",
+   "home": "SK Brann",
+   "away": "Viking FK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-16",
+   "home": "Fredrikstad",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Sarpsborg FK",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "KFUM Oslo",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Molde",
+   "away": "Stromsgodset",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Viking FK",
+   "away": "Bodo/Glimt",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Vålerenga",
+   "away": "Haugesund",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Sandefjord",
+   "away": "Kristiansund BK",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Tromso",
+   "away": "Bryne",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Hamarkameratene",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Fredrikstad",
+   "away": "Stromsgodset",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Haugesund",
+   "away": "Hamarkameratene",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Kristiansund BK",
+   "away": "KFUM Oslo",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Sandefjord",
+   "away": "Sarpsborg FK",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Bodo/Glimt",
+   "away": "Vålerenga",
+   "hg": 7,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Bryne",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Rosenborg",
+   "away": "Tromso",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Bodo/Glimt",
+   "away": "Stromsgodset",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Tromso",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Sarpsborg FK",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Hamarkameratene",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-03",
+   "home": "KFUM Oslo",
+   "away": "Rosenborg",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Molde",
+   "away": "Bryne",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Stromsgodset",
+   "away": "Haugesund",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Vålerenga",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Molde",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Bodo/Glimt",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Bryne",
+   "away": "KFUM Oslo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Haugesund",
+   "away": "Sarpsborg FK",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Sandefjord",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Stromsgodset",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Tromso",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Hamarkameratene",
+   "away": "Bryne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "KFUM Oslo",
+   "away": "Molde",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Kristiansund BK",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Vålerenga",
+   "away": "Sarpsborg FK",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "KFUM Oslo",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Haugesund",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Bryne",
+   "away": "Stromsgodset",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Molde",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Sarpsborg FK",
+   "away": "Kristiansund BK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Vålerenga",
+   "away": "Bryne",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Kristiansund BK",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Fredrikstad",
+   "away": "Haugesund",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Hamarkameratene",
+   "away": "Sarpsborg FK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Sandefjord",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Tromso",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Viking FK",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Stromsgodset",
+   "away": "Molde",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Bodo/Glimt",
+   "away": "Kristiansund BK",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Molde",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "SK Brann",
+   "away": "Vålerenga",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Bryne",
+   "away": "Tromso",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Hamarkameratene",
+   "away": "Stromsgodset",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "KFUM Oslo",
+   "away": "Viking FK",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Sarpsborg FK",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Haugesund",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Fredrikstad",
+   "away": "Bryne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Sandefjord",
+   "away": "SK Brann",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vålerenga",
+   "away": "KFUM Oslo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Rosenborg",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Kristiansund BK",
+   "away": "Haugesund",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Stromsgodset",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Tromso",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Viking FK",
+   "away": "Molde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Sarpsborg FK",
+   "away": "Viking FK",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "SK Brann",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Bryne",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Hamarkameratene",
+   "away": "Rosenborg",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Tromso",
+   "away": "Stromsgodset",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Molde",
+   "away": "Vålerenga",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Haugesund",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-01",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Vålerenga",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Sandefjord",
+   "away": "Bryne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Kristiansund BK",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Viking FK",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Bodo/Glimt",
+   "away": "Haugesund",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Fredrikstad",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Stromsgodset",
+   "away": "KFUM Oslo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Rosenborg",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Sarpsborg FK",
+   "away": "Bodo/Glimt",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Bryne",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "SK Brann",
+   "away": "Haugesund",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Tromso",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Hamarkameratene",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "KFUM Oslo",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Molde",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Stromsgodset",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Viking FK",
+   "away": "Bryne",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Sarpsborg FK",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Rosenborg",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Bodo/Glimt",
+   "away": "Molde",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Haugesund",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Kristiansund BK",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Sandefjord",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Vålerenga",
+   "away": "Stromsgodset",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "SK Brann",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Rosenborg",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Vålerenga",
+   "away": "Bodo/Glimt",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Molde",
+   "away": "Rosenborg",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Stromsgodset",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Bryne",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Fredrikstad",
+   "away": "Kristiansund BK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Hamarkameratene",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "KFUM Oslo",
+   "away": "Haugesund",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Tromso",
+   "away": "Sarpsborg FK",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sarpsborg FK",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Viking FK",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Rosenborg",
+   "away": "Vålerenga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Bodo/Glimt",
+   "away": "Bryne",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Kristiansund BK",
+   "away": "Stromsgodset",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Sandefjord",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "SK Brann",
+   "away": "KFUM Oslo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Haugesund",
+   "away": "Molde",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-21",
+   "home": "KFUM Oslo",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Tromso",
+   "away": "Rosenborg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Vålerenga",
+   "away": "Kristiansund BK",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Molde",
+   "away": "SK Brann",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Stromsgodset",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Bryne",
+   "away": "Sarpsborg FK",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Hamarkameratene",
+   "away": "Haugesund",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Fredrikstad",
+   "away": "Viking FK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Bodo/Glimt",
+   "away": "Fredrikstad",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Haugesund",
+   "away": "Bryne",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Kristiansund BK",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Rosenborg",
+   "away": "Stromsgodset",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sandefjord",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Sarpsborg FK",
+   "away": "Molde",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "SK Brann",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Viking FK",
+   "away": "Vålerenga",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hamarkameratene",
+   "away": "Viking FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Molde",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Kristiansund BK",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Aalesund",
+   "away": "Lillestrom",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-15",
+   "home": "KFUM Oslo",
+   "away": "IK Start",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Vålerenga",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Tromso",
+   "away": "Fredrikstad",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "IK Start",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Viking FK",
+   "away": "Molde",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Rosenborg",
+   "away": "Vålerenga",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Fredrikstad",
+   "away": "KFUM Oslo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Sandefjord",
+   "away": "Sarpsborg FK",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "SK Brann",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Vålerenga",
+   "away": "Viking FK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Hamarkameratene",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Kristiansund BK",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Molde",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sarpsborg FK",
+   "away": "IK Start",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Tromso",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Aalesund",
+   "away": "Fredrikstad",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-07",
+   "home": "KFUM Oslo",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Lillestrom",
+   "away": "IK Start",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tromso",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Viking FK",
+   "away": "Bodo/Glimt",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Rosenborg",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Aalesund",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Fredrikstad",
+   "away": "Vålerenga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Molde",
+   "away": "Hamarkameratene",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "SK Brann",
+   "away": "Sandefjord",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Sarpsborg FK",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Tromso",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Bodo/Glimt",
+   "away": "Aalesund",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Sandefjord",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Viking FK",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Vålerenga",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Hamarkameratene",
+   "away": "KFUM Oslo",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Kristiansund BK",
+   "away": "Fredrikstad",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Sarpsborg FK",
+   "away": "Tromso",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "IK Start",
+   "away": "Molde",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Fredrikstad",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Rosenborg",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Molde",
+   "away": "Vålerenga",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Aalesund",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Hamarkameratene",
+   "away": "IK Start",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "KFUM Oslo",
+   "away": "Sarpsborg FK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Tromso",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Lillestrom",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-29",
+   "home": "Tromso",
+   "away": "SK Brann",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-30",
+   "home": "Bodo/Glimt",
+   "away": "IK Start",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Viking FK",
+   "away": "Rosenborg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "SK Brann",
+   "away": "Fredrikstad",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Lillestrom",
+   "away": "Sarpsborg FK",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "IK Start",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Kristiansund BK",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sandefjord",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Vålerenga",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Bodo/Glimt",
+   "away": "Molde",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Hamarkameratene",
+   "away": "Vålerenga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Sarpsborg FK",
+   "away": "Fredrikstad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Rosenborg",
+   "away": "Lillestrom",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "KFUM Oslo",
+   "away": "Viking FK",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sandefjord",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Tromso",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "SK Brann",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Fredrikstad",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Lillestrom",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Molde",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Rosenborg",
+   "away": "Aalesund",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Viking FK",
+   "away": "IK Start",
+   "hg": 6,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Bodo/Glimt",
+   "away": "Tromso",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Vålerenga",
+   "away": "Sarpsborg FK",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-20",
+   "home": "IK Start",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-20",
+   "home": "Lillestrom",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-20",
+   "home": "Aalesund",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Bodo/Glimt",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Kristiansund BK",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-25",
+   "home": "IK Start",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Hamarkameratene",
+   "away": "Lillestrom",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-25",
+   "home": "KFUM Oslo",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Sarpsborg FK",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Tromso",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Sandefjord",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Aalesund",
+   "away": "Hamarkameratene",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Fredrikstad",
+   "away": "IK Start",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-29",
+   "home": "KFUM Oslo",
+   "away": "Tromso",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Rosenborg",
+   "away": "Bodo/Glimt",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-29",
+   "home": "SK Brann",
+   "away": "Sarpsborg FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Vålerenga",
+   "away": "Kristiansund BK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Molde",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Fredrikstad",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Aalesund",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Tromso",
+   "away": "Vålerenga",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "KFUM Oslo",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Rosenborg",
+   "away": "Kristiansund BK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Sandefjord",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-12",
+   "home": "SK Brann",
+   "away": "IK Start",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Sarpsborg FK",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Vålerenga",
+   "away": "Aalesund",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Bodo/Glimt",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Hamarkameratene",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-18",
+   "home": "IK Start",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Kristiansund BK",
+   "away": "Sarpsborg FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Lillestrom",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Molde",
+   "away": "SK Brann",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Viking FK",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Bodo/Glimt",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Lillestrom",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Kristiansund BK",
+   "away": "IK Start",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "SK Brann",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-26",
+   "home": "KFUM Oslo",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Sandefjord",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Sarpsborg FK",
+   "away": "Hamarkameratene",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Aalesund",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Rosenborg",
+   "away": "Fredrikstad",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Vålerenga",
+   "away": "Hamarkameratene",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Bodo/Glimt",
+   "away": "Lillestrom",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Fredrikstad",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "IK Start",
+   "away": "Viking FK",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Aalesund",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-08-02",
+   "home": "KFUM Oslo",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Molde",
+   "away": "Sarpsborg FK",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "SK Brann",
+   "away": "Rosenborg",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Sandefjord",
+   "away": "KFUM Oslo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Vålerenga",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Viking FK",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "IK Start",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Lillestrom",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Hamarkameratene",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Kristiansund BK",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Rosenborg",
+   "away": "Viking FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "KFUM Oslo",
+   "away": "Lillestrom",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Aalesund",
+   "away": "Vålerenga",
+   "hg": 5,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Molde",
+   "away": "Tromso",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Sarpsborg FK",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "SK Brann",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Fredrikstad",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Bodo/Glimt",
+   "away": "Rosenborg",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Hamarkameratene",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "IK Start",
+   "away": "KFUM Oslo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Sandefjord",
+   "away": "SK Brann",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Tromso",
+   "away": "Sarpsborg FK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Vålerenga",
+   "away": "Molde",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Viking FK",
+   "away": "Aalesund",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Lillestrom",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Aalesund",
+   "away": "IK Start",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Fredrikstad",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Sandefjord",
+   "away": "Viking FK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rosenborg",
+   "away": "Hamarkameratene",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "SK Brann",
+   "away": "Lillestrom",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Molde",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Sarpsborg FK",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Kristiansund BK",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Lillestrom",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Rosenborg",
+   "away": "Tromso",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Viking FK",
+   "away": "Kristiansund BK",
+   "hg": 8,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Hamarkameratene",
+   "away": "Molde",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-13",
+   "home": "IK Start",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "KFUM Oslo",
+   "away": "Aalesund",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Fredrikstad",
+   "away": "Sarpsborg FK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Bodo/Glimt",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Sarpsborg FK",
+   "away": "KFUM Oslo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Kristiansund BK",
+   "away": "Rosenborg",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Molde",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Vålerenga",
+   "away": "Fredrikstad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Sandefjord",
+   "away": "IK Start",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Tromso",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Viking FK",
+   "away": "Lillestrom",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "SK Brann",
+   "away": "Bodo/Glimt",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "SK Brann",
+   "away": "Viking FK",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Bodo/Glimt",
+   "away": "Kristiansund BK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Rosenborg",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Fredrikstad",
+   "away": "Tromso",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Aalesund",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-11",
+   "home": "IK Start",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Lillestrom",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-12",
+   "home": "KFUM Oslo",
+   "away": "Vålerenga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Hamarkameratene",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Kristiansund BK",
+   "away": "Aalesund",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Viking FK",
+   "away": "Fredrikstad",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sarpsborg FK",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Molde",
+   "away": "IK Start",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Sandefjord",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Vålerenga",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Tromso",
+   "away": "KFUM Oslo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Bodo/Glimt",
+   "away": "Vålerenga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Hamarkameratene",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Viking FK",
+   "away": "Tromso",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "IK Start",
+   "away": "Sandefjord",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Kristiansund BK",
+   "away": "KFUM Oslo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Lillestrom",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Sarpsborg FK",
+   "away": "Aalesund",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Molde",
+   "away": "Fredrikstad",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Bodo/Glimt",
+   "away": "Viking FK",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Fredrikstad",
+   "away": "Rosenborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Aalesund",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-01",
+   "home": "SK Brann",
+   "away": "Molde",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "IK Start",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "KFUM Oslo",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Sarpsborg FK",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Vålerenga",
+   "away": "Tromso",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Rosenborg",
+   "away": "IK Start",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Tromso",
+   "away": "Bodo/Glimt",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Hamarkameratene",
+   "away": "Sarpsborg FK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Lillestrom",
+   "away": "Aalesund",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Sandefjord",
+   "away": "Molde",
+   "hg": 5,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Viking FK",
+   "away": "KFUM Oslo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Fredrikstad",
+   "away": "SK Brann",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Kristiansund BK",
+   "away": "Vålerenga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Molde",
+   "away": "Bodo/Glimt",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tromso",
+   "away": "Viking FK",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Hamarkameratene",
+   "away": "Fredrikstad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Vålerenga",
+   "away": "IK Start",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Aalesund",
+   "away": "Rosenborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Kristiansund BK",
+   "away": "Sandefjord",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "KFUM Oslo",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Sarpsborg FK",
+   "away": "Lillestrom",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Bodo/Glimt",
+   "away": "KFUM Oslo",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Rosenborg",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Fredrikstad",
+   "away": "Aalesund",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-29",
+   "home": "IK Start",
+   "away": "Sarpsborg FK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sandefjord",
+   "away": "Tromso",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "SK Brann",
+   "away": "Kristiansund BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Viking FK",
+   "away": "Vålerenga",
+   "hg": 7,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Lillestrom",
+   "away": "Hamarkameratene",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Molde",
+   "away": "Viking FK",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aalesund",
+   "away": "Bodo/Glimt",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Vålerenga",
+   "away": "Rosenborg",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Sarpsborg FK",
+   "away": "SK Brann",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Kristiansund BK",
+   "away": "Lillestrom",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Tromso",
+   "away": "IK Start",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Hamarkameratene",
+   "away": "Sandefjord",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Bodo/Glimt",
+   "away": "Sarpsborg FK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Fredrikstad",
+   "away": "Molde",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "IK Start",
+   "away": "Kristiansund BK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lillestrom",
+   "away": "Tromso",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Rosenborg",
+   "away": "KFUM Oslo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Sandefjord",
+   "away": "Vålerenga",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "SK Brann",
+   "away": "Aalesund",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Viking FK",
+   "away": "Hamarkameratene",
+   "hg": 3,
+   "ag": 0
+  }
+ ]
+}

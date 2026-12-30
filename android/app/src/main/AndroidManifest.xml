@@ -6,7 +6,7 @@
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Futbol Tahmin"
+        android:label="SkorX"
         android:theme="@style/Tema">
         <activity
             android:name=".MainActivity"

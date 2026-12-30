@@ -1,0 +1,2456 @@
+{
+ "lig": "Venezuela Primera",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-04",
+   "home": "Academia Puerto Cabello",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Yaracuyanos",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Carabobo",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Caracas FC",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Anzoátegui FC",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Zamora FC",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-07",
+   "home": "Deportivo La Guaira",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-11",
+   "home": "UCV FC",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-11",
+   "home": "Portuguesa",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Rayo Zuliano",
+   "away": "Anzoátegui FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Estudiantes de Mérida",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Academia Puerto Cabello",
+   "away": "Yaracuyanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Metropolitanos",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Deportivo Táchira",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Deportivo La Guaira",
+   "away": "Rayo Zuliano",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Anzoátegui FC",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "UCV FC",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Carabobo",
+   "away": "Academia Puerto Cabello",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Monagas SC",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Metropolitanos",
+   "away": "Yaracuyanos",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Zamora FC",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Estudiantes de Mérida",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Deportivo Táchira",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Caracas FC",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Yaracuyanos",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Metropolitanos",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Portuguesa",
+   "away": "Monagas SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Academia Puerto Cabello",
+   "away": "Zamora FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Zamora FC",
+   "away": "Yaracuyanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Deportivo La Guaira",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Rayo Zuliano",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Caracas FC",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Carabobo",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Monagas SC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "UCV FC",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Carabobo",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Deportivo Táchira",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Metropolitanos",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Estudiantes de Mérida",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Academia Puerto Cabello",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Yaracuyanos",
+   "away": "Monagas SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Portuguesa",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-15",
+   "home": "UCV FC",
+   "away": "Yaracuyanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Anzoátegui FC",
+   "away": "Estudiantes de Mérida",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Caracas FC",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Zamora FC",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Monagas SC",
+   "away": "Carabobo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Rayo Zuliano",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Deportivo La Guaira",
+   "away": "Deportivo Táchira",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Yaracuyanos",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Portuguesa",
+   "away": "Anzoátegui FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Zamora FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Carabobo",
+   "away": "UCV FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Metropolitanos",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Estudiantes de Mérida",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Academia Puerto Cabello",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Rayo Zuliano",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Monagas SC",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportivo La Guaira",
+   "away": "Portuguesa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "UCV FC",
+   "away": "Zamora FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Anzoátegui FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportivo Táchira",
+   "away": "Estudiantes de Mérida",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-01",
+   "home": "Caracas FC",
+   "away": "Yaracuyanos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Yaracuyanos",
+   "away": "Anzoátegui FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Metropolitanos",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Zamora FC",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Portuguesa",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Carabobo",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Monagas SC",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Anzoátegui FC",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Rayo Zuliano",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Estudiantes de Mérida",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Caracas FC",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Deportivo La Guaira",
+   "away": "Yaracuyanos",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Deportivo Táchira",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-22",
+   "home": "UCV FC",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Academia Puerto Cabello",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "UCV FC",
+   "away": "Rayo Zuliano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Zamora FC",
+   "away": "Anzoátegui FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Metropolitanos",
+   "away": "Portuguesa",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Carabobo",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Monagas SC",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Yaracuyanos",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Deportivo La Guaira",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Anzoátegui FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Caracas FC",
+   "away": "UCV FC",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Estudiantes de Mérida",
+   "away": "Yaracuyanos",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Portuguesa",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Rayo Zuliano",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo La Guaira",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Zamora FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Metropolitanos",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Caracas FC",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Monagas SC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Deportivo La Guaira",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Carabobo",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Deportivo Táchira",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Monagas SC",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Academia Puerto Cabello",
+   "away": "Zamora FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Carabobo",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Metropolitanos",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Deportivo La Guaira",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Caracas FC",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Academia Puerto Cabello",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Zamora FC",
+   "away": "Deportivo La Guaira",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Caracas FC",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Metropolitanos",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Deportivo La Guaira",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Monagas SC",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Deportivo Táchira",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Carabobo",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Carabobo",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "UCV FC",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Carabobo",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Deportivo Táchira",
+   "away": "Anzoátegui FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Academia Puerto Cabello",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Rayo Zuliano",
+   "away": "Zamora FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Carabobo",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Deportivo La Guaira",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Estudiantes de Mérida",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "UCV FC",
+   "away": "Trujillanos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Portuguesa",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Anzoátegui FC",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Zamora FC",
+   "away": "Estudiantes de Mérida",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Caracas FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Monagas SC",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Trujillanos",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Metropolitanos",
+   "away": "Deportivo La Guaira",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Estudiantes de Mérida",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Carabobo",
+   "away": "Monagas SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "UCV FC",
+   "away": "Metropolitanos",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Deportivo La Guaira",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Deportivo Táchira",
+   "away": "Trujillanos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Portuguesa",
+   "away": "Anzoátegui FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Academia Puerto Cabello",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Metropolitanos",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Rayo Zuliano",
+   "away": "Academia Puerto Cabello",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Trujillanos",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Caracas FC",
+   "away": "UCV FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Monagas SC",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Zamora FC",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Anzoátegui FC",
+   "away": "Estudiantes de Mérida",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Portuguesa",
+   "away": "Monagas SC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Academia Puerto Cabello",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "UCV FC",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Carabobo",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Deportivo Táchira",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Trujillanos",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Deportivo La Guaira",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Estudiantes de Mérida",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Zamora FC",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Caracas FC",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Anzoátegui FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Rayo Zuliano",
+   "away": "UCV FC",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Metropolitanos",
+   "away": "Portuguesa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Monagas SC",
+   "away": "Trujillanos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Deportivo La Guaira",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Trujillanos",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "UCV FC",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Portuguesa",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Monagas SC",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Carabobo",
+   "away": "Rayo Zuliano",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Deportivo Táchira",
+   "away": "Zamora FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Anzoátegui FC",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Academia Puerto Cabello",
+   "away": "UCV FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Caracas FC",
+   "away": "Trujillanos",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Rayo Zuliano",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Estudiantes de Mérida",
+   "away": "Carabobo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Zamora FC",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Metropolitanos",
+   "away": "Monagas SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "UCV FC",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Trujillanos",
+   "away": "Zamora FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Deportivo Táchira",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Portuguesa",
+   "away": "Rayo Zuliano",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Monagas SC",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Carabobo",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Metropolitanos",
+   "away": "Anzoátegui FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Deportivo La Guaira",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Anzoátegui FC",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Caracas FC",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Rayo Zuliano",
+   "away": "Trujillanos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Zamora FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Estudiantes de Mérida",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Deportivo Táchira",
+   "away": "Deportivo La Guaira",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Portuguesa",
+   "away": "Academia Puerto Cabello",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Monagas SC",
+   "away": "Rayo Zuliano",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Metropolitanos",
+   "away": "Zamora FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Carabobo",
+   "away": "UCV FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Trujillanos",
+   "away": "Estudiantes de Mérida",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Caracas FC",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Rayo Zuliano",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Estudiantes de Mérida",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "UCV FC",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Zamora FC",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Carabobo",
+   "away": "Anzoátegui FC",
+   "hg": 6,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Deportivo La Guaira",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Academia Puerto Cabello",
+   "away": "Trujillanos",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Anzoátegui FC",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Caracas FC",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Monagas SC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Portuguesa",
+   "away": "UCV FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Trujillanos",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Metropolitanos",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Estudiantes de Mérida",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Portuguesa",
+   "away": "UCV FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Carabobo",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Metropolitanos",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Deportivo La Guaira",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "UCV FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Deportivo Táchira",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "UCV FC",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Carabobo",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Academia Puerto Cabello",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Deportivo La Guaira",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Estudiantes de Mérida",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Portuguesa",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Metropolitanos",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Academia Puerto Cabello",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Portuguesa",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Carabobo",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Estudiantes de Mérida",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "UCV FC",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Deportivo La Guaira",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Deportivo Táchira",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Metropolitanos",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-06-07",
+   "home": "Carabobo",
+   "away": "Academia Puerto Cabello",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Portuguesa",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Monagas SC",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Trujillanos",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Zamora FC",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Metropolitanos",
+   "away": "Academia Puerto Cabello",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Caracas FC",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Carabobo",
+   "away": "Trujillanos",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-04",
+   "home": "UCV FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Deportivo Táchira",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Deportivo La Guaira",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Rayo Zuliano",
+   "away": "Anzoátegui FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Estudiantes de Mérida",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Academia Puerto Cabello",
+   "away": "Caracas FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Monagas SC",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Anzoátegui FC",
+   "away": "Portuguesa",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Trujillanos",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Zamora FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Metropolitanos",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Rayo Zuliano",
+   "away": "Estudiantes de Mérida",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Caracas FC",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Estudiantes de Mérida",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "UCV FC",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Portuguesa",
+   "away": "Trujillanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Academia Puerto Cabello",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Deportivo Táchira",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Deportivo La Guaira",
+   "away": "Zamora FC",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Carabobo",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Anzoátegui FC",
+   "away": "Trujillanos",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Caracas FC",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Rayo Zuliano",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Estudiantes de Mérida",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Zamora FC",
+   "away": "UCV FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Metropolitanos",
+   "away": "Deportivo Táchira",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Monagas SC",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Trujillanos",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Deportivo Táchira",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Portuguesa",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Carabobo",
+   "away": "Zamora FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Deportivo La Guaira",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-31",
+   "home": "UCV FC",
+   "away": "Rayo Zuliano",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Academia Puerto Cabello",
+   "away": "Anzoátegui FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Zamora FC",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Caracas FC",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Rayo Zuliano",
+   "away": "Carabobo",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Anzoátegui FC",
+   "away": "Monagas SC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Estudiantes de Mérida",
+   "away": "UCV FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Metropolitanos",
+   "away": "Trujillanos",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Portuguesa",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Monagas SC",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Trujillanos",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Deportivo Táchira",
+   "away": "Rayo Zuliano",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Deportivo La Guaira",
+   "away": "Anzoátegui FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Carabobo",
+   "away": "Estudiantes de Mérida",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "UCV FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Anzoátegui FC",
+   "away": "Metropolitanos",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Estudiantes de Mérida",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Deportivo La Guaira",
+   "away": "UCV FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Academia Puerto Cabello",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Rayo Zuliano",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Zamora FC",
+   "away": "Trujillanos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Caracas FC",
+   "away": "Monagas SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Carabobo",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Deportivo Táchira",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "UCV FC",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Portuguesa",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Monagas SC",
+   "away": "Zamora FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Trujillanos",
+   "away": "Rayo Zuliano",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Metropolitanos",
+   "away": "Caracas FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Rayo Zuliano",
+   "away": "Monagas SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "UCV FC",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Academia Puerto Cabello",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Deportivo La Guaira",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Anzoátegui FC",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Zamora FC",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Estudiantes de Mérida",
+   "away": "Trujillanos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Portuguesa",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Deportivo Táchira",
+   "away": "UCV FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Metropolitanos",
+   "away": "Rayo Zuliano",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Anzoátegui FC",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Trujillanos",
+   "away": "Academia Puerto Cabello",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Caracas FC",
+   "away": "Zamora FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Monagas SC",
+   "away": "Estudiantes de Mérida",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Deportivo La Guaira",
+   "away": "Trujillanos",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Zamora FC",
+   "away": "Anzoátegui FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Carabobo",
+   "away": "Deportivo Táchira",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Academia Puerto Cabello",
+   "away": "Monagas SC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Estudiantes de Mérida",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Rayo Zuliano",
+   "away": "Caracas FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "UCV FC",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Monagas SC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Caracas FC",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Portuguesa",
+   "away": "Carabobo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Deportivo La Guaira",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Academia Puerto Cabello",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Deportivo Táchira",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Carabobo",
+   "away": "Deportivo La Guaira",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Metropolitanos",
+   "away": "Portuguesa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Academia Puerto Cabello",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Caracas FC",
+   "away": "Monagas SC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Carabobo",
+   "away": "Metropolitanos",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Deportivo La Guaira",
+   "away": "Portuguesa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Monagas SC",
+   "away": "Caracas FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Deportivo Táchira",
+   "away": "Academia Puerto Cabello",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Portuguesa",
+   "away": "Deportivo La Guaira",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Metropolitanos",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Caracas FC",
+   "away": "Academia Puerto Cabello",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Monagas SC",
+   "away": "Deportivo Táchira",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Portuguesa",
+   "away": "Metropolitanos",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Deportivo La Guaira",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-12",
+   "home": "Academia Puerto Cabello",
+   "away": "Monagas SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Carabobo",
+   "away": "Portuguesa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Deportivo Táchira",
+   "away": "Caracas FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Metropolitanos",
+   "away": "Deportivo La Guaira",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Deportivo Táchira",
+   "away": "Carabobo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Carabobo",
+   "away": "Deportivo Táchira",
+   "hg": 1,
+   "ag": 1
+  }
+ ]
+}

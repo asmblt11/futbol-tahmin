@@ -1,0 +1,2624 @@
+{
+ "lig": "Meksika Expansión",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-02",
+   "home": "Club Deportivo Irapuato",
+   "away": "Venados FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Correcaminos UAT",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Atlante",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Club Jaiba Brava",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Dorados de Sinaloa",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Tlaxcala FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Tapatío",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Mineros de Zacatecas",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Venados FC",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Club Atlético La Paz",
+   "away": "Correcaminos UAT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Club Atlético Morelia",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Tepatitlán FC",
+   "away": "Club Jaiba Brava",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Cancún FC",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Leones Negros",
+   "away": "Club Deportivo Irapuato",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Correcaminos UAT",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Club Atlético La Paz",
+   "away": "Mineros de Zacatecas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Club Deportivo Irapuato",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Club Jaiba Brava",
+   "away": "Atlante",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Dorados de Sinaloa",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Tapatío",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Venados FC",
+   "away": "Club Atlético La Paz",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Leones Negros",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Tepatitlán FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Atlante",
+   "away": "Club Deportivo Irapuato",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Cancún FC",
+   "away": "Club Atlético Morelia",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Mineros de Zacatecas",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Tlaxcala FC",
+   "away": "Correcaminos UAT",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Tapatío",
+   "away": "Atlante",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Correcaminos UAT",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Club Atlético La Paz",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Venados FC",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Club Deportivo Irapuato",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Club Atlético Morelia",
+   "away": "Mineros de Zacatecas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Leones Negros",
+   "away": "Tlaxcala FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Venados FC",
+   "away": "Club Atlético Morelia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Mineros de Zacatecas",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Dorados de Sinaloa",
+   "away": "Club Deportivo Irapuato",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Tlaxcala FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Atlante",
+   "away": "Correcaminos UAT",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Club Jaiba Brava",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Tepatitlán FC",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Correcaminos UAT",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Tlaxcala FC",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Cancún FC",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Club Atlético Morelia",
+   "away": "Dorados de Sinaloa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Leones Negros",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Club Deportivo Irapuato",
+   "away": "Tepatitlán FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Tapatío",
+   "away": "Correcaminos UAT",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Tepatitlán FC",
+   "away": "Tlaxcala FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Club Atlético La Paz",
+   "away": "Club Atlético Morelia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Atlante",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Club Jaiba Brava",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Venados FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Dorados de Sinaloa",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Correcaminos UAT",
+   "away": "Venados FC",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Mineros de Zacatecas",
+   "away": "Tepatitlán FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Cancún FC",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Club Atlético Morelia",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Dorados de Sinaloa",
+   "away": "Club Jaiba Brava",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Tlaxcala FC",
+   "away": "Club Atlético La Paz",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Club Deportivo Irapuato",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Tapatío",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Club Deportivo Irapuato",
+   "away": "Correcaminos UAT",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Tepatitlán FC",
+   "away": "Club Atlético Morelia",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Club Atlético La Paz",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Atlante",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Leones Negros",
+   "away": "Dorados de Sinaloa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Cancún FC",
+   "away": "Club Deportivo Irapuato",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Venados FC",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Tlaxcala FC",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Club Atlético Morelia",
+   "away": "Tapatío",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Mineros de Zacatecas",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Dorados de Sinaloa",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-16",
+   "home": "Club Jaiba Brava",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Correcaminos UAT",
+   "away": "Dorados de Sinaloa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Tepatitlán FC",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Leones Negros",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Atlante",
+   "away": "Venados FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Club Deportivo Irapuato",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Club Jaiba Brava",
+   "away": "Club Atlético La Paz",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Tapatío",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Venados FC",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Club Atlético La Paz",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Mineros de Zacatecas",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Cancún FC",
+   "away": "Correcaminos UAT",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Dorados de Sinaloa",
+   "away": "Tlaxcala FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Club Atlético Morelia",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Club Deportivo Irapuato",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Correcaminos UAT",
+   "away": "Mineros de Zacatecas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Tepatitlán FC",
+   "away": "Club Atlético La Paz",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Club Jaiba Brava",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Tlaxcala FC",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Leones Negros",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Atlante",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Venados FC",
+   "away": "Tlaxcala FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Correcaminos UAT",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Club Atlético La Paz",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Cancún FC",
+   "away": "Leones Negros",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Club Atlético Morelia",
+   "away": "Club Jaiba Brava",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Tapatío",
+   "away": "Dorados de Sinaloa",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-13",
+   "home": "Tepatitlán FC",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-13",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Deportivo Irapuato",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Club Atlético Morelia",
+   "away": "Cancún FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Leones Negros",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Atlante",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Club Deportivo Irapuato",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-16",
+   "home": "Cancún FC",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-17",
+   "home": "Club Jaiba Brava",
+   "away": "Leones Negros",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-20",
+   "home": "Club Atlético Morelia",
+   "away": "Club Deportivo Irapuato",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Tepatitlán FC",
+   "away": "Club Jaiba Brava",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Club Deportivo Irapuato",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Club Jaiba Brava",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Club Deportivo Irapuato",
+   "away": "Club Jaiba Brava",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Club Jaiba Brava",
+   "away": "Club Deportivo Irapuato",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Mineros de Zacatecas",
+   "away": "Tlaxcala FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Venados FC",
+   "away": "Club Deportivo Irapuato",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Club Atlético La Paz",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Cancún FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Club Atlético Morelia",
+   "away": "Correcaminos UAT",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Tepatitlán FC",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Leones Negros",
+   "away": "Club Jaiba Brava",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Tapatío",
+   "away": "Venados FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Correcaminos UAT",
+   "away": "Club Atlético La Paz",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Dorados de Sinaloa",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Tlaxcala FC",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Club Deportivo Irapuato",
+   "away": "Leones Negros",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Club Jaiba Brava",
+   "away": "Tepatitlán FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Atlético La Paz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Tepatitlán FC",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Atlante",
+   "away": "Club Jaiba Brava",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Tlaxcala FC",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Cancún FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Venados FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Leones Negros",
+   "away": "Correcaminos UAT",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Tapatío",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Club Atlético La Paz",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Correcaminos UAT",
+   "away": "Tlaxcala FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dorados de Sinaloa",
+   "away": "Tepatitlán FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Club Atlético Morelia",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Tepatitlán FC",
+   "away": "Correcaminos UAT",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Venados FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Atlante",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Club Jaiba Brava",
+   "away": "Club Deportivo Irapuato",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Dorados de Sinaloa",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Tlaxcala FC",
+   "away": "Leones Negros",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Venados FC",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Tapatío",
+   "away": "Club Jaiba Brava",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Tlaxcala FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Correcaminos UAT",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Club Deportivo Irapuato",
+   "away": "Dorados de Sinaloa",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Cancún FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Club Atlético Morelia",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Leones Negros",
+   "away": "Tepatitlán FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Dorados de Sinaloa",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Tepatitlán FC",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Atlante",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Club Deportivo Irapuato",
+   "away": "Atlante",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Mineros de Zacatecas",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Correcaminos UAT",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Cancún FC",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Club Atlético Morelia",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Leones Negros",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Tlaxcala FC",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Club Atlético La Paz",
+   "away": "Leones Negros",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Tapatío",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Venados FC",
+   "away": "Correcaminos UAT",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Atlante",
+   "away": "Club Atlético Morelia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Club Deportivo Irapuato",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Club Atlético La Paz",
+   "away": "Tlaxcala FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Club Jaiba Brava",
+   "away": "Dorados de Sinaloa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Tepatitlán FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Tapatío",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Correcaminos UAT",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Cancún FC",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Club Atlético Morelia",
+   "away": "Tepatitlán FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Dorados de Sinaloa",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Tlaxcala FC",
+   "away": "Atlante",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Club Jaiba Brava",
+   "away": "Correcaminos UAT",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Tepatitlán FC",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Club Atlético La Paz",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Atlante",
+   "away": "Dorados de Sinaloa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Club Deportivo Irapuato",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Leones Negros",
+   "away": "Mineros de Zacatecas",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Club Jaiba Brava",
+   "away": "Tlaxcala FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Tapatío",
+   "away": "Club Atlético Morelia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Venados FC",
+   "away": "Atlante",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Club Atlético La Paz",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Cancún FC",
+   "away": "Tepatitlán FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Club Atlético Morelia",
+   "away": "Club Deportivo Irapuato",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Dorados de Sinaloa",
+   "away": "Correcaminos UAT",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Mineros de Zacatecas",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Tlaxcala FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Club Deportivo Irapuato",
+   "away": "Club Atlético La Paz",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Correcaminos UAT",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Tepatitlán FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Atlante",
+   "away": "Mineros de Zacatecas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Leones Negros",
+   "away": "Club Atlético Morelia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Club Jaiba Brava",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Tapatío",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Club Atlético La Paz",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Tapatío",
+   "away": "Club Deportivo Irapuato",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Cancún FC",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Club Atlético Morelia",
+   "away": "Tlaxcala FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Venados FC",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Mineros de Zacatecas",
+   "away": "Correcaminos UAT",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Atlante",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Correcaminos UAT",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Dorados de Sinaloa",
+   "away": "Tapatío",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Tlaxcala FC",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Club Deportivo Irapuato",
+   "away": "Mineros de Zacatecas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Leones Negros",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Club Jaiba Brava",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Atlético Morelia",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Club Jaiba Brava",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Atlante",
+   "away": "Tepatitlán FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Tapatío",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Club Atlético Morelia",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Club Atlético La Paz",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Tepatitlán FC",
+   "away": "Atlante",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Cancún FC",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Mineros de Zacatecas",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Club Jaiba Brava",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Cancún FC",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Tepatitlán FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Club Jaiba Brava",
+   "away": "Tepatitlán FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Tepatitlán FC",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Tepatitlán FC",
+   "away": "Club Jaiba Brava",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Club Jaiba Brava",
+   "away": "Tepatitlán FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Mineros de Zacatecas",
+   "away": "Correcaminos UAT",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Tepatitlán FC",
+   "away": "Durango",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Tlaxcala FC",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Venados FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Club Atlético Morelia",
+   "away": "Club Atlético La Paz",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Club Jaiba Brava",
+   "away": "Piratas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Tapatío",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Dorados de Sinaloa",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Correcaminos UAT",
+   "away": "Tepatitlán FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Mineros de Zacatecas",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Club Atlético La Paz",
+   "away": "Durango",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Tapatío",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Cancún FC",
+   "away": "Leones Negros",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Piratas",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Tlaxcala FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Dorados de Sinaloa",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Leones Negros",
+   "away": "Correcaminos UAT",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Durango",
+   "away": "Piratas",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Tepatitlán FC",
+   "away": "Club Atlético La Paz",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Venados FC",
+   "away": "Tapatío",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Club Atlético Morelia",
+   "away": "Cancún FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Club Jaiba Brava",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Tepatitlán FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Correcaminos UAT",
+   "away": "Tapatío",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Mineros de Zacatecas",
+   "away": "Venados FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Club Atlético La Paz",
+   "away": "Piratas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Cancún FC",
+   "away": "Durango",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Dorados de Sinaloa",
+   "away": "Tlaxcala FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Leones Negros",
+   "away": "Club Jaiba Brava",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-20",
+   "home": "Venados FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Club Atlético Morelia",
+   "away": "Correcaminos UAT",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Tepatitlán FC",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Club Atlético La Paz",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Club Jaiba Brava",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Durango",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Piratas",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Tapatío",
+   "away": "Mineros de Zacatecas",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Cancún FC",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Correcaminos UAT",
+   "away": "Durango",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Dorados de Sinaloa",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Tepatitlán FC",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Tlaxcala FC",
+   "away": "Venados FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Jaiba Brava",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Leones Negros",
+   "away": "Piratas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Tepatitlán FC",
+   "away": "Dorados de Sinaloa",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Durango",
+   "away": "Tlaxcala FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Club Atlético La Paz",
+   "away": "Mineros de Zacatecas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Cancún FC",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Club Atlético Morelia",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Club Jaiba Brava",
+   "away": "Venados FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Piratas",
+   "away": "Correcaminos UAT",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Tapatío",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Durango",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Piratas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Correcaminos UAT",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Tlaxcala FC",
+   "away": "Club Jaiba Brava",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Venados FC",
+   "away": "Tepatitlán FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Dorados de Sinaloa",
+   "away": "Tapatío",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Mineros de Zacatecas",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Leones Negros",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Dorados de Sinaloa",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Durango",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Piratas",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Tepatitlán FC",
+   "away": "Mineros de Zacatecas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Club Atlético La Paz",
+   "away": "Correcaminos UAT",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Cancún FC",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Club Atlético Morelia",
+   "away": "Leones Negros",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Club Jaiba Brava",
+   "away": "Dorados de Sinaloa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Tapatío",
+   "away": "Tlaxcala FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Mineros de Zacatecas",
+   "away": "Piratas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Correcaminos UAT",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Tlaxcala FC",
+   "away": "Cancún FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Venados FC",
+   "away": "Club Atlético Morelia",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Dorados de Sinaloa",
+   "away": "Durango",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Correcaminos UAT",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Tepatitlán FC",
+   "away": "Club Jaiba Brava",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Club Atlético La Paz",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Cancún FC",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Club Atlético Morelia",
+   "away": "Tlaxcala FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Durango",
+   "away": "Mineros de Zacatecas",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Piratas",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Leones Negros",
+   "away": "Dorados de Sinaloa",
+   "hg": 6,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Correcaminos UAT",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Tapatío",
+   "away": "Club Atlético La Paz",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tepatitlán FC",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tlaxcala FC",
+   "away": "Piratas",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Venados FC",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Club Jaiba Brava",
+   "away": "Durango",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Dorados de Sinaloa",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Mineros de Zacatecas",
+   "away": "Cancún FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Tapatío",
+   "away": "Tepatitlán FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Correcaminos UAT",
+   "away": "Dorados de Sinaloa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Club Atlético La Paz",
+   "away": "Tlaxcala FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Mineros de Zacatecas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Cancún FC",
+   "away": "Venados FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Club Atlético Morelia",
+   "away": "Club Jaiba Brava",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Piratas",
+   "away": "Tepatitlán FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Durango",
+   "away": "Tapatío",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Leones Negros",
+   "away": "Alebrijes de Oaxaca",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Cruz Azul Hidalgo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Tepatitlán FC",
+   "away": "Cancún FC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Venados FC",
+   "away": "Durango",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Club Jaiba Brava",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Dorados de Sinaloa",
+   "away": "Piratas",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Mineros de Zacatecas",
+   "away": "Leones Negros",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Tlaxcala FC",
+   "away": "Correcaminos UAT",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Tapatío",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Alebrijes de Oaxaca",
+   "away": "Mineros de Zacatecas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Correcaminos UAT",
+   "away": "Venados FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Club Atlético La Paz",
+   "away": "Dorados de Sinaloa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Cruz Azul Hidalgo",
+   "away": "Tlaxcala FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Cancún FC",
+   "away": "Club Jaiba Brava",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Durango",
+   "away": "Club Atlético Morelia",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Piratas",
+   "away": "Tapatío",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Leones Negros",
+   "away": "Tepatitlán FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Venados FC",
+   "away": "Club Atlético Morelia",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Tlaxcala FC",
+   "away": "Club Atlético La Paz",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Cancún FC",
+   "away": "Piratas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Durango",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Club Atlético Morelia",
+   "away": "Venados FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Club Atlético La Paz",
+   "away": "Tlaxcala FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Leones Negros",
+   "away": "Durango",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Piratas",
+   "away": "Cancún FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-12",
+   "home": "Piratas",
+   "away": "Club Atlético La Paz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Club Atlético Morelia",
+   "away": "Leones Negros",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Club Atlético La Paz",
+   "away": "Piratas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Leones Negros",
+   "away": "Club Atlético Morelia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Club Atlético Morelia",
+   "away": "Club Atlético La Paz",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Club Atlético La Paz",
+   "away": "Club Atlético Morelia",
+   "hg": 3,
+   "ag": 1
+  }
+ ]
+}

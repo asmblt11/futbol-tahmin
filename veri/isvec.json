@@ -1,0 +1,2624 @@
+{
+ "lig": "İsveç Allsvenskan",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-05",
+   "home": "GAIS",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Östers IF",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Hammarby IF",
+   "away": "IFK Värnamo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Halmstads BK",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "IFK Göteborg",
+   "away": "IK Sirius",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Djurgården",
+   "away": "Degerfors IF",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "IF Elfsborg",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-07",
+   "home": "IFK Norrköping",
+   "away": "IF Brommapojkarna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "IFK Göteborg",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Malmö FF",
+   "away": "IFK Norrköping",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "GAIS",
+   "away": "Hammarby IF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "IF Brommapojkarna",
+   "away": "Östers IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "AIK",
+   "away": "Degerfors IF",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "IFK Värnamo",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "BK Häcken",
+   "away": "Halmstads BK",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-14",
+   "home": "IK Sirius",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Djurgården",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Östers IF",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Degerfors IF",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-20",
+   "home": "IK Sirius",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Mjällby AIF",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Halmstads BK",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Hammarby IF",
+   "away": "IF Brommapojkarna",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-21",
+   "home": "IFK Norrköping",
+   "away": "IFK Värnamo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "GAIS",
+   "away": "Halmstads BK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "IF Brommapojkarna",
+   "away": "Malmö FF",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Degerfors IF",
+   "away": "IFK Norrköping",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "AIK",
+   "away": "Östers IF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-27",
+   "home": "BK Häcken",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 6
+  },
+  {
+   "date": "2025-07-27",
+   "home": "IFK Värnamo",
+   "away": "Hammarby IF",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Mjällby AIF",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-28",
+   "home": "IF Elfsborg",
+   "away": "IFK Göteborg",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "IF Brommapojkarna",
+   "away": "IFK Norrköping",
+   "hg": 6,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-02",
+   "home": "IFK Värnamo",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "BK Häcken",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Djurgården",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "IK Sirius",
+   "away": "Östers IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-04",
+   "home": "IFK Göteborg",
+   "away": "Degerfors IF",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Malmö FF",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Halmstads BK",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "AIK",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Degerfors IF",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "IFK Norrköping",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Östers IF",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "GAIS",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "IF Elfsborg",
+   "away": "IFK Värnamo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Halmstads BK",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-16",
+   "home": "IFK Norrköping",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "IF Brommapojkarna",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-17",
+   "home": "IFK Göteborg",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "BK Häcken",
+   "away": "Östers IF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Hammarby IF",
+   "away": "GAIS",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Mjällby AIF",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "IFK Värnamo",
+   "away": "Degerfors IF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Djurgården",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "IK Sirius",
+   "away": "Hammarby IF",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Degerfors IF",
+   "away": "AIK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "IF Elfsborg",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "IFK Värnamo",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Malmö FF",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "GAIS",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Östers IF",
+   "away": "IFK Norrköping",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "IF Brommapojkarna",
+   "away": "IF Elfsborg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "IFK Göteborg",
+   "away": "IFK Värnamo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Mjällby AIF",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "AIK",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "IFK Norrköping",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Malmö FF",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "GAIS",
+   "away": "BK Häcken",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Hammarby IF",
+   "away": "Östers IF",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Degerfors IF",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Halmstads BK",
+   "away": "IFK Norrköping",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Djurgården",
+   "away": "Hammarby IF",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Östers IF",
+   "away": "IFK Värnamo",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "IF Elfsborg",
+   "away": "Malmö FF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "IK Sirius",
+   "away": "GAIS",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "AIK",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "BK Häcken",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "GAIS",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Malmö FF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Mjällby AIF",
+   "away": "Östers IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Hammarby IF",
+   "away": "BK Häcken",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "IFK Göteborg",
+   "away": "IF Brommapojkarna",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "IK Sirius",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-22",
+   "home": "IFK Värnamo",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "IFK Norrköping",
+   "away": "AIK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "IF Elfsborg",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "BK Häcken",
+   "away": "IFK Norrköping",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Halmstads BK",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "IF Brommapojkarna",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "AIK",
+   "away": "GAIS",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Malmö FF",
+   "away": "IFK Värnamo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Djurgården",
+   "away": "IK Sirius",
+   "hg": 8,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Östers IF",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Degerfors IF",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Mjällby AIF",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Östers IF",
+   "away": "Halmstads BK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "GAIS",
+   "away": "IFK Norrköping",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "AIK",
+   "away": "IFK Värnamo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "IFK Göteborg",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "IF Brommapojkarna",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "IK Sirius",
+   "away": "Malmö FF",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "IFK Norrköping",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "BK Häcken",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "GAIS",
+   "away": "Djurgården",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Hammarby IF",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "IF Elfsborg",
+   "away": "Östers IF",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "IFK Värnamo",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Degerfors IF",
+   "away": "Halmstads BK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-20",
+   "home": "IFK Göteborg",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Djurgården",
+   "away": "IFK Värnamo",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Östers IF",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "IK Sirius",
+   "away": "IF Elfsborg",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Mjällby AIF",
+   "away": "IFK Norrköping",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "AIK",
+   "away": "BK Häcken",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Halmstads BK",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-27",
+   "home": "IF Brommapojkarna",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Malmö FF",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "BK Häcken",
+   "away": "Malmö FF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "IFK Norrköping",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Halmstads BK",
+   "away": "IF Brommapojkarna",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "IF Elfsborg",
+   "away": "AIK",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Djurgården",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "GAIS",
+   "away": "Östers IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Degerfors IF",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "IFK Värnamo",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-09",
+   "home": "AIK",
+   "away": "Halmstads BK",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Hammarby IF",
+   "away": "IF Elfsborg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "IF Brommapojkarna",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "IFK Göteborg",
+   "away": "IFK Norrköping",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "IK Sirius",
+   "away": "IFK Värnamo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Malmö FF",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Mjällby AIF",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Östers IF",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Degerfors IF",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Hammarby IF",
+   "away": "Mjällby AIF",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "AIK",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Kalmar FF",
+   "away": "Västerås SK",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Örgryte IS",
+   "away": "Malmö FF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "BK Häcken",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "IF Elfsborg",
+   "away": "IFK Göteborg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "GAIS",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "IFK Göteborg",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Mjällby AIF",
+   "away": "Örgryte IS",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Västerås SK",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Djurgården",
+   "away": "Kalmar FF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Halmstads BK",
+   "away": "Degerfors IF",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Malmö FF",
+   "away": "GAIS",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "IF Brommapojkarna",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-13",
+   "home": "IK Sirius",
+   "away": "Hammarby IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Degerfors IF",
+   "away": "IF Elfsborg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Djurgården",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Halmstads BK",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Hammarby IF",
+   "away": "Örgryte IS",
+   "hg": 8,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "IK Sirius",
+   "away": "Västerås SK",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Mjällby AIF",
+   "away": "IF Brommapojkarna",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "AIK",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "BK Häcken",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Hammarby IF",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "IF Elfsborg",
+   "away": "Djurgården",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Örgryte IS",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Västerås SK",
+   "away": "BK Häcken",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Degerfors IF",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "GAIS",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Kalmar FF",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Malmö FF",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Djurgården",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "IF Brommapojkarna",
+   "away": "Västerås SK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "IFK Göteborg",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-27",
+   "home": "AIK",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-27",
+   "home": "BK Häcken",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Kalmar FF",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Mjällby AIF",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Örgryte IS",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Degerfors IF",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "IK Sirius",
+   "away": "Kalmar FF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Hammarby IF",
+   "away": "Västerås SK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Malmö FF",
+   "away": "Mjällby AIF",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-03",
+   "home": "GAIS",
+   "away": "Örgryte IS",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "IF Elfsborg",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Djurgården",
+   "away": "IFK Göteborg",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Halmstads BK",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-08",
+   "home": "IF Elfsborg",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Degerfors IF",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-09",
+   "home": "IFK Göteborg",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Västerås SK",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "AIK",
+   "away": "Djurgården",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Kalmar FF",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "BK Häcken",
+   "away": "Malmö FF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "IK Sirius",
+   "away": "Örgryte IS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "GAIS",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Halmstads BK",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Hammarby IF",
+   "away": "Malmö FF",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "IF Brommapojkarna",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Mjällby AIF",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Västerås SK",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-18",
+   "home": "Djurgården",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-19",
+   "home": "Örgryte IS",
+   "away": "IFK Göteborg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-20",
+   "home": "GAIS",
+   "away": "Hammarby IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-21",
+   "home": "IF Elfsborg",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-22",
+   "home": "Djurgården",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Halmstads BK",
+   "away": "Örgryte IS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Kalmar FF",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Hammarby IF",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "IK Sirius",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Malmö FF",
+   "away": "Västerås SK",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-25",
+   "home": "IF Elfsborg",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-25",
+   "home": "IFK Göteborg",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-29",
+   "home": "Örgryte IS",
+   "away": "IF Elfsborg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "AIK",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-30",
+   "home": "GAIS",
+   "away": "Kalmar FF",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Malmö FF",
+   "away": "Halmstads BK",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "BK Häcken",
+   "away": "Hammarby IF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Degerfors IF",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Västerås SK",
+   "away": "IFK Göteborg",
+   "hg": 4,
+   "ag": 5
+  },
+  {
+   "date": "2026-07-03",
+   "home": "IK Sirius",
+   "away": "Mjällby AIF",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Degerfors IF",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Halmstads BK",
+   "away": "Västerås SK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-05",
+   "home": "IFK Göteborg",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Kalmar FF",
+   "away": "Örgryte IS",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "IF Elfsborg",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-06",
+   "home": "BK Häcken",
+   "away": "Djurgården",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-06",
+   "home": "IF Brommapojkarna",
+   "away": "GAIS",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Mjällby AIF",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Örgryte IS",
+   "away": "BK Häcken",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Hammarby IF",
+   "away": "Kalmar FF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Malmö FF",
+   "away": "IFK Göteborg",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Västerås SK",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "GAIS",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "IF Brommapojkarna",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-13",
+   "home": "Djurgården",
+   "away": "Halmstads BK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-17",
+   "home": "IFK Göteborg",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Mjällby AIF",
+   "away": "Västerås SK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "AIK",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Halmstads BK",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Hammarby IF",
+   "away": "Degerfors IF",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "IF Elfsborg",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Kalmar FF",
+   "away": "Malmö FF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Örgryte IS",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Västerås SK",
+   "away": "Örgryte IS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Degerfors IF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Kalmar FF",
+   "away": "Mjällby AIF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "IF Brommapojkarna",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "IK Sirius",
+   "away": "IFK Göteborg",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "GAIS",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Malmö FF",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-27",
+   "home": "BK Häcken",
+   "away": "AIK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "BK Häcken",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "IF Brommapojkarna",
+   "away": "Malmö FF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "IFK Göteborg",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "AIK",
+   "away": "Örgryte IS",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Djurgården",
+   "away": "Västerås SK",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Halmstads BK",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Örgryte IS",
+   "away": "AIK",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Mjällby AIF",
+   "away": "IF Elfsborg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Hammarby IF",
+   "away": "BK Häcken",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Malmö FF",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Halmstads BK",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "IFK Göteborg",
+   "away": "Kalmar FF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-10",
+   "home": "IK Sirius",
+   "away": "IF Brommapojkarna",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Västerås SK",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "IF Elfsborg",
+   "away": "Västerås SK",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Mjällby AIF",
+   "away": "IK Sirius",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Degerfors IF",
+   "away": "IFK Göteborg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Djurgården",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "IF Brommapojkarna",
+   "away": "Örgryte IS",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "GAIS",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Kalmar FF",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-17",
+   "home": "BK Häcken",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "IK Sirius",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Örgryte IS",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "IFK Göteborg",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Västerås SK",
+   "away": "Kalmar FF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Hammarby IF",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "IF Brommapojkarna",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Malmö FF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "BK Häcken",
+   "away": "Västerås SK",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "IF Elfsborg",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Halmstads BK",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "AIK",
+   "away": "Hammarby IF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "IFK Göteborg",
+   "away": "Örgryte IS",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Djurgården",
+   "away": "Mjällby AIF",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "GAIS",
+   "away": "IF Brommapojkarna",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "IK Sirius",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Mjällby AIF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Degerfors IF",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "GAIS",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Västerås SK",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Örgryte IS",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "IF Brommapojkarna",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Kalmar FF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Malmö FF",
+   "away": "AIK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Mjällby AIF",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-11",
+   "home": "BK Häcken",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "AIK",
+   "away": "Västerås SK",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-12",
+   "home": "IFK Göteborg",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Hammarby IF",
+   "away": "IF Brommapojkarna",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "IF Elfsborg",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Malmö FF",
+   "away": "Örgryte IS",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Djurgården",
+   "away": "GAIS",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-14",
+   "home": "IK Sirius",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "AIK",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "IF Brommapojkarna",
+   "away": "IFK Göteborg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Västerås SK",
+   "away": "Malmö FF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Örgryte IS",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Djurgården",
+   "away": "IF Elfsborg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Halmstads BK",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Kalmar FF",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Degerfors IF",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Mjällby AIF",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "IFK Göteborg",
+   "away": "Västerås SK",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "AIK",
+   "away": "IF Brommapojkarna",
+   "hg": 5,
+   "ag": 6
+  },
+  {
+   "date": "2026-10-10",
+   "home": "GAIS",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Mjällby AIF",
+   "away": "Degerfors IF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Hammarby IF",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "BK Häcken",
+   "away": "Örgryte IS",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "IF Elfsborg",
+   "away": "Halmstads BK",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Malmö FF",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "IF Brommapojkarna",
+   "away": "Djurgården",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "AIK",
+   "away": "IFK Göteborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "IK Sirius",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Västerås SK",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Halmstads BK",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Malmö FF",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Örgryte IS",
+   "away": "GAIS",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Degerfors IF",
+   "away": "Kalmar FF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "IF Elfsborg",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Västerås SK",
+   "away": "Halmstads BK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "BK Häcken",
+   "away": "Degerfors IF",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "IK Sirius",
+   "away": "AIK",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Djurgården",
+   "away": "Örgryte IS",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Kalmar FF",
+   "away": "IF Brommapojkarna",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "GAIS",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Mjällby AIF",
+   "away": "Hammarby IF",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-27",
+   "home": "AIK",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Degerfors IF",
+   "away": "Västerås SK",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Halmstads BK",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-28",
+   "home": "IF Brommapojkarna",
+   "away": "BK Häcken",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-28",
+   "home": "IFK Göteborg",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Hammarby IF",
+   "away": "IK Sirius",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Kalmar FF",
+   "away": "GAIS",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Örgryte IS",
+   "away": "Mjällby AIF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Djurgården",
+   "away": "Degerfors IF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Malmö FF",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "BK Häcken",
+   "away": "IFK Göteborg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "IF Elfsborg",
+   "away": "Örgryte IS",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Västerås SK",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "GAIS",
+   "away": "AIK",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Mjällby AIF",
+   "away": "Kalmar FF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "IK Sirius",
+   "away": "Halmstads BK",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Hammarby IF",
+   "away": "IF Elfsborg",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Degerfors IF",
+   "away": "GAIS",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Örgryte IS",
+   "away": "Västerås SK",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Halmstads BK",
+   "away": "Djurgården",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "IFK Göteborg",
+   "away": "Malmö FF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "AIK",
+   "away": "BK Häcken",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "IF Brommapojkarna",
+   "away": "Mjällby AIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Kalmar FF",
+   "away": "IK Sirius",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "AIK",
+   "away": "Degerfors IF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Mjällby AIF",
+   "away": "Malmö FF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "GAIS",
+   "away": "Västerås SK",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "BK Häcken",
+   "away": "IF Elfsborg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "IK Sirius",
+   "away": "Djurgården",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "IF Brommapojkarna",
+   "away": "Halmstads BK",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Hammarby IF",
+   "away": "IFK Göteborg",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Örgryte IS",
+   "away": "Kalmar FF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Degerfors IF",
+   "away": "Örgryte IS",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Djurgården",
+   "away": "BK Häcken",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Halmstads BK",
+   "away": "Mjällby AIF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "IF Elfsborg",
+   "away": "GAIS",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "IFK Göteborg",
+   "away": "IK Sirius",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Kalmar FF",
+   "away": "AIK",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Malmö FF",
+   "away": "IF Brommapojkarna",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Västerås SK",
+   "away": "Hammarby IF",
+   "hg": 1,
+   "ag": 0
+  }
+ ]
+}

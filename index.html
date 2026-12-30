@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Futbol Tahmin</title>
+<title>SkorX</title>
 <style>
   :root { --bg:#0a111b; --card:#131f2e; --card2:#0d1724; --line:#26394d; --txt:#eaf1f8; --mut:#8ea4ba; --acc:#3ddc97; --acc2:#ffc857; --acc3:#5aa9ff; --bad:#ff6b6b; }
   * { box-sizing:border-box; }
@@ -126,16 +126,14 @@
   .pv.en { background:#123c2e; }
   .pv.en b, .pv.en span { color:var(--acc); }
   @media (max-width:760px) { .pazarlar { grid-template-columns:1fr; } }
-  @media (max-width:560px) { .oranlar { grid-template-columns:repeat(3,1fr) !important; } .hero h1 { font-size:26px; } .tabela { gap:6px; padding:16px 8px; } .tabela .tk { --b:44px; } .tabela .tk b { font-size:14px; } .tabela .skor { font-size:30px; } .tabela .orta span { max-width:92px; margin-left:auto; margin-right:auto; font-size:11px; } .form { gap:2px; } .form i { width:17px; height:17px; font-size:10px; border-radius:4px; } nav { justify-content:flex-start; padding:8px; } }
+  @media (max-width:560px) { .hero h1 { font-size:26px; } .tabela { gap:6px; padding:16px 8px; } .tabela .tk { --b:44px; } .tabela .tk b { font-size:14px; } .tabela .skor { font-size:30px; } .tabela .orta span { max-width:92px; margin-left:auto; margin-right:auto; font-size:11px; } .form { gap:2px; } .form i { width:17px; height:17px; font-size:10px; border-radius:4px; } nav { justify-content:flex-start; padding:8px; } }
   @media (max-width:480px) { .pazar { grid-template-columns:1fr; } .pn { border-right:none; } main { padding:10px 8px 80px; } section { padding:13px; } .paneller { grid-template-columns:1fr; } }
-  .pv[data-oran] { cursor:pointer; }
-  .pv[data-oran]:hover { filter:brightness(1.35); }
+  .pv[data-p] { cursor:pointer; }
+  .pv[data-p]:hover { filter:brightness(1.35); }
   .pv.secili { background:#4a3c10; box-shadow:inset 0 0 0 2px var(--acc2); }
   .mac { border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden; transition:.15s; }
   .mac:hover { border-color:#3b5775; }
   .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:8px 12px; background:#1a2a3c; font-size:13.5px; --b:18px; }
-  .oranlar { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); margin:4px 0; }
-  .mac .oranlar { margin:0; }
   button.kucuk { padding:4px 11px; font-size:12px; white-space:nowrap; }
   .kaydir { overflow-x:auto; }
   #kDugme { position:fixed; right:14px; bottom:14px; z-index:5; background:var(--acc2); color:#241a00; border:none; border-radius:24px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.4); }
@@ -177,13 +175,14 @@
     <circle cx="500" cy="100" r="52"/><circle cx="500" cy="100" r="3" fill="#fff"/>
   </svg>
   <div class="hic">
-    <div><h1>⚽ Futbol <em>Tahmin</em></h1><span class="sub">Maç sonuçlarından Poisson modeliyle olasılık tahmini ve analiz</span></div>
+    <div><h1>Skor<em>X</em></h1><span class="sub">Futbol ve NBA maç tahminleri, istatistik ve analiz</span></div>
     <div class="sayac" id="sayac"></div>
   </div>
 </header>
 <nav id="tabs">
   <button data-t="tahmin" class="on">🎯 Tahmin</button>
   <button data-t="gunluk">📅 Günün Maçları</button>
+  <button data-t="nba">🏀 NBA</button>
   <button data-t="hakem">🟨 Hakemler</button>
   <button data-t="maclar">📋 Maç Verileri</button>
   <button data-t="takimlar">📊 Takım Güçleri</button>
@@ -209,6 +208,11 @@
 </section>
 
 <!-- HAKEMLER -->
+<section id="nba">
+  <h2>NBA</h2>
+  <div id="nk"></div>
+</section>
+
 <section id="hakem">
   <h2>Hakemlerin maç başına kart ortalaması</h2>
   <div class="row"><label>Lig <select id="hLig"></select></label></div>
@@ -407,7 +411,7 @@ function predict(model, home, away) {
 // ---------- Veri ----------
 const KEY='futbol-tahmin-v1';
 let db = JSON.parse(localStorage.getItem(KEY) || 'null') || { matches:[], halfLife:75, windowDays:400 };
-const save = () => localStorage.setItem(KEY, JSON.stringify(db));
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { console.warn('tarayıcı deposu doldu'); } };
 const $ = id => document.getElementById(id);
 const pct = x => (x*100).toFixed(0)+'%';
 const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -545,9 +549,8 @@ function pazarHtml(pz, p, mac) {
     const dilim=Array.from({length:sutun},(_,k)=>i+k);
     h+=dilim.map(k=>`<div class="pb">${pz.o[k]??''}</div>`).join('');
     h+=dilim.map(k=>{ if(pz.o[k]==null) return '<div class="pv"></div>';
-      const oran=p[k]>=0.001?(1/p[k]).toFixed(2):'-';
-      const sec=oran==='-'?'':` data-mac="${esc(mac)}" data-pazar="${esc(pz.n)}" data-secim="${esc(pz.o[k])}" data-oran="${oran}" data-kaynak="model"`;
-      return `<div class="pv${p[k]===enIyi?' en':''}"${sec}><b>${oran}</b><span>${pct(p[k])}</span></div>`; }).join('');
+      const sec=p[k]>=0.001?` data-mac="${esc(mac)}" data-pazar="${esc(pz.n)}" data-secim="${esc(pz.o[k])}" data-p="${p[k].toFixed(4)}"`:'';
+      return `<div class="pv${p[k]===enIyi?' en':''}"${sec}><b>${p[k]>=0.001?pct(p[k]):'-'}</b></div>`; }).join('');
   }
   return `<div class="pazar"><div class="pn">${pz.n}</div><div class="pg">${h}</div></div>`;
 }
@@ -611,23 +614,17 @@ $('pGo').onclick = () => {
       <div class="panel"><h3>Takım karşılaştırması</h3>${kiyas(r,home,away)}</div>
       <div class="panel"><h3>Skor ısı haritası</h3>${isiHaritasi(r,home,away)}</div>
     </div>
-    <div id="ekOran"></div>
     <div class="tile" style="margin:6px 0 12px">
       <span>Bu tahmin nasıl çıktı? Her takımın gücü, <u>kendi</u> maçlarından (rakip gücü düzeltilerek) ayrı ayrı hesaplandı:</span>
       <div style="margin-top:6px">⚽ <b>${esc(home)}</b> beklenen gol = lig ev ort. <b>${r.muHome.toFixed(2)}</b> × ${esc(home)} hücumu <b>${r.hAtt.toFixed(2)}</b> × ${esc(away)} savunma zayıflığı <b>${r.aDef.toFixed(2)}</b> = <b>${r.lh.toFixed(2)}</b></div>
       <div>⚽ <b>${esc(away)}</b> beklenen gol = lig deplasman ort. <b>${r.muAway.toFixed(2)}</b> × ${esc(away)} hücumu <b>${r.aAtt.toFixed(2)}</b> × ${esc(home)} savunma zayıflığı <b>${r.hDef.toFixed(2)}</b> = <b>${r.la.toFixed(2)}</b></div>
-    </div>
-    <div class="grid2">
-      <div class="tile"><b>${(1/r.p1).toFixed(2)}</b><span>Adil oran 1</span></div>
-      <div class="tile"><b>${(1/r.pX).toFixed(2)}</b><span>Adil oran X</span></div>
-      <div class="tile"><b>${(1/r.p2).toFixed(2)}</b><span>Adil oran 2 (piyasa bundan yüksekse değer olabilir)</span></div>
     </div>
     <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
     <div class="pazarlar">
       <div>${PAZAR_SOL.map((pz,n)=>pazarHtml(pz,r.olas[n],home+' – '+away)).join('')}</div>
       <div>${PAZAR_SAG.map((pz,n)=>pazarHtml(pz,r.olas[PAZAR_SOL.length+n],home+' – '+away)).join('')}</div>
     </div>
-    <div class="mut" style="margin:8px 0 10px">Büyük sayı "adil" oran (modele göre, piyasa oranı değil), altındaki olasılık. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}.</div>
+    <div class="mut" style="margin:8px 0 10px">Sayılar modele göre gerçekleşme olasılığıdır. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}.</div>
     <div id="ekIst"></div>
     <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
     <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>
@@ -706,8 +703,11 @@ renderMatches();
 anaGorunum();
 </script>
 <script src="veri/istatistik.js" onerror="void 0"></script>
+<script src="ligler.js"></script>
 <script src="ek.js"></script>
 <script src="veri/tahmin.js" onerror="void 0"></script>
 <script src="kartlar.js"></script>
+<script src="veri/nba.js" onerror="void 0"></script>
+<script src="nba-ekran.js"></script>
 </body>
 </html>

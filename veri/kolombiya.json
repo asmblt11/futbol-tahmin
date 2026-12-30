@@ -1,0 +1,4528 @@
+{
+ "lig": "Kolombiya Primera A",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-11",
+   "home": "Llaneros FC",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Once Caldas",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Deportivo Pasto",
+   "away": "Deportes Tolima",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Envigado FC",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Atlético Bucaramanga",
+   "away": "Boyacá Chicó FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Deportivo Cali",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Independiente Medellín",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Deportivo Pereira",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Internacional de Bogotá",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-18",
+   "home": "Unión Magdalena",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Deportes Tolima",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Águilas Doradas",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Alianza FC",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Atlético Nacional",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Boyacá Chicó FC",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Envigado FC",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Fortaleza CEIF",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Alianza FC",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Independiente Santa Fe",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Deportivo Pereira",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Llaneros FC",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-23",
+   "home": "Atlético Junior",
+   "away": "Unión Magdalena",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Internacional de Bogotá",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-24",
+   "home": "Independiente Medellín",
+   "away": "Envigado FC",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Deportivo Cali",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Atlético Nacional",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Once Caldas",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-27",
+   "home": "América de Cali",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Envigado FC",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Unión Magdalena",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Fortaleza CEIF",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-28",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-29",
+   "home": "Millonarios",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-01",
+   "home": "Internacional de Bogotá",
+   "away": "Unión Magdalena",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Deportivo Cali",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Atlético Junior",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Deportes Tolima",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Independiente Santa Fe",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Deportivo Pereira",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Alianza FC",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Independiente Medellín",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Águilas Doradas",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-07",
+   "home": "Unión Magdalena",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Atlético Nacional",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Millonarios",
+   "away": "Deportivo Cali",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Once Caldas",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "América de Cali",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Atlético Bucaramanga",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Envigado FC",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Fortaleza CEIF",
+   "away": "Deportivo Pereira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Llaneros FC",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Boyacá Chicó FC",
+   "away": "Internacional de Bogotá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-14",
+   "home": "Deportivo Cali",
+   "away": "Unión Magdalena",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-14",
+   "home": "Deportivo Pereira",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Deportivo Pasto",
+   "away": "Envigado FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Alianza FC",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Internacional de Bogotá",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Águilas Doradas",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Atlético Nacional",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Deportes Tolima",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Atlético Junior",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Deportivo Pasto",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Independiente Santa Fe",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-21",
+   "home": "Millonarios",
+   "away": "Unión Magdalena",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Llaneros FC",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Independiente Medellín",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Envigado FC",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Fortaleza CEIF",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Millonarios",
+   "away": "Atlético Junior",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Once Caldas",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Unión Magdalena",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-24",
+   "home": "América de Cali",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Atlético Bucaramanga",
+   "away": "Águilas Doradas",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Atlético Junior",
+   "away": "Llaneros FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Águilas Doradas",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Boyacá Chicó FC",
+   "away": "Unión Magdalena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Deportivo Pereira",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportivo Cali",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Atlético Nacional",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Alianza FC",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportes Tolima",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Pasto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Independiente Santa Fe",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-05",
+   "home": "Deportivo Pasto",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Once Caldas",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Atlético Bucaramanga",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Llaneros FC",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Unión Magdalena",
+   "away": "Atlético Junior",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Millonarios",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-07",
+   "home": "Envigado FC",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-07",
+   "home": "América de Cali",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Independiente Medellín",
+   "away": "Atlético Nacional",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-08",
+   "home": "Fortaleza CEIF",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-10",
+   "home": "Atlético Bucaramanga",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-11",
+   "home": "Millonarios",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Atlético Junior",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Fortaleza CEIF",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Alianza FC",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Once Caldas",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Atlético Nacional",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Independiente Santa Fe",
+   "away": "Unión Magdalena",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Deportivo Cali",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Deportivo Pereira",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Deportes Tolima",
+   "away": "Boyacá Chicó FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "América de Cali",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "América de Cali",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Envigado FC",
+   "away": "Alianza FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Llaneros FC",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Deportivo Pasto",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Millonarios",
+   "away": "Fortaleza CEIF",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Unión Magdalena",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Independiente Medellín",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Deportivo Pasto",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Once Caldas",
+   "away": "Boyacá Chicó FC",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Deportivo Pereira",
+   "away": "Unión Magdalena",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Alianza FC",
+   "away": "Llaneros FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Deportes Tolima",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Atlético Nacional",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "América de Cali",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Águilas Doradas",
+   "away": "Deportivo Cali",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Independiente Santa Fe",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Atlético Junior",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Deportivo Cali",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Envigado FC",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Unión Magdalena",
+   "away": "Águilas Doradas",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Llaneros FC",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Deportivo Pasto",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Atlético Junior",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Boyacá Chicó FC",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-07",
+   "home": "Internacional de Bogotá",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Millonarios",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-08",
+   "home": "Águilas Doradas",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Deportes Tolima",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "América de Cali",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Independiente Santa Fe",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Alianza FC",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-12",
+   "home": "Atlético Bucaramanga",
+   "away": "Unión Magdalena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Águilas Doradas",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-13",
+   "home": "Once Caldas",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-14",
+   "home": "Fortaleza CEIF",
+   "away": "Boyacá Chicó FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-15",
+   "home": "Atlético Nacional",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-15",
+   "home": "Deportivo Pereira",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Independiente Medellín",
+   "away": "Fortaleza CEIF",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Unión Magdalena",
+   "away": "Envigado FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Boyacá Chicó FC",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Deportivo Pasto",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Águilas Doradas",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Atlético Junior",
+   "away": "Deportivo Pereira",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Deportivo Cali",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Llaneros FC",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-20",
+   "home": "Internacional de Bogotá",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Independiente Medellín",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Millonarios",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Alianza FC",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Fortaleza CEIF",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "América de Cali",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Deportivo Pereira",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Envigado FC",
+   "away": "Boyacá Chicó FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Atlético Bucaramanga",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Independiente Santa Fe",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Once Caldas",
+   "away": "Unión Magdalena",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Atlético Nacional",
+   "away": "Independiente Medellín",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Deportivo Pasto",
+   "away": "Deportivo Pereira",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Águilas Doradas",
+   "away": "Envigado FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Deportivo Cali",
+   "away": "Alianza FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Internacional de Bogotá",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Atlético Junior",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Independiente Medellín",
+   "away": "Atlético Bucaramanga",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-30",
+   "home": "Millonarios",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-30",
+   "home": "Unión Magdalena",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Llaneros FC",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-06",
+   "home": "Boyacá Chicó FC",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Envigado FC",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Deportivo Pereira",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Deportes Tolima",
+   "away": "Llaneros FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Atlético Nacional",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Atlético Bucaramanga",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Once Caldas",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Alianza FC",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "América de Cali",
+   "away": "Unión Magdalena",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Independiente Santa Fe",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-12",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Pereira",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-13",
+   "home": "Boyacá Chicó FC",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Águilas Doradas",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Atlético Junior",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Deportivo Cali",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Deportivo Pasto",
+   "away": "Atlético Bucaramanga",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Independiente Medellín",
+   "away": "América de Cali",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Independiente Santa Fe",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Llaneros FC",
+   "away": "Envigado FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-14",
+   "home": "Unión Magdalena",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-18",
+   "home": "Fortaleza CEIF",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-19",
+   "home": "Atlético Bucaramanga",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-20",
+   "home": "Atlético Junior",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Atlético Nacional",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Independiente Santa Fe",
+   "away": "Fortaleza CEIF",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Deportes Tolima",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Independiente Medellín",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-24",
+   "home": "América de Cali",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Independiente Santa Fe",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Atlético Bucaramanga",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Atlético Nacional",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-27",
+   "home": "América de Cali",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Deportes Tolima",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Atlético Junior",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Independiente Medellín",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Fortaleza CEIF",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Atlético Nacional",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Atlético Junior",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Deportes Tolima",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "América de Cali",
+   "away": "Atlético Nacional",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Independiente Medellín",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Atlético Junior",
+   "away": "Deportes Tolima",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-17",
+   "home": "Deportes Tolima",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Deportivo Pereira",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Fortaleza CEIF",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "América de Cali",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Atlético Nacional",
+   "away": "Boyacá Chicó FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Atlético Bucaramanga",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Deportivo Pasto",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Jaguares de Córdoba",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Atlético Junior",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Independiente Santa Fe",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Cúcuta Deportivo",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Internacional de Bogotá",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Deportes Tolima",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Deportivo Pereira",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Llaneros FC",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Deportivo Cali",
+   "away": "Independiente Medellín",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Boyacá Chicó FC",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Águilas Doradas",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Millonarios",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Once Caldas",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Cúcuta Deportivo",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Fortaleza CEIF",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Independiente Medellín",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Alianza FC",
+   "away": "Boyacá Chicó FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Independiente Santa Fe",
+   "away": "Deportivo Pereira",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Deportivo Pasto",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Águilas Doradas",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-29",
+   "home": "Jaguares de Córdoba",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-30",
+   "home": "América de Cali",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Cúcuta Deportivo",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Boyacá Chicó FC",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Atlético Bucaramanga",
+   "away": "Alianza FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Deportivo Cali",
+   "away": "Deportivo Pasto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Once Caldas",
+   "away": "Jaguares de Córdoba",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Llaneros FC",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Millonarios",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-02",
+   "home": "Internacional de Bogotá",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Deportivo Pereira",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-05",
+   "home": "Atlético Nacional",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Deportivo Pasto",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Independiente Medellín",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Águilas Doradas",
+   "away": "Cúcuta Deportivo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Deportes Tolima",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Fortaleza CEIF",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Atlético Junior",
+   "away": "Boyacá Chicó FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Alianza FC",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Deportivo Cali",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "Jaguares de Córdoba",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Cúcuta Deportivo",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Llaneros FC",
+   "away": "Deportivo Pasto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Millonarios",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Cali",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Boyacá Chicó FC",
+   "away": "Jaguares de Córdoba",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-12",
+   "home": "Once Caldas",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Atlético Nacional",
+   "away": "Fortaleza CEIF",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "América de Cali",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Millonarios",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Independiente Medellín",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Deportivo Pasto",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Deportes Tolima",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Deportivo Cali",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Fortaleza CEIF",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Alianza FC",
+   "away": "Cúcuta Deportivo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Jaguares de Córdoba",
+   "away": "Independiente Santa Fe",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-19",
+   "home": "Atlético Junior",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Llaneros FC",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Deportivo Pereira",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Once Caldas",
+   "away": "Fortaleza CEIF",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Atlético Nacional",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Internacional de Bogotá",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Boyacá Chicó FC",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "América de Cali",
+   "away": "Jaguares de Córdoba",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Cúcuta Deportivo",
+   "away": "Deportes Tolima",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-26",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Millonarios",
+   "away": "Deportivo Pereira",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Once Caldas",
+   "away": "Boyacá Chicó FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Alianza FC",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Jaguares de Córdoba",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Independiente Medellín",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Deportivo Pasto",
+   "away": "Cúcuta Deportivo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Águilas Doradas",
+   "away": "Internacional de Bogotá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Deportivo Cali",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Deportes Tolima",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Fortaleza CEIF",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-05",
+   "home": "Llaneros FC",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Atlético Junior",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Deportivo Cali",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Águilas Doradas",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Llaneros FC",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Millonarios",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Deportivo Pasto",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Pereira",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Atlético Junior",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Once Caldas",
+   "away": "Deportivo Pasto",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Atlético Nacional",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Internacional de Bogotá",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Cúcuta Deportivo",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Boyacá Chicó FC",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Independiente Santa Fe",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Deportivo Pereira",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "América de Cali",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Jaguares de Córdoba",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Atlético Junior",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Llaneros FC",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Millonarios",
+   "away": "Atlético Nacional",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Deportivo Pasto",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Pereira",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Atlético Bucaramanga",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Deportivo Cali",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Alianza FC",
+   "away": "Jaguares de Córdoba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Deportes Tolima",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Independiente Medellín",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Águilas Doradas",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Once Caldas",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Atlético Nacional",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Alianza FC",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Independiente Santa Fe",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Jaguares de Córdoba",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Deportivo Pereira",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Atlético Junior",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-25",
+   "home": "Fortaleza CEIF",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-26",
+   "home": "América de Cali",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-27",
+   "home": "Águilas Doradas",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Atlético Bucaramanga",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Cúcuta Deportivo",
+   "away": "Boyacá Chicó FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Deportes Tolima",
+   "away": "Jaguares de Córdoba",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Deportivo Cali",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Internacional de Bogotá",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-29",
+   "home": "Deportivo Pasto",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Llaneros FC",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-30",
+   "home": "Independiente Medellín",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-31",
+   "home": "Millonarios",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Deportes Tolima",
+   "away": "Águilas Doradas",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Alianza FC",
+   "away": "Deportivo Pasto",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-01",
+   "home": "Independiente Santa Fe",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Atlético Nacional",
+   "away": "Cúcuta Deportivo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "América de Cali",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Jaguares de Córdoba",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Once Caldas",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Fortaleza CEIF",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Atlético Junior",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Deportes Tolima",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Cúcuta Deportivo",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Deportivo Pereira",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Atlético Nacional",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Águilas Doradas",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Deportivo Pereira",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Deportivo Pasto",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Águilas Doradas",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Independiente Medellín",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Millonarios",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Deportivo Cali",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Atlético Bucaramanga",
+   "away": "Boyacá Chicó FC",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Internacional de Bogotá",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Jaguares de Córdoba",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Pereira",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Fortaleza CEIF",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Independiente Santa Fe",
+   "away": "Cúcuta Deportivo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Alianza FC",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Atlético Junior",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "América de Cali",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Once Caldas",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Atlético Nacional",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Independiente Medellín",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Fortaleza CEIF",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Deportivo Pasto",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Millonarios",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Cúcuta Deportivo",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Atlético Bucaramanga",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Deportivo Pereira",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Deportivo Cali",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Independiente Medellín",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Águilas Doradas",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Llaneros FC",
+   "away": "Alianza FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Internacional de Bogotá",
+   "away": "Boyacá Chicó FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Once Caldas",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Boyacá Chicó FC",
+   "away": "Llaneros FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Jaguares de Córdoba",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Alianza FC",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Independiente Medellín",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Independiente Santa Fe",
+   "away": "Internacional de Bogotá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "América de Cali",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Atlético Junior",
+   "away": "Deportivo Pasto",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Internacional de Bogotá",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "América de Cali",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Once Caldas",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Atlético Nacional",
+   "away": "Internacional de Bogotá",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Independiente Santa Fe",
+   "away": "América de Cali",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Deportivo Pasto",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Atlético Junior",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Deportes Tolima",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Atlético Nacional",
+   "away": "Deportes Tolima",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Atlético Junior",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-03",
+   "home": "Atlético Junior",
+   "away": "Atlético Nacional",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-08",
+   "home": "Atlético Nacional",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Llaneros FC",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Deportivo Cali",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Independiente Medellín",
+   "away": "Deportivo Pasto",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Millonarios",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Deportes Tolima",
+   "away": "Atlético Junior",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Internacional de Bogotá",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Águilas Doradas",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Alianza FC",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Once Caldas",
+   "away": "Cúcuta Deportivo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Atlético Bucaramanga",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Fortaleza CEIF",
+   "away": "Deportivo Pereira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Deportivo Pasto",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Alianza FC",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Independiente Medellín",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Atlético Junior",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Jaguares de Córdoba",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "América de Cali",
+   "away": "Boyacá Chicó FC",
+   "hg": 7,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Independiente Santa Fe",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Atlético Bucaramanga",
+   "away": "Cúcuta Deportivo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Llaneros FC",
+   "away": "Fortaleza CEIF",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Deportes Tolima",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Millonarios",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Internacional de Bogotá",
+   "away": "Jaguares de Córdoba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Once Caldas",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Independiente Santa Fe",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Fortaleza CEIF",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Deportes Tolima",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Deportivo Pasto",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Alianza FC",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Jaguares de Córdoba",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "América de Cali",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Águilas Doradas",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Cúcuta Deportivo",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Jaguares de Córdoba",
+   "away": "Boyacá Chicó FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Alianza FC",
+   "away": "Deportivo Pereira",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Águilas Doradas",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Deportes Tolima",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Independiente Santa Fe",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Independiente Medellín",
+   "away": "Cúcuta Deportivo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Deportivo Pasto",
+   "away": "Llaneros FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Deportivo Cali",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Atlético Junior",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Cúcuta Deportivo",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Boyacá Chicó FC",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "América de Cali",
+   "away": "Atlético Junior",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Atlético Nacional",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Llaneros FC",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Internacional de Bogotá",
+   "away": "Deportivo Pasto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Jaguares de Córdoba",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Atlético Junior",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Alianza FC",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Águilas Doradas",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Independiente Medellín",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Millonarios",
+   "away": "Internacional de Bogotá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Deportivo Cali",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Deportivo Pasto",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Deportes Tolima",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Fortaleza CEIF",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Independiente Santa Fe",
+   "away": "Millonarios",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-03",
+   "home": "América de Cali",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Deportivo Pereira",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Boyacá Chicó FC",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Cúcuta Deportivo",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Independiente Santa Fe",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Atlético Junior",
+   "away": "Jaguares de Córdoba",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Internacional de Bogotá",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Deportivo Pereira",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Llaneros FC",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Millonarios",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Jaguares de Córdoba",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Independiente Santa Fe",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Internacional de Bogotá",
+   "away": "Llaneros FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Boyacá Chicó FC",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Alianza FC",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Deportivo Pereira",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Atlético Nacional",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Once Caldas",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Cúcuta Deportivo",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "América de Cali",
+   "away": "Deportivo Pasto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Boyacá Chicó FC",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Once Caldas",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Internacional de Bogotá",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Atlético Bucaramanga",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Águilas Doradas",
+   "away": "Deportivo Pereira",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Millonarios",
+   "away": "Boyacá Chicó FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Alianza FC",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Deportivo Cali",
+   "away": "Cúcuta Deportivo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Deportivo Pasto",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Fortaleza CEIF",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Atlético Bucaramanga",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Deportes Tolima",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Llaneros FC",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-22",
+   "home": "Independiente Medellín",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-23",
+   "home": "Independiente Santa Fe",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-24",
+   "home": "América de Cali",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Atlético Nacional",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-25",
+   "home": "Boyacá Chicó FC",
+   "away": "Deportivo Pasto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Once Caldas",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Deportivo Pereira",
+   "away": "Internacional de Bogotá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cúcuta Deportivo",
+   "away": "Llaneros FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Atlético Junior",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Jaguares de Córdoba",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-27",
+   "home": "Fortaleza CEIF",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-28",
+   "home": "Deportivo Cali",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-29",
+   "home": "Deportivo Pereira",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-30",
+   "home": "Independiente Medellín",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-01",
+   "home": "Atlético Nacional",
+   "away": "Atlético Junior",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Deportivo Cali",
+   "away": "Alianza FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Águilas Doradas",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Deportes Tolima",
+   "away": "Boyacá Chicó FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Deportivo Pasto",
+   "away": "Fortaleza CEIF",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Cúcuta Deportivo",
+   "away": "Deportivo Pereira",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Internacional de Bogotá",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-04",
+   "home": "Atlético Bucaramanga",
+   "away": "Atlético Junior",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-05",
+   "home": "Llaneros FC",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-06",
+   "home": "Independiente Medellín",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-08",
+   "home": "Atlético Nacional",
+   "away": "Deportes Tolima",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Fortaleza CEIF",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Alianza FC",
+   "away": "Águilas Doradas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Once Caldas",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Deportivo Pereira",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Atlético Junior",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Jaguares de Córdoba",
+   "away": "Deportes Tolima",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Boyacá Chicó FC",
+   "away": "Cúcuta Deportivo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "América de Cali",
+   "away": "Independiente Medellín",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Atlético Bucaramanga",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-14",
+   "home": "Atlético Junior",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Boyacá Chicó FC",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Millonarios",
+   "away": "Jaguares de Córdoba",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Independiente Medellín",
+   "away": "Once Caldas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Águilas Doradas",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Atlético Bucaramanga",
+   "away": "América de Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Llaneros FC",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Deportivo Cali",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Deportivo Pasto",
+   "away": "Alianza FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Deportivo Pereira",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Internacional de Bogotá",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Cúcuta Deportivo",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Millonarios",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-21",
+   "home": "Llaneros FC",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-22",
+   "home": "Independiente Santa Fe",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Atlético Nacional",
+   "away": "Deportivo Pasto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Boyacá Chicó FC",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Atlético Junior",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "América de Cali",
+   "away": "Cúcuta Deportivo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Once Caldas",
+   "away": "Deportivo Pereira",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Fortaleza CEIF",
+   "away": "Deportivo Cali",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Alianza FC",
+   "away": "Internacional de Bogotá",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Atlético Nacional",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Deportes Tolima",
+   "away": "Deportivo Pasto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Jaguares de Córdoba",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Bucaramanga",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Cúcuta Deportivo",
+   "away": "Águilas Doradas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Boyacá Chicó FC",
+   "away": "Atlético Junior",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Once Caldas",
+   "away": "Alianza FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-29",
+   "home": "Internacional de Bogotá",
+   "away": "Independiente Medellín",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-29",
+   "home": "América de Cali",
+   "away": "Fortaleza CEIF",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Atlético Nacional",
+   "away": "Independiente Santa Fe",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Deportivo Pereira",
+   "away": "Jaguares de Córdoba",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Pasto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Llaneros FC",
+   "away": "Atlético Junior",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Deportivo Cali",
+   "away": "Boyacá Chicó FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Independiente Medellín",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Águilas Doradas",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Atlético Bucaramanga",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Deportivo Pereira",
+   "away": "Deportes Tolima",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Deportivo Pasto",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-04",
+   "home": "Cúcuta Deportivo",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-05",
+   "home": "Millonarios",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Boyacá Chicó FC",
+   "away": "Internacional de Bogotá",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Fortaleza CEIF",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Once Caldas",
+   "away": "Águilas Doradas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Atlético Nacional",
+   "away": "Deportivo Pereira",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Independiente Santa Fe",
+   "away": "Deportivo Pasto",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Jaguares de Córdoba",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Deportes Tolima",
+   "away": "Millonarios",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Alianza FC",
+   "away": "Llaneros FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-09",
+   "home": "América de Cali",
+   "away": "Deportivo Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Atlético Junior",
+   "away": "Cúcuta Deportivo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-12",
+   "home": "Deportivo Pasto",
+   "away": "Atlético Junior",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Llaneros FC",
+   "away": "Boyacá Chicó FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Internacional de Bogotá",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Águilas Doradas",
+   "away": "Independiente Medellín",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Atlético Bucaramanga",
+   "away": "Fortaleza CEIF",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Atlético Nacional",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Cúcuta Deportivo",
+   "away": "Jaguares de Córdoba",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Deportivo Cali",
+   "away": "Deportes Tolima",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Deportivo Pereira",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Millonarios",
+   "away": "Alianza FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Independiente Medellín",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Atlético Bucaramanga",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Deportivo Cali",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Once Caldas",
+   "away": "Atlético Nacional",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Millonarios",
+   "away": "Atlético Bucaramanga",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "América de Cali",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-25",
+   "home": "Independiente Santa Fe",
+   "away": "Once Caldas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-26",
+   "home": "Atlético Nacional",
+   "away": "Independiente Medellín",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Deportivo Cali",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Millonarios",
+   "away": "América de Cali",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Nacional",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Independiente Medellín",
+   "away": "Once Caldas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Atlético Bucaramanga",
+   "away": "Deportivo Cali",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "América de Cali",
+   "away": "Millonarios",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Once Caldas",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-03",
+   "home": "Atlético Nacional",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Atlético Bucaramanga",
+   "away": "Millonarios",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Deportivo Cali",
+   "away": "América de Cali",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Independiente Medellín",
+   "away": "Atlético Nacional",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Once Caldas",
+   "away": "Independiente Santa Fe",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-09",
+   "home": "América de Cali",
+   "away": "Atlético Bucaramanga",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-09",
+   "home": "Millonarios",
+   "away": "Deportivo Cali",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Atlético Nacional",
+   "away": "Once Caldas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-10",
+   "home": "Independiente Santa Fe",
+   "away": "Independiente Medellín",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Independiente Santa Fe",
+   "away": "Atlético Bucaramanga",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-17",
+   "home": "Atlético Bucaramanga",
+   "away": "Independiente Santa Fe",
+   "hg": 1,
+   "ag": 3
+  }
+ ]
+}

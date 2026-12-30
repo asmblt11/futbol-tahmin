@@ -1,0 +1,2715 @@
+{
+ "lig": "Bolivya Liga Profesional",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-05",
+   "home": "Real Tomayapo",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Universitario de Vinto",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Always Ready",
+   "away": "The Strongest",
+   "hg": 7,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-06",
+   "home": "GV San José",
+   "away": "Oriente Petrolero",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Blooming",
+   "away": "Real Oruro",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-07",
+   "home": "ABB",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-07",
+   "home": "Bolívar",
+   "away": "Independiente Petrolero",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-08",
+   "home": "Wilstermann",
+   "away": "Guabirá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-11",
+   "home": "Guabirá",
+   "away": "Always Ready",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Independiente Petrolero",
+   "away": "Universitario de Vinto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-12",
+   "home": "The Strongest",
+   "away": "Real Tomayapo",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "GV San José",
+   "away": "Wilstermann",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Oriente Petrolero",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-14",
+   "home": "Nacional Potosí",
+   "away": "Real Oruro",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-19",
+   "home": "ABB",
+   "away": "Aurora",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Bolívar",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Universitario de Vinto",
+   "away": "GV San José",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Real Oruro",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Always Ready",
+   "away": "Independiente Petrolero",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Wilstermann",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Blooming",
+   "away": "Guabirá",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Real Tomayapo",
+   "away": "Nacional Potosí",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-29",
+   "home": "ABB",
+   "away": "Independiente Petrolero",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-30",
+   "home": "Nacional Potosí",
+   "away": "Oriente Petrolero",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "San Antonio Bulo Bulo",
+   "away": "ABB",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Real Oruro",
+   "away": "Bolívar",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Real Tomayapo",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Guabirá",
+   "away": "Universitario de Vinto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "The Strongest",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Oriente Petrolero",
+   "away": "Aurora",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Always Ready",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-06",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Universitario de Vinto",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "ABB",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Nacional Potosí",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Bolívar",
+   "away": "Real Tomayapo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "GV San José",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Blooming",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Aurora",
+   "away": "Guabirá",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Nacional Potosí",
+   "away": "Universitario de Vinto",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Wilstermann",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Aurora",
+   "away": "Blooming",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Independiente Petrolero",
+   "away": "Wilstermann",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Always Ready",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Real Tomayapo",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "The Strongest",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Guabirá",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Blooming",
+   "away": "Universitario de Vinto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Real Oruro",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Wilstermann",
+   "away": "Bolívar",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Universitario de Vinto",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Bolívar",
+   "away": "Guabirá",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Oriente Petrolero",
+   "away": "Real Oruro",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Nacional Potosí",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Aurora",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "ABB",
+   "away": "Wilstermann",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "GV San José",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Independiente Petrolero",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Real Oruro",
+   "away": "Aurora",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-17",
+   "home": "ABB",
+   "away": "GV San José",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Wilstermann",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-18",
+   "home": "Always Ready",
+   "away": "Universitario de Vinto",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Aurora",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bolívar",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Oriente Petrolero",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Independiente Petrolero",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Guabirá",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Always Ready",
+   "away": "Wilstermann",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "GV San José",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Universitario de Vinto",
+   "away": "Real Oruro",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Oriente Petrolero",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Nacional Potosí",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Wilstermann",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-25",
+   "home": "Real Tomayapo",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-25",
+   "home": "San Antonio Bulo Bulo",
+   "away": "The Strongest",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-25",
+   "home": "ABB",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Real Oruro",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Independiente Petrolero",
+   "away": "Real Tomayapo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Aurora",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "GV San José",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Universitario de Vinto",
+   "away": "Wilstermann",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Blooming",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-29",
+   "home": "The Strongest",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Always Ready",
+   "away": "Real Oruro",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Guabirá",
+   "away": "ABB",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Real Tomayapo",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "The Strongest",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Blooming",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Real Oruro",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "ABB",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Real Tomayapo",
+   "away": "Wilstermann",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Oriente Petrolero",
+   "away": "Guabirá",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Bolívar",
+   "away": "Universitario de Vinto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Aurora",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-04",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Nacional Potosí",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-06",
+   "home": "Bolívar",
+   "away": "Aurora",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "GV San José",
+   "away": "Aurora",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Independiente Petrolero",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Blooming",
+   "away": "Real Tomayapo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "The Strongest",
+   "away": "Real Oruro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Wilstermann",
+   "away": "Oriente Petrolero",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Always Ready",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Universitario de Vinto",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Guabirá",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Real Oruro",
+   "away": "Real Tomayapo",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "ABB",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 7
+  },
+  {
+   "date": "2025-11-29",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Guabirá",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Nacional Potosí",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Oriente Petrolero",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "The Strongest",
+   "away": "Bolívar",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Aurora",
+   "away": "Wilstermann",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-02",
+   "home": "GV San José",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Independiente Petrolero",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Blooming",
+   "away": "ABB",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Real Tomayapo",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Wilstermann",
+   "away": "Real Oruro",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Always Ready",
+   "away": "Aurora",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-04",
+   "home": "Universitario de Vinto",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Bolívar",
+   "away": "Nacional Potosí",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Oriente Petrolero",
+   "away": "GV San José",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Real Oruro",
+   "away": "Blooming",
+   "hg": 10,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Guabirá",
+   "away": "Wilstermann",
+   "hg": 6,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Independiente Petrolero",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "The Strongest",
+   "away": "Always Ready",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Aurora",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Real Tomayapo",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Nacional Potosí",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Wilstermann",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Blooming",
+   "away": "Aurora",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Universitario de Vinto",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-11",
+   "home": "ABB",
+   "away": "Oriente Petrolero",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-11",
+   "home": "Real Oruro",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Always Ready",
+   "away": "Guabirá",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Bolívar",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Real Tomayapo",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "GV San José",
+   "away": "Universitario de Vinto",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Independiente Petrolero",
+   "away": "Always Ready",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Oriente Petrolero",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-14",
+   "home": "The Strongest",
+   "away": "Wilstermann",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Guabirá",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Nacional Potosí",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-15",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Real Oruro",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Aurora",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bolívar",
+   "away": "Real Oruro",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Independiente Petrolero",
+   "away": "Nacional Potosí",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Blooming",
+   "away": "Guabirá",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Always Ready",
+   "away": "Real Tomayapo",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Real Potosí",
+   "away": "Aurora",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "GV San José",
+   "away": "ABB",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Universitario de Vinto",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Guabirá",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "ABB",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Nacional Potosí",
+   "away": "Universitario de Vinto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Aurora",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Real Oruro",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "The Strongest",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Oriente Petrolero",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Real Tomayapo",
+   "away": "Real Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Universitario de Vinto",
+   "away": "ABB",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "GV San José",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Bolívar",
+   "away": "Independiente Petrolero",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Always Ready",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Real Potosí",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Blooming",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Real Oruro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Real Tomayapo",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Independiente Petrolero",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Nacional Potosí",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "ABB",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Guabirá",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Real Oruro",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Bolívar",
+   "away": "Real Tomayapo",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Oriente Petrolero",
+   "away": "Real Potosí",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-28",
+   "home": "Aurora",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Real Potosí",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Always Ready",
+   "away": "Nacional Potosí",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Aurora",
+   "away": "Guabirá",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Oriente Petrolero",
+   "away": "Real Tomayapo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "GV San José",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "The Strongest",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Universitario de Vinto",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Guabirá",
+   "away": "GV San José",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Real Tomayapo",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Independiente Petrolero",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "The Strongest",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Blooming",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "ABB",
+   "away": "Oriente Petrolero",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Universitario de Vinto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Aurora",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Independiente Petrolero",
+   "away": "Blooming",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Bolívar",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-14",
+   "home": "Always Ready",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Oriente Petrolero",
+   "away": "Guabirá",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Real Tomayapo",
+   "away": "Aurora",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Universitario de Vinto",
+   "away": "Bolívar",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Guabirá",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-29",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Guabirá",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-30",
+   "home": "ABB",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Oriente Petrolero",
+   "away": "Blooming",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-02",
+   "home": "Universitario de Vinto",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-07",
+   "home": "GV San José",
+   "away": "Real Tomayapo",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Real Oruro",
+   "away": "Universitario de Vinto",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-09",
+   "home": "Real Potosí",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Nacional Potosí",
+   "away": "Aurora",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Real Oruro",
+   "away": "GV San José",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Real Potosí",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "The Strongest",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Real Tomayapo",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-14",
+   "home": "Real Oruro",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Blooming",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Real Potosí",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-16",
+   "home": "The Strongest",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-16",
+   "home": "ABB",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Bolívar",
+   "away": "Guabirá",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Always Ready",
+   "away": "Universitario de Vinto",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Aurora",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-19",
+   "home": "GV San José",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Blooming",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-20",
+   "home": "San Antonio Bulo Bulo",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Nacional Potosí",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-21",
+   "home": "Independiente Petrolero",
+   "away": "Real Potosí",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Aurora",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Always Ready",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Guabirá",
+   "away": "Real Oruro",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Independiente Petrolero",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Blooming",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Bolívar",
+   "away": "Real Potosí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Nacional Potosí",
+   "away": "Real Tomayapo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "GV San José",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Universitario de Vinto",
+   "away": "Guabirá",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "The Strongest",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Real Tomayapo",
+   "away": "ABB",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Real Oruro",
+   "away": "Independiente Petrolero",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-01",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Real Potosí",
+   "away": "GV San José",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Always Ready",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Oriente Petrolero",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-04",
+   "home": "ABB",
+   "away": "Real Oruro",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Independiente Petrolero",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Guabirá",
+   "away": "Real Tomayapo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "GV San José",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-05",
+   "home": "Nacional Potosí",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Bolívar",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Universitario de Vinto",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-06",
+   "home": "Blooming",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-07",
+   "home": "ABB",
+   "away": "Guabirá",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-07",
+   "home": "Real Tomayapo",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "The Strongest",
+   "away": "Independiente Petrolero",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Aurora",
+   "away": "Bolívar",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-09",
+   "home": "GV San José",
+   "away": "Always Ready",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Real Potosí",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Oriente Petrolero",
+   "away": "Universitario de Vinto",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Universitario de Vinto",
+   "away": "Real Tomayapo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Bolívar",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Real Oruro",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Guabirá",
+   "away": "The Strongest",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Blooming",
+   "away": "Aurora",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Always Ready",
+   "away": "Real Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Nacional Potosí",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Independiente Petrolero",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-21",
+   "home": "The Strongest",
+   "away": "Universitario de Vinto",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Oriente Petrolero",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "ABB",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Aurora",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Nacional Potosí",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Real Oruro",
+   "away": "Bolívar",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Guabirá",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Real Tomayapo",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-25",
+   "home": "GV San José",
+   "away": "Oriente Petrolero",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Universitario de Vinto",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "San Antonio Bulo Bulo",
+   "away": "The Strongest",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Real Potosí",
+   "away": "Real Tomayapo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Blooming",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Always Ready",
+   "away": "Aurora",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-27",
+   "home": "Independiente Petrolero",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Bolívar",
+   "away": "ABB",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Real Oruro",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "ABB",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Guabirá",
+   "away": "Real Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Aurora",
+   "away": "GV San José",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Oriente Petrolero",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Independiente Petrolero",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-06",
+   "home": "The Strongest",
+   "away": "Real Tomayapo",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Nacional Potosí",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Aurora",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Real Potosí",
+   "away": "Oriente Petrolero",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "GV San José",
+   "away": "Nacional Potosí",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "The Strongest",
+   "away": "Real Oruro",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Blooming",
+   "away": "ABB",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Always Ready",
+   "away": "Guabirá",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Universitario de Vinto",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Real Tomayapo",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Real Oruro",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-15",
+   "home": "ABB",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Guabirá",
+   "away": "Aurora",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Nacional Potosí",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Blooming",
+   "away": "Universitario de Vinto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Real Tomayapo",
+   "away": "Oriente Petrolero",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Bolívar",
+   "away": "GV San José",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Independiente Petrolero",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Real Tomayapo",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Universitario de Vinto",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Oriente Petrolero",
+   "away": "ABB",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Real Potosí",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Aurora",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Bolívar",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "GV San José",
+   "away": "Guabirá",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Always Ready",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-16",
+   "home": "ABB",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Real Tomayapo",
+   "away": "GV San José",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Real Oruro",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Universitario de Vinto",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Blooming",
+   "away": "Independiente Petrolero",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Nacional Potosí",
+   "away": "Bolívar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "The Strongest",
+   "away": "Always Ready",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Guabirá",
+   "away": "Oriente Petrolero",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "GV San José",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Real Potosí",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Independiente Petrolero",
+   "away": "ABB",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Always Ready",
+   "away": "Real Oruro",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Aurora",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Oriente Petrolero",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Nacional Potosí",
+   "away": "Guabirá",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Bolívar",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Real Potosí",
+   "away": "Independiente Petrolero",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Oriente Petrolero",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Real Oruro",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "ABB",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "The Strongest",
+   "away": "GV San José",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Guabirá",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Universitario de Vinto",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Real Tomayapo",
+   "away": "Blooming",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Independiente Petrolero",
+   "away": "Real Tomayapo",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "GV San José",
+   "away": "Real Oruro",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Always Ready",
+   "away": "ABB",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Guabirá",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Nacional Potosí",
+   "away": "Real Potosí",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Bolívar",
+   "away": "The Strongest",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Blooming",
+   "away": "Oriente Petrolero",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-10",
+   "home": "Aurora",
+   "away": "Universitario de Vinto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Real Tomayapo",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-21",
+   "home": "ABB",
+   "away": "Aurora",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Oriente Petrolero",
+   "away": "Independiente Petrolero",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Real Potosí",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "The Strongest",
+   "away": "Blooming",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Always Ready",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Real Oruro",
+   "away": "Guabirá",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Universitario de Vinto",
+   "away": "GV San José",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Independiente Petrolero",
+   "away": "Real Oruro",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "ABB",
+   "away": "Real Tomayapo",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "GV San José",
+   "away": "Real Potosí",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Guabirá",
+   "away": "Universitario de Vinto",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Nacional Potosí",
+   "away": "Oriente Petrolero",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Aurora",
+   "away": "The Strongest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Bolívar",
+   "away": "Always Ready",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Blooming",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Real Oruro",
+   "away": "ABB",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Real Tomayapo",
+   "away": "Guabirá",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Real Potosí",
+   "away": "Universitario de Vinto",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Always Ready",
+   "away": "Blooming",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-02",
+   "home": "The Strongest",
+   "away": "Nacional Potosí",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-03",
+   "home": "Oriente Petrolero",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-03",
+   "home": "San Antonio Bulo Bulo",
+   "away": "GV San José",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Aurora",
+   "away": "Independiente Petrolero",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Real Oruro",
+   "away": "Real Tomayapo",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Universitario de Vinto",
+   "away": "Oriente Petrolero",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Always Ready",
+   "away": "GV San José",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Bolívar",
+   "away": "Aurora",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Guabirá",
+   "away": "ABB",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Blooming",
+   "away": "Real Potosí",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Independiente Petrolero",
+   "away": "The Strongest",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Nacional Potosí",
+   "away": "San Antonio Bulo Bulo",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Aurora",
+   "away": "Blooming",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "The Strongest",
+   "away": "Guabirá",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Oriente Petrolero",
+   "away": "Real Oruro",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "ABB",
+   "away": "Nacional Potosí",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "GV San José",
+   "away": "Independiente Petrolero",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Real Tomayapo",
+   "away": "Universitario de Vinto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Real Potosí",
+   "away": "Always Ready",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "San Antonio Bulo Bulo",
+   "away": "Bolívar",
+   "hg": 1,
+   "ag": 1
+  }
+ ]
+}

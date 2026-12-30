@@ -1,0 +1,2386 @@
+{
+ "lig": "Güney Afrika Premiership",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-09",
+   "home": "AmaZulu",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Chippa United",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Polokwane City FC",
+   "away": "Magesi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Richards Bay FC",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Orlando Pirates",
+   "away": "Sekhukhune United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Siwelele",
+   "away": "Golden Arrows",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "TS Galaxy FC",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Stellenbosch",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Mamelodi Sundowns",
+   "away": "AmaZulu",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Marumo Gallants",
+   "away": "Orlando Pirates",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-12",
+   "home": "Orbit College",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Durban City",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Golden Arrows",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Kaizer Chiefs",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Magesi FC",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-13",
+   "home": "Sekhukhune United FC",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Chippa United",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Durban City",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Kaizer Chiefs",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Orbit College",
+   "away": "Sekhukhune United FC",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Siwelele",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "AmaZulu",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Magesi FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Orlando Pirates",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Orlando Pirates",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Polokwane City FC",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Richards Bay FC",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Stellenbosch",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "TS Galaxy FC",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-27",
+   "home": "Golden Arrows",
+   "away": "Magesi FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-27",
+   "home": "Kaizer Chiefs",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-27",
+   "home": "Sekhukhune United FC",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Siwelele",
+   "away": "Richards Bay FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Magesi FC",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Stellenbosch",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Golden Arrows",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Sekhukhune United FC",
+   "away": "Durban City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Orbit College",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Chippa United",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Marumo Gallants",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Mamelodi Sundowns",
+   "away": "Magesi FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Chippa United",
+   "away": "Orbit College",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Durban City",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Kaizer Chiefs",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-17",
+   "home": "AmaZulu",
+   "away": "Stellenbosch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Marumo Gallants",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Polokwane City FC",
+   "away": "Golden Arrows",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-17",
+   "home": "Richards Bay FC",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Magesi FC",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Sekhukhune United FC",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Stellenbosch",
+   "away": "Richards Bay FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Mamelodi Sundowns",
+   "away": "Durban City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Orbit College",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Polokwane City FC",
+   "away": "Chippa United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Siwelele",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Golden Arrows",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Kaizer Chiefs",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Orbit College",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Richards Bay FC",
+   "away": "Magesi FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Sekhukhune United FC",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-24",
+   "home": "Stellenbosch",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-24",
+   "home": "TS Galaxy FC",
+   "away": "AmaZulu",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Golden Arrows",
+   "away": "Orbit College",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Polokwane City FC",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Durban City",
+   "away": "Magesi FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Mamelodi Sundowns",
+   "away": "Richards Bay FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Siwelele",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Chippa United",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-30",
+   "home": "Orlando Pirates",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-01",
+   "home": "Kaizer Chiefs",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Richards Bay FC",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "AmaZulu",
+   "away": "Durban City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Magesi FC",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Marumo Gallants",
+   "away": "Chippa United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Kaizer Chiefs",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Orlando Pirates",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-22",
+   "home": "Stellenbosch",
+   "away": "Golden Arrows",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Durban City",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Siwelele",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Mamelodi Sundowns",
+   "away": "Orlando Pirates",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Orbit College",
+   "away": "Magesi FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Polokwane City FC",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Chippa United",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "TS Galaxy FC",
+   "away": "Stellenbosch",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Golden Arrows",
+   "away": "Marumo Gallants",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "AmaZulu",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Chippa United",
+   "away": "Magesi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Kaizer Chiefs",
+   "away": "Orbit College",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Sekhukhune United FC",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Durban City",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Golden Arrows",
+   "away": "Orlando Pirates",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Mamelodi Sundowns",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Stellenbosch",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "AmaZulu",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Marumo Gallants",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "TS Galaxy FC",
+   "away": "Golden Arrows",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Richards Bay FC",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Orlando Pirates",
+   "away": "Chippa United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-26",
+   "home": "Orbit College",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Richards Bay FC",
+   "away": "AmaZulu",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Durban City",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Polokwane City FC",
+   "away": "TS Galaxy FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Siwelele",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Marumo Gallants",
+   "away": "Magesi FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-02",
+   "home": "Golden Arrows",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Chippa United",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Magesi FC",
+   "away": "Sekhukhune United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Orbit College",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Siwelele",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Stellenbosch",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-07",
+   "home": "TS Galaxy FC",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "Mamelodi Sundowns",
+   "away": "Orbit College",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Kaizer Chiefs",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Sekhukhune United FC",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-21",
+   "home": "TS Galaxy FC",
+   "away": "Marumo Gallants",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Richards Bay FC",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Orbit College",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Sekhukhune United FC",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "AmaZulu",
+   "away": "TS Galaxy FC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Durban City",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Sekhukhune United FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-28",
+   "home": "Marumo Gallants",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Richards Bay FC",
+   "away": "Golden Arrows",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chippa United",
+   "away": "Durban City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Marumo Gallants",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Orlando Pirates",
+   "away": "Magesi FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Polokwane City FC",
+   "away": "Orbit College",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "TS Galaxy FC",
+   "away": "Sekhukhune United FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "AmaZulu",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Durban City",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Magesi FC",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Orlando Pirates",
+   "away": "Marumo Gallants",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Polokwane City FC",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Chippa United",
+   "away": "Richards Bay FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Sekhukhune United FC",
+   "away": "Orbit College",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Orlando Pirates",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Stellenbosch",
+   "away": "Magesi FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "AmaZulu",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Kaizer Chiefs",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Magesi FC",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Stellenbosch",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Kaizer Chiefs",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Golden Arrows",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Siwelele",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Orbit College",
+   "away": "Richards Bay FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Mamelodi Sundowns",
+   "away": "Sekhukhune United FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Marumo Gallants",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Richards Bay FC",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Siwelele",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "TS Galaxy FC",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-04",
+   "home": "AmaZulu",
+   "away": "Magesi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Chippa United",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Durban City",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Mamelodi Sundowns",
+   "away": "Golden Arrows",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Polokwane City FC",
+   "away": "Orlando Pirates",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Orbit College",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-11",
+   "home": "Orlando Pirates",
+   "away": "Richards Bay FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Stellenbosch",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Magesi FC",
+   "away": "Chippa United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Marumo Gallants",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Orlando Pirates",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "AmaZulu",
+   "away": "Richards Bay FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sekhukhune United FC",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Kaizer Chiefs",
+   "away": "Durban City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Mamelodi Sundowns",
+   "away": "Marumo Gallants",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Golden Arrows",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Polokwane City FC",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Stellenbosch",
+   "away": "Chippa United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Kaizer Chiefs",
+   "away": "Magesi FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Golden Arrows",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Siwelele",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "TS Galaxy FC",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Durban City",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Mamelodi Sundowns",
+   "away": "Chippa United",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Orbit College",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "AmaZulu",
+   "away": "Sekhukhune United FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Chippa United",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Durban City",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Magesi FC",
+   "away": "Marumo Gallants",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Orlando Pirates",
+   "away": "Golden Arrows",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Richards Bay FC",
+   "away": "Stellenbosch",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-08",
+   "home": "TS Galaxy FC",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Richards Bay FC",
+   "away": "Orlando Pirates",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Golden Arrows",
+   "away": "Durban City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Siwelele",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Sekhukhune United FC",
+   "away": "Magesi FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chippa United",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Kaizer Chiefs",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Marumo Gallants",
+   "away": "Orbit College",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-15",
+   "home": "Magesi FC",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Stellenbosch",
+   "away": "Sekhukhune United FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Marumo Gallants",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Orbit College",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Orlando Pirates",
+   "away": "AmaZulu",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Polokwane City FC",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "TS Galaxy FC",
+   "away": "Richards Bay FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Magesi FC",
+   "away": "Durban City",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Mamelodi Sundowns",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Durban City",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Golden Arrows",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "AmaZulu",
+   "away": "Chippa United",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Sekhukhune United FC",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Polokwane City FC",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "TS Galaxy FC",
+   "away": "Magesi FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Orlando Pirates",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Richards Bay FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-29",
+   "home": "Polokwane City FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-29",
+   "home": "Siwelele",
+   "away": "Kaizer Chiefs",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Mamelodi Sundowns",
+   "away": "Polokwane City FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Magesi FC",
+   "away": "Orbit College",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Siwelele",
+   "away": "Durban City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-05",
+   "home": "Stellenbosch",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Chippa United",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-06",
+   "home": "AmaZulu",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Mamelodi Sundowns",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Marumo Gallants",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-06",
+   "home": "Richards Bay FC",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Durban City",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Golden Arrows",
+   "away": "Polokwane City FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Marumo Gallants",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Orbit College",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "TS Galaxy FC",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Mamelodi Sundowns",
+   "away": "Siwelele",
+   "hg": 7,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Magesi FC",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Sekhukhune United FC",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-12",
+   "home": "TS Galaxy FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "AmaZulu",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Chippa United",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Orlando Pirates",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Polokwane City FC",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Richards Bay FC",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Siwelele",
+   "away": "Magesi FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Stellenbosch",
+   "away": "Orbit College",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Durban City",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Golden Arrows",
+   "away": "TS Galaxy FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Kaizer Chiefs",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Magesi FC",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Marumo Gallants",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Orbit College",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Sekhukhune United FC",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Golden Arrows",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Orlando Pirates",
+   "away": "Milford FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Stellenbosch",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Sekhukhune United FC",
+   "away": "Durban City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Kruger United",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Richards Bay FC",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Siwelele",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Chippa United",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Marumo Gallants",
+   "away": "Kruger United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Polokwane City FC",
+   "away": "Stellenbosch",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-11",
+   "home": "TS Galaxy FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-12",
+   "home": "AmaZulu",
+   "away": "Orlando Pirates",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-12",
+   "home": "Durban City",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-12",
+   "home": "Kaizer Chiefs",
+   "away": "Sekhukhune United FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-12",
+   "home": "Milford FC",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Stellenbosch",
+   "away": "Marumo Gallants",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "AmaZulu",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Kaizer Chiefs",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Sekhukhune United FC",
+   "away": "Polokwane City FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Durban City",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Milford FC",
+   "away": "Kruger United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Chippa United",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-16",
+   "home": "TS Galaxy FC",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-19",
+   "home": "Mamelodi Sundowns",
+   "away": "Marumo Gallants",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Kruger United",
+   "away": "Durban City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Marumo Gallants",
+   "away": "TS Galaxy FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Orlando Pirates",
+   "away": "Sekhukhune United FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Siwelele",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Golden Arrows",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Mamelodi Sundowns",
+   "away": "AmaZulu",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Polokwane City FC",
+   "away": "Milford FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-26",
+   "home": "Richards Bay FC",
+   "away": "Kaizer Chiefs",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Durban City",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Kruger United",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Mamelodi Sundowns",
+   "away": "Milford FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Marumo Gallants",
+   "away": "Polokwane City FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Richards Bay FC",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Chippa United",
+   "away": "Milford FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Sekhukhune United FC",
+   "away": "TS Galaxy FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Golden Arrows",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Kaizer Chiefs",
+   "away": "Siwelele",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Mamelodi Sundowns",
+   "away": "Siwelele",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Stellenbosch",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "AmaZulu",
+   "away": "Marumo Gallants",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Polokwane City FC",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Chippa United",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Milford FC",
+   "away": "Richards Bay FC",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Siwelele",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "TS Galaxy FC",
+   "away": "Kruger United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Orlando Pirates",
+   "away": "Durban City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Richards Bay FC",
+   "away": "Sekhukhune United FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Polokwane City FC",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Kruger United",
+   "away": "Stellenbosch",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Golden Arrows",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Marumo Gallants",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Milford FC",
+   "away": "Durban City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "TS Galaxy FC",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Durban City",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Kaizer Chiefs",
+   "away": "Stellenbosch",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Orlando Pirates",
+   "away": "TS Galaxy FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-13",
+   "home": "Richards Bay FC",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Chippa United",
+   "away": "Kruger United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Golden Arrows",
+   "away": "Milford FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Sekhukhune United FC",
+   "away": "Marumo Gallants",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Siwelele",
+   "away": "Polokwane City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Marumo Gallants",
+   "away": "Siwelele",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Milford FC",
+   "away": "Sekhukhune United FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Orlando Pirates",
+   "away": "Kaizer Chiefs",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "AmaZulu",
+   "away": "Golden Arrows",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Polokwane City FC",
+   "away": "TS Galaxy FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Stellenbosch",
+   "away": "Chippa United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Kruger United",
+   "away": "Richards Bay FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Mamelodi Sundowns",
+   "away": "Durban City",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Durban City",
+   "away": "Polokwane City FC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Orlando Pirates",
+   "away": "Golden Arrows",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Stellenbosch",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Chippa United",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Kruger United",
+   "away": "Mamelodi Sundowns",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Marumo Gallants",
+   "away": "Richards Bay FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Sekhukhune United FC",
+   "away": "Siwelele",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Marumo Gallants",
+   "away": "Chippa United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Golden Arrows",
+   "away": "Kruger United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Milford FC",
+   "away": "Kaizer Chiefs",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Mamelodi Sundowns",
+   "away": "Polokwane City FC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Sekhukhune United FC",
+   "away": "AmaZulu",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "TS Galaxy FC",
+   "away": "Richards Bay FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-08",
+   "home": "Siwelele",
+   "away": "Durban City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-09",
+   "home": "AmaZulu",
+   "away": "Milford FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Chippa United",
+   "away": "AmaZulu",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Durban City",
+   "away": "Marumo Gallants",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Kaizer Chiefs",
+   "away": "TS Galaxy FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Kruger United",
+   "away": "Siwelele",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Stellenbosch",
+   "away": "Milford FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-16",
+   "home": "Richards Bay FC",
+   "away": "Orlando Pirates",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-16",
+   "home": "Polokwane City FC",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Marumo Gallants",
+   "away": "Kaizer Chiefs",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Sekhukhune United FC",
+   "away": "Golden Arrows",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "AmaZulu",
+   "away": "Kruger United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Richards Bay FC",
+   "away": "Siwelele",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-20",
+   "home": "TS Galaxy FC",
+   "away": "Milford FC",
+   "hg": 0,
+   "ag": 1
+  }
+ ]
+}

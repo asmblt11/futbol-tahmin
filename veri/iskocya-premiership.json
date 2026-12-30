@@ -1,0 +1,2421 @@
+{
+ "lig": "İskoçya Premiership",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-02",
+   "home": "Kilmarnock",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Motherwell",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Falkirk",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Dundee",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Celtic",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Heart of Midlothian",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Livingston",
+   "away": "Falkirk",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "St Mirren",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Rangers",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Dundee United",
+   "away": "Heart of Midlothian",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Hibernian",
+   "away": "Kilmarnock",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Celtic",
+   "away": "Livingston",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Heart of Midlothian",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Kilmarnock",
+   "away": "Dundee",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "St Mirren",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Livingston",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Motherwell",
+   "away": "Kilmarnock",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Rangers",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Dundee",
+   "away": "Dundee United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Aberdeen",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Aberdeen",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Dundee",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Falkirk",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Rangers",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Hibernian",
+   "away": "Dundee United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Kilmarnock",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Dundee",
+   "away": "Livingston",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Dundee United",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Celtic",
+   "away": "Hibernian",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Heart of Midlothian",
+   "away": "Falkirk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "St Mirren",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Motherwell",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Livingston",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Dundee United",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Heart of Midlothian",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Aberdeen",
+   "away": "Dundee",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Falkirk",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Hibernian",
+   "away": "Livingston",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Motherwell",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Rangers",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Kilmarnock",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Dundee",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Dundee United",
+   "away": "St Mirren",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Falkirk",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Livingston",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Heart of Midlothian",
+   "away": "Celtic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Aberdeen",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Rangers",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Celtic",
+   "away": "Falkirk",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Kilmarnock",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Motherwell",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "St Mirren",
+   "away": "Heart of Midlothian",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Falkirk",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Heart of Midlothian",
+   "away": "Dundee",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Livingston",
+   "away": "Hibernian",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Falkirk",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "St Mirren",
+   "away": "Hibernian",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Dundee",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Heart of Midlothian",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Celtic",
+   "away": "Kilmarnock",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Dundee United",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Hibernian",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Kilmarnock",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Rangers",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "St Mirren",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Aberdeen",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Motherwell",
+   "away": "Hibernian",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Dundee",
+   "away": "St Mirren",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Motherwell",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Kilmarnock",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Hibernian",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Rangers",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Livingston",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Aberdeen",
+   "away": "St Mirren",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Celtic",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Dundee United",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Falkirk",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-03",
+   "home": "Heart of Midlothian",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Dundee",
+   "away": "Aberdeen",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Hibernian",
+   "away": "Falkirk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Motherwell",
+   "away": "Livingston",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "St Mirren",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Kilmarnock",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Celtic",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Dundee United",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Livingston",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Falkirk",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Aberdeen",
+   "away": "Kilmarnock",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Rangers",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-17",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Dundee United",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Motherwell",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "St Mirren",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Heart of Midlothian",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Celtic",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Hibernian",
+   "away": "Heart of Midlothian",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Livingston",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Rangers",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "St Mirren",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-27",
+   "home": "Aberdeen",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Dundee",
+   "away": "Kilmarnock",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Hibernian",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Livingston",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Rangers",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-30",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Celtic",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Dundee United",
+   "away": "Dundee",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Falkirk",
+   "away": "Aberdeen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Heart of Midlothian",
+   "away": "Livingston",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Kilmarnock",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Motherwell",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-06",
+   "home": "Rangers",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Celtic",
+   "away": "Dundee United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Livingston",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "St Mirren",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Dundee",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-11",
+   "home": "Aberdeen",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Falkirk",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-14",
+   "home": "Heart of Midlothian",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-20",
+   "home": "Livingston",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Aberdeen",
+   "away": "Livingston",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Motherwell",
+   "away": "Kilmarnock",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Heart of Midlothian",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Rangers",
+   "away": "Dundee",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Kilmarnock",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Livingston",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "St Mirren",
+   "away": "Dundee",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dundee United",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Celtic",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "St Mirren",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-04",
+   "home": "Hibernian",
+   "away": "Dundee United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-04",
+   "home": "Livingston",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-04",
+   "home": "Rangers",
+   "away": "Kilmarnock",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Heart of Midlothian",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Celtic",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Falkirk",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Motherwell",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Dundee",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Falkirk",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Kilmarnock",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Motherwell",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Rangers",
+   "away": "Heart of Midlothian",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Aberdeen",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Heart of Midlothian",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "St Mirren",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Celtic",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Livingston",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Dundee United",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dundee",
+   "away": "Hibernian",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Falkirk",
+   "away": "Kilmarnock",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Heart of Midlothian",
+   "away": "Aberdeen",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Livingston",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Motherwell",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Rangers",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Dundee United",
+   "away": "St Mirren",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-04",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Dundee",
+   "away": "Motherwell",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Aberdeen",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Hibernian",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Kilmarnock",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "St Mirren",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Dundee",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Falkirk",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Heart of Midlothian",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Kilmarnock",
+   "away": "Livingston",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Motherwell",
+   "away": "Hibernian",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Rangers",
+   "away": "Aberdeen",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Hibernian",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Motherwell",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Rangers",
+   "away": "Dundee United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Livingston",
+   "away": "Heart of Midlothian",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Dundee",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Aberdeen",
+   "away": "Hibernian",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Celtic",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Dundee United",
+   "away": "Livingston",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Heart of Midlothian",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Kilmarnock",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Falkirk",
+   "away": "Rangers",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Aberdeen",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "St Mirren",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Celtic",
+   "away": "Falkirk",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Dundee United",
+   "away": "Dundee",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Rangers",
+   "away": "Motherwell",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Hibernian",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Livingston",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Dundee",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Falkirk",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Kilmarnock",
+   "away": "Dundee United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Hibernian",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-04",
+   "home": "Heart of Midlothian",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Aberdeen",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Dundee",
+   "away": "Livingston",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "St Mirren",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Motherwell",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Celtic",
+   "away": "Rangers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Aberdeen",
+   "away": "St Mirren",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Dundee United",
+   "away": "Livingston",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Kilmarnock",
+   "away": "Dundee",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Heart of Midlothian",
+   "away": "Falkirk",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Rangers",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Celtic",
+   "away": "Heart of Midlothian",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Falkirk",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Dundee",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Livingston",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-17",
+   "home": "St Mirren",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Dundee United",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Falkirk",
+   "away": "St Mirren",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Aberdeen",
+   "away": "Heart of Midlothian",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "St Johnstone",
+   "away": "Kilmarnock",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-03",
+   "home": "Celtic",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Dundee",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "St Mirren",
+   "away": "St Johnstone",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Kilmarnock",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Heart of Midlothian",
+   "away": "Dundee United",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Motherwell",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Rangers",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Dundee United",
+   "away": "Dundee",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Celtic",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Heart of Midlothian",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Kilmarnock",
+   "away": "Dundee United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Aberdeen",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Dundee",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "St Mirren",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Celtic",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Dundee",
+   "away": "St Johnstone",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Motherwell",
+   "away": "Dundee United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Falkirk",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Hibernian",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Aberdeen",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Dundee United",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rangers",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "St Mirren",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Heart of Midlothian",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "St Johnstone",
+   "away": "Hibernian",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-09",
+   "home": "Rangers",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-09",
+   "home": "St Johnstone",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Falkirk",
+   "away": "Heart of Midlothian",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Hibernian",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Motherwell",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Dundee",
+   "away": "Motherwell",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Hibernian",
+   "away": "Aberdeen",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "St Johnstone",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "St Mirren",
+   "away": "Dundee United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Kilmarnock",
+   "away": "Heart of Midlothian",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Celtic",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Dundee United",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Falkirk",
+   "away": "Dundee",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Heart of Midlothian",
+   "away": "St Mirren",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Rangers",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Aberdeen",
+   "away": "St Johnstone",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Aberdeen",
+   "away": "St Mirren",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Hibernian",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Kilmarnock",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "St Johnstone",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Dundee",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Celtic",
+   "away": "Heart of Midlothian",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Dundee United",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Falkirk",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Rangers",
+   "away": "St Johnstone",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "St Mirren",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Hibernian",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Motherwell",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Aberdeen",
+   "away": "Falkirk",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Celtic",
+   "away": "Dundee United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Dundee",
+   "away": "Kilmarnock",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "St Johnstone",
+   "away": "Motherwell",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-28",
+   "home": "St Mirren",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-28",
+   "home": "Heart of Midlothian",
+   "away": "Rangers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Kilmarnock",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Motherwell",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Falkirk",
+   "away": "Celtic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Dundee United",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "St Johnstone",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Aberdeen",
+   "away": "Hibernian",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-07",
+   "home": "St Mirren",
+   "away": "Rangers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Heart of Midlothian",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Celtic",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Celtic",
+   "away": "St Mirren",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Falkirk",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Hibernian",
+   "away": "Dundee United",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Kilmarnock",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Dundee",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 8
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Motherwell",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Hibernian",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Rangers",
+   "away": "Aberdeen",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Aberdeen",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Dundee United",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 7
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Rangers",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "St Mirren",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Motherwell",
+   "away": "Hibernian",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Heart of Midlothian",
+   "away": "Celtic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Dundee",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Falkirk",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Heart of Midlothian",
+   "away": "Aberdeen",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Kilmarnock",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-02",
+   "home": "Rangers",
+   "away": "Dundee United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-02",
+   "home": "St Johnstone",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aberdeen",
+   "away": "Dundee United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Celtic",
+   "away": "St Johnstone",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Motherwell",
+   "away": "Kilmarnock",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "St Mirren",
+   "away": "Heart of Midlothian",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Dundee United",
+   "away": "St Mirren",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Falkirk",
+   "away": "Aberdeen",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Kilmarnock",
+   "away": "Dundee",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Heart of Midlothian",
+   "away": "Motherwell",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Hibernian",
+   "away": "St Johnstone",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Motherwell",
+   "away": "Dundee",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "St Mirren",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Rangers",
+   "away": "Heart of Midlothian",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Dundee",
+   "away": "St Mirren",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Falkirk",
+   "away": "Dundee United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "St Johnstone",
+   "away": "Aberdeen",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Kilmarnock",
+   "away": "Rangers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-27",
+   "home": "Heart of Midlothian",
+   "away": "Hibernian",
+   "hg": 1,
+   "ag": 0
+  }
+ ]
+}

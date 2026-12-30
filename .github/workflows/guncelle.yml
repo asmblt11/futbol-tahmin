@@ -3,10 +3,11 @@ name: Günlük veri güncelleme ve yayın
 on:
   schedule:
     - cron: '0 3 * * *'   # her gün 03:00 UTC (Türkiye saati 06:00)
+    - cron: '30 9 * * *'  # yalnız NBA: gece maçları bittikten sonra (TR 12:30)
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
+    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -32,31 +33,36 @@ jobs:
           node-version: 22
 
       - name: Güncel sezon sonuçlarını çek
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node fetch.mjs --guncel
 
-      - name: Korner, kart ve hakem istatistiği
-        if: github.event_name != 'push'
+      - name: Günün maçları bülteni
+        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        run: node bulten.mjs
+        continue-on-error: true
+
+      - name: xG, şut ve oran istatistikleri
+        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        run: node analiz.mjs
+        continue-on-error: true
+
+      - name: Şut, korner, kart listesi ve hakemler
+        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node istatistik.mjs
         continue-on-error: true
 
-      - name: Günün maçları bülteni
-        if: github.event_name != 'push'
-        run: node bulten.mjs
-        continue-on-error: true
-
-      - name: xG, şut ve oran istatistikleri
-        if: github.event_name != 'push'
-        run: node analiz.mjs
-        continue-on-error: true
-
       - name: Tahminler, günün kuponu ve tutma karnesi
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
         run: node tahmin.mjs
+        continue-on-error: true
+
+      - name: NBA verisi ve tahminleri
+        if: github.event_name != 'push'
+        run: node nba.mjs
         continue-on-error: true
 
       - name: Değişen veriyi depoya kaydet
@@ -76,8 +82,8 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html ek.js kartlar.js _site/
-          cp veri/veri.js veri/istatistik.js veri/tahmin.js _site/veri/
+          cp index.html ek.js kartlar.js ligler.js nba-ekran.js _site/
+          cp veri/veri.js veri/istatistik.js veri/tahmin.js veri/nba.js _site/veri/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

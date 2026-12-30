@@ -1,0 +1,3366 @@
+{
+ "lig": "Ekvador LigaPro",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-05",
+   "home": "Libertad (Ecuador)",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Mushuc Runa",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-05",
+   "home": "Emelec",
+   "away": "Vinotinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Aucas",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-06",
+   "home": "El Nacional",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-06",
+   "home": "Delfín",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-08",
+   "home": "Técnico Universitario",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Macará",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Manta F.C.",
+   "away": "Universidad Católica (Quito)",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-12",
+   "home": "Liga de Quito",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Barcelona SC",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Vinotinto",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Orense",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-13",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-15",
+   "home": "Aucas",
+   "away": "El Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Independiente del Valle",
+   "away": "Aucas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Universidad Católica (Quito)",
+   "away": "Vinotinto",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Orense",
+   "away": "El Nacional",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Delfín",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Técnico Universitario",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Emelec",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Liga de Quito",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-22",
+   "home": "Libertad (Ecuador)",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Barcelona SC",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "El Nacional",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Aucas",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Manta F.C.",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Vinotinto",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Macará",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Deportivo Cuenca",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Deportivo Cuenca",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Barcelona SC",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Independiente del Valle",
+   "away": "El Nacional",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Liga de Quito",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Universidad Católica (Quito)",
+   "away": "Aucas",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Técnico Universitario",
+   "away": "Manta F.C.",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Libertad (Ecuador)",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-05",
+   "home": "Delfín",
+   "away": "Vinotinto",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Orense",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Mushuc Runa",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Aucas",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Manta F.C.",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Vinotinto",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Macará",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "El Nacional",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-11",
+   "home": "Emelec",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Delfín",
+   "away": "El Nacional",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Mushuc Runa",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Universidad Católica (Quito)",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Independiente del Valle",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Liga de Quito",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Técnico Universitario",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Barcelona SC",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Deportivo Cuenca",
+   "away": "Vinotinto",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Libertad (Ecuador)",
+   "away": "Aucas",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Macará",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Manta F.C.",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Vinotinto",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "El Nacional",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Emelec",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Universidad Católica (Quito)",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-26",
+   "home": "Orense",
+   "away": "Delfín",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Vinotinto",
+   "away": "El Nacional",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Independiente del Valle",
+   "away": "Técnico Universitario",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Liga de Quito",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Mushuc Runa",
+   "away": "Manta F.C.",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Aucas",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Deportivo Cuenca",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Barcelona SC",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-02",
+   "home": "Delfín",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Libertad (Ecuador)",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Independiente del Valle",
+   "away": "Vinotinto",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Universidad Católica (Quito)",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Orense",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "El Nacional",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Técnico Universitario",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Emelec",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Manta F.C.",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Mushuc Runa",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Delfín",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Vinotinto",
+   "away": "Manta F.C.",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Aucas",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Deportivo Cuenca",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Emelec",
+   "away": "El Nacional",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Liga de Quito",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Macará",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Manta F.C.",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "El Nacional",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Barcelona SC",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Independiente del Valle",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Libertad (Ecuador)",
+   "away": "Vinotinto",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Orense",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Técnico Universitario",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Universidad Católica (Quito)",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Delfín",
+   "away": "El Nacional",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Emelec",
+   "away": "Deportivo Cuenca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Universidad Católica (Quito)",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Macará",
+   "away": "Aucas",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Libertad (Ecuador)",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Barcelona SC",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Orense",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Liga de Quito",
+   "away": "Barcelona SC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Mushuc Runa",
+   "away": "Vinotinto",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Delfín",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Manta F.C.",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Aucas",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Libertad (Ecuador)",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-21",
+   "home": "El Nacional",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Orense",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Mushuc Runa",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Barcelona SC",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Deportivo Cuenca",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Vinotinto",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "El Nacional",
+   "away": "Macará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Emelec",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Delfín",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Técnico Universitario",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Aucas",
+   "away": "El Nacional",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Vinotinto",
+   "away": "Manta F.C.",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Macará",
+   "away": "Emelec",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Universidad Católica (Quito)",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-04",
+   "home": "Libertad (Ecuador)",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-05",
+   "home": "Liga de Quito",
+   "away": "Orense",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Deportivo Cuenca",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Manta F.C.",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Independiente del Valle",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Liga de Quito",
+   "away": "Libertad (Ecuador)",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Técnico Universitario",
+   "away": "Vinotinto",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "El Nacional",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Orense",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-11",
+   "home": "Aucas",
+   "away": "Delfín",
+   "hg": 8,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Universidad Católica (Quito)",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Deportivo Cuenca",
+   "away": "El Nacional",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Manta F.C.",
+   "away": "Vinotinto",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Emelec",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Macará",
+   "away": "Delfín",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Barcelona SC",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Independiente del Valle",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Liga de Quito",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Técnico Universitario",
+   "away": "Manta F.C.",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Vinotinto",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Universidad Católica (Quito)",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Libertad (Ecuador)",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Aucas",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Macará",
+   "away": "El Nacional",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Delfín",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Independiente del Valle",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Orense",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "El Nacional",
+   "away": "Aucas",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Barcelona SC",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Emelec",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Independiente del Valle",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Delfín",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Macará",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Barcelona SC",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Libertad (Ecuador)",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Universidad Católica (Quito)",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-16",
+   "home": "Emelec",
+   "away": "El Nacional",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "El Nacional",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Aucas",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Deportivo Cuenca",
+   "away": "Emelec",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Liga de Quito",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-21",
+   "home": "Orense",
+   "away": "Libertad (Ecuador)",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Orense",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Aucas",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Barcelona SC",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Macará",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Delfín",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Independiente del Valle",
+   "away": "Guayaquil City FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Libertad (Ecuador)",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Técnico Universitario",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Leones",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Guayaquil City FC",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Emelec",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Liga de Quito",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Mushuc Runa",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Deportivo Cuenca",
+   "away": "Barcelona SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Manta F.C.",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Delfín",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Barcelona SC",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Independiente del Valle",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Libertad (Ecuador)",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Aucas",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Macará",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Universidad Católica (Quito)",
+   "away": "Leones",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Orense",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Técnico Universitario",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Deportivo Cuenca",
+   "away": "Leones",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Independiente del Valle",
+   "away": "Aucas",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Delfín",
+   "away": "Manta F.C.",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Liga de Quito",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Mushuc Runa",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Emelec",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Guayaquil City FC",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Universidad Católica (Quito)",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Leones",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Macará",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Manta F.C.",
+   "away": "Guayaquil City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Libertad (Ecuador)",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Aucas",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-19",
+   "home": "Orense",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Emelec",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Delfín",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Deportivo Cuenca",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Liga de Quito",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Técnico Universitario",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Barcelona SC",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Mushuc Runa",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-23",
+   "home": "Guayaquil City FC",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Aucas",
+   "away": "Orense",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Liga de Quito",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Independiente del Valle",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Universidad Católica (Quito)",
+   "away": "Guayaquil City FC",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Emelec",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Leones",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Manta F.C.",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Macará",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Libertad (Ecuador)",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-09",
+   "home": "Universidad Católica (Quito)",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Barcelona SC",
+   "away": "Leones",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Delfín",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Mushuc Runa",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Orense",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Técnico Universitario",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Deportivo Cuenca",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Guayaquil City FC",
+   "away": "Macará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Aucas",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Leones",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Emelec",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Universidad Católica (Quito)",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Orense",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Manta F.C.",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Independiente del Valle",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Macará",
+   "away": "Barcelona SC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Libertad (Ecuador)",
+   "away": "Guayaquil City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Técnico Universitario",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Leones",
+   "away": "Manta F.C.",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Delfín",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Deportivo Cuenca",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Barcelona SC",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Liga de Quito",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Universidad Católica (Quito)",
+   "away": "Macará",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Mushuc Runa",
+   "away": "Deportivo Cuenca",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Independiente del Valle",
+   "away": "Leones",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Emelec",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Macará",
+   "away": "Libertad (Ecuador)",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Guayaquil City FC",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Orense",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Manta F.C.",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-28",
+   "home": "Aucas",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Universidad Católica (Quito)",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Libertad (Ecuador)",
+   "away": "Aucas",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Deportivo Cuenca",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Liga de Quito",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Barcelona SC",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Macará",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Delfín",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Leones",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Orense",
+   "away": "Leones",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Técnico Universitario",
+   "away": "Delfín",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Guayaquil City FC",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Aucas",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Emelec",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Manta F.C.",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-12",
+   "home": "Mushuc Runa",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Liga de Quito",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Libertad (Ecuador)",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Macará",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-16",
+   "home": "Universidad Católica (Quito)",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Barcelona SC",
+   "away": "Aucas",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Leones",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Manta F.C.",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-19",
+   "home": "Guayaquil City FC",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Independiente del Valle",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Mushuc Runa",
+   "away": "Guayaquil City FC",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-23",
+   "home": "Orense",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Deportivo Cuenca",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Técnico Universitario",
+   "away": "Leones",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Emelec",
+   "away": "Macará",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-24",
+   "home": "Delfín",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-26",
+   "home": "Aucas",
+   "away": "Manta F.C.",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-30",
+   "home": "Manta F.C.",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Mushuc Runa",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Guayaquil City FC",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-31",
+   "home": "Emelec",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-06-01",
+   "home": "Leones",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-06-02",
+   "home": "Técnico Universitario",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-01",
+   "home": "Liga de Quito",
+   "away": "Orense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Independiente del Valle",
+   "away": "Manta F.C.",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-04",
+   "home": "Libertad (Ecuador)",
+   "away": "Leones",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Barcelona SC",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Macará",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-05",
+   "home": "Delfín",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-06",
+   "home": "Universidad Católica (Quito)",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-07",
+   "home": "Orense",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-08",
+   "home": "Aucas",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-10",
+   "home": "Leones",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Técnico Universitario",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Manta F.C.",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Mushuc Runa",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-11",
+   "home": "Guayaquil City FC",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Liga de Quito",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Deportivo Cuenca",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-12",
+   "home": "Emelec",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-14",
+   "home": "Macará",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Manta F.C.",
+   "away": "Delfín",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Libertad (Ecuador)",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Leones",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-15",
+   "home": "Universidad Católica (Quito)",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Barcelona SC",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-16",
+   "home": "Aucas",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-17",
+   "home": "Orense",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Delfín",
+   "away": "Macará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Deportivo Cuenca",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-18",
+   "home": "Liga de Quito",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Barcelona SC",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Técnico Universitario",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-19",
+   "home": "Guayaquil City FC",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Independiente del Valle",
+   "away": "Emelec",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-20",
+   "home": "Mushuc Runa",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-21",
+   "home": "Libertad (Ecuador)",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Universidad Católica (Quito)",
+   "away": "Barcelona SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Macará",
+   "away": "Deportivo Cuenca",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-22",
+   "home": "Independiente del Valle",
+   "away": "Técnico Universitario",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Manta F.C.",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Leones",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-23",
+   "home": "Orense",
+   "away": "Aucas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "Emelec",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Técnico Universitario",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Aucas",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Delfín",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Orense",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Barcelona SC",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Mushuc Runa",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-27",
+   "home": "Guayaquil City FC",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-28",
+   "home": "Deportivo Cuenca",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Libertad (Ecuador)",
+   "away": "Orense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Manta F.C.",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Universidad Católica (Quito)",
+   "away": "Técnico Universitario",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Emelec",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Independiente del Valle",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Macará",
+   "away": "Guayaquil City FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Leones",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-04",
+   "home": "Liga de Quito",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Liga de Quito",
+   "away": "Independiente del Valle",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Aucas",
+   "away": "Leones",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Barcelona SC",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Delfín",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Guayaquil City FC",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Técnico Universitario",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Libertad (Ecuador)",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-11",
+   "home": "Deportivo Cuenca",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Independiente del Valle",
+   "away": "Delfín",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Manta F.C.",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Guayaquil City FC",
+   "away": "Libertad (Ecuador)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Mushuc Runa",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Orense",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Emelec",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-17",
+   "home": "Aucas",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-18",
+   "home": "Macará",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Deportivo Cuenca",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Leones",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Universidad Católica (Quito)",
+   "away": "Manta F.C.",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Técnico Universitario",
+   "away": "Guayaquil City FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Barcelona SC",
+   "away": "Orense",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Delfín",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Liga de Quito",
+   "away": "Emelec",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-25",
+   "home": "Libertad (Ecuador)",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Mushuc Runa",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Técnico Universitario",
+   "away": "Deportivo Cuenca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Independiente del Valle",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Guayaquil City FC",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Manta F.C.",
+   "away": "Barcelona SC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Aucas",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Orense",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Emelec",
+   "away": "Leones",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Delfín",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Liga de Quito",
+   "away": "Mushuc Runa",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Macará",
+   "away": "Manta F.C.",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-02",
+   "home": "Deportivo Cuenca",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Barcelona SC",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Universidad Católica (Quito)",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Leones",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Libertad (Ecuador)",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Técnico Universitario",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Independiente del Valle",
+   "away": "Macará",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Delfín",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Aucas",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Deportivo Cuenca",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Emelec",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Mushuc Runa",
+   "away": "Leones",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-08",
+   "home": "Orense",
+   "away": "Guayaquil City FC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Manta F.C.",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Guayaquil City FC",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Liga de Quito",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Leones",
+   "away": "Técnico Universitario",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Macará",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Barcelona SC",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Libertad (Ecuador)",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-15",
+   "home": "Universidad Católica (Quito)",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Aucas",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Guayaquil City FC",
+   "away": "Leones",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Emelec",
+   "away": "Libertad (Ecuador)",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Técnico Universitario",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Deportivo Cuenca",
+   "away": "Mushuc Runa",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Liga de Quito",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-21",
+   "home": "Manta F.C.",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Libertad (Ecuador)",
+   "away": "Leones",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Delfín",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Independiente del Valle",
+   "away": "Aucas",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Manta F.C.",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Guayaquil City FC",
+   "away": "Emelec",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Universidad Católica (Quito)",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Orense",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Liga de Quito",
+   "away": "Barcelona SC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Deportivo Cuenca",
+   "away": "Técnico Universitario",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Libertad (Ecuador)",
+   "away": "Guayaquil City FC",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Macará",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Aucas",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Delfín",
+   "away": "Manta F.C.",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Leones",
+   "away": "Emelec",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Barcelona SC",
+   "away": "Universidad Católica (Quito)",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Mushuc Runa",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Independiente del Valle",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Manta F.C.",
+   "away": "Deportivo Cuenca",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Orense",
+   "away": "Delfín",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Liga de Quito",
+   "away": "Macará",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Leones",
+   "away": "Libertad (Ecuador)",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Emelec",
+   "away": "Guayaquil City FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Aucas",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Técnico Universitario",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Delfín",
+   "away": "Deportivo Cuenca",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Emelec",
+   "away": "Leones",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Macará",
+   "away": "Barcelona SC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Universidad Católica (Quito)",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Independiente del Valle",
+   "away": "Liga de Quito",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Guayaquil City FC",
+   "away": "Libertad (Ecuador)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Orense",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Mushuc Runa",
+   "away": "Manta F.C.",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Libertad (Ecuador)",
+   "away": "Emelec",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Leones",
+   "away": "Guayaquil City FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Macará",
+   "away": "Universidad Católica (Quito)",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Deportivo Cuenca",
+   "away": "Orense",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Aucas",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Barcelona SC",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Mushuc Runa",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-09",
+   "home": "Técnico Universitario",
+   "away": "Manta F.C.",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Independiente del Valle",
+   "away": "Macará",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Técnico Universitario",
+   "away": "Deportivo Cuenca",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Universidad Católica (Quito)",
+   "away": "Barcelona SC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Manta F.C.",
+   "away": "Delfín",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Orense",
+   "away": "Mushuc Runa",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Liga de Quito",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-26",
+   "home": "Barcelona SC",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Delfín",
+   "away": "Orense",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Deportivo Cuenca",
+   "away": "Manta F.C.",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Universidad Católica (Quito)",
+   "away": "Independiente del Valle",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Macará",
+   "away": "Liga de Quito",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Barcelona SC",
+   "away": "Aucas",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Manta F.C.",
+   "away": "Mushuc Runa",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Aucas",
+   "away": "Universidad Católica (Quito)",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Liga de Quito",
+   "away": "Independiente del Valle",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Deportivo Cuenca",
+   "away": "Delfín",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Técnico Universitario",
+   "away": "Orense",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Barcelona SC",
+   "away": "Macará",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Mushuc Runa",
+   "away": "Deportivo Cuenca",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Delfín",
+   "away": "Técnico Universitario",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Orense",
+   "away": "Manta F.C.",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Macará",
+   "away": "Aucas",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Universidad Católica (Quito)",
+   "away": "Liga de Quito",
+   "hg": 1,
+   "ag": 2
+  }
+ ]
+}

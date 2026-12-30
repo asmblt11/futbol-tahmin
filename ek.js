@@ -1,29 +1,28 @@
-// Ek bölümler: hakem / kart / korner, tahmin ekranındaki piyasa oranı, kupon. (Günün Maçları: kartlar.js)
+// Ek bölümler: hakem / kart / korner, kupon. (Günün Maçları: kartlar.js)
 // index.html'deki ana betiğin (teamNames, esc, pct, toast) ardından yüklenir.
 (function () {
 const IST = window.ISTATISTIK || { ligler: {}, atama: [] };
-const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const LIG_AD = { 'super-lig':'Süper Lig', 'premier-league':'Premier League', 'la-liga':'La Liga', 'serie-a':'Serie A', 'bundesliga':'Bundesliga',
   'eredivisie':'Eredivisie', 'champions-league':'Şampiyonlar Ligi', 'portekiz-premier':'Portekiz', 'ingiltere-championship':'Championship',
   'tff-1-lig':'TFF 1. Lig', 'ingiltere-league-one':'League One', 'ispanya-segunda':'La Liga 2', 'belcika-pro-lig':'Belçika Pro Lig',
   'ingiltere-national':'National League', 'ingiltere-national-north':'National League North', 'ingiltere-national-south':'National League South', 'ingiltere-isthmian':'Isthmian Premier',
   'italya-serie-b':'Serie B', 'italya-serie-c-a':'Serie C Grup A', 'italya-serie-c-b':'Serie C Grup B', 'italya-serie-c-c':'Serie C Grup C' };
-const ESPN_KOD = { 'super-lig':'tur.1', 'premier-league':'eng.1', 'la-liga':'esp.1', 'serie-a':'ita.1', 'bundesliga':'ger.1', 'eredivisie':'ned.1',
-  'champions-league':'uefa.champions', 'portekiz-premier':'por.1', 'ingiltere-championship':'eng.2', 'tff-1-lig':'tur.2', 'ingiltere-league-one':'eng.3', 'ispanya-segunda':'esp.2', 'belcika-pro-lig':'bel.1', 'ingiltere-national':'eng.5', 'italya-serie-b':'ita.2' };
+for (const l of window.EK_LIGLER || []) LIG_AD[l.id] = l.ad;
 const el = id => document.getElementById(id);
 const ort = (a) => a.length ? a.reduce((p, c) => p + c, 0) / a.length : null;
 const f1 = x => x == null ? '–' : x.toFixed(1);
 const f2 = x => x == null ? '–' : x.toFixed(2);
 
 // ---------- istatistik ----------
-// maç dizisi: [tarih, ev, dep, korner ev, korner dep, sarı ev, sarı dep, kırmızı ev, kırmızı dep, hakem]
+// maç dizisi: [tarih, ev, dep, korner ev, korner dep, sarı ev, sarı dep, kırmızı ev, kırmızı dep, hakem, şut ev, şut dep, isabetli ev, isabetli dep]
 function takimIst(t) {
   const rows = [];
   for (const [lig, L] of Object.entries(IST.ligler)) for (const m of L.maclar) {
-    if (m[1] === t) rows.push({ lig, ev: true, k: m[3], kr: m[4], s: m[5], r: m[7] });
-    else if (m[2] === t) rows.push({ lig, ev: false, k: m[4], kr: m[3], s: m[6], r: m[8] });
+    if (m[1] === t) rows.push({ lig, ev: true, k: m[3], kr: m[4], s: m[5], r: m[7], su: m[10], sur: m[11], is: m[12], isr: m[13] });
+    else if (m[2] === t) rows.push({ lig, ev: false, k: m[4], kr: m[3], s: m[6], r: m[8], su: m[11], sur: m[10], is: m[13], isr: m[12] });
   }
-  const oz = rs => ({ n: rs.length, k: ort(rs.map(x => x.k)), kr: ort(rs.map(x => x.kr)), s: ort(rs.map(x => x.s)), r: ort(rs.map(x => x.r)) });
+  const var_ = (rs, k) => ort(rs.map(x => x[k]).filter(x => x != null));
+  const oz = rs => ({ n: rs.length, su: var_(rs, 'su'), sur: var_(rs, 'sur'), is: var_(rs, 'is'), isr: var_(rs, 'isr'), k: ort(rs.map(x => x.k)), kr: ort(rs.map(x => x.kr)), s: ort(rs.map(x => x.s)), r: ort(rs.map(x => x.r)) });
   const ligSay = {}; rows.forEach(x => { if (x.lig !== 'champions-league') ligSay[x.lig] = (ligSay[x.lig] || 0) + 1; });
   return { lig: Object.keys(ligSay).sort((a, b) => ligSay[b] - ligSay[a])[0] || rows[0]?.lig, tum: oz(rows), ev: oz(rows.filter(x => x.ev)), dep: oz(rows.filter(x => !x.ev)) };
 }
@@ -38,6 +37,21 @@ function ligKart(lig) {
   return { s: ort(rs.map(x => x[5] + x[6])), r: ort(rs.map(x => x[7] + x[8])), k: ort(rs.map(x => x[3] + x[4])) };
 }
 const pUst = (l, cizgi) => { let p = 0, t = Math.exp(-l); for (let k = 0; k <= cizgi; k++) { p += t; t *= l / (k + 1); } return 1 - p; };
+// şut beklentisi: takımın attığı ile rakibin yediğinin ortalaması (korner ile aynı yöntem)
+function sutBolumu(home, away, H, A) {
+  if (H.tum.su == null && A.tum.su == null) return '';
+  const bek = (kendi, rakip) => kendi != null && rakip != null ? (kendi + rakip) / 2 : kendi ?? rakip;
+  const sh = bek(H.ev.su ?? H.tum.su, A.dep.sur ?? A.tum.sur), sa = bek(A.dep.su ?? A.tum.su, H.ev.sur ?? H.tum.sur);
+  const ih = bek(H.ev.is ?? H.tum.is, A.dep.isr ?? A.tum.isr), ia = bek(A.dep.is ?? A.tum.is, H.ev.isr ?? H.tum.isr);
+  const satir = (t, X) => `<tr><td><b>${esc(t)}</b></td><td>${f1(X.tum.su)} <span class="mut">/ ${f1(X.tum.sur)}</span></td><td>${f1(X.tum.is)} <span class="mut">/ ${f1(X.tum.isr)}</span></td><td>${X.tum.su ? pct(X.tum.is / X.tum.su) : '–'}</td></tr>`;
+  return `<div class="kaydir"><table><thead><tr><th>Takım</th><th>Şut atan / yediren</th><th>İsabetli atan / yediren</th><th>İsabet %</th></tr></thead><tbody>${satir(home, H)}${satir(away, A)}</tbody></table></div>
+    <div class="mut" style="margin:4px 0 8px">Maç başına ortalama (bu sezon).</div>
+    ${sh != null && sa != null && ih != null && ia != null ? `<div class="grid2">
+      <div class="tile"><b>${f1(sh)} – ${f1(sa)}</b><span>Beklenen şut (ev – dep)</span></div>
+      <div class="tile"><b>${f1(ih)} – ${f1(ia)}</b><span>Beklenen isabetli şut (ev – dep)</span></div>
+      <div class="tile"><b>${f1(sh + sa)} / ${f1(ih + ia)}</b><span>Maçta toplam şut / isabetli</span></div>
+    </div>` : ''}`;
+}
 function kornerBek(H, A) {
   const bek = (kendi, rakip) => kendi != null && rakip != null ? (kendi + rakip) / 2 : kendi ?? rakip;
   const kh = bek(H.ev.k ?? H.tum.k, A.dep.kr ?? A.tum.kr), ka = bek(A.dep.k ?? A.tum.k, H.ev.kr ?? H.tum.kr);
@@ -46,7 +60,7 @@ function kornerBek(H, A) {
 
 function istBolumu(home, away) {
   const H = takimIst(home), A = takimIst(away);
-  if (!H.tum.n && !A.tum.n) return `<h2 style="margin-top:20px">Korner, kart ve hakem</h2><div class="mut">Bu takımlar için korner / kart verisi yok (TFF 1. Lig'de kaynak yok).</div>`;
+  if (!H.tum.n && !A.tum.n) return `<h2 style="margin-top:20px">Şut, korner, kart ve hakem</h2><div class="mut">Bu takımlar için şut / korner / kart verisi yok (bu ligde kaynak yok).</div>`;
   const satir = (t, X) => `<tr><td><b>${esc(t)}</b></td><td>${X.tum.n}</td><td>${f1(X.tum.k)} <span class="mut">/ ${f1(X.tum.kr)}</span></td><td>${f1(X.ev.k)}</td><td>${f1(X.dep.k)}</td><td>${f2(X.tum.s)}</td><td>${f2(X.tum.r)}</td></tr>`;
   const { kh, ka, top } = kornerBek(H, A);
   const lig = H.lig || A.lig, liste = hakemler(lig);
@@ -56,7 +70,8 @@ function istBolumu(home, away) {
     : `<div class="row" style="margin-bottom:8px"><label>Maçın hakemi${atanan ? ' (atanan)' : ' (açıklanınca seç)'}
         <select id="hakemSec" data-lig="${lig}"><option value="">Hakem seç…</option>${liste.map(h => `<option${h.ad === atanan ? ' selected' : ''}>${esc(h.ad)}</option>`).join('')}</select></label></div>
        <div id="hakemBilgi"></div>`;
-  return `<h2 style="margin-top:20px">Korner, kart ve hakem</h2>
+  return `<h2 style="margin-top:20px">Şut, korner, kart ve hakem</h2>
+    ${sutBolumu(home, away, H, A)}
     <div class="kaydir"><table><thead><tr><th>Takım</th><th>Maç</th><th>Korner kullanan / yediren</th><th>Evde</th><th>Dep.</th><th>Sarı</th><th>Kırmızı</th></tr></thead>
       <tbody>${satir(home, H)}${satir(away, A)}</tbody></table></div>
     <div class="mut" style="margin:4px 0 8px">Tüm sayılar maç başına ortalama (bu sezon).</div>
@@ -83,91 +98,25 @@ function hakemTablosu() {
   el('hBody').innerHTML = liste.map(h => `<tr><td>${esc(h.ad)}</td><td>${h.n}</td><td style="${h.s > L.s ? 'color:var(--acc2)' : ''}">${f2(h.s)}</td><td style="${h.r > L.r ? 'color:var(--bad)' : ''}">${f2(h.r)}</td></tr>`).join('');
 }
 
-// ---------- maçlar ve güncel oranlar (ESPN / DraftKings) ----------
-const ondalik = s => { if (s == null) return null; const t = String(s).toUpperCase(); if (t === 'EVEN') return 2; const n = Number(t);
-  return !Number.isFinite(n) || !n ? null : n > 0 ? 1 + n / 100 : 1 + 100 / -n; };
-const AT = new Set(['fc','cf','afc','sc','ac','sk','as','fk','cd','ud','sv','club','de','the','jk']);
-const parcalar = s => s.toLowerCase().replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(x => x.length > 1 && !AT.has(x));
-function siteAdi(lig, espnAd) {
-  const harita = IST.ligler[lig]?.takim?.[espnAd]; if (harita) return harita;
-  const A = parcalar(espnAd); let iyi = espnAd, puan = 0;
-  for (const t of teamNames()) { const B = parcalar(t); const p = A.filter(x => B.some(y => x === y || (x.length > 2 && y.length > 2 && (x.startsWith(y) || y.startsWith(x))))).length; if (p > puan) { puan = p; iyi = t; } }
-  return iyi;
-}
-function macOku(lig, e) {
-  const c = e.competitions[0], ev = c.competitors.find(x => x.homeAway === 'home'), dep = c.competitors.find(x => x.homeAway === 'away');
-  const o = c.odds?.[0], ml = o?.moneyline, t = o?.total;
-  const sec = (k) => ({ son: ondalik(k?.close?.odds) });
-  const gol = (k) => ({ ...sec(k), cizgi: (k?.close?.line || '').replace(/^[ou]/, '') });
-  const t0 = new Date(e.date), durum = e.status.type.state;
-  // kayıtlı bültende saati geçmiş maç hâlâ "başlamadı" görünür
-  return { lig, t: t0, durum: durum === 'pre' && t0 < Date.now() ? 'gec' : durum, skor: `${ev.score}-${dep.score}`,
-    h: siteAdi(lig, ev.team.displayName), a: siteAdi(lig, dep.team.displayName),
-    ms: ml ? [sec(ml.home), sec(ml.draw), sec(ml.away)] : null,
-    au: t ? [gol(t.over), gol(t.under)] : null };
-}
-const onbellek = new Map(); // "lig|gün" -> {zaman, maçlar}
-async function gunMaclari(lig, gun, taze) {
-  const k = lig + '|' + gun, c = onbellek.get(k);
-  if (c && !taze && Date.now() - c.zaman < 240000) return c.maclar;
-  const j = await fetch(`${ESPN}/${ESPN_KOD[lig]}/scoreboard?dates=${gun.replaceAll('-', '')}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  const maclar = (j.events || []).map(e => macOku(lig, e));
-  onbellek.set(k, { zaman: Date.now(), maclar });
-  return maclar;
-}
-const ISIM_MS = ['1', 'X', '2'];
-function oranKutu(m, pazar, secim, x) {
-  if (!x || !x.son) return `<div class="pv"><b>-</b><span>${secim}</span></div>`;
-  const sec = m.durum === 'pre' ? ` data-mac="${esc(m.h + ' – ' + m.a)}" data-pazar="${pazar}" data-secim="${secim}" data-oran="${x.son.toFixed(2)}" data-kaynak="piyasa"` : '';
-  return `<div class="pv"${sec}><span>${secim}</span><b>${x.son.toFixed(2)}</b></div>`;
-}
-function oranSatiri(m) {
-  return `<div class="oranlar">${[0,1,2].map(i => oranKutu(m, 'Maç Sonucu', 'MS ' + ISIM_MS[i], m.ms?.[i])).join('')}
-    ${[0,1].map(i => { const x = m.au?.[i]; const ad = (i ? 'Alt ' : 'Üst ') + (x?.cizgi || '2.5'); return oranKutu(m, 'Alt/Üst', ad, x); }).join('')}</div>`;
-}
-const yerelGun = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
-const saat = t => t.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
-
-// Tahmin ekranında: bu eşleşmenin önümüzdeki 10 gündeki maçı ve oranları
-async function macOrani(home, away, r) {
-  const kutu = el('ekOran'); if (!kutu) return;
-  const lig = takimIst(home).lig || takimIst(away).lig;
-  if (!lig || !ESPN_KOD[lig]) return; // ESPN'de olmayan lig: oran yok
-  kutu.innerHTML = '<div class="mut">Piyasa oranı aranıyor…</div>';
-  const gunler = Array.from({ length: 11 }, (_, i) => yerelGun(new Date(Date.now() + i * 864e5)));
-  const ligler = [...new Set([lig, 'champions-league'])];
-  const sonuc = await Promise.allSettled(ligler.flatMap(l => gunler.map(g => gunMaclari(l, g))));
-  if (el('ekOran') !== kutu) return;
-  if (sonuc.every(s => s.status === 'rejected')) throw new Error('oran kaynağı');
-  const m = sonuc.flatMap(s => s.value || []).find(x => x.h === home && x.a === away && x.durum === 'pre');
-  if (!m || !m.ms) { kutu.innerHTML = `<div class="mut">Önümüzdeki 10 günde bu eşleşme için açılmış piyasa oranı bulunamadı.</div>`; return; }
-  const p = [r.p1, r.pX, r.p2];
-  const deger = m.ms.map((x, i) => x.son && x.son > 1 / p[i] ? 'MS ' + ISIM_MS[i] : null).filter(Boolean);
-  kutu.innerHTML = `<div class="tile" style="margin-bottom:12px"><span>Piyasa oranı · ${m.t.toLocaleDateString('tr-TR')} ${saat(m.t)} (DraftKings; iddaa/Nesine oranı değildir)</span>
-    ${oranSatiri(m)}
-    <span>Modelin adil oranı 1 · X · 2: ${p.map(v => (1 / v).toFixed(2)).join(' · ')}${deger.length ? ` — piyasa adil orandan yüksek: <b style="display:inline;font-size:12px;color:var(--acc)">${deger.join(', ')}</b>` : ''}</span></div>`;
-  kuponIsaretle();
-}
-
 // ---------- kupon ----------
 const KKEY = 'futbol-kupon-v1';
 let kupon = []; try { kupon = JSON.parse(localStorage.getItem(KKEY)) || []; } catch {}
-const ayni = (a, b) => a.mac === b.mac && a.pazar === b.pazar && a.secim === b.secim && a.kaynak === b.kaynak;
+const ayni = (a, b) => a.mac === b.mac && a.pazar === b.pazar && a.secim === b.secim;
 function kuponCiz() {
   localStorage.setItem(KKEY, JSON.stringify(kupon));
   el('kAdet').textContent = kupon.length;
-  const toplam = kupon.reduce((p, x) => p * x.oran, 1);
+  const olasiliklar = kupon.map(x => x.p).filter(Boolean);
   el('kListe').innerHTML = kupon.length ? kupon.map((x, i) => `<div class="ksatir"><button data-sil="${i}" title="Çıkar">✕</button>
-      <b>${esc(x.mac)}</b><span>${esc(x.pazar)} · <u>${esc(x.secim)}</u></span><span class="koran">${x.oran.toFixed(2)} <i>${x.kaynak === 'piyasa' ? 'piyasa' : 'model'}</i></span></div>`).join('')
-    : '<div class="mut">Bir oran kutusuna tıkla, kupona eklensin.</div>';
-  el('kToplam').innerHTML = kupon.length ? `Toplam oran <b>${toplam.toFixed(2)}</b>` : '';
+      <b>${esc(x.mac)}</b><span>${esc(x.pazar)} · <u>${esc(x.secim)}</u></span>${x.p ? `<span class="koran">${pct(x.p)}</span>` : ''}</div>`).join('')
+    : '<div class="mut">Tahmin ekranında bir yüzde kutusuna tıkla, kupona eklensin.</div>';
+  el('kToplam').innerHTML = olasiliklar.length && olasiliklar.length === kupon.length ? `Hepsinin birden tutma olasılığı <b>${pct(olasiliklar.reduce((p, x) => p * x, 1))}</b>` : '';
   kuponIsaretle();
 }
 function kuponIsaretle() {
-  document.querySelectorAll('.pv[data-oran]').forEach(k => k.classList.toggle('secili', kupon.some(x => ayni(x, k.dataset))));
+  document.querySelectorAll('.pv[data-p]').forEach(k => k.classList.toggle('secili', kupon.some(x => ayni(x, k.dataset))));
 }
 function kuponaEkle(d) {
-  const yeni = { mac: d.mac, pazar: d.pazar, secim: d.secim, oran: Number(d.oran), kaynak: d.kaynak };
+  const yeni = { mac: d.mac, pazar: d.pazar, secim: d.secim, p: Number(d.p) };
   if (kupon.some(x => ayni(x, yeni))) kupon = kupon.filter(x => !ayni(x, yeni));
   else { kupon = kupon.filter(x => x.mac !== yeni.mac); kupon.push(yeni); toast('Kupona eklendi'); }
   kuponCiz();
@@ -175,7 +124,7 @@ function kuponaEkle(d) {
 
 // ---------- bağlantılar ----------
 document.addEventListener('click', (e) => {
-  const kutu = e.target.closest('.pv[data-oran]');
+  const kutu = e.target.closest('.pv[data-p]');
   if (kutu) return kuponaEkle(kutu.dataset);
   const sil = e.target.closest('[data-sil]');
   if (sil) { kupon.splice(+sil.dataset.sil, 1); return kuponCiz(); }
@@ -195,7 +144,7 @@ el('hLig').onchange = hakemTablosu;
 document.querySelector('#tabs [data-t=hakem]').addEventListener('click', hakemTablosu);
 kuponCiz();
 
-// kartlar.js için: kuponu toplu ekle, seçili oranları işaretle
+// kartlar.js için: kuponu toplu ekle, seçili kutuları işaretle
 window.ekIsaretle = kuponIsaretle;
 window.ekKuponEkle = (liste) => {
   if (!liste.length) return toast('Kupondaki maçlar başladı');
@@ -203,9 +152,8 @@ window.ekKuponEkle = (liste) => {
   kuponCiz(); el('kupon').classList.add('acik');
 };
 
-window.ekTahmin = (home, away, r) => {
+window.ekTahmin = (home, away) => {
   el('ekIst').innerHTML = istBolumu(home, away); hakemGoster();
-  macOrani(home, away, r).catch(() => { const k = el('ekOran'); if (k) k.innerHTML = '<div class="mut">Piyasa oranı alınamadı.</div>'; });
   kuponIsaretle();
 };
 })();

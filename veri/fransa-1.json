@@ -1,0 +1,3023 @@
+{
+ "lig": "Fransa Ligue 1",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-15",
+   "home": "Stade Rennais",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Lens",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "AS Monaco",
+   "away": "Le Havre AC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Nice",
+   "away": "Toulouse",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Brest",
+   "away": "Lille",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "AJ Auxerre",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Angers",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Metz",
+   "away": "Strasbourg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Nantes",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Paris Saint-Germain",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Marseille",
+   "away": "Paris FC",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Nice",
+   "away": "AJ Auxerre",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Lyon",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Lorient",
+   "away": "Stade Rennais",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Le Havre AC",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Strasbourg",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Toulouse",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Lille",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Lens",
+   "away": "Brest",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Lorient",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 7
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Nantes",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "hg": 3,
+   "ag": 6
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Angers",
+   "away": "Stade Rennais",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "AS Monaco",
+   "away": "Strasbourg",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Le Havre AC",
+   "away": "Nice",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Paris FC",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Lyon",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Marseille",
+   "away": "Lorient",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Nice",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "AJ Auxerre",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Lille",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Brest",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Metz",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Paris Saint-Germain",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Strasbourg",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Stade Rennais",
+   "away": "Lyon",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Lyon",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Nantes",
+   "away": "Stade Rennais",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Brest",
+   "away": "Nice",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Lens",
+   "away": "Lille",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Paris FC",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "AS Monaco",
+   "away": "Metz",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Le Havre AC",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Marseille",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Strasbourg",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Lorient",
+   "away": "AS Monaco",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Toulouse",
+   "away": "Nantes",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Paris Saint-Germain",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Nice",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Angers",
+   "away": "Brest",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Lille",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Metz",
+   "away": "Le Havre AC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Stade Rennais",
+   "away": "Lens",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Paris FC",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Metz",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Brest",
+   "away": "Nantes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "AJ Auxerre",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Lyon",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "AS Monaco",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Le Havre AC",
+   "away": "Stade Rennais",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Strasbourg",
+   "away": "Angers",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Lille",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Paris Saint-Germain",
+   "away": "Strasbourg",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Nice",
+   "away": "Lyon",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Angers",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Marseille",
+   "away": "Le Havre AC",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Lens",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Lorient",
+   "away": "Brest",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Stade Rennais",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Toulouse",
+   "away": "Metz",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Nantes",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Paris FC",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Brest",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "AS Monaco",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Lens",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Lille",
+   "away": "Metz",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "AJ Auxerre",
+   "away": "Le Havre AC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Angers",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Stade Rennais",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Lyon",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Le Havre AC",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Lorient",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Metz",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Nice",
+   "away": "Lille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Marseille",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Nantes",
+   "away": "AS Monaco",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Paris FC",
+   "away": "Lyon",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Strasbourg",
+   "away": "AJ Auxerre",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-29",
+   "home": "Toulouse",
+   "away": "Stade Rennais",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Paris Saint-Germain",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "AS Monaco",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "AJ Auxerre",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Stade Rennais",
+   "away": "Strasbourg",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Lens",
+   "away": "Lorient",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Lille",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Nantes",
+   "away": "Metz",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Toulouse",
+   "away": "Le Havre AC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Brest",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Paris FC",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Marseille",
+   "away": "Brest",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Le Havre AC",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "AS Monaco",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Lorient",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Angers",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Metz",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Strasbourg",
+   "away": "Lille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Lyon",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Nice",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Lens",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Stade Rennais",
+   "away": "AS Monaco",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Paris Saint-Germain",
+   "away": "Le Havre AC",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "AJ Auxerre",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Brest",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Nantes",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Toulouse",
+   "away": "Angers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Lille",
+   "away": "Paris FC",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-28",
+   "home": "Metz",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "AS Monaco",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Paris FC",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Marseille",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Strasbourg",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Angers",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Le Havre AC",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Lorient",
+   "away": "Nice",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Lyon",
+   "away": "Nantes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Brest",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Lille",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Nantes",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Toulouse",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Paris Saint-Germain",
+   "away": "Stade Rennais",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Nice",
+   "away": "Angers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "AJ Auxerre",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Le Havre AC",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Lorient",
+   "away": "Lyon",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Angers",
+   "away": "Nantes",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Stade Rennais",
+   "away": "Brest",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Metz",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Paris FC",
+   "away": "Toulouse",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Lyon",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "AJ Auxerre",
+   "away": "Lille",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Lens",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-14",
+   "home": "Marseille",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-02",
+   "home": "Toulouse",
+   "away": "Lens",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "AS Monaco",
+   "away": "Lyon",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Nice",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Lille",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Marseille",
+   "away": "Nantes",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Brest",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Le Havre AC",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Lorient",
+   "away": "Metz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "AS Monaco",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Paris Saint-Germain",
+   "away": "Lille",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Lens",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Toulouse",
+   "away": "Nice",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Angers",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Strasbourg",
+   "away": "Metz",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Nantes",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Stade Rennais",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-18",
+   "home": "Lyon",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "AJ Auxerre",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Stade Rennais",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Le Havre AC",
+   "away": "AS Monaco",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Marseille",
+   "away": "Lens",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Nantes",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Brest",
+   "away": "Toulouse",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Metz",
+   "away": "Lyon",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Paris FC",
+   "away": "Angers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-25",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Lens",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Paris FC",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Lorient",
+   "away": "Nantes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "AS Monaco",
+   "away": "Stade Rennais",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Lyon",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Angers",
+   "away": "Metz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Nice",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Toulouse",
+   "away": "AJ Auxerre",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-01",
+   "home": "Strasbourg",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Metz",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Lens",
+   "away": "Stade Rennais",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Brest",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Nantes",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Nice",
+   "away": "AS Monaco",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "AJ Auxerre",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Angers",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Le Havre AC",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-08",
+   "home": "Paris Saint-Germain",
+   "away": "Marseille",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Stade Rennais",
+   "away": "Paris Saint-Germain",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "AS Monaco",
+   "away": "Nantes",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Marseille",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Lille",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Paris FC",
+   "away": "Lens",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Le Havre AC",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Lorient",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Metz",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-15",
+   "home": "Lyon",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Brest",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Lens",
+   "away": "AS Monaco",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Toulouse",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Paris Saint-Germain",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "AJ Auxerre",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Angers",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Nantes",
+   "away": "Le Havre AC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Nice",
+   "away": "Lorient",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-22",
+   "home": "Strasbourg",
+   "away": "Lyon",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Strasbourg",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Stade Rennais",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "AS Monaco",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Le Havre AC",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Paris FC",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Lille",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Lorient",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Metz",
+   "away": "Brest",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Marseille",
+   "away": "Lyon",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Paris Saint-Germain",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Nantes",
+   "away": "Angers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "AJ Auxerre",
+   "away": "Strasbourg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Toulouse",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Lens",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Brest",
+   "away": "Le Havre AC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Lille",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Nice",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Lyon",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Marseille",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Lorient",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Angers",
+   "away": "Nice",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "AS Monaco",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Strasbourg",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Le Havre AC",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Metz",
+   "away": "Toulouse",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Stade Rennais",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Lens",
+   "away": "Angers",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Toulouse",
+   "away": "Lorient",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "AJ Auxerre",
+   "away": "Brest",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Nice",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Lyon",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Marseille",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Paris FC",
+   "away": "Le Havre AC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Stade Rennais",
+   "away": "Metz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Nantes",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Paris Saint-Germain",
+   "away": "Toulouse",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Strasbourg",
+   "away": "Nice",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Brest",
+   "away": "Stade Rennais",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Lille",
+   "away": "Lens",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Angers",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Le Havre AC",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Lorient",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Metz",
+   "away": "Nantes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-05",
+   "home": "AS Monaco",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Paris FC",
+   "away": "AS Monaco",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Marseille",
+   "away": "Metz",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "AJ Auxerre",
+   "away": "Nantes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Stade Rennais",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Nice",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Toulouse",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Lyon",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Lens",
+   "away": "Toulouse",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Lorient",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Angers",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Lille",
+   "away": "Nice",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-19",
+   "home": "AS Monaco",
+   "away": "AJ Auxerre",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Metz",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Nantes",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Strasbourg",
+   "away": "Stade Rennais",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Paris Saint-Germain",
+   "away": "Lyon",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Paris Saint-Germain",
+   "away": "Nantes",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Brest",
+   "away": "Lens",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Lyon",
+   "away": "AJ Auxerre",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Angers",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Toulouse",
+   "away": "AS Monaco",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Lorient",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Le Havre AC",
+   "away": "Metz",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Paris FC",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Stade Rennais",
+   "away": "Nantes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Marseille",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Nantes",
+   "away": "Marseille",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Paris Saint-Germain",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Metz",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Nice",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Lille",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "AJ Auxerre",
+   "away": "Angers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Paris FC",
+   "away": "Brest",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Strasbourg",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Lyon",
+   "away": "Stade Rennais",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-08",
+   "home": "Lens",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "AJ Auxerre",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Angers",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "AS Monaco",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Le Havre AC",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Metz",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Paris Saint-Germain",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Stade Rennais",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Toulouse",
+   "away": "Lyon",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Brest",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-13",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Brest",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Lille",
+   "away": "AJ Auxerre",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Lorient",
+   "away": "Le Havre AC",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Lyon",
+   "away": "Lens",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Marseille",
+   "away": "Stade Rennais",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Nice",
+   "away": "Metz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Paris FC",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Strasbourg",
+   "away": "AS Monaco",
+   "hg": 5,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Marseille",
+   "away": "Strasbourg",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Lens",
+   "away": "AJ Auxerre",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Le Mans",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Nice",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Toulouse",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Troyes",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Angers",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Le Havre AC",
+   "away": "AS Monaco",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Stade Rennais",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Lille",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Strasbourg",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "AJ Auxerre",
+   "away": "Angers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Brest",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Lorient",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Lyon",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Paris FC",
+   "away": "Nice",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Stade Rennais",
+   "away": "Le Mans",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-30",
+   "home": "AS Monaco",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-03",
+   "home": "Toulouse",
+   "away": "Lille",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Lyon",
+   "away": "AJ Auxerre",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Paris Saint-Germain",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Lens",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Le Havre AC",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Nice",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Troyes",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Angers",
+   "away": "Stade Rennais",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Marseille",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Stade Rennais",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Strasbourg",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "AJ Auxerre",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Le Havre AC",
+   "away": "Angers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Lorient",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Paris FC",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Lille",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Le Mans",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Brest",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "AS Monaco",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Paris FC",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Angers",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Le Mans",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Lyon",
+   "away": "Stade Rennais",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Toulouse",
+   "away": "Le Havre AC",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-20",
+   "home": "AJ Auxerre",
+   "away": "Brest",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Nice",
+   "away": "Lille",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-20",
+   "home": "Marseille",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Lens",
+   "away": "Lyon",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Lille",
+   "away": "Le Havre AC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "AS Monaco",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Brest",
+   "away": "Angers",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Lorient",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Paris Saint-Germain",
+   "away": "Le Mans",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Nice",
+   "away": "Strasbourg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Stade Rennais",
+   "away": "AJ Auxerre",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Troyes",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Le Mans",
+   "away": "Toulouse",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Strasbourg",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Lille",
+   "away": "Brest",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Troyes",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Angers",
+   "away": "Marseille",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Le Havre AC",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Lorient",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Paris FC",
+   "away": "Stade Rennais",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Lyon",
+   "away": "Nice",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Brest",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Lens",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "AS Monaco",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "AJ Auxerre",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Angers",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Marseille",
+   "away": "Le Havre AC",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Stade Rennais",
+   "away": "Strasbourg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Toulouse",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Paris Saint-Germain",
+   "away": "Lyon",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Le Havre AC",
+   "away": "Paris Saint-Germain",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Nice",
+   "away": "Stade Rennais",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Lille",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Troyes",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Strasbourg",
+   "away": "AJ Auxerre",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lyon",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Paris FC",
+   "away": "AS Monaco",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Marseille",
+   "away": "Toulouse",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Lorient",
+   "away": "Brest",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Toulouse",
+   "away": "Strasbourg",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "AJ Auxerre",
+   "away": "Paris FC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Paris Saint-Germain",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Stade Rennais",
+   "away": "Lille",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Angers",
+   "away": "Nice",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Brest",
+   "away": "Lyon",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Le Havre AC",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Le Mans",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Lens",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Troyes",
+   "away": "Le Havre AC",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Nice",
+   "away": "Paris Saint-Germain",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "AS Monaco",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Lens",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Lille",
+   "away": "Lyon",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Strasbourg",
+   "away": "Brest",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Paris FC",
+   "away": "Angers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Lorient",
+   "away": "Stade Rennais",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Marseille",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-27",
+   "home": "Brest",
+   "away": "Paris FC",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Angers",
+   "away": "Lens",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Le Havre AC",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Le Mans",
+   "away": "Lille",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Nice",
+   "away": "Troyes",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Paris Saint-Germain",
+   "away": "Lorient",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "AJ Auxerre",
+   "away": "Marseille",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Toulouse",
+   "away": "Stade Rennais",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Lyon",
+   "away": "AS Monaco",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Lille",
+   "away": "AJ Auxerre",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "AS Monaco",
+   "away": "Angers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Lens",
+   "away": "Le Havre AC",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Troyes",
+   "away": "Lyon",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Stade Rennais",
+   "away": "Brest",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Marseille",
+   "away": "Nice",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-11",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Paris Saint-Germain",
+   "away": "Paris FC",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Angers",
+   "away": "Strasbourg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Brest",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Le Havre AC",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Nice",
+   "away": "Lens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lorient",
+   "away": "Lille",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Stade Rennais",
+   "away": "AS Monaco",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Lyon",
+   "away": "Marseille",
+   "hg": 1,
+   "ag": 2
+  }
+ ]
+}

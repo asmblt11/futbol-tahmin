@@ -1,0 +1,3093 @@
+{
+ "lig": "Fransa Ligue 2",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-09",
+   "home": "Guingamp",
+   "away": "Le Mans",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Dunkerque",
+   "away": "Clermont Foot",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Montpellier",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Pau",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Rodez Aveyron",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Stade Laval",
+   "away": "Saint-Étienne",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Troyes",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-11",
+   "home": "SC Amiens",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-15",
+   "home": "AS Nancy Lorraine",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Bastia",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Clermont Foot",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Grenoble",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-15",
+   "home": "Red Star FC 93",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Annecy",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Stade de Reims",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Saint-Étienne",
+   "away": "Rodez Aveyron",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Le Mans",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Clermont Foot",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Dunkerque",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Le Mans",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Rodez Aveyron",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-22",
+   "home": "SC Amiens",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Guingamp",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Troyes",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Boulogne",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-25",
+   "home": "Pau",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "AS Nancy Lorraine",
+   "away": "Pau",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Dunkerque",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Montpellier",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Red Star FC 93",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Rodez Aveyron",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Stade Laval",
+   "away": "Clermont Foot",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bastia",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Stade de Reims",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Saint-Étienne",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Boulogne",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Le Mans",
+   "away": "Rodez Aveyron",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Pau",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-12",
+   "home": "SC Amiens",
+   "away": "Bastia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Troyes",
+   "away": "AS Nancy Lorraine",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Annecy",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Grenoble",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Clermont Foot",
+   "away": "Saint-Étienne",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-15",
+   "home": "Guingamp",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-16",
+   "home": "Boulogne",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-19",
+   "home": "AS Nancy Lorraine",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Boulogne",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Dunkerque",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Grenoble",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Rodez Aveyron",
+   "away": "Clermont Foot",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-19",
+   "home": "Stade Laval",
+   "away": "SC Amiens",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Montpellier",
+   "away": "Bastia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Troyes",
+   "away": "Guingamp",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Saint-Étienne",
+   "away": "Stade de Reims",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Annecy",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Bastia",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Guingamp",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Le Mans",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Montpellier",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Pau",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Red Star FC 93",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-23",
+   "home": "SC Amiens",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-23",
+   "home": "Stade de Reims",
+   "away": "Clermont Foot",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "AS Nancy Lorraine",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Clermont Foot",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Grenoble",
+   "away": "Bastia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Rodez Aveyron",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Troyes",
+   "away": "Annecy",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Dunkerque",
+   "away": "SC Amiens",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Stade Laval",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Saint-Étienne",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-29",
+   "home": "Boulogne",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Annecy",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Bastia",
+   "away": "Dunkerque",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Guingamp",
+   "away": "AS Nancy Lorraine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Le Mans",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-03",
+   "home": "Pau",
+   "away": "Clermont Foot",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-03",
+   "home": "SC Amiens",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Red Star FC 93",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Stade de Reims",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Montpellier",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Boulogne",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Clermont Foot",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Grenoble",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Rodez Aveyron",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-17",
+   "home": "Troyes",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Dunkerque",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Stade Laval",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Saint-Étienne",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-20",
+   "home": "AS Nancy Lorraine",
+   "away": "SC Amiens",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Guingamp",
+   "away": "Clermont Foot",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Le Mans",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Pau",
+   "away": "Dunkerque",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Red Star FC 93",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-24",
+   "home": "Stade de Reims",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Montpellier",
+   "away": "AS Nancy Lorraine",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "SC Amiens",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Annecy",
+   "away": "Saint-Étienne",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "AS Nancy Lorraine",
+   "away": "Bastia",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Boulogne",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Clermont Foot",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Dunkerque",
+   "away": "Red Star FC 93",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Grenoble",
+   "away": "Guingamp",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Rodez Aveyron",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Saint-Étienne",
+   "away": "Pau",
+   "hg": 6,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Stade Laval",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Troyes",
+   "away": "SC Amiens",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Annecy",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Bastia",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Guingamp",
+   "away": "Stade Laval",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Le Mans",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-31",
+   "home": "Montpellier",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "SC Amiens",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Stade de Reims",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Red Star FC 93",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-03",
+   "home": "Pau",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "AS Nancy Lorraine",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Bastia",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Clermont Foot",
+   "away": "SC Amiens",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Dunkerque",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Grenoble",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-07",
+   "home": "Montpellier",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Guingamp",
+   "away": "Pau",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Le Mans",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Troyes",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Annecy",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Boulogne",
+   "away": "Grenoble",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Pau",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Rodez Aveyron",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Stade Laval",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Red Star FC 93",
+   "away": "Clermont Foot",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "SC Amiens",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Saint-Étienne",
+   "away": "AS Nancy Lorraine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-24",
+   "home": "Stade de Reims",
+   "away": "Montpellier",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-25",
+   "home": "Bastia",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Bastia",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Clermont Foot",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Grenoble",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Guingamp",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Le Mans",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Montpellier",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Troyes",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Dunkerque",
+   "away": "Saint-Étienne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-08",
+   "home": "Stade de Reims",
+   "away": "Stade Laval",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Annecy",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "AS Nancy Lorraine",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Pau",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Rodez Aveyron",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-12",
+   "home": "Stade Laval",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Grenoble",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Red Star FC 93",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Saint-Étienne",
+   "away": "Bastia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-15",
+   "home": "Boulogne",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Troyes",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Bastia",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Clermont Foot",
+   "away": "Stade Laval",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Guingamp",
+   "away": "Boulogne",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Le Mans",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Pau",
+   "away": "Rodez Aveyron",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-03",
+   "home": "SC Amiens",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-03",
+   "home": "Stade de Reims",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-05",
+   "home": "Montpellier",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Annecy",
+   "away": "SC Amiens",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Boulogne",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Dunkerque",
+   "away": "Pau",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Rodez Aveyron",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-16",
+   "home": "Stade Laval",
+   "away": "Bastia",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Grenoble",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Troyes",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Saint-Étienne",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-19",
+   "home": "AS Nancy Lorraine",
+   "away": "Guingamp",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Annecy",
+   "away": "Clermont Foot",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-23",
+   "home": "AS Nancy Lorraine",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Bastia",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "Pau",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-23",
+   "home": "SC Amiens",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Guingamp",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Red Star FC 93",
+   "away": "Boulogne",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Stade de Reims",
+   "away": "Saint-Étienne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-26",
+   "home": "Le Mans",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Bastia",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Clermont Foot",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Grenoble",
+   "away": "SC Amiens",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Montpellier",
+   "away": "Guingamp",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Rodez Aveyron",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-30",
+   "home": "Stade Laval",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Dunkerque",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Troyes",
+   "away": "Le Mans",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Saint-Étienne",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Annecy",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Boulogne",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Dunkerque",
+   "away": "Guingamp",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Red Star FC 93",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-06",
+   "home": "Stade de Reims",
+   "away": "Bastia",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "AS Nancy Lorraine",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Le Mans",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Saint-Étienne",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-09",
+   "home": "SC Amiens",
+   "away": "Clermont Foot",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Clermont Foot",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Pau",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Red Star FC 93",
+   "away": "AS Nancy Lorraine",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-13",
+   "home": "SC Amiens",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-02-13",
+   "home": "Stade Laval",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Grenoble",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Montpellier",
+   "away": "Le Mans",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Guingamp",
+   "away": "Saint-Étienne",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-16",
+   "home": "Bastia",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Annecy",
+   "away": "Red Star FC 93",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "AS Nancy Lorraine",
+   "away": "Grenoble",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Boulogne",
+   "away": "Clermont Foot",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Dunkerque",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-20",
+   "home": "Rodez Aveyron",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Stade de Reims",
+   "away": "SC Amiens",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Troyes",
+   "away": "Pau",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Saint-Étienne",
+   "away": "Stade Laval",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Le Mans",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Bastia",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Clermont Foot",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Grenoble",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Montpellier",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Stade Laval",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Guingamp",
+   "away": "Rodez Aveyron",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Red Star FC 93",
+   "away": "Le Mans",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Pau",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-02",
+   "home": "SC Amiens",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "AS Nancy Lorraine",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Boulogne",
+   "away": "SC Amiens",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Pau",
+   "away": "Bastia",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Rodez Aveyron",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Stade Laval",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Le Mans",
+   "away": "Annecy",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Troyes",
+   "away": "Clermont Foot",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Saint-Étienne",
+   "away": "Red Star FC 93",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Dunkerque",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "AS Nancy Lorraine",
+   "away": "Le Mans",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Bastia",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Clermont Foot",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Guingamp",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Montpellier",
+   "away": "Stade Laval",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Red Star FC 93",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Stade de Reims",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Grenoble",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-16",
+   "home": "Annecy",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Boulogne",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Clermont Foot",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Pau",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Rodez Aveyron",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-20",
+   "home": "SC Amiens",
+   "away": "Le Mans",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-20",
+   "home": "Stade Laval",
+   "away": "Grenoble",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Guingamp",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Troyes",
+   "away": "Dunkerque",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Saint-Étienne",
+   "away": "Annecy",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Annecy",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bastia",
+   "away": "SC Amiens",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Dunkerque",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Grenoble",
+   "away": "Clermont Foot",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Red Star FC 93",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Montpellier",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Stade de Reims",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-04",
+   "home": "AS Nancy Lorraine",
+   "away": "Saint-Étienne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Le Mans",
+   "away": "Pau",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Annecy",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Clermont Foot",
+   "away": "AS Nancy Lorraine",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Guingamp",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "SC Amiens",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Stade Laval",
+   "away": "Stade de Reims",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Boulogne",
+   "away": "Le Mans",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Red Star FC 93",
+   "away": "Bastia",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Saint-Étienne",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Rodez Aveyron",
+   "away": "Troyes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "AS Nancy Lorraine",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Le Mans",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Montpellier",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Pau",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Rodez Aveyron",
+   "away": "SC Amiens",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Stade de Reims",
+   "away": "Red Star FC 93",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Troyes",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Bastia",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-20",
+   "home": "Dunkerque",
+   "away": "Stade Laval",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Annecy",
+   "away": "Pau",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Clermont Foot",
+   "away": "Bastia",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Red Star FC 93",
+   "away": "Guingamp",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "SC Amiens",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-24",
+   "home": "Stade Laval",
+   "away": "Rodez Aveyron",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Grenoble",
+   "away": "Le Mans",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Stade de Reims",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Saint-Étienne",
+   "away": "Troyes",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-27",
+   "home": "Boulogne",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 6
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Boulogne",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Dunkerque",
+   "away": "Grenoble",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Guingamp",
+   "away": "Bastia",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Le Mans",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Montpellier",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Pau",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Rodez Aveyron",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "SC Amiens",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Troyes",
+   "away": "Stade Laval",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Annecy",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "AS Nancy Lorraine",
+   "away": "Dunkerque",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Bastia",
+   "away": "Le Mans",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Clermont Foot",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Grenoble",
+   "away": "Troyes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Red Star FC 93",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Saint-Étienne",
+   "away": "SC Amiens",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Stade de Reims",
+   "away": "Pau",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-09",
+   "home": "Stade Laval",
+   "away": "Boulogne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Boulogne",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Clermont Foot",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Dunkerque",
+   "away": "Grenoble",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Metz",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Montpellier",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Nantes",
+   "away": "Red Star FC 93",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Pau",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Rodez Aveyron",
+   "away": "Stade Laval",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Sochaux",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Annecy",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "AS Nancy Lorraine",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Dijon FCO",
+   "away": "Pau",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Grenoble",
+   "away": "Metz",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Guingamp",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Red Star FC 93",
+   "away": "Sochaux",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Saint-Étienne",
+   "away": "Clermont Foot",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Stade de Reims",
+   "away": "Dunkerque",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Stade Laval",
+   "away": "Nantes",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Boulogne",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Clermont Foot",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Dunkerque",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Pau",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-21",
+   "home": "Sochaux",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Metz",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Nantes",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Saint-Étienne",
+   "away": "Grenoble",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "Stade de Reims",
+   "away": "Annecy",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "AS Nancy Lorraine",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Clermont Foot",
+   "away": "Sochaux",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Montpellier",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Rodez Aveyron",
+   "away": "Pau",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Stade Laval",
+   "away": "Grenoble",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Annecy",
+   "away": "Metz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Red Star FC 93",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Guingamp",
+   "away": "Nantes",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-31",
+   "home": "Dijon FCO",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Boulogne",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Dunkerque",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Grenoble",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Pau",
+   "away": "Sochaux",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-04",
+   "home": "Stade Laval",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Metz",
+   "away": "Rodez Aveyron",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Stade de Reims",
+   "away": "Guingamp",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Saint-Étienne",
+   "away": "Montpellier",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Nantes",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "AS Nancy Lorraine",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Clermont Foot",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Dijon FCO",
+   "away": "Stade Laval",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Montpellier",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Rodez Aveyron",
+   "away": "Grenoble",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Guingamp",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Sochaux",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Dunkerque",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-14",
+   "home": "Red Star FC 93",
+   "away": "Metz",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Annecy",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Grenoble",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Pau",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Rodez Aveyron",
+   "away": "AS Nancy Lorraine",
+   "hg": 3,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Stade de Reims",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-18",
+   "home": "Stade Laval",
+   "away": "Sochaux",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Boulogne",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Guingamp",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Metz",
+   "away": "Saint-Étienne",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "AS Nancy Lorraine",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Dunkerque",
+   "away": "Annecy",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Montpellier",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Pau",
+   "away": "Stade Laval",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Sochaux",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Clermont Foot",
+   "away": "Red Star FC 93",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Nantes",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Saint-Étienne",
+   "away": "Rodez Aveyron",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-12",
+   "home": "Dijon FCO",
+   "away": "Metz",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Annecy",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Grenoble",
+   "away": "Boulogne",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Guingamp",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Stade de Reims",
+   "away": "Dijon FCO",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-16",
+   "home": "Stade Laval",
+   "away": "Clermont Foot",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Metz",
+   "away": "Sochaux",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Nantes",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Red Star FC 93",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Rodez Aveyron",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-23",
+   "home": "AS Nancy Lorraine",
+   "away": "Stade Laval",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Clermont Foot",
+   "away": "Guingamp",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Dunkerque",
+   "away": "Metz",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Pau",
+   "away": "Grenoble",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Sochaux",
+   "away": "Annecy",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Dijon FCO",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Saint-Étienne",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Boulogne",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Montpellier",
+   "away": "Red Star FC 93",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Grenoble",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Metz",
+   "away": "Pau",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Nantes",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Rodez Aveyron",
+   "away": "Dunkerque",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Stade Laval",
+   "away": "Boulogne",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Annecy",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Guingamp",
+   "away": "Saint-Étienne",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Red Star FC 93",
+   "away": "AS Nancy Lorraine",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Stade de Reims",
+   "away": "Sochaux",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "AS Nancy Lorraine",
+   "away": "Sochaux",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Boulogne",
+   "away": "Annecy",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Dijon FCO",
+   "away": "Red Star FC 93",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Dunkerque",
+   "away": "Guingamp",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Grenoble",
+   "away": "Stade de Reims",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Montpellier",
+   "away": "Metz",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Clermont Foot",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Pau",
+   "away": "Nantes",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Saint-Étienne",
+   "away": "Stade Laval",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Annecy",
+   "away": "Clermont Foot",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-20",
+   "home": "AS Nancy Lorraine",
+   "away": "Dijon FCO",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Guingamp",
+   "away": "Rodez Aveyron",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Metz",
+   "away": "Boulogne",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Red Star FC 93",
+   "away": "Pau",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Stade Laval",
+   "away": "Montpellier",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Stade de Reims",
+   "away": "Saint-Étienne",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Nantes",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-23",
+   "home": "Sochaux",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Annecy",
+   "away": "Stade Laval",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Boulogne",
+   "away": "Pau",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Clermont Foot",
+   "away": "Metz",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Dijon FCO",
+   "away": "Sochaux",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Grenoble",
+   "away": "Guingamp",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Montpellier",
+   "away": "Nantes",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Dunkerque",
+   "away": "Red Star FC 93",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Saint-Étienne",
+   "away": "AS Nancy Lorraine",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-07",
+   "home": "Rodez Aveyron",
+   "away": "Stade de Reims",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "AS Nancy Lorraine",
+   "away": "Clermont Foot",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Boulogne",
+   "away": "Rodez Aveyron",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Guingamp",
+   "away": "Dijon FCO",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Nantes",
+   "away": "Annecy",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Stade Laval",
+   "away": "Dunkerque",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Pau",
+   "away": "Saint-Étienne",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Red Star FC 93",
+   "away": "Grenoble",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Metz",
+   "away": "Stade de Reims",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-14",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "hg": 0,
+   "ag": 0
+  }
+ ]
+}

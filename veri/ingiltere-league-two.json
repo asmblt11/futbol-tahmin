@@ -1,0 +1,5739 @@
+{
+ "lig": "İngiltere League Two",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-08-02",
+   "home": "Accrington Stanley",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Barnet",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Bristol Rovers",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Cambridge United",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Chesterfield",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Colchester United",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Grimsby Town",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Milton Keynes Dons",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Newport County",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Salford City",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Shrewsbury Town",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Walsall",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Notts County",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Tranmere Rovers",
+   "away": "Shrewsbury Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Barrow",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Bromley",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Cheltenham Town",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Crewe Alexandra",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Fleetwood Town",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Gillingham",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Harrogate Town",
+   "away": "Grimsby Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Oldham Athletic",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Swindon Town",
+   "away": "Cambridge United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Chesterfield",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Oldham Athletic",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Barnet",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Barrow",
+   "away": "Notts County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Bromley",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Cambridge United",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Crewe Alexandra",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Grimsby Town",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Milton Keynes Dons",
+   "away": "Cheltenham Town",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Salford City",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Shrewsbury Town",
+   "away": "Colchester United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Tranmere Rovers",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Newport County",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Bristol Rovers",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Cheltenham Town",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Colchester United",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Crawley Town",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Fleetwood Town",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Gillingham",
+   "away": "Chesterfield",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Harrogate Town",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Swindon Town",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-19",
+   "home": "Walsall",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-20",
+   "home": "Notts County",
+   "away": "Shrewsbury Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Newport County",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Walsall",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Accrington Stanley",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Bristol Rovers",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Cheltenham Town",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Colchester United",
+   "away": "Barrow",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Crawley Town",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Fleetwood Town",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Gillingham",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Harrogate Town",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Notts County",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Swindon Town",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-29",
+   "home": "Salford City",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Barrow",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Crewe Alexandra",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Barnet",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Bromley",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Cambridge United",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Chesterfield",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Grimsby Town",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Milton Keynes Dons",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Oldham Athletic",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Shrewsbury Town",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Tranmere Rovers",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Newport County",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Barnet",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Barrow",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Cambridge United",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Cheltenham Town",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Colchester United",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Harrogate Town",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Milton Keynes Dons",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Notts County",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Salford City",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Walsall",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-06",
+   "home": "Bromley",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Accrington Stanley",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Crawley Town",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Bristol Rovers",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Chesterfield",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Crewe Alexandra",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Fleetwood Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Gillingham",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Grimsby Town",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Oldham Athletic",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Shrewsbury Town",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Swindon Town",
+   "away": "Harrogate Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Tranmere Rovers",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cambridge United",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Harrogate Town",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Barnet",
+   "away": "Grimsby Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Barrow",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Bromley",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Cheltenham Town",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Colchester United",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Milton Keynes Dons",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Newport County",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Notts County",
+   "away": "Crawley Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Salford City",
+   "away": "Swindon Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Walsall",
+   "away": "Tranmere Rovers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Crewe Alexandra",
+   "away": "Notts County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Oldham Athletic",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Accrington Stanley",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Bristol Rovers",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Chesterfield",
+   "away": "Newport County",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Crawley Town",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Fleetwood Town",
+   "away": "Colchester United",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Gillingham",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Grimsby Town",
+   "away": "Cheltenham Town",
+   "hg": 7,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Shrewsbury Town",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Swindon Town",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Tranmere Rovers",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Milton Keynes Dons",
+   "away": "Gillingham",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Newport County",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Barnet",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Barrow",
+   "away": "Shrewsbury Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Bromley",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Cambridge United",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Cheltenham Town",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Colchester United",
+   "away": "Chesterfield",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Notts County",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Salford City",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Walsall",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-06",
+   "home": "Harrogate Town",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Accrington Stanley",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Bristol Rovers",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Chesterfield",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Crawley Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Crewe Alexandra",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Fleetwood Town",
+   "away": "Harrogate Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Gillingham",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Grimsby Town",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Shrewsbury Town",
+   "away": "Cambridge United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Tranmere Rovers",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-11",
+   "home": "Oldham Athletic",
+   "away": "Barrow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Cambridge United",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Salford City",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Accrington Stanley",
+   "away": "Swindon Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Barnet",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Bristol Rovers",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Chesterfield",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Colchester United",
+   "away": "Harrogate Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Grimsby Town",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Milton Keynes Dons",
+   "away": "Crewe Alexandra",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Newport County",
+   "away": "Cheltenham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Shrewsbury Town",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Walsall",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-21",
+   "home": "Swindon Town",
+   "away": "Notts County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Cheltenham Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Fleetwood Town",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Barrow",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Bromley",
+   "away": "Milton Keynes Dons",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Crawley Town",
+   "away": "Bristol Rovers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Crewe Alexandra",
+   "away": "Grimsby Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Gillingham",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Harrogate Town",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Notts County",
+   "away": "Cambridge United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Oldham Athletic",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Swindon Town",
+   "away": "Colchester United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Tranmere Rovers",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-28",
+   "home": "Accrington Stanley",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Colchester United",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Crewe Alexandra",
+   "away": "Shrewsbury Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Barnet",
+   "away": "Milton Keynes Dons",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Barrow",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Bristol Rovers",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Chesterfield",
+   "away": "Accrington Stanley",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Crawley Town",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Harrogate Town",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Newport County",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Salford City",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Swindon Town",
+   "away": "Tranmere Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-10",
+   "home": "Cheltenham Town",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Accrington Stanley",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Bromley",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Cambridge United",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Fleetwood Town",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Grimsby Town",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Milton Keynes Dons",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Notts County",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Oldham Athletic",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Shrewsbury Town",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Tranmere Rovers",
+   "away": "Cheltenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Walsall",
+   "away": "Colchester United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-15",
+   "home": "Gillingham",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Gillingham",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Harrogate Town",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Barrow",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Bromley",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Cheltenham Town",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Crawley Town",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Crewe Alexandra",
+   "away": "Chesterfield",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Fleetwood Town",
+   "away": "Shrewsbury Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Notts County",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Oldham Athletic",
+   "away": "Newport County",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Swindon Town",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Tranmere Rovers",
+   "away": "Milton Keynes Dons",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-27",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Accrington Stanley",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Milton Keynes Dons",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Barnet",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Bristol Rovers",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Cambridge United",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Chesterfield",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Colchester United",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Newport County",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Salford City",
+   "away": "Crawley Town",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Shrewsbury Town",
+   "away": "Gillingham",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Walsall",
+   "away": "Bromley",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Colchester United",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Barnet",
+   "away": "Bristol Rovers",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Barrow",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Bromley",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Cambridge United",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Fleetwood Town",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Harrogate Town",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Notts County",
+   "away": "Milton Keynes Dons",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Shrewsbury Town",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-09",
+   "home": "Swindon Town",
+   "away": "Cheltenham Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Crewe Alexandra",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-10",
+   "home": "Oldham Athletic",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Bristol Rovers",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Salford City",
+   "away": "Colchester United",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Accrington Stanley",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Cheltenham Town",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Chesterfield",
+   "away": "Barnet",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Crawley Town",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Gillingham",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Grimsby Town",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Milton Keynes Dons",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Newport County",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Tranmere Rovers",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-13",
+   "home": "Walsall",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Barrow",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Cambridge United",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-19",
+   "home": "Crewe Alexandra",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Bromley",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Notts County",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Barnet",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Colchester United",
+   "away": "Newport County",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Fleetwood Town",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Harrogate Town",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Oldham Athletic",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Shrewsbury Town",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-20",
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Accrington Stanley",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Bristol Rovers",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Cheltenham Town",
+   "away": "Shrewsbury Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Chesterfield",
+   "away": "Notts County",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Crawley Town",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Gillingham",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Milton Keynes Dons",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Newport County",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Salford City",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Tranmere Rovers",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-26",
+   "home": "Walsall",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Newport County",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Accrington Stanley",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Bristol Rovers",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Cheltenham Town",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Chesterfield",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Crawley Town",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Gillingham",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Grimsby Town",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Milton Keynes Dons",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Salford City",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Tranmere Rovers",
+   "away": "Barrow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-12-29",
+   "home": "Walsall",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Barnet",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Barrow",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Bromley",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Cambridge United",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Colchester United",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Crewe Alexandra",
+   "away": "Cheltenham Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Fleetwood Town",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Harrogate Town",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Notts County",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Oldham Athletic",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Shrewsbury Town",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-01",
+   "home": "Swindon Town",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Cheltenham Town",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-04",
+   "home": "Milton Keynes Dons",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Crewe Alexandra",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-10",
+   "home": "Tranmere Rovers",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Chesterfield",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Tranmere Rovers",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Accrington Stanley",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Bristol Rovers",
+   "away": "Colchester United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Crawley Town",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Crewe Alexandra",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Fleetwood Town",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Gillingham",
+   "away": "Newport County",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Grimsby Town",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Oldham Athletic",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Shrewsbury Town",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-17",
+   "home": "Swindon Town",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Barnet",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Notts County",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Barrow",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Bromley",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cambridge United",
+   "away": "Tranmere Rovers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Cheltenham Town",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Colchester United",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Harrogate Town",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Milton Keynes Dons",
+   "away": "Shrewsbury Town",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Newport County",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Salford City",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-24",
+   "home": "Walsall",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Newport County",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Barnet",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Bromley",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Cambridge United",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Colchester United",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Harrogate Town",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Milton Keynes Dons",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Notts County",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Salford City",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-27",
+   "home": "Walsall",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Bristol Rovers",
+   "away": "Newport County",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Grimsby Town",
+   "away": "Milton Keynes Dons",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Accrington Stanley",
+   "away": "Cheltenham Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Chesterfield",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Crawley Town",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Crewe Alexandra",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Fleetwood Town",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Gillingham",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Oldham Athletic",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Shrewsbury Town",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Swindon Town",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-01-31",
+   "home": "Tranmere Rovers",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Barnet",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Bristol Rovers",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Harrogate Town",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-03",
+   "home": "Notts County",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-05",
+   "home": "Accrington Stanley",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Crawley Town",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Swindon Town",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Bristol Rovers",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Cheltenham Town",
+   "away": "Milton Keynes Dons",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Colchester United",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Fleetwood Town",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Gillingham",
+   "away": "Tranmere Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Harrogate Town",
+   "away": "Cambridge United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Newport County",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Notts County",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-07",
+   "home": "Walsall",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Crawley Town",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-10",
+   "home": "Shrewsbury Town",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Grimsby Town",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-11",
+   "home": "Swindon Town",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Barnet",
+   "away": "Cheltenham Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Barrow",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Bromley",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Cambridge United",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Chesterfield",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Crewe Alexandra",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Milton Keynes Dons",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Oldham Athletic",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Shrewsbury Town",
+   "away": "Swindon Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-14",
+   "home": "Tranmere Rovers",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Barnet",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Barrow",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Bromley",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Cambridge United",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Chesterfield",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Crewe Alexandra",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Milton Keynes Dons",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Oldham Athletic",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Salford City",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Shrewsbury Town",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-17",
+   "home": "Tranmere Rovers",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-18",
+   "home": "Grimsby Town",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Fleetwood Town",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Swindon Town",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Bristol Rovers",
+   "away": "Grimsby Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Cheltenham Town",
+   "away": "Salford City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Colchester United",
+   "away": "Barnet",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Crawley Town",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Gillingham",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Harrogate Town",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Newport County",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-21",
+   "home": "Notts County",
+   "away": "Tranmere Rovers",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-23",
+   "home": "Walsall",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Accrington Stanley",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-24",
+   "home": "Salford City",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Harrogate Town",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Cambridge United",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Shrewsbury Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Swindon Town",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Barnet",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Barrow",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Bromley",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Colchester United",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Crewe Alexandra",
+   "away": "Tranmere Rovers",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Fleetwood Town",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Notts County",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Oldham Athletic",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Bromley",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Chesterfield",
+   "away": "Colchester United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Grimsby Town",
+   "away": "Salford City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Newport County",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-03",
+   "home": "Walsall",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-06",
+   "home": "Cheltenham Town",
+   "away": "Barrow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Grimsby Town",
+   "away": "Bromley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Salford City",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Accrington Stanley",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Bristol Rovers",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Chesterfield",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Crawley Town",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Gillingham",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Milton Keynes Dons",
+   "away": "Harrogate Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Newport County",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Tranmere Rovers",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Walsall",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Barrow",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Fleetwood Town",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Gillingham",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2026-03-10",
+   "home": "Salford City",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Colchester United",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Harrogate Town",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Notts County",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Barnet",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Barrow",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Bromley",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Cambridge United",
+   "away": "Gillingham",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Crewe Alexandra",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Fleetwood Town",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Oldham Athletic",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Shrewsbury Town",
+   "away": "Cheltenham Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Swindon Town",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Newport County",
+   "away": "Bromley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Accrington Stanley",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Bristol Rovers",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Cheltenham Town",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Chesterfield",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Crawley Town",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Gillingham",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Grimsby Town",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Salford City",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Tranmere Rovers",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-17",
+   "home": "Walsall",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-18",
+   "home": "Milton Keynes Dons",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Cambridge United",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Milton Keynes Dons",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Accrington Stanley",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Bromley",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Fleetwood Town",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Gillingham",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Grimsby Town",
+   "away": "Barrow",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Notts County",
+   "away": "Cheltenham Town",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Oldham Athletic",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Shrewsbury Town",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Tranmere Rovers",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Walsall",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-24",
+   "home": "Oldham Athletic",
+   "away": "Notts County",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Harrogate Town",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Barnet",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Barrow",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Bristol Rovers",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Colchester United",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Crawley Town",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Newport County",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Salford City",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-28",
+   "home": "Swindon Town",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-02",
+   "home": "Cambridge United",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Accrington Stanley",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Barnet",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Bristol Rovers",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Chesterfield",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Colchester United",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Grimsby Town",
+   "away": "Harrogate Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Milton Keynes Dons",
+   "away": "Barrow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Newport County",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Salford City",
+   "away": "Notts County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Shrewsbury Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-03",
+   "home": "Walsall",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Barrow",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Cheltenham Town",
+   "away": "Cambridge United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Crawley Town",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Fleetwood Town",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 5
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Gillingham",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Harrogate Town",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Notts County",
+   "away": "Newport County",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Oldham Athletic",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Swindon Town",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Tranmere Rovers",
+   "away": "Colchester United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-07",
+   "home": "Bromley",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-10",
+   "home": "Colchester United",
+   "away": "Swindon Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Bristol Rovers",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Milton Keynes Dons",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Accrington Stanley",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Barnet",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Cambridge United",
+   "away": "Notts County",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Chesterfield",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Grimsby Town",
+   "away": "Crewe Alexandra",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Newport County",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Salford City",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Shrewsbury Town",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Barrow",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Cheltenham Town",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Chesterfield",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-14",
+   "home": "Colchester United",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-16",
+   "home": "Bromley",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Barrow",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Swindon Town",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Cheltenham Town",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Crawley Town",
+   "away": "Shrewsbury Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Crewe Alexandra",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Fleetwood Town",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gillingham",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Harrogate Town",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Notts County",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Oldham Athletic",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Tranmere Rovers",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Cambridge United",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Cheltenham Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Salford City",
+   "away": "Bromley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Grimsby Town",
+   "away": "Swindon Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Milton Keynes Dons",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Accrington Stanley",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Barnet",
+   "away": "Gillingham",
+   "hg": 6,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Bristol Rovers",
+   "away": "Cheltenham Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Cambridge United",
+   "away": "Barrow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Chesterfield",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Colchester United",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Newport County",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Shrewsbury Town",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Walsall",
+   "away": "Harrogate Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Barrow",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Bromley",
+   "away": "Walsall",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Cheltenham Town",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Crawley Town",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Crewe Alexandra",
+   "away": "Cambridge United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Fleetwood Town",
+   "away": "Milton Keynes Dons",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Gillingham",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Harrogate Town",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Notts County",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Oldham Athletic",
+   "away": "Accrington Stanley",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Swindon Town",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Tranmere Rovers",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Grimsby Town",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Chesterfield",
+   "away": "Notts County",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Salford City",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-15",
+   "home": "Notts County",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-25",
+   "home": "Notts County",
+   "away": "Salford City",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Newport County",
+   "away": "Rochdale",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Oldham Athletic",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Accrington Stanley",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Barnet",
+   "away": "Salford City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Cheltenham Town",
+   "away": "Rotherham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Chesterfield",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Crawley Town",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Gillingham",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Grimsby Town",
+   "away": "Exeter City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Northampton Town",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Tranmere Rovers",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "York City",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Bristol Rovers",
+   "away": "Newport County",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Salford City",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Walsall",
+   "away": "Grimsby Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Colchester United",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Crewe Alexandra",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Exeter City",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Fleetwood Town",
+   "away": "Gillingham",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Port Vale",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Rochdale",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Rotherham United",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Shrewsbury Town",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Swindon Town",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Barnet",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Port Vale",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Rotherham United",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Colchester United",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Crawley Town",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Gillingham",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Grimsby Town",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Newport County",
+   "away": "Tranmere Rovers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Oldham Athletic",
+   "away": "Swindon Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Shrewsbury Town",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Walsall",
+   "away": "Accrington Stanley",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "York City",
+   "away": "Exeter City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Accrington Stanley",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Bristol Rovers",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Cheltenham Town",
+   "away": "York City",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Chesterfield",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Crewe Alexandra",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Exeter City",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Fleetwood Town",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Northampton Town",
+   "away": "Crawley Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Rochdale",
+   "away": "Shrewsbury Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Salford City",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Swindon Town",
+   "away": "Port Vale",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-01",
+   "home": "Tranmere Rovers",
+   "away": "Rotherham United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Fleetwood Town",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Salford City",
+   "away": "Port Vale",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Accrington Stanley",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Bristol Rovers",
+   "away": "Rotherham United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Cheltenham Town",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Chesterfield",
+   "away": "Barnet",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Crewe Alexandra",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Exeter City",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Northampton Town",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rochdale",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Swindon Town",
+   "away": "Colchester United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Tranmere Rovers",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Crawley Town",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Grimsby Town",
+   "away": "Bristol Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Barnet",
+   "away": "Accrington Stanley",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Colchester United",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Gillingham",
+   "away": "Tranmere Rovers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Newport County",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Oldham Athletic",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Port Vale",
+   "away": "Exeter City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Rotherham United",
+   "away": "Salford City",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Shrewsbury Town",
+   "away": "Northampton Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Walsall",
+   "away": "Rochdale",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "York City",
+   "away": "Swindon Town",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Rochdale",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Walsall",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Accrington Stanley",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Barnet",
+   "away": "Fleetwood Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Chesterfield",
+   "away": "York City",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Colchester United",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Crewe Alexandra",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Exeter City",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Gillingham",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Grimsby Town",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Northampton Town",
+   "away": "Rotherham United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-19",
+   "home": "Salford City",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Bristol Rovers",
+   "away": "Exeter City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Cheltenham Town",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Fleetwood Town",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Newport County",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Rotherham United",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Shrewsbury Town",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Swindon Town",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Tranmere Rovers",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-26",
+   "home": "York City",
+   "away": "Gillingham",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-26",
+   "home": "Oldham Athletic",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Chesterfield",
+   "away": "Tranmere Rovers",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Accrington Stanley",
+   "away": "Cheltenham Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Crewe Alexandra",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Exeter City",
+   "away": "Rotherham United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Gillingham",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Grimsby Town",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Rochdale",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-03",
+   "home": "Salford City",
+   "away": "Fleetwood Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Oldham Athletic",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Swindon Town",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Bristol Rovers",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Cheltenham Town",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Crawley Town",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Fleetwood Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Newport County",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Port Vale",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Rotherham United",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Shrewsbury Town",
+   "away": "Exeter City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Tranmere Rovers",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "York City",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Fleetwood Town",
+   "away": "Rotherham United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Shrewsbury Town",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Accrington Stanley",
+   "away": "Gillingham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Colchester United",
+   "away": "Exeter City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Crewe Alexandra",
+   "away": "Rochdale",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Grimsby Town",
+   "away": "Northampton Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Newport County",
+   "away": "York City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Oldham Athletic",
+   "away": "Cheltenham Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Port Vale",
+   "away": "Chesterfield",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Salford City",
+   "away": "Crawley Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Swindon Town",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Tranmere Rovers",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Barnet",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Bristol Rovers",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Cheltenham Town",
+   "away": "Fleetwood Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Chesterfield",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Crawley Town",
+   "away": "Shrewsbury Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Exeter City",
+   "away": "Crewe Alexandra",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Northampton Town",
+   "away": "Tranmere Rovers",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Rochdale",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Rotherham United",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Walsall",
+   "away": "Oldham Athletic",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-20",
+   "home": "York City",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-20",
+   "home": "Gillingham",
+   "away": "Port Vale",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Bristol Rovers",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Cheltenham Town",
+   "away": "Newport County",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Northampton Town",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Barnet",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Chesterfield",
+   "away": "Crewe Alexandra",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Crawley Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Exeter City",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Gillingham",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Rochdale",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Rotherham United",
+   "away": "Shrewsbury Town",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-24",
+   "home": "York City",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-26",
+   "home": "Walsall",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-10-27",
+   "home": "Barnet",
+   "away": "York City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-30",
+   "home": "Newport County",
+   "away": "Chesterfield",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Grimsby Town",
+   "away": "York City",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Port Vale",
+   "away": "Rochdale",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Accrington Stanley",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Colchester United",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Crewe Alexandra",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Fleetwood Town",
+   "away": "Bristol Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Oldham Athletic",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Salford City",
+   "away": "Exeter City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Shrewsbury Town",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Swindon Town",
+   "away": "Rotherham United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Tranmere Rovers",
+   "away": "Cheltenham Town",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-03",
+   "home": "Northampton Town",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Exeter City",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Bristol Rovers",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Colchester United",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Crewe Alexandra",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Port Vale",
+   "away": "Accrington Stanley",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Rochdale",
+   "away": "York City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Salford City",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Shrewsbury Town",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Swindon Town",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-14",
+   "home": "Fleetwood Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Gillingham",
+   "away": "Crewe Alexandra",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Newport County",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Accrington Stanley",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Barnet",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Cheltenham Town",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Chesterfield",
+   "away": "Shrewsbury Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Crawley Town",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Grimsby Town",
+   "away": "Rotherham United",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Northampton Town",
+   "away": "Rochdale",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Oldham Athletic",
+   "away": "Exeter City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Tranmere Rovers",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "York City",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Crawley Town",
+   "away": "Barnet",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-24",
+   "home": "Port Vale",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Bristol Rovers",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Exeter City",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Colchester United",
+   "away": "York City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Crewe Alexandra",
+   "away": "Grimsby Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Fleetwood Town",
+   "away": "Accrington Stanley",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Port Vale",
+   "away": "Newport County",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Rochdale",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Rotherham United",
+   "away": "Oldham Athletic",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Salford City",
+   "away": "Gillingham",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Shrewsbury Town",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Swindon Town",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Walsall",
+   "away": "Northampton Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Accrington Stanley",
+   "away": "Crewe Alexandra",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Barnet",
+   "away": "Rotherham United",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Cheltenham Town",
+   "away": "Rochdale",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Chesterfield",
+   "away": "Exeter City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Crawley Town",
+   "away": "Port Vale",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Gillingham",
+   "away": "Swindon Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Grimsby Town",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Newport County",
+   "away": "Walsall",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Northampton Town",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-01",
+   "home": "Oldham Athletic",
+   "away": "Bristol Rovers",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-01",
+   "home": "York City",
+   "away": "Shrewsbury Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Tranmere Rovers",
+   "away": "Salford City",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Walsall",
+   "away": "Crawley Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Chesterfield",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Tranmere Rovers",
+   "away": "York City",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Barnet",
+   "away": "Northampton Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Bristol Rovers",
+   "away": "Accrington Stanley",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Cheltenham Town",
+   "away": "Crewe Alexandra",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Crawley Town",
+   "away": "Newport County",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Exeter City",
+   "away": "Rochdale",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Fleetwood Town",
+   "away": "Swindon Town",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Oldham Athletic",
+   "away": "Gillingham",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Rotherham United",
+   "away": "Walsall",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Salford City",
+   "away": "Colchester United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Shrewsbury Town",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-15",
+   "home": "Colchester United",
+   "away": "Port Vale",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-17",
+   "home": "Crewe Alexandra",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Northampton Town",
+   "away": "Exeter City",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Accrington Stanley",
+   "away": "Chesterfield",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Gillingham",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Grimsby Town",
+   "away": "Barnet",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Newport County",
+   "away": "Oldham Athletic",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Port Vale",
+   "away": "Rotherham United",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Rochdale",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Swindon Town",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-19",
+   "home": "Walsall",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-19",
+   "home": "York City",
+   "away": "Crawley Town",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-20",
+   "home": "Colchester United",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Barnet",
+   "away": "Colchester United",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Bristol Rovers",
+   "away": "Walsall",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Cheltenham Town",
+   "away": "Port Vale",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Chesterfield",
+   "away": "Northampton Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Crawley Town",
+   "away": "Gillingham",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Exeter City",
+   "away": "Newport County",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Oldham Athletic",
+   "away": "York City",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Rotherham United",
+   "away": "Rochdale",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Salford City",
+   "away": "Grimsby Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Shrewsbury Town",
+   "away": "Swindon Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Tranmere Rovers",
+   "away": "Accrington Stanley",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-26",
+   "home": "Fleetwood Town",
+   "away": "Crewe Alexandra",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Accrington Stanley",
+   "away": "Rotherham United",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Colchester United",
+   "away": "Crawley Town",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Crewe Alexandra",
+   "away": "Tranmere Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Gillingham",
+   "away": "Barnet",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Grimsby Town",
+   "away": "Oldham Athletic",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Newport County",
+   "away": "Shrewsbury Town",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Northampton Town",
+   "away": "Cheltenham Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Port Vale",
+   "away": "Bristol Rovers",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Rochdale",
+   "away": "Salford City",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Swindon Town",
+   "away": "Exeter City",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "Walsall",
+   "away": "Chesterfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-29",
+   "home": "York City",
+   "away": "Fleetwood Town",
+   "hg": 2,
+   "ag": 2
+  }
+ ]
+}

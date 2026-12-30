@@ -1,0 +1,2638 @@
+{
+ "lig": "Rusya Premier Lig",
+ "cekildi": "2026-12-30",
+ "matches": [
+  {
+   "date": "2025-07-18",
+   "home": "Dinamo Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Akron Tolyatti",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Lokomotiv Moscow",
+   "away": "Sochi",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-19",
+   "home": "Spartak Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Nizhny Novgorod",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Zenit St Petersburg",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-20",
+   "home": "Akhmat Grozny",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-21",
+   "home": "Gazovik Orenburg",
+   "away": "CSKA Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-25",
+   "home": "Krylia Sovetov",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Spartak Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Dinamo Moscow",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Krasnodar",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-07-26",
+   "home": "Sochi",
+   "away": "Akron Tolyatti",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2025-07-27",
+   "home": "CSKA Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Gazovik Orenburg",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-07-27",
+   "home": "Rubin Kazan",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Rostov",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Krasnodar",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-02",
+   "home": "Nizhny Novgorod",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Akron Tolyatti",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Gazovik Orenburg",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Zenit St Petersburg",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-03",
+   "home": "Dynamo Makhachkala",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-04",
+   "home": "Rubin Kazan",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-08",
+   "home": "Dynamo Makhachkala",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Krylia Sovetov",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "CSKA Moscow",
+   "away": "Rubin Kazan",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Lokomotiv Moscow",
+   "away": "Spartak Moscow",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-09",
+   "home": "Akhmat Grozny",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Gazovik Orenburg",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Sochi",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-10",
+   "home": "Rostov",
+   "away": "Nizhny Novgorod",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-16",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Spartak Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-16",
+   "home": "Akhmat Grozny",
+   "away": "Krylia Sovetov",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Akron Tolyatti",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Rubin Kazan",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Dinamo Moscow",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-17",
+   "home": "Krasnodar",
+   "away": "Sochi",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-18",
+   "home": "Nizhny Novgorod",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-22",
+   "home": "Gazovik Orenburg",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Rubin Kazan",
+   "away": "Spartak Moscow",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Zenit St Petersburg",
+   "away": "Dynamo Makhachkala",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Lokomotiv Moscow",
+   "away": "Rostov",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2025-08-23",
+   "home": "Dinamo Moscow",
+   "away": "Nizhny Novgorod",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Krylia Sovetov",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 6
+  },
+  {
+   "date": "2025-08-24",
+   "home": "CSKA Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-24",
+   "home": "Sochi",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Gazovik Orenburg",
+   "away": "Rubin Kazan",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Zenit St Petersburg",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Spartak Moscow",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-30",
+   "home": "Rostov",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Akron Tolyatti",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Lokomotiv Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-08-31",
+   "home": "CSKA Moscow",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-08-31",
+   "home": "Dynamo Makhachkala",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-12",
+   "home": "Rubin Kazan",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Nizhny Novgorod",
+   "away": "Gazovik Orenburg",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Akhmat Grozny",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Dinamo Moscow",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-13",
+   "home": "Krasnodar",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Krylia Sovetov",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-14",
+   "home": "Rostov",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Nizhny Novgorod",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Akron Tolyatti",
+   "away": "Rubin Kazan",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-20",
+   "home": "Dynamo Makhachkala",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Gazovik Orenburg",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Spartak Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-09-21",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-21",
+   "home": "Krasnodar",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-22",
+   "home": "Sochi",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-26",
+   "home": "Krylia Sovetov",
+   "away": "Dinamo Moscow",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Akhmat Grozny",
+   "away": "Akron Tolyatti",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Lokomotiv Moscow",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Rostov",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-27",
+   "home": "Zenit St Petersburg",
+   "away": "Gazovik Orenburg",
+   "hg": 5,
+   "ag": 2
+  },
+  {
+   "date": "2025-09-28",
+   "home": "CSKA Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Dynamo Makhachkala",
+   "away": "Sochi",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-09-28",
+   "home": "Spartak Moscow",
+   "away": "Nizhny Novgorod",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Akron Tolyatti",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Rubin Kazan",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Krasnodar",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-04",
+   "home": "Dinamo Moscow",
+   "away": "Lokomotiv Moscow",
+   "hg": 3,
+   "ag": 5
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Gazovik Orenburg",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "Sochi",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-05",
+   "home": "CSKA Moscow",
+   "away": "Spartak Moscow",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-05",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Krylia Sovetov",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Nizhny Novgorod",
+   "away": "Akron Tolyatti",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Spartak Moscow",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Dynamo Makhachkala",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-18",
+   "home": "Lokomotiv Moscow",
+   "away": "CSKA Moscow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Sochi",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Rubin Kazan",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2025-10-19",
+   "home": "Dinamo Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Spartak Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-25",
+   "home": "Rostov",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-25",
+   "home": "CSKA Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Akron Tolyatti",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Nizhny Novgorod",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Zenit St Petersburg",
+   "away": "Dinamo Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-10-26",
+   "home": "Krasnodar",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-10-27",
+   "home": "Akhmat Grozny",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-10-31",
+   "home": "CSKA Moscow",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Dynamo Makhachkala",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Rubin Kazan",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Rostov",
+   "away": "Akron Tolyatti",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-01",
+   "home": "Zenit St Petersburg",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Gazovik Orenburg",
+   "away": "Sochi",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-02",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-02",
+   "home": "Krasnodar",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dinamo Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Dynamo Makhachkala",
+   "away": "CSKA Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Nizhny Novgorod",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-08",
+   "home": "Sochi",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Krylia Sovetov",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Lokomotiv Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-09",
+   "home": "Akhmat Grozny",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-09",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-21",
+   "home": "Akron Tolyatti",
+   "away": "Sochi",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Gazovik Orenburg",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Spartak Moscow",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-22",
+   "home": "Rubin Kazan",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Krylia Sovetov",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Nizhny Novgorod",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Dinamo Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-23",
+   "home": "Lokomotiv Moscow",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-29",
+   "home": "Akron Tolyatti",
+   "away": "Nizhny Novgorod",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2025-11-29",
+   "home": "CSKA Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-29",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Krasnodar",
+   "away": "Krylia Sovetov",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Akhmat Grozny",
+   "away": "Dinamo Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Rostov",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2025-11-30",
+   "home": "Zenit St Petersburg",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-01",
+   "home": "Sochi",
+   "away": "Dynamo Makhachkala",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-05",
+   "home": "Akhmat Grozny",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Rostov",
+   "away": "Rubin Kazan",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Spartak Moscow",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-06",
+   "home": "Zenit St Petersburg",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Dynamo Makhachkala",
+   "away": "Nizhny Novgorod",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Sochi",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2025-12-07",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2025-12-07",
+   "home": "Krasnodar",
+   "away": "CSKA Moscow",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-02-27",
+   "home": "Zenit St Petersburg",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Gazovik Orenburg",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Krasnodar",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Lokomotiv Moscow",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-02-28",
+   "home": "Dynamo Makhachkala",
+   "away": "Rubin Kazan",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Dinamo Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-01",
+   "home": "Akhmat Grozny",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-02",
+   "home": "Sochi",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Rostov",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-07",
+   "home": "Nizhny Novgorod",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Gazovik Orenburg",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Krylia Sovetov",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-08",
+   "home": "Rubin Kazan",
+   "away": "Krasnodar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-08",
+   "home": "CSKA Moscow",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Lokomotiv Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-09",
+   "home": "Spartak Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 4,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-13",
+   "home": "Dynamo Makhachkala",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Sochi",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Zenit St Petersburg",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-14",
+   "home": "Rostov",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-14",
+   "home": "FC Baltika Kaliningrad",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Akron Tolyatti",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Nizhny Novgorod",
+   "away": "Krylia Sovetov",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-15",
+   "home": "Rubin Kazan",
+   "away": "Lokomotiv Moscow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Akhmat Grozny",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "CSKA Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-03-21",
+   "home": "Krasnodar",
+   "away": "Nizhny Novgorod",
+   "hg": 5,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-21",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Sochi",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Gazovik Orenburg",
+   "away": "Spartak Moscow",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Dinamo Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Krylia Sovetov",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-03-22",
+   "home": "Lokomotiv Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 5,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Akron Tolyatti",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Zenit St Petersburg",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Dinamo Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-04",
+   "home": "Akhmat Grozny",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Nizhny Novgorod",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Dynamo Makhachkala",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-05",
+   "home": "Spartak Moscow",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-06",
+   "home": "Sochi",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Krylia Sovetov",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-11",
+   "home": "Rubin Kazan",
+   "away": "Gazovik Orenburg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-11",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-12",
+   "home": "CSKA Moscow",
+   "away": "Sochi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Lokomotiv Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Rostov",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-12",
+   "home": "Zenit St Petersburg",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-13",
+   "home": "Akron Tolyatti",
+   "away": "Dinamo Moscow",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-04-17",
+   "home": "Rostov",
+   "away": "Sochi",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Gazovik Orenburg",
+   "away": "Lokomotiv Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Krylia Sovetov",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Rubin Kazan",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-18",
+   "home": "Nizhny Novgorod",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Dynamo Makhachkala",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Spartak Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-19",
+   "home": "Krasnodar",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-21",
+   "home": "Sochi",
+   "away": "Krylia Sovetov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-21",
+   "home": "CSKA Moscow",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Gazovik Orenburg",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Dinamo Moscow",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-22",
+   "home": "Lokomotiv Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Akron Tolyatti",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Akhmat Grozny",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-23",
+   "home": "Spartak Moscow",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Rostov",
+   "away": "Gazovik Orenburg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Krylia Sovetov",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-25",
+   "home": "Rubin Kazan",
+   "away": "CSKA Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Nizhny Novgorod",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Dinamo Moscow",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Krasnodar",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-04-26",
+   "home": "Zenit St Petersburg",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-04-27",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Akron Tolyatti",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Krylia Sovetov",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-01",
+   "home": "Lokomotiv Moscow",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "Dynamo Makhachkala",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-02",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-02",
+   "home": "CSKA Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Sochi",
+   "away": "Gazovik Orenburg",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Akron Tolyatti",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-03",
+   "home": "Akhmat Grozny",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Gazovik Orenburg",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Zenit St Petersburg",
+   "away": "Sochi",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Akhmat Grozny",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-10",
+   "home": "Lokomotiv Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Akron Tolyatti",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Nizhny Novgorod",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Spartak Moscow",
+   "away": "Rubin Kazan",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-11",
+   "home": "Dinamo Moscow",
+   "away": "Krasnodar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "CSKA Moscow",
+   "away": "Lokomotiv Moscow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Dynamo Makhachkala",
+   "away": "Spartak Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Krasnodar",
+   "away": "Gazovik Orenburg",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Krylia Sovetov",
+   "away": "Akron Tolyatti",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Rostov",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Rubin Kazan",
+   "away": "Nizhny Novgorod",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-05-17",
+   "home": "Sochi",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-24",
+   "home": "CSKA Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Dinamo Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Akron Tolyatti",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Fakel Voronezh",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-07-25",
+   "home": "Spartak Moscow",
+   "away": "Rodina Moscow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Lokomotiv Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Gazovik Orenburg",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-07-26",
+   "home": "Rubin Kazan",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-07-31",
+   "home": "Rodina Moscow",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Akron Tolyatti",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-01",
+   "home": "CSKA Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "Dynamo Makhachkala",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-01",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Dinamo Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Gazovik Orenburg",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Krasnodar",
+   "away": "Fakel Voronezh",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-02",
+   "home": "Akhmat Grozny",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Krylia Sovetov",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-08",
+   "home": "Lokomotiv Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-08",
+   "home": "CSKA Moscow",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Dinamo Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Zenit St Petersburg",
+   "away": "Rodina Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Spartak Moscow",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-09",
+   "home": "Rubin Kazan",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-10",
+   "home": "Fakel Voronezh",
+   "away": "Akhmat Grozny",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-14",
+   "home": "Gazovik Orenburg",
+   "away": "Lokomotiv Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Rodina Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-15",
+   "home": "CSKA Moscow",
+   "away": "Fakel Voronezh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Rostov",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-15",
+   "home": "Krasnodar",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Zenit St Petersburg",
+   "away": "Dinamo Moscow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-16",
+   "home": "Krylia Sovetov",
+   "away": "Dynamo Makhachkala",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-08-16",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Fakel Voronezh",
+   "away": "Gazovik Orenburg",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-22",
+   "home": "Akhmat Grozny",
+   "away": "Rostov",
+   "hg": 4,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-22",
+   "home": "CSKA Moscow",
+   "away": "Lokomotiv Moscow",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Akron Tolyatti",
+   "away": "Krylia Sovetov",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Dinamo Moscow",
+   "away": "Rodina Moscow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Dynamo Makhachkala",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-23",
+   "home": "Spartak Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-24",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-28",
+   "home": "Akron Tolyatti",
+   "away": "CSKA Moscow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Fakel Voronezh",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Krasnodar",
+   "away": "Rostov",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Akhmat Grozny",
+   "away": "Krylia Sovetov",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-29",
+   "home": "Lokomotiv Moscow",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Rodina Moscow",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Spartak Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-08-30",
+   "home": "Rubin Kazan",
+   "away": "Dynamo Makhachkala",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Krylia Sovetov",
+   "away": "Krasnodar",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Zenit St Petersburg",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-05",
+   "home": "Rostov",
+   "away": "Fakel Voronezh",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Gazovik Orenburg",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Dynamo Makhachkala",
+   "away": "Rodina Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-06",
+   "home": "Dinamo Moscow",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-06",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Lokomotiv Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-07",
+   "home": "Rubin Kazan",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-11",
+   "home": "Krylia Sovetov",
+   "away": "Rodina Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Fakel Voronezh",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Zenit St Petersburg",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-12",
+   "home": "Dinamo Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-12",
+   "home": "CSKA Moscow",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Akhmat Grozny",
+   "away": "Dynamo Makhachkala",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Spartak Moscow",
+   "away": "Rostov",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-13",
+   "home": "Krasnodar",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Rodina Moscow",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Spartak Moscow",
+   "away": "Fakel Voronezh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-16",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-16",
+   "home": "Lokomotiv Moscow",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Gazovik Orenburg",
+   "away": "Krasnodar",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Akron Tolyatti",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Rostov",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-09-17",
+   "home": "Dynamo Makhachkala",
+   "away": "CSKA Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-09",
+   "home": "Rostov",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Gazovik Orenburg",
+   "away": "Dynamo Makhachkala",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Fakel Voronezh",
+   "away": "Lokomotiv Moscow",
+   "hg": 0,
+   "ag": 5
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Krylia Sovetov",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-10",
+   "home": "Krasnodar",
+   "away": "Zenit St Petersburg",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Akhmat Grozny",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "CSKA Moscow",
+   "away": "Rodina Moscow",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-11",
+   "home": "Rubin Kazan",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Krylia Sovetov",
+   "away": "Fakel Voronezh",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Dynamo Makhachkala",
+   "away": "Akron Tolyatti",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-17",
+   "home": "Lokomotiv Moscow",
+   "away": "Krasnodar",
+   "hg": 3,
+   "ag": 3
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Zenit St Petersburg",
+   "away": "Akhmat Grozny",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Dinamo Moscow",
+   "away": "CSKA Moscow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-18",
+   "home": "Spartak Moscow",
+   "away": "Rubin Kazan",
+   "hg": 4,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-18",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-19",
+   "home": "Rodina Moscow",
+   "away": "Gazovik Orenburg",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-23",
+   "home": "Akhmat Grozny",
+   "away": "Gazovik Orenburg",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Akron Tolyatti",
+   "away": "Dinamo Moscow",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Fakel Voronezh",
+   "away": "Rodina Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Rubin Kazan",
+   "away": "Krylia Sovetov",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-10-24",
+   "home": "Krasnodar",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Rostov",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "CSKA Moscow",
+   "away": "Spartak Moscow",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-25",
+   "home": "Zenit St Petersburg",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Rubin Kazan",
+   "away": "Fakel Voronezh",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Dinamo Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-10-31",
+   "home": "Rodina Moscow",
+   "away": "Krasnodar",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Gazovik Orenburg",
+   "away": "CSKA Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Dynamo Makhachkala",
+   "away": "Rostov",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-01",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-01",
+   "home": "Lokomotiv Moscow",
+   "away": "Spartak Moscow",
+   "hg": 0,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-02",
+   "home": "Krylia Sovetov",
+   "away": "Zenit St Petersburg",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2026-11-06",
+   "home": "Lokomotiv Moscow",
+   "away": "Rubin Kazan",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Fakel Voronezh",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Akhmat Grozny",
+   "away": "Rodina Moscow",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-07",
+   "home": "Krasnodar",
+   "away": "CSKA Moscow",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Krylia Sovetov",
+   "away": "Gazovik Orenburg",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Spartak Moscow",
+   "away": "Akron Tolyatti",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-08",
+   "home": "Zenit St Petersburg",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-08",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Dynamo Makhachkala",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Rostov",
+   "away": "Krylia Sovetov",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Gazovik Orenburg",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Akron Tolyatti",
+   "away": "Fakel Voronezh",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Rubin Kazan",
+   "away": "Zenit St Petersburg",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-21",
+   "home": "CSKA Moscow",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Dinamo Moscow",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Dynamo Makhachkala",
+   "away": "Spartak Moscow",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-22",
+   "home": "Rodina Moscow",
+   "away": "Lokomotiv Moscow",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Rubin Kazan",
+   "away": "Akron Tolyatti",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-28",
+   "home": "CSKA Moscow",
+   "away": "Zenit St Petersburg",
+   "hg": 1,
+   "ag": 4
+  },
+  {
+   "date": "2026-11-28",
+   "home": "FC Baltika Kaliningrad",
+   "away": "Akhmat Grozny",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Gazovik Orenburg",
+   "away": "Rodina Moscow",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Rostov",
+   "away": "Krasnodar",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Krylia Sovetov",
+   "away": "Dinamo Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Lokomotiv Moscow",
+   "away": "Dynamo Makhachkala",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-11-30",
+   "home": "Fakel Voronezh",
+   "away": "Spartak Moscow",
+   "hg": 0,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-04",
+   "home": "Dynamo Makhachkala",
+   "away": "Krylia Sovetov",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Akron Tolyatti",
+   "away": "Gazovik Orenburg",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Rodina Moscow",
+   "away": "CSKA Moscow",
+   "hg": 7,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Zenit St Petersburg",
+   "away": "FC Baltika Kaliningrad",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-05",
+   "home": "Akhmat Grozny",
+   "away": "Lokomotiv Moscow",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Fakel Voronezh",
+   "away": "Rostov",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Spartak Moscow",
+   "away": "Dinamo Moscow",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Krasnodar",
+   "away": "Rubin Kazan",
+   "hg": 1,
+   "ag": 0
+  }
+ ]
+}
