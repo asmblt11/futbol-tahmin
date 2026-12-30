@@ -32,6 +32,7 @@ public class MainActivity extends Activity {
     private ValueCallback<Uri[]> secimCevabi;
     private String kaydedilecek;
     private long yuklendi;
+    private final Guncelleme guncelleme = new Guncelleme(this);
 
     @Override
     protected void onCreate(Bundle state) {
@@ -91,12 +92,14 @@ public class MainActivity extends Activity {
         });
 
         yukle();
+        if (Guncelleme.DURUM.equals(getIntent().getAction())) guncelleme.durum(getIntent());
     }
 
     private void yukle() {
         onbellekAyari();
         yuklendi = SystemClock.elapsedRealtime();
         web.loadUrl(SITE);
+        guncelleme.denetle();
     }
 
     /** İnternet yoksa son yüklenen sayfa ve veriler gösterilir. */
@@ -110,8 +113,15 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        guncelleme.geriDonuldu();
         // uzun süre arkada kalmışsa günün verisi yenilensin
         if (SystemClock.elapsedRealtime() - yuklendi > TAZELEME) yukle();
+    }
+
+    @Override
+    protected void onNewIntent(Intent yeni) {
+        super.onNewIntent(yeni);
+        if (Guncelleme.DURUM.equals(yeni.getAction())) guncelleme.durum(yeni);
     }
 
     @Override

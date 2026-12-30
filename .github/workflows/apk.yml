@@ -44,3 +44,5 @@ jobs:
           cp android/app/build/outputs/apk/release/app-release.apk futbol-tahmin.apk
           gh release view apk >/dev/null 2>&1 || gh release create apk --title "Android uygulaması" --notes "SkorX Android uygulaması (Android 8+)."
           gh release upload apk futbol-tahmin.apk --clobber
+          echo "${{ github.run_number }}" > surum.txt   # uygulama açılışta buna bakıp güncelleme sorar
+          gh release upload apk surum.txt --clobber
