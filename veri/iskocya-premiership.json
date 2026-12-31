@@ -1,6 +1,6 @@
 {
  "lig": "İskoçya Premiership",
- "cekildi": "2026-12-30",
+ "cekildi": "2026-12-31",
  "matches": [
   {
    "date": "2025-08-02",
@@ -2415,6 +2415,48 @@
    "home": "Heart of Midlothian",
    "away": "Hibernian",
    "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Rangers",
+   "away": "Dundee",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "St Johnstone",
+   "away": "Heart of Midlothian",
+   "hg": 0,
    "ag": 0
   }
  ]

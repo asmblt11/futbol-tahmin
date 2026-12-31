@@ -1,6 +1,6 @@
 {
  "lig": "Premier League",
- "cekildi": "2026-12-30",
+ "cekildi": "2026-12-31",
  "matches": [
   {
    "date": "2025-08-15",
@@ -4978,6 +4978,69 @@
    "ag": 0,
    "hh": 0,
    "ha": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 2,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Coventry City",
+   "away": "Brentford",
+   "hg": 1,
+   "ag": 3,
+   "hh": 1,
+   "ha": 2
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Newcastle",
+   "away": "Nottingham",
+   "hg": 2,
+   "ag": 2,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Man United",
+   "away": "Sunderland",
+   "hg": 2,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "hg": 0,
+   "ag": 2,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "hg": 2,
+   "ag": 5,
+   "hh": 2,
+   "ha": 1
+  },
+  {
+   "date": "2026-12-30",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "hg": 0,
+   "ag": 4,
+   "hh": 0,
+   "ha": 1
   }
  ]
 }
