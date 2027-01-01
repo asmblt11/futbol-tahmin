@@ -40,6 +40,7 @@
     const h = window.HAKEM?.[one.id] || one.hakem;
     return `<article class="sahne" data-git="${esc(one.id)}"><div class="saha"></div>
     <div class="ust"><span><em>⭐ Günün maçı</em> · <span lang="en">${lig(one.lig)}</span></span><span>${uzunGun(gun)} · ${saat(one.t)}</span>${h ? `<span>Hakem <span lang="en">${esc(h)}</span></span>` : ''}</div>
+    <div class="kz">Kazanma olasılığı</div>
     <div class="takim">${ad(kisa(one.h))}<small>${yz(one.p1)}</small></div>
     <div class="takim d">${ad(kisa(one.a))}<small>${yz(one.p2)}</small></div>
     <div class="cubuk"><i style="width:${yuzde(one.p1)}%"></i><i style="width:${yuzde(one.pX)}%"></i><i style="width:${yuzde(one.p2)}%"></i></div>

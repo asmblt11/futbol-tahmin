@@ -143,6 +143,7 @@ select option, select optgroup { background:var(--solid); color:var(--txt); }
 .sat .secim em { display:block; font-style:normal; font-weight:400; letter-spacing:0; text-transform:none; color:var(--mut); }
 .sat .yz { font:900 clamp(42px,5vw,60px)/1 var(--dar); color:var(--acc); text-align:right; }
 
+.kz { display:none; }
 .akupon { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:28px; padding:36px; border-radius:30px; background:var(--acc); color:#050800; box-shadow:0 0 80px rgba(201,255,47,.2); }
 .akupon h2 { margin:0; font-size:clamp(52px,8vw,118px); }
 .akupon .bacak { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:13px 0; border-bottom:2px solid #050800; }
@@ -235,6 +236,54 @@ body .ilk .yuzde { font:900 30px/1 var(--dar); }
   #ana .ara { width:100%; }
   .takim { gap:10px; }
   .dortlu { gap:6px; }
+}
+/* ---------- telefonda sade ve okunaklı ---------- */
+@media (max-width:700px) {
+  :root { --mut:#aab6c9; }
+  .isiklar { opacity:.45; } .hale { opacity:.5; }
+  .serit, .sahne .saha, .cizgi { display:none; }
+  #kDugme[data-n="0"] { display:none; }
+  #tabs > button { font-size:11px; letter-spacing:0; color:#c3cddd; } #tabs > button.on { color:#050800; }
+
+  /* küçük, aralıklı büyük harfler yerine düz yazı */
+  #ana .bas p, .blok .bb > span, .sahne .ust { font-size:12.5px; letter-spacing:0; text-transform:none; text-align:left; }
+  .sahne { padding:16px 0 6px; } .sahne .ust { flex-direction:column; gap:2px; margin-bottom:14px; }
+  .blok .bb h2 em { color:var(--acc); -webkit-text-stroke:0; }
+
+  /* günün maçı: her takım kendi satırında, yanında kazanma olasılığı */
+  .kz { display:block; text-align:right; color:var(--mut); font-size:11.5px; }
+  .takim, .takim.d { justify-content:space-between; align-items:center; text-align:left; color:var(--txt); -webkit-text-stroke:0; font-size:34px; line-height:1.05; padding:11px 0; border-bottom:1px solid var(--line); }
+  .takim > span::before { content:''; display:inline-block; width:11px; height:11px; margin-right:10px; border-radius:50%; background:var(--acc); vertical-align:4px; }
+  .takim.d > span::before { background:var(--acc3); }
+  .takim small, .takim.d small { font-size:36px; padding:0; text-shadow:none; }
+  .takim.d small { color:#8fa5ff; }
+  .cubuk { margin-top:14px; }
+  .olcu { margin-top:14px; }
+  .olcu span { display:block; font-size:12px; letter-spacing:0; text-transform:none; line-height:1.3; }
+
+  /* en güçlü seçimler: maç üstte, altta tahmin ve yüzdesi */
+  .sat { grid-template-columns:minmax(0,1fr) auto; gap:8px 12px; padding:14px 16px; }
+  .sat > span:first-child { grid-column:1/3; }
+  .sat .s { font:600 13px 'Sora',sans-serif; color:var(--mut); }
+  .sat .lg { font-size:13px; letter-spacing:0; text-transform:none; }
+  .sat .ad { grid-column:1/3; font:600 16px/1.45 'Sora',sans-serif; text-transform:none; }
+  .sat .secim { grid-column:1; align-self:center; justify-self:start; padding:7px 14px; border-radius:99px; background:rgba(201,255,47,.14); font-size:13.5px; letter-spacing:0; text-transform:none; }
+  .sat .secim em { display:none; }
+  .sat .yz { grid-column:2; grid-row:3; align-self:center; font-size:36px; }
+
+  /* maç kartları */
+  .mkart .u { font-size:12.5px; letter-spacing:0; }
+  .tsat { font-size:15px; } .tsat em { color:var(--txt); font-size:20px; }
+  .mkart .sec { font-size:14px; }
+  .tm .u, .tm-x { font-size:12.5px; }
+  .tm-pano span { font-size:12px; }
+  .dortlu span, .akarne .not { font-size:12px; }
+  .hakem-satir { font-size:12.5px; }
+  body :is(#mk,#nk) .mk-radar { display:none; } /* aynı bilgiler "Son 7" sekmesinde sayıyla var */
+  body :is(#mk,#nk) .mk-ust, body :is(#mk,#nk) .mk-yuz { font-size:13px; }
+  body :is(#mk,#nk) .mk-cipler { flex-wrap:wrap; gap:6px; }
+  body :is(#mk,#nk) .mk-cipler button { flex:1 0 22%; font-size:13.5px; padding:9px 6px; }
+  body :is(#mk,#nk) .mk-not { font-size:12.5px; }
 }
 @media (prefers-reduced-motion:reduce) {
   .hale, .cizgi { display:none; }

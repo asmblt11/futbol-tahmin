@@ -104,6 +104,7 @@ let kupon = []; try { kupon = JSON.parse(localStorage.getItem(KKEY)) || []; } ca
 const ayni = (a, b) => a.mac === b.mac && a.pazar === b.pazar && a.secim === b.secim;
 function kuponCiz() {
   localStorage.setItem(KKEY, JSON.stringify(kupon));
+  el('kDugme').dataset.n = kupon.length;
   el('kAdet').textContent = kupon.length;
   const olasiliklar = kupon.map(x => x.p).filter(Boolean);
   el('kListe').innerHTML = kupon.length ? kupon.map((x, i) => `<div class="ksatir"><button data-sil="${i}" title="Çıkar">✕</button>
