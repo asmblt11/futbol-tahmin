@@ -7,7 +7,7 @@ on:
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'canli.js', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
+    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -82,7 +82,7 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html ek.js kartlar.js ligler.js nba-ekran.js ana.js canli.js tema.css _site/
+          cp index.html ek.js kartlar.js ligler.js nba-ekran.js ana.js tema.css _site/
           cp veri/veri.js veri/istatistik.js veri/tahmin.js veri/nba.js _site/veri/
 
       - uses: actions/configure-pages@v5
