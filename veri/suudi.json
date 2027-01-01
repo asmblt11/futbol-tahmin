@@ -1,6 +1,6 @@
 {
  "lig": "Suudi Pro Lig",
- "cekildi": "2026-12-31",
+ "cekildi": "2027-01-01",
  "matches": [
   {
    "date": "2025-08-28",
@@ -3151,6 +3151,27 @@
    "away": "Al Shabab",
    "hg": 4,
    "ag": 4
+  },
+  {
+   "date": "2026-12-31",
+   "home": "Al Ettifaq",
+   "away": "Al Fayha",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2026-12-31",
+   "home": "Al Kholood",
+   "away": "Al Hazem",
+   "hg": 1,
+   "ag": 3
+  },
+  {
+   "date": "2026-12-31",
+   "home": "Al Ittihad",
+   "away": "Al Taawoun",
+   "hg": 2,
+   "ag": 2
   }
  ]
 }

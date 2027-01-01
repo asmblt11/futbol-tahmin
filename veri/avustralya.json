@@ -1,6 +1,6 @@
 {
  "lig": "Avustralya A-League",
- "cekildi": "2026-12-31",
+ "cekildi": "2027-01-01",
  "matches": [
   {
    "date": "2025-10-17",
@@ -1506,6 +1506,13 @@
    "away": "Perth Glory FC",
    "hg": 1,
    "ag": 3
+  },
+  {
+   "date": "2026-12-31",
+   "home": "Central Coast Mariners FC",
+   "away": "Melbourne City FC",
+   "hg": 2,
+   "ag": 5
   }
  ]
 }
