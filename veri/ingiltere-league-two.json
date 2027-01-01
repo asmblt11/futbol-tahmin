@@ -5734,6 +5734,62 @@
    "away": "Fleetwood Town",
    "hg": 2,
    "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Accrington Stanley",
+   "away": "Shrewsbury Town",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Crewe Alexandra",
+   "away": "Oldham Athletic",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Grimsby Town",
+   "away": "Tranmere Rovers",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Newport County",
+   "away": "Barnet",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Port Vale",
+   "away": "Fleetwood Town",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Rochdale",
+   "away": "Chesterfield",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Walsall",
+   "away": "Cheltenham Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "York City",
+   "away": "Salford City",
+   "hg": 1,
+   "ag": 2
   }
  ]
 }

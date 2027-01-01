@@ -3172,6 +3172,27 @@
    "away": "Al Taawoun",
    "hg": 2,
    "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Abha",
+   "away": "Al Fateh",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Neom SC",
+   "away": "Al Ahli",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Al Nassr",
+   "away": "Al Hilal",
+   "hg": 0,
+   "ag": 1
   }
  ]
 }

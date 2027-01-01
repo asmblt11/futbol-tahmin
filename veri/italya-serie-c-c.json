@@ -4233,6 +4233,66 @@
    "t": "2027-01-24T11:30:00Z",
    "home": "Scafatese",
    "away": "Catania"
+  },
+  {
+   "id": "2555219",
+   "t": "2027-01-29T19:30:00Z",
+   "home": "Audace Cerignola",
+   "away": "Casarano"
+  },
+  {
+   "id": "2555216",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Catania",
+   "away": "Picerno"
+  },
+  {
+   "id": "2555218",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Sorrento",
+   "away": "Cavese"
+  },
+  {
+   "id": "2555222",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Cosenza",
+   "away": "Giugliano"
+  },
+  {
+   "id": "2555224",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Inter Milan U23",
+   "away": "Crotone"
+  },
+  {
+   "id": "2555215",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Salernitana",
+   "away": "Barletta"
+  },
+  {
+   "id": "2555217",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Potenza",
+   "away": "Bari"
+  },
+  {
+   "id": "2555220",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Team Altamura",
+   "away": "Casertana"
+  },
+  {
+   "id": "2555221",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Savoia",
+   "away": "Foggia"
+  },
+  {
+   "id": "2555223",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Monopoli",
+   "away": "Scafatese"
   }
  ],
  "tur": {

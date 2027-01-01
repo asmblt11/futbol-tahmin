@@ -1513,6 +1513,20 @@
    "away": "Melbourne City FC",
    "hg": 2,
    "ag": 5
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Macarthur FC",
+   "hg": 3,
+   "ag": 1
   }
  ]
 }

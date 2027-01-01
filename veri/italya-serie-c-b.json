@@ -4072,6 +4072,66 @@
    "t": "2027-01-24T13:30:00Z",
    "home": "Ostiamare",
    "away": "Torres"
+  },
+  {
+   "id": "2556609",
+   "t": "2027-01-29T19:30:00Z",
+   "home": "Reggiana",
+   "away": "Vis Pesaro"
+  },
+  {
+   "id": "2556610",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Guidonia Montecelio",
+   "away": "Latina"
+  },
+  {
+   "id": "2556611",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Forlì",
+   "away": "Pineto"
+  },
+  {
+   "id": "2556613",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Pianese",
+   "away": "Torres"
+  },
+  {
+   "id": "2556614",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Vado",
+   "away": "Livorno"
+  },
+  {
+   "id": "2556607",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Spezia",
+   "away": "Perugia"
+  },
+  {
+   "id": "2556608",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Gubbio",
+   "away": "Pescara"
+  },
+  {
+   "id": "2556612",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Ravenna",
+   "away": "Ostiamare"
+  },
+  {
+   "id": "2556615",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Campobasso",
+   "away": "Grosseto"
+  },
+  {
+   "id": "2556616",
+   "t": "2027-01-31T11:30:00Z",
+   "home": "Atalanta U23",
+   "away": "Sambenedettese"
   }
  ],
  "tur": {

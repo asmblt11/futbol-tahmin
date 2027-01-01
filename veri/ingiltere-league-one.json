@@ -5657,18 +5657,82 @@
    "away": "Peterborough United",
    "hg": 1,
    "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Reading",
+   "away": "Milton Keynes Dons",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Wigan Athletic",
+   "away": "Bradford City",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Sheffield Wednesday",
+   "away": "Huddersfield Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "AFC Wimbledon",
+   "away": "Peterborough United",
+   "hg": 0,
+   "ag": 3
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Blackpool",
+   "away": "Doncaster Rovers",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Wycombe Wanderers",
+   "away": "Leicester City",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Leyton Orient",
+   "away": "Oxford United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Bromley",
+   "away": "Stevenage",
+   "hg": 1,
+   "ag": 2
   }
  ],
  "tur": {
   "sezon": 2026,
-  "son": 22,
+  "son": 23,
   "acik": [
    8,
    9,
    15,
    23,
    24,
-   25
+   25,
+   26
   ]
  }
 }
