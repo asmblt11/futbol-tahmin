@@ -72,7 +72,7 @@
     const eksen = [['xG', (f) => f.xg / 2.5], ['Savunma', (f) => 1 - f.xga / 3], ['xPts', (f) => f.xpts / 17], ['İsabet', (f) => f.si / f.s / 0.55], ['Korner', (f) => f.k / 8], ['Sahiplik', (f) => f.top / 70]];
     const nok = (i, v) => { const a = (i / eksen.length) * 2 * Math.PI - Math.PI / 2; return [130 + Math.cos(a) * 80 * v, 105 + Math.sin(a) * 80 * v].map((x) => x.toFixed(1)); };
     const alan = (f, c) => `<polygon points="${eksen.map(([, g], i) => nok(i, Math.max(0.05, Math.min(1, g(f) || 0))).join(',')).join(' ')}" fill="${c}33" stroke="${c}" stroke-width="2"/>`;
-    return `<svg class="mk-radar" viewBox="0 0 260 212" role="img" aria-label="Son 7 maç karşılaştırması">${[0.33, 0.66, 1].map((v) => `<polygon points="${eksen.map((_, i) => nok(i, v).join(',')).join(' ')}" fill="none" stroke="#ffffff22"/>`).join('')}${alan(m.fh, '#ffd76a')}${alan(m.fa, '#46e0ff')}${eksen.map(([ad], i) => { const [x, y] = nok(i, 1.2); return `<text x="${x}" y="${+y + 3}" text-anchor="middle">${ad}</text>`; }).join('')}</svg>`;
+    return `<svg class="mk-radar" viewBox="0 0 260 212" role="img" aria-label="Son 7 maç karşılaştırması">${[0.33, 0.66, 1].map((v) => `<polygon points="${eksen.map((_, i) => nok(i, v).join(',')).join(' ')}" fill="none" stroke="#ffffff22"/>`).join('')}${alan(m.fh, '#c9ff2f')}${alan(m.fa, '#5b7bff')}${eksen.map(([ad], i) => { const [x, y] = nok(i, 1.2); return `<text x="${x}" y="${+y + 3}" text-anchor="middle">${ad}</text>`; }).join('')}</svg>`;
   }
   const kutu = (b, ad) => `<div><b>${b}</b><span>${ad}</span></div>`;
   // takım başına toplam ve isabetli şut: beklenen (ve maç bittiyse gerçekleşen)
@@ -165,47 +165,55 @@
     :is(#mk,#nk) .mk-gunler { display:flex; gap:8px; overflow-x:auto; padding-bottom:6px; margin-bottom:12px; }
     :is(#mk,#nk) .mk-gunler button, :is(#mk,#nk) .mk-cipler button { font:inherit; color:var(--txt); border:0; border-radius:12px; cursor:pointer; background:#ffffff14; }
     :is(#mk,#nk) .mk-gunler button { flex:none; padding:8px 14px; font-size:13px; }
-    :is(#mk,#nk) .mk-gunler button.on, :is(#mk,#nk) .mk-cipler button.on { background:linear-gradient(90deg,#ffd76a,#ff6fae); color:#2a0b3d; font-weight:800; }
+    :is(#mk,#nk) .mk-gunler button.on, :is(#mk,#nk) .mk-cipler button.on { background:linear-gradient(90deg,#c9ff2f,#c9ff2f); color:#0a1000; font-weight:800; }
     :is(#mk,#nk) .mk-ikili { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr)); gap:12px; align-items:start; }
-    :is(#mk,#nk) .mk-kutu { background:linear-gradient(165deg,#3b1578cc,#12104acc); border:1px solid #ffffff24; border-radius:20px; padding:14px 16px; }
-    :is(#mk,#nk) h3 { margin:0 0 10px; font-size:16px; } :is(#mk,#nk) h4 { margin:14px 0 8px; font-size:13px; color:#c9c2f5; }
+    :is(#mk,#nk) .mk-kutu { background:linear-gradient(165deg,#151b27,#0f131b); border:1px solid #ffffff24; border-radius:20px; padding:14px 16px; }
+    :is(#mk,#nk) h3 { margin:0 0 10px; font-size:16px; } :is(#mk,#nk) h4 { margin:14px 0 8px; font-size:13px; color:#aab4c5; }
     :is(#mk,#nk) summary { cursor:pointer; font-weight:700; }
-    :is(#mk,#nk) .mk-not { color:#a9a3d6; font-size:12px; margin:8px 0; }
+    :is(#mk,#nk) .mk-not { color:#8b96a8; font-size:12px; margin:8px 0; }
     :is(#mk,#nk) .mk-bacak { display:flex; justify-content:space-between; gap:10px; padding:8px 0; border-bottom:1px dashed #ffffff26; }
-    :is(#mk,#nk) .mk-bacak small, :is(#mk,#nk) .mk-son small { display:block; color:#a9a3d6; font-size:11.5px; } :is(#mk,#nk) .mk-sag { text-align:right; flex:none; }
-    :is(#mk,#nk) .mk-cip { display:inline-block; background:#ffd76a; color:#2a0b3d; font-weight:800; font-size:12px; border-radius:8px; padding:3px 8px; }
-    :is(#mk,#nk) .ok { color:#3ddc97; font-style:normal; font-weight:700; } :is(#mk,#nk) .yok { color:#ff6b6b; font-style:normal; font-weight:700; }
-    :is(#mk,#nk) .mk-toplam { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin:10px 0; font-size:13px; } :is(#mk,#nk) .mk-toplam b { color:#ffd76a; font-size:17px; }
-    :is(#mk,#nk) .mk-karne { display:grid; grid-template-columns:56px minmax(0,1fr) 40px; gap:2px 8px; align-items:center; margin-bottom:6px; font-size:13px; } :is(#mk,#nk) .mk-karne small { grid-column:2/4; color:#a9a3d6; font-size:11px; }
-    :is(#mk,#nk) .mk-cubuk { height:9px; border-radius:9px; background:#ffffff17; overflow:hidden; } :is(#mk,#nk) .mk-cubuk i { display:block; height:100%; background:linear-gradient(90deg,#46e0ff,#3ddc97); }
+    :is(#mk,#nk) .mk-bacak small, :is(#mk,#nk) .mk-son small { display:block; color:#8b96a8; font-size:11.5px; } :is(#mk,#nk) .mk-sag { text-align:right; flex:none; }
+    :is(#mk,#nk) .mk-cip { display:inline-block; background:#c9ff2f; color:#0a1000; font-weight:800; font-size:12px; border-radius:8px; padding:3px 8px; }
+    :is(#mk,#nk) .ok { color:#c9ff2f; font-style:normal; font-weight:700; } :is(#mk,#nk) .yok { color:#ff6b6b; font-style:normal; font-weight:700; }
+    :is(#mk,#nk) .mk-toplam { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin:10px 0; font-size:13px; } :is(#mk,#nk) .mk-toplam b { color:#c9ff2f; font-size:17px; }
+    :is(#mk,#nk) .mk-karne { display:grid; grid-template-columns:56px minmax(0,1fr) 40px; gap:2px 8px; align-items:center; margin-bottom:6px; font-size:13px; } :is(#mk,#nk) .mk-karne small { grid-column:2/4; color:#8b96a8; font-size:11px; }
+    :is(#mk,#nk) .mk-cubuk { height:9px; border-radius:9px; background:#ffffff17; overflow:hidden; } :is(#mk,#nk) .mk-cubuk i { display:block; height:100%; background:linear-gradient(90deg,#5b7bff,#c9ff2f); }
     :is(#mk,#nk) .mk-son { display:flex; justify-content:space-between; gap:10px; font-size:12.5px; padding:5px 0; border-top:1px solid #ffffff14; }
     :is(#mk,#nk) .mk-filtre { margin:8px 0 12px; }
     :is(#mk,#nk) .mk-izgara { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr)); gap:16px; align-items:start; }
-    :is(#mk,#nk) .mk-kart { border-radius:26px; padding:16px; background:linear-gradient(170deg,#3b1578,#12104a 55%,#071a35); border:1px solid #ffffff2b; box-shadow:0 18px 40px #0006; animation:mkGel .45s ease both; min-width:0; }
+    :is(#mk,#nk) .mk-kart { border-radius:26px; padding:16px; background:linear-gradient(170deg,#161d2b,#10141c 55%,#0b0f17); border:1px solid #ffffff2b; box-shadow:0 18px 40px #0006; animation:mkGel .45s ease both; min-width:0; }
     @keyframes mkGel { from { opacity:0; transform:translateY(20px) scale(.98); } }
     :is(#mk,#nk) .mk-gunler button.eski { opacity:.65; border:1px dashed #ffffff40; } :is(#mk,#nk) .mk-gunler button.eski.on { opacity:1; }
     :is(#mk,#nk) .mk-ozet { margin-bottom:12px; } :is(#mk,#nk) .mk-ozet .mk-pano span { display:block; }
-    :is(#mk,#nk) .mk-kupon em { font-style:normal; color:#ffd76a; }
+    :is(#mk,#nk) .mk-kupon em { font-style:normal; color:#c9ff2f; }
     :is(#mk,#nk) .mk-yuz .mk-oldu { font-weight:800; text-decoration:underline; text-underline-offset:3px; }
-    :is(#mk,#nk) .mk-guven.tuttu { background:#3ddc971f; border-color:#3ddc97aa; } :is(#mk,#nk) .mk-guven.yatti { background:#ff6b6b1f; border-color:#ff6b6baa; }
-    :is(#mk,#nk) .mk-gercek { text-align:center; font-size:12.5px; color:#c9c2f5; margin:10px 0 0; }
-    :is(#mk,#nk) .mk-vurgu { box-shadow:0 0 0 2px #ffd76a,0 0 30px #ffd76a66; }
-    :is(#mk,#nk) .mk-ust { display:flex; justify-content:space-between; font-size:12px; color:#c9c2f5; }
+    :is(#mk,#nk) .mk-guven.tuttu { background:#c9ff2f1f; border-color:#c9ff2faa; } :is(#mk,#nk) .mk-guven.yatti { background:#ff6b6b1f; border-color:#ff6b6baa; }
+    :is(#mk,#nk) .mk-gercek { text-align:center; font-size:12.5px; color:#aab4c5; margin:10px 0 0; }
+    :is(#mk,#nk) .mk-vurgu { box-shadow:0 0 0 2px #c9ff2f,0 0 30px #c9ff2f66; }
+    :is(#mk,#nk) .mk-ust { display:flex; justify-content:space-between; font-size:12px; color:#aab4c5; }
     :is(#mk,#nk) .mk-takim { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:8px; align-items:center; text-align:center; margin:12px 0; }
     :is(#mk,#nk) .mk-takim .rozet { --b:52px; margin:0 auto; } :is(#mk,#nk) .mk-takim b { display:block; font-size:13.5px; margin-top:6px; line-height:1.2; }
-    :is(#mk,#nk) .mk-skor { font-size:30px; font-weight:900; color:#ffd76a; line-height:1; } :is(#mk,#nk) .mk-skor small { display:block; font-size:10px; font-weight:400; color:#a9a3d6; margin-top:4px; }
-    :is(#mk,#nk) .mk-serit { display:flex; height:10px; border-radius:9px; overflow:hidden; } :is(#mk,#nk) .mk-serit i:nth-child(1) { background:#ffd76a; } :is(#mk,#nk) .mk-serit i:nth-child(2) { background:#8e86c9; } :is(#mk,#nk) .mk-serit i:nth-child(3) { background:#46e0ff; }
+    :is(#mk,#nk) .mk-skor { font-size:30px; font-weight:900; color:#c9ff2f; line-height:1; } :is(#mk,#nk) .mk-skor small { display:block; font-size:10px; font-weight:400; color:#8b96a8; margin-top:4px; }
+    :is(#mk,#nk) .mk-serit { display:flex; height:10px; border-radius:9px; overflow:hidden; } :is(#mk,#nk) .mk-serit i:nth-child(1) { background:#c9ff2f; } :is(#mk,#nk) .mk-serit i:nth-child(2) { background:#3d4a61; } :is(#mk,#nk) .mk-serit i:nth-child(3) { background:#5b7bff; }
     :is(#mk,#nk) .mk-yuz { display:flex; justify-content:space-between; font-size:12px; margin-top:4px; }
-    :is(#mk,#nk) .mk-guven { display:grid; grid-template-columns:minmax(0,1fr) auto; margin-top:12px; padding:9px 12px; border-radius:14px; background:#ffd76a1f; border:1px solid #ffd76a66; }
-    :is(#mk,#nk) .mk-guven small { grid-column:1/3; color:#ffd76a; font-size:11px; } :is(#mk,#nk) .mk-guven span { font-weight:800; font-size:18px; text-align:right; } :is(#mk,#nk) .mk-guven em { display:block; font-style:normal; font-weight:400; font-size:10.5px; color:#c9c2f5; }
-    :is(#mk,#nk) .mk-radar { display:block; width:100%; max-width:250px; margin:8px auto 0; } :is(#mk,#nk) .mk-radar text { fill:#c9c2f5; font-size:10px; }
+    :is(#mk,#nk) .mk-guven { display:grid; grid-template-columns:minmax(0,1fr) auto; margin-top:12px; padding:9px 12px; border-radius:14px; background:#c9ff2f1f; border:1px solid #c9ff2f66; }
+    :is(#mk,#nk) .mk-guven small { grid-column:1/3; color:#c9ff2f; font-size:11px; } :is(#mk,#nk) .mk-guven span { font-weight:800; font-size:18px; text-align:right; } :is(#mk,#nk) .mk-guven em { display:block; font-style:normal; font-weight:400; font-size:10.5px; color:#aab4c5; }
+    :is(#mk,#nk) .mk-radar { display:block; width:100%; max-width:250px; margin:8px auto 0; } :is(#mk,#nk) .mk-radar text { fill:#aab4c5; font-size:10px; }
     :is(#mk,#nk) .mk-cipler { display:flex; gap:5px; margin:10px 0; } :is(#mk,#nk) .mk-cipler button { flex:1; padding:7px 0; font-size:11.5px; min-width:0; }
     :is(#mk,#nk) .mk-pano { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; text-align:center; }
-    :is(#mk,#nk) .mk-pano div { background:#00000040; border-radius:14px; padding:10px 4px; } :is(#mk,#nk) .mk-pano b { display:block; font-size:19px; } :is(#mk,#nk) .mk-pano span { font-size:11px; color:#c9c2f5; }
-    :is(#mk,#nk) .mk-tablo { width:100%; font-size:12.5px; border-collapse:collapse; } :is(#mk,#nk) .mk-tablo td, :is(#mk,#nk) .mk-tablo th { padding:3px 2px; text-align:center; border-bottom:1px solid #ffffff12; } :is(#mk,#nk) .mk-tablo th { color:#a9a3d6; font-weight:400; font-size:11.5px; text-transform:none; letter-spacing:0; }
+    :is(#mk,#nk) .mk-pano div { background:#00000040; border-radius:14px; padding:10px 4px; } :is(#mk,#nk) .mk-pano b { display:block; font-size:19px; } :is(#mk,#nk) .mk-pano span { font-size:11px; color:#aab4c5; }
+    :is(#mk,#nk) .mk-tablo { width:100%; font-size:12.5px; border-collapse:collapse; } :is(#mk,#nk) .mk-tablo td, :is(#mk,#nk) .mk-tablo th { padding:3px 2px; text-align:center; border-bottom:1px solid #ffffff12; } :is(#mk,#nk) .mk-tablo th { color:#8b96a8; font-weight:400; font-size:11.5px; text-transform:none; letter-spacing:0; }
     :is(#mk,#nk) .mk-sut { margin-bottom:8px; table-layout:fixed; } :is(#mk,#nk) .mk-sut th { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
     :is(#mk,#nk) .mk-pano.mk-dort { grid-template-columns:repeat(2,minmax(0,1fr)); }
-    :is(#mk,#nk) .mk-form i { display:inline-block; width:11px; height:13px; margin:0 1px; border-radius:3px; font:700 8px/13px system-ui; font-style:normal; color:#fff; } :is(#mk,#nk) .mk-form .G { background:#16a96b; } :is(#mk,#nk) .mk-form .B { background:#8a8f9c; } :is(#mk,#nk) .mk-form .M { background:#e0475b; }
+    :is(#mk,#nk) .mk-form i { display:inline-block; width:11px; height:13px; margin:0 1px; border-radius:3px; font:700 8px/13px system-ui; font-style:normal; color:#fff; } :is(#mk,#nk) .mk-form .G { background:#6f9a00; } :is(#mk,#nk) .mk-form .B { background:#8a8f9c; } :is(#mk,#nk) .mk-form .M { background:#e0475b; }
   </style>`);
   ciz();
+  // ana sayfa için: lig adları ve bir maçın kartına gitme
+  window.mkLIG = LIG;
+  window.mkGit = (id) => {
+    const m = hepsi.find((x) => String(x.id) === String(id)); if (!m) return;
+    gun = m.gun; lig = ''; liste = null; sinir = Infinity; ciz();
+    const k = kok.querySelector(`[data-mk="${CSS.escape(String(id))}"]`)?.closest('.mk-kart');
+    if (k) { k.scrollIntoView({ block: 'center' }); k.classList.add('mk-vurgu'); }
+  };
 })();

@@ -165,14 +165,14 @@
   });
 
   document.head.insertAdjacentHTML('beforeend', `<style>
-    #nk .nk-serit i:nth-child(1) { background:#ffd76a; } #nk .nk-serit i:nth-child(2) { background:#46e0ff; }
+    #nk .nk-serit i:nth-child(1) { background:#c9ff2f; } #nk .nk-serit i:nth-child(2) { background:#5b7bff; }
     #nk .mk-guven em { display:inline; font-size:12px; } #nk .mk-guven small { grid-column:1/3; }
     #nk .nk-cipler { flex-wrap:wrap; } #nk .nk-cipler button { flex:1 0 30%; }
     #nk .nk-giris { flex-direction:row; align-items:center; gap:8px; justify-content:center; margin:6px 0 8px; }
     #nk .nk-giris input { width:84px; padding:6px 8px; text-align:center; font-weight:700; }
-    #nk td.nk-oldu { background:#ffd76a33; border-radius:6px; font-weight:800; }
+    #nk td.nk-oldu { background:#c9ff2f33; border-radius:6px; font-weight:800; }
     #nk .nk-q { background:#00000033; border-radius:14px; padding:10px; margin-bottom:8px; }
-    #nk .nk-qbas { display:flex; justify-content:space-between; gap:6px; font-size:12.5px; margin-bottom:4px; } #nk .nk-qbas span { color:#c9c2f5; }
+    #nk .nk-qbas { display:flex; justify-content:space-between; gap:6px; font-size:12.5px; margin-bottom:4px; } #nk .nk-qbas span { color:#aab4c5; }
     #nk .nk-qalt { display:flex; justify-content:space-between; align-items:center; font-size:12.5px; margin-top:6px; } #nk .nk-qalt .nk-giris { margin:0; }
     #nk .nk-oyuncu td:first-child, #nk .nk-oyuncu th:first-child { text-align:left; }
   </style>`);

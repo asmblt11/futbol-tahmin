@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06080c">
 <title>SkorX</title>
 <style>
-  :root { --bg:#0a111b; --card:#131f2e; --card2:#0d1724; --line:#26394d; --txt:#eaf1f8; --mut:#8ea4ba; --acc:#3ddc97; --acc2:#ffc857; --acc3:#5aa9ff; --bad:#ff6b6b; }
+  :root { --bg:#0a111b; --card:#131f2e; --card2:#0d1724; --line:#26394d; --txt:#eaf1f8; --mut:#8ea4ba; --acc:#c9ff2f; --acc2:#ffc857; --acc3:#5b7bff; --bad:#ff6b6b; }
   * { box-sizing:border-box; }
   body { margin:0; font:15px/1.55 "Segoe UI",system-ui,Arial,sans-serif; color:var(--txt); min-height:100vh;
-    background:radial-gradient(1100px 520px at 12% -10%, rgba(61,220,151,.16), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(90,169,255,.14), transparent 60%), var(--bg); background-attachment:fixed; }
+    background:radial-gradient(1100px 520px at 12% -10%, rgba(201,255,47,.16), transparent 60%), radial-gradient(900px 500px at 100% 0%, rgba(91,123,255,.14), transparent 60%), var(--bg); background-attachment:fixed; }
 
   /* başlık: saha çizgili afiş */
   .hero { position:relative; overflow:hidden; border-bottom:1px solid var(--line);
@@ -18,20 +19,20 @@
   .hic { position:relative; max-width:1060px; margin:0 auto; padding:26px 20px 22px; display:flex; justify-content:space-between; align-items:flex-end; gap:18px; flex-wrap:wrap; }
   .hero h1 { margin:0; font-size:34px; font-weight:800; letter-spacing:-.5px; line-height:1.15; }
   .hero h1 em { font-style:normal; background:linear-gradient(90deg,var(--acc),#a6ffd5); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .hero .sub { color:#b7cbdd; font-size:14px; }
+  .hero .sub { color:#b4bfd0; font-size:14px; }
   .sayac { display:flex; gap:10px; flex-wrap:wrap; }
   .sayac div { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); border-radius:12px; padding:8px 16px; min-width:98px; }
   .sayac b { display:block; font-size:22px; color:var(--acc); line-height:1.2; }
-  .sayac span { font-size:11.5px; color:#b7cbdd; }
+  .sayac span { font-size:11.5px; color:#b4bfd0; }
 
   nav { position:sticky; top:0; z-index:4; display:flex; gap:8px; padding:10px 20px; overflow-x:auto; justify-content:safe center;
     background:rgba(10,17,27,.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
   nav button { flex:none; background:transparent; color:var(--mut); border:1px solid transparent; padding:8px 16px; border-radius:999px; cursor:pointer; font:inherit; font-size:14px; transition:.18s; }
   nav button:hover { color:var(--txt); background:var(--card); }
-  nav button.on { background:linear-gradient(135deg,var(--acc),#2bbd7e); color:#05200f; font-weight:700; box-shadow:0 4px 16px rgba(61,220,151,.3); }
+  nav button.on { background:linear-gradient(135deg,var(--acc),#a9db17); color:#05200f; font-weight:700; box-shadow:0 4px 16px rgba(201,255,47,.3); }
 
   main { padding:18px 20px 80px; max-width:1060px; margin:0 auto; }
-  section { display:none; background:linear-gradient(180deg,var(--card),#111b29); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:0 14px 40px rgba(0,0,0,.35); }
+  section { display:none; background:linear-gradient(180deg,var(--card),#0d1118); border:1px solid var(--line); border-radius:16px; padding:22px; box-shadow:0 14px 40px rgba(0,0,0,.35); }
   section.on { display:block; animation:gel .25s ease; }
   @keyframes gel { from { opacity:0; transform:translateY(6px); } }
   h2 { margin:0 0 12px; font-size:17px; display:flex; align-items:center; gap:10px; }
@@ -39,16 +40,16 @@
   .row { display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; margin-bottom:12px; }
   label { display:flex; flex-direction:column; font-size:12px; color:var(--mut); gap:4px; }
   input, select, textarea { background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; transition:.15s; }
-  input:focus, select:focus, textarea:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px rgba(61,220,151,.18); }
+  input:focus, select:focus, textarea:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px rgba(201,255,47,.18); }
   input[type=number] { width:64px; }
   textarea { width:100%; min-height:110px; font-family:Consolas,monospace; font-size:13px; }
-  button.b { background:linear-gradient(135deg,var(--acc),#2bbd7e); color:#06210f; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; font:inherit; font-weight:700; transition:.15s; }
+  button.b { background:linear-gradient(135deg,var(--acc),#a9db17); color:#06210f; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; font:inherit; font-weight:700; transition:.15s; }
   button.b.sec { background:rgba(255,255,255,.03); color:var(--txt); border:1px solid var(--line); font-weight:600; }
   button.b:hover { filter:brightness(1.12); transform:translateY(-1px); }
   table { width:100%; border-collapse:collapse; font-size:14px; }
-  th, td { text-align:left; padding:8px; border-bottom:1px solid rgba(38,57,77,.7); }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid rgba(35,43,57,.9); }
   th { color:var(--mut); font-weight:600; font-size:11.5px; text-transform:uppercase; letter-spacing:.4px; }
-  tbody tr:hover { background:rgba(90,169,255,.07); }
+  tbody tr:hover { background:rgba(91,123,255,.07); }
   td.x { text-align:right; }
   .x button { background:none; border:none; color:var(--bad); cursor:pointer; font-size:16px; }
   .mut { color:var(--mut); font-size:13px; }
@@ -66,7 +67,7 @@
 
   /* skor tabelası */
   .tabela { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:12px; align-items:center; text-align:center; margin:16px 0; padding:22px 14px; border-radius:16px; border:1px solid var(--line);
-    background:radial-gradient(300px 200px at 0 50%, rgba(61,220,151,.2), transparent), radial-gradient(300px 200px at 100% 50%, rgba(90,169,255,.2), transparent), var(--card2); }
+    background:radial-gradient(300px 200px at 0 50%, rgba(201,255,47,.2), transparent), radial-gradient(300px 200px at 100% 50%, rgba(91,123,255,.2), transparent), var(--card2); }
   .tabela .tk { display:flex; flex-direction:column; align-items:center; gap:8px; --b:64px; min-width:0; }
   .tabela .tk b { font-size:19px; line-height:1.25; overflow-wrap:anywhere; }
   .tabela .skor { font-size:46px; font-weight:800; line-height:1; letter-spacing:2px; white-space:nowrap; }
@@ -81,7 +82,7 @@
   .panel h3 { margin:0 0 10px; font-size:12px; color:var(--mut); text-transform:uppercase; letter-spacing:.6px; }
   .donutk { display:flex; align-items:center; gap:18px; flex-wrap:wrap; justify-content:center; }
   .halka circle { fill:none; }
-  .halka .iz { stroke:#1f3044; }
+  .halka .iz { stroke:#232b39; }
   .halka .dol { stroke-linecap:butt; transform:rotate(-90deg); transform-origin:50% 50%; animation:ciz .9s ease; }
   @keyframes ciz { from { stroke-dasharray:0 1000; } }
   .halka text { fill:var(--txt); font-weight:800; text-anchor:middle; }
@@ -117,13 +118,13 @@
   .pazar { display:grid; grid-template-columns:34% 1fr; border:1px solid var(--line); border-bottom:none; }
   .pazar:first-child { border-radius:12px 12px 0 0; overflow:hidden; }
   .pazar:last-child { border-bottom:1px solid var(--line); border-radius:0 0 12px 12px; overflow:hidden; }
-  .pn { display:flex; align-items:center; padding:6px 10px; font-size:13px; font-weight:600; line-height:1.3; background:#1a2a3c; border-right:1px solid var(--line); }
+  .pn { display:flex; align-items:center; padding:6px 10px; font-size:13px; font-weight:600; line-height:1.3; background:#171d29; border-right:1px solid var(--line); }
   .pg { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); }
-  .pb { background:#213650; color:#b9cbdb; font-size:11.5px; text-align:center; padding:2px; white-space:nowrap; }
+  .pb { background:#1b2231; color:#b4bfd0; font-size:11.5px; text-align:center; padding:2px; white-space:nowrap; }
   .pv { background:var(--card2); text-align:center; padding:3px 2px; line-height:1.25; }
   .pv b { display:block; font-size:14px; }
   .pv span { color:var(--mut); font-size:11px; }
-  .pv.en { background:#123c2e; }
+  .pv.en { background:#253209; }
   .pv.en b, .pv.en span { color:var(--acc); }
   @media (max-width:760px) { .pazarlar { grid-template-columns:1fr; } }
   @media (max-width:560px) { .hero h1 { font-size:26px; } .tabela { gap:6px; padding:16px 8px; } .tabela .tk { --b:44px; } .tabela .tk b { font-size:14px; } .tabela .skor { font-size:30px; } .tabela .orta span { max-width:92px; margin-left:auto; margin-right:auto; font-size:11px; } .form { gap:2px; } .form i { width:17px; height:17px; font-size:10px; border-radius:4px; } nav { justify-content:flex-start; padding:8px; } }
@@ -132,8 +133,8 @@
   .pv[data-p]:hover { filter:brightness(1.35); }
   .pv.secili { background:#4a3c10; box-shadow:inset 0 0 0 2px var(--acc2); }
   .mac { border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden; transition:.15s; }
-  .mac:hover { border-color:#3b5775; }
-  .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:8px 12px; background:#1a2a3c; font-size:13.5px; --b:18px; }
+  .mac:hover { border-color:#3d4a61; }
+  .macbas { display:flex; justify-content:space-between; gap:8px; align-items:center; padding:8px 12px; background:#171d29; font-size:13.5px; --b:18px; }
   button.kucuk { padding:4px 11px; font-size:12px; white-space:nowrap; }
   .kaydir { overflow-x:auto; }
   #kDugme { position:fixed; right:14px; bottom:14px; z-index:5; background:var(--acc2); color:#241a00; border:none; border-radius:24px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.4); }
@@ -156,7 +157,7 @@
   #gSecim { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:12px 0 8px; }
   #gSecim button { background:var(--card2); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:14px 8px; cursor:pointer; font:inherit; font-weight:700; transition:.18s; }
   #gSecim button:hover { border-color:var(--acc); }
-  #gSecim button.on { background:linear-gradient(135deg,var(--acc),#2bbd7e); border-color:transparent; color:#05200f; }
+  #gSecim button.on { background:linear-gradient(135deg,var(--acc),#a9db17); border-color:transparent; color:#05200f; }
   .ilkbas { margin:6px 0 10px; }
   .ilk { display:grid; grid-template-columns:34px minmax(0,1fr) 76px; gap:12px; align-items:center; width:100%; text-align:left; background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin-bottom:8px; cursor:pointer; font:inherit; }
   .ilk:hover { border-color:var(--acc); }
@@ -167,31 +168,37 @@
   .ilk .yuzde i { display:block; height:4px; margin:4px 0 0 auto; border-radius:2px; background:var(--acc); }
   @media (max-width:520px) { #gSecim { grid-template-columns:repeat(2,minmax(0,1fr)); } #gSecim button { font-size:13px; padding:12px 4px; } .ilk { grid-template-columns:30px minmax(0,1fr) 58px; gap:8px; padding:10px; } .ilk .yuzde { font-size:17px; } }
 </style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tema.css">
 </head>
 <body>
-<header class="hero">
-  <svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
-    <path d="M10 10H990V190H10ZM500 10V190M10 55H120V145H10M990 55H880V145H990M10 80H50V120H10M990 80H950V120H990M120 70Q165 100 120 130M880 70Q835 100 880 130"/>
-    <circle cx="500" cy="100" r="52"/><circle cx="500" cy="100" r="3" fill="#fff"/>
-  </svg>
-  <div class="hic">
-    <div><h1>Skor<em>X</em></h1><span class="sub">Futbol ve NBA maç tahminleri, istatistik ve analiz</span></div>
-    <div class="sayac" id="sayac"></div>
-  </div>
-</header>
+<div class="ustbar"><div class="logo">Skor<b>X</b></div><span>Futbol ve NBA tahminleri</span></div>
 <nav id="tabs">
-  <button data-t="tahmin" class="on">🎯 Tahmin</button>
-  <button data-t="gunluk">📅 Günün Maçları</button>
-  <button data-t="nba">🏀 NBA</button>
-  <button data-t="hakem">🟨 Hakemler</button>
-  <button data-t="maclar">📋 Maç Verileri</button>
-  <button data-t="takimlar">📊 Takım Güçleri</button>
-  <button data-t="ayar">⚙️ Ayarlar / Yedek</button>
+  <div class="logo">Skor<b>X</b></div>
+  <button data-t="ana" class="on"><i>🏠</i><span>Ana sayfa</span></button>
+  <button data-t="gunluk"><i>📅</i><span>Maçlar</span></button>
+  <button data-t="tahmin"><i>🎯</i><span>Tahmin</span></button>
+  <button data-t="nba"><i>🏀</i><span>NBA</span></button>
+  <button type="button" id="dahaBtn"><i>☰</i><span>Daha</span></button>
+  <div class="ikincil">
+    <button data-t="hakem"><i>🟨</i><span>Hakemler</span></button>
+    <button data-t="takimlar"><i>📊</i><span>Takım güçleri</span></button>
+    <button data-t="maclar"><i>📋</i><span>Maç verileri</span></button>
+    <button data-t="ayar"><i>⚙️</i><span>Ayarlar</span></button>
+  </div>
+  <p class="alt-not">Tahminler istatistiksel hesaplamadır, sonuç garantisi vermez.</p>
 </nav>
 <main>
 
+<!-- ANA SAYFA -->
+<section id="ana" class="on">
+  <div id="anaKok"></div>
+  <div class="sayac" id="sayac"></div>
+</section>
+
 <!-- TAHMİN -->
-<section id="tahmin" class="on">
+<section id="tahmin">
   <h2>Maç Tahmini</h2>
   <div class="row">
     <label>Ev sahibi <input id="pHome" list="teamList" placeholder="Takım adı" style="width:200px"></label>
@@ -448,7 +455,7 @@ function halka(dilimler, buyuk, alt, boy) {
 function isiHaritasi(r, home, away) {
   const enb=Math.max(...r.mat.flat());
   let h='<div class="isi"><span></span>'+[0,1,2,3,4,5].map(j=>`<span class="bas">${j}</span>`).join('');
-  r.mat.forEach((sat,i)=>{ h+=`<span class="bas">${i}</span>`+sat.map((v,j)=>{ const renk=i>j?'61,220,151':i===j?'255,200,87':'90,169,255';
+  r.mat.forEach((sat,i)=>{ h+=`<span class="bas">${i}</span>`+sat.map((v,j)=>{ const renk=i>j?'201,255,47':i===j?'255,200,87':'91,123,255';
     return `<span class="${v===enb?'en':''}" style="background:rgba(${renk},${(0.06+0.6*v/enb).toFixed(2)})" title="${i}-${j}: %${(v*100).toFixed(1)}">${(v*100).toFixed(v>=0.095?0:1)}</span>`; }).join(''); });
   return h+`</div><div class="mut" style="margin-top:8px;font-size:11.5px">Satır: ${esc(home)} golü · Sütun: ${esc(away)} golü · hücreler % olasılık</div>`;
 }
@@ -466,7 +473,7 @@ function golGrafigi(t) {
   const m=sonMaclar(t,10).reverse(); if (!m.length) return '';
   const enb=Math.max(3,...m.flatMap(x=>[x.gf,x.ga])), W=300, adim=W/10, y=36;
   return `<svg class="golg" viewBox="0 0 ${W} 72" preserveAspectRatio="none" role="img" aria-label="Son maçlarda atılan ve yenen goller">${m.map((x,i)=>{ const u=x.gf/enb*34, a=x.ga/enb*34, sx=i*adim+4;
-    return `<g><title>${x.x.date}: ${esc(x.x.home)} ${x.x.hg}-${x.x.ag} ${esc(x.x.away)}</title><rect x="${sx}" y="${y-u}" width="${adim-8}" height="${u}" rx="2" fill="#3ddc97"/><rect x="${sx}" y="${y+1}" width="${adim-8}" height="${a}" rx="2" fill="#ff6b6b"/></g>`; }).join('')}<line x1="0" x2="${W}" y1="${y+.5}" y2="${y+.5}" stroke="#4a6079"/></svg>
+    return `<g><title>${x.x.date}: ${esc(x.x.home)} ${x.x.hg}-${x.x.ag} ${esc(x.x.away)}</title><rect x="${sx}" y="${y-u}" width="${adim-8}" height="${u}" rx="2" fill="#c9ff2f"/><rect x="${sx}" y="${y+1}" width="${adim-8}" height="${a}" rx="2" fill="#ff6b6b"/></g>`; }).join('')}<line x1="0" x2="${W}" y1="${y+.5}" y2="${y+.5}" stroke="#3d4a61"/></svg>
     <div class="mut" style="font-size:11px">Son ${m.length} maç (eskiden yeniye): yeşil attığı, kırmızı yediği gol</div>`;
 }
 // Toplam ziyaret (GoatCounter); ayar kapalıysa ya da ulaşılamazsa kutu görünmez
@@ -495,11 +502,14 @@ function anaGorunum() {
 }
 
 // ---------- Arayüz ----------
-document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
-  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on', x===b));
+document.querySelectorAll('#tabs button[data-t]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button[data-t]').forEach(x=>x.classList.toggle('on', x===b));
+  $('tabs').classList.remove('acik'); $('dahaBtn').classList.toggle('on', !!b.closest('.ikincil')); window.scrollTo(0,0);
   document.querySelectorAll('section').forEach(s=>s.classList.toggle('on', s.id===b.dataset.t));
   if (b.dataset.t==='takimlar') renderTeams();
 });
+
+$('dahaBtn').onclick = () => $('tabs').classList.toggle('acik');
 
 function renderMatches() {
   const list=[...db.matches].map((m,i)=>({...m,i})).sort((a,b)=>b.date.localeCompare(a.date));
@@ -575,11 +585,11 @@ function teamCard(t, m) {
   });
   const rec = rs => { const w=rs.filter(r=>r.r==='G').length, d=rs.filter(r=>r.r==='B').length, l=rs.length-w-d;
     return rs.length ? `${w}G ${d}B ${l}M · ${rs.reduce((a,r)=>a+r.gf,0)}-${rs.reduce((a,r)=>a+r.ga,0)}` : '—'; };
-  const col = {G:'#3ddc97', B:'#ffc857', M:'#ff6b6b'};
+  const col = {G:'#c9ff2f', B:'#ffc857', M:'#ff6b6b'};
   const chips = rows.slice(0,5).map(r=>`<span style="background:${col[r.r]};color:#06210f;border-radius:4px;padding:1px 7px;font-weight:700;margin-right:3px">${r.r}</span>`).join('');
   const last8 = rows.slice(0,8);
   const perf = (v, good) => v==null ? '<span class="mut">–</span>' :
-    `<span style="color:${(good?v>=1.15:v<=0.85)?'#3ddc97':(good?v<=0.85:v>=1.15)?'#ff6b6b':'inherit'}">${v.toFixed(2)}</span>`;
+    `<span style="color:${(good?v>=1.15:v<=0.85)?'#c9ff2f':(good?v<=0.85:v>=1.15)?'#ff6b6b':'inherit'}">${v.toFixed(2)}</span>`;
   const body = last8.map(r=>`<tr><td>${r.x.date.slice(5)}</td><td>${r.home?'E':'D'}</td><td>${esc(r.opp)}${r.O?` <span class="mut">(${(r.O.att/r.O.def).toFixed(2)})</span>`:''}</td><td><b>${r.gf}-${r.ga}</b></td><td style="color:${col[r.r]}">${r.r}</td><td>${perf(r.attP,true)}</td><td>${perf(r.defP,false)}</td></tr>`).join('');
   return `<div class="tile" style="padding:12px">
     <div class="teamrow"><b class="tak" style="font-size:17px;--b:30px">${rozet(t)}${esc(t)}</b><span>${chips}</span></div>
@@ -600,7 +610,7 @@ $('pGo').onclick = () => {
   const m=model(); if(!m.n) return toast('Önce maç verisi ekle');
   const r=predict(m,home,away); last={home,away,r};
   const warn=[]; if(r.nH<5) warn.push(home+' için yalnızca '+r.nH+' maç verisi var'); if(r.nA<5) warn.push(away+' için yalnızca '+r.nA+' maç verisi var');
-  const R1='#3ddc97', RX='#ffc857', R2='#5aa9ff';
+  const R1='#c9ff2f', RX='#ffc857', R2='#5b7bff';
   const enb = Math.max(r.p1,r.pX,r.p2);
   const lej=(renk,ad,p)=>`<div><i style="background:${renk}"></i>${esc(ad)}<b>${pct(p)}</b></div>`;
   $('pOut').innerHTML = `
@@ -716,6 +726,7 @@ anaGorunum();
 <script src="kartlar.js"></script>
 <script src="veri/nba.js" onerror="void 0"></script>
 <script src="nba-ekran.js"></script>
+<script src="ana.js"></script>
 <!-- ziyaretçi sayacı (GoatCounter, çerezsiz); uygulama ve tarayıcı ayrı sayılır -->
 <script>window.goatcounter = { path: window.AndroidKopru ? "/uygulama" : "/site" };</script>
 <script data-goatcounter="https://skorx.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

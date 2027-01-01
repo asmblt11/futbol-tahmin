@@ -24,6 +24,7 @@ import java.nio.charset.StandardCharsets;
 /** Yayındaki siteyi uygulama olarak açar; site güncellenince uygulama da güncellenir. */
 public class MainActivity extends Activity {
     private static final String SITE = "https://asmblt11.github.io/futbol-tahmin/";
+    private static final String ALAN = "skorxtr.com"; // sitenin yeni adresi; eski adres buraya yönlenir
     private static final int DOSYA_SEC = 1;
     private static final int DOSYA_KAYDET = 2;
     private static final long TAZELEME = 3 * 60 * 60 * 1000L;
@@ -38,7 +39,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         web = new WebView(this);
-        web.setBackgroundColor(0xFF0A111B);
+        web.setBackgroundColor(0xFF06080C);
         setContentView(web);
 
         WebSettings ayar = web.getSettings();
@@ -50,7 +51,7 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest istek) {
                 Uri adres = istek.getUrl();
-                if (adres.toString().startsWith(SITE)) {
+                if (bizim(adres)) {
                     onbellekAyari();
                     return false;
                 }
@@ -66,9 +67,9 @@ public class MainActivity extends Activity {
                 if (!istek.isForMainFrame()) return;
                 yuklendi = 0;
                 String sayfa = "<meta name='viewport' content='width=device-width,initial-scale=1'>"
-                        + "<body style='background:#0a111b;color:#e8f0f8;font-family:sans-serif;text-align:center;padding:30vh 24px'>"
+                        + "<body style='background:#06080c;color:#f4f7fb;font-family:sans-serif;text-align:center;padding:30vh 24px'>"
                         + "<h2>Bağlantı kurulamadı</h2><p>İnternetini kontrol edip tekrar dene.</p>"
-                        + "<a href='" + SITE + "' style='color:#3ddc97;font-size:18px'>Tekrar dene</a></body>";
+                        + "<a href='" + SITE + "' style='color:#c9ff2f;font-size:18px'>Tekrar dene</a></body>";
                 view.loadDataWithBaseURL(null, sayfa, "text/html", "utf-8", null);
             }
         });
@@ -93,6 +94,13 @@ public class MainActivity extends Activity {
 
         yukle();
         if (Guncelleme.DURUM.equals(getIntent().getAction())) guncelleme.durum(getIntent());
+    }
+
+    /** Kendi sayfamız mı? (eski github.io adresi ya da skorxtr.com) */
+    private static boolean bizim(Uri adres) {
+        String ev = adres.getHost();
+        return adres.toString().startsWith(SITE)
+                || "https".equals(adres.getScheme()) && (ALAN.equals(ev) || ("www." + ALAN).equals(ev));
     }
 
     private void yukle() {
