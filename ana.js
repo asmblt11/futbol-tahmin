@@ -21,7 +21,7 @@
   const ONCE = ['super-lig', 'premier-league', 'champions-league', 'la-liga', 'serie-a', 'bundesliga', 'fransa-1', 'eredivisie', 'portekiz-premier', 'ingiltere-championship'];
   const onem = (m) => { const i = ONCE.indexOf(m.lig); return i < 0 ? 99 : i; };
   const havuz = acik.length ? acik : maclar;
-  const vitrinSira = [...havuz].sort((a, b) => onem(a) - onem(b) || b.sec.p - a.sec.p);
+  const vitrinSira = [...havuz].sort((a, b) => onem(a) - onem(b) || (b.sec?.p || 0) - (a.sec?.p || 0));
   const one = [...havuz].filter((m) => m.fh).sort((a, b) => onem(a) - onem(b) || Math.max(b.p1, b.p2) - Math.max(a.p1, a.p2))[0] || vitrinSira[0];
   const kupon = T.kuponlar[gun] || [];
 
@@ -48,7 +48,7 @@
   };
 
   const enKutusu = () => `<div class="blok"><div class="bb"><h2>En güçlü <em>seçimler</em></h2><span>${acik.length ? 'başlamamış maçlar' : 'günün maçları'}</span></div>
-    ${[...havuz].sort((a, b) => b.sec.p - a.sec.p).slice(0, 6).map((m) => `<button type="button" class="sat acilir" data-git="${esc(m.id)}"><span><span class="s">${saat(m.t)}</span><span class="lg" lang="en">${lig(m.lig)}</span></span>
+    ${havuz.filter((m) => m.sec).sort((a, b) => b.sec.p - a.sec.p).slice(0, 6).map((m) => `<button type="button" class="sat acilir" data-git="${esc(m.id)}"><span><span class="s">${saat(m.t)}</span><span class="lg" lang="en">${lig(m.lig)}</span></span>
       <span class="ad">${ad(kisa(m.h))}<br>${ad(kisa(m.a))}</span><span class="secim">⭐ ${m.sec.ad}<em>lig ortalaması ${yz(m.sec.taban)}</em></span><span class="yz">${yz(m.sec.p)}</span></button>`).join('')}</div>`;
 
   function kuponKutusu() {
@@ -78,7 +78,7 @@
     const kaynak = q ? sirali.filter((m) => !basladi(m) && m.gun >= gun && kucuk(`${m.h} ${m.a} ${lig(m.lig)}`).includes(q))
       : [...maclar].filter((m) => !r || r.test(m.lig)).sort((a, b) => basladi(a) - basladi(b) || onem(a) - onem(b) || (a.t || '').localeCompare(b.t || ''));
     document.getElementById('anaBaslik').textContent = q ? `Arama sonuçları (${kaynak.length})` : 'Günün maçları';
-    document.getElementById('anaListe').innerHTML = kaynak.slice(0, 12).map((m) => `<button type="button" class="mkart" data-git="${esc(m.id)}"><div class="u"><span>${lig(m.lig)}</span><span>${q && m.gun !== gun ? m.gun.slice(8) + '.' + m.gun.slice(5, 7) + ' ' : ''}${saat(m.t)}${basladi(m) ? ' · başladı' : ''}</span></div>${tsat(m.h, m.p1)}${tsat(m.a, m.p2)}<div class="sec"><span>${m.sec.ad}</span><b>${yz(m.sec.p)}</b></div></button>`).join('')
+    document.getElementById('anaListe').innerHTML = kaynak.slice(0, 12).map((m) => `<button type="button" class="mkart" data-git="${esc(m.id)}"><div class="u"><span>${lig(m.lig)}</span><span>${q && m.gun !== gun ? m.gun.slice(8) + '.' + m.gun.slice(5, 7) + ' ' : ''}${saat(m.t)}${basladi(m) ? ' · başladı' : ''}</span></div>${tsat(m.h, m.p1)}${tsat(m.a, m.p2)}${m.sec ? `<div class="sec"><span>${m.sec.ad}</span><b>${yz(m.sec.p)}</b></div>` : ''}</button>`).join('')
       || '<p class="mut">Eşleşen maç yok.</p>';
   }
 
