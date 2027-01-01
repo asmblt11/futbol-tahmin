@@ -8,6 +8,16 @@ for (const f of ['./veri/veri.js', './veri/istatistik.js', './veri/bulten.js', '
 await import('./analiz-model.js');
 await oku('./veri/hakem.js').then((x) => new Function(x)()).catch(() => {}); // atanan hakemler (hakem.mjs)
 const HAM = JSON.parse(await oku('./veri/analiz.json'));
+// istatistiği henüz gelmemiş bitmiş maçların skoru bültenden (gol ve KG seçimleri beklemeden sonuçlanır)
+const bultenSkor = new Map();
+for (const [lig, L] of Object.entries(window.BULTEN.ligler)) for (const e of L) {
+  if (!e.status.type.completed || HAM.maclar[e.id]) continue;
+  const taraf = (x) => { const t = e.competitions[0].competitors.find((y) => y.homeAway === x); return { ad: t.team.displayName, g: +t.score }; };
+  bultenSkor.set(e.id, { id: e.id, lig, t: e.date, h: taraf('home'), a: taraf('away') });
+}
+// bir önceki çalışmanın çıktısı: başlamış maçlar maç öncesi hâliyle buradan taşınır
+const onceki = await oku('./veri/tahmin.js').then((x) => JSON.parse(x.slice(x.indexOf('=') + 1).trim().replace(/;$/, ''))).catch(() => null);
+const oncekiMac = new Map([...(onceki?.biten || []), ...(onceki?.maclar || [])].map((m) => [String(m.id), m]));
 const karne = await oku('./veri/karne.json').then(JSON.parse).catch(() => ({ kayit: {}, kupon: {} }));
 
 // Ayarlar Ağustos–Ekim 2026 maçlarında seçildi, Kasım–Aralık maçlarında sınandı
@@ -232,14 +242,14 @@ for (const gun of [...new Set(maclar.map((m) => m.gun))]) {
 }
 const sonuctan = (x) => { const e = gecmis.find((m) => m.lig === x.lig && m.h === x.h && m.a === x.a && Math.abs(m.t - +new Date(x.t.slice(0, 10))) <= GUN);
   return e && { h: { g: e.hg }, a: { g: e.ag } }; };
-const sonuclandir = (x, id) => { const m = HAM.maclar[id] || (String(id).startsWith('sdb') && sonuctan(x)); if (!m) return; const v = tuttu(x.sec.k, m); if (v != null) { x.tuttu = v; x.skor = `${m.h.g}-${m.a.g}`; } };
+const sonuclandir = (x, id) => { const m = HAM.maclar[id] || bultenSkor.get(id) || (String(id).startsWith('sdb') && sonuctan(x)); if (!m) return; const v = tuttu(x.sec.k, m); if (v != null) { x.tuttu = v; x.skor = `${m.h.g}-${m.a.g}`; } };
 for (const [id, x] of Object.entries(karne.kayit)) if (x.tuttu == null) sonuclandir(x, id);
 for (const l of Object.values(karne.kupon)) for (const x of l) if (x.tuttu == null) sonuclandir(x, x.id);
 await writeFile(new URL('./veri/karne.json', import.meta.url), JSON.stringify(karne));
 
 // ---------- son 3 günün biten maçları: tahmin yalnız maçtan önceki veriyle, yanında gerçek sonuç ----------
 const ilkGun = trGun(simdi - 3 * GUN);
-const kaynak = ham.filter((m) => m.h.s != null && trGun(m.t) >= ilkGun).map((m) => ({ ...m, utc: m.gun, gun: trGun(m.t) }));
+const kaynak = [...ham.filter((m) => m.h.s != null), ...[...bultenSkor.values()].map((m) => ({ ...m, gun: m.t.slice(0, 10) }))].filter((m) => trGun(m.t) >= ilkGun).map((m) => ({ ...m, utc: m.gun, gun: trGun(m.t) }));
 const kelimeler = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((w) => w.length > 2);
 const benzerAd = (a, b) => kelimeler(a).some((w) => kelimeler(b).includes(w));
 const istatistikli = [...kaynak];
@@ -256,12 +266,21 @@ for (const m of kaynak) {
   const t = tahminEt({ lig: m.lig, gun: m.utc, h: m.h.ad, a: m.a.ad, oran: m.oran, hakem });
   if (!t) continue;
   const y = yayinlanan(m), sec = y?.sec || enGuvenli(t, m.utc, m.lig);
-  biten.push({ id: m.id, lig: m.lig, t: m.t, gun: m.gun, h: m.h.ad, a: m.a.ad, hakem, piyasa: t.piyasa, ...olasilikAlanlari(t),
+  // skoru bültenden gelen maçta oran yok: maçtan önce gösterilen sayılar korunur
+  const eski = bultenSkor.has(m.id) ? oncekiMac.get(String(m.id)) : null;
+  biten.push({ ...(eski || { piyasa: t.piyasa, ...olasilikAlanlari(t) }), id: m.id, lig: m.lig, t: m.t, gun: m.gun, h: m.h.ad, a: m.a.ad, hakem,
     sec, yayinlandi: !!y, tuttu: sec ? tuttu(sec.k, m) : null,
     sonuc: { h: m.h.g, a: m.a.g, korner: m.h.k != null ? m.h.k + m.a.k : null, kart: m.h.sk != null ? m.h.sk + m.h.kk + m.a.sk + m.a.kk : null,
       sut: m.h.s != null ? [m.h.s, m.a.s] : null, isabet: m.h.si != null ? [m.h.si, m.a.si] : null } });
 }
 biten.sort((a, b) => (a.gun + (a.t || '')).localeCompare(b.gun + (b.t || '')));
+// başlamış, sonucu henüz gelmemiş maçlar listeden düşmesin: maç öncesi hâliyle kalır
+const ayniMac = (x, m) => String(x.id) === String(m.id) || (x.lig === m.lig && x.h === m.h && x.a === m.a && x.gun === m.gun);
+for (const m of onceki?.maclar || []) {
+  const gecen = simdi - +new Date(m.t);
+  if (gecen >= 0 && gecen < 36 * 3600000 && !maclar.some((x) => ayniMac(x, m)) && !biten.some((x) => ayniMac(x, m))) maclar.push(m);
+}
+maclar.sort((a, b) => a.t.localeCompare(b.t));
 // yayınlanmış kuponu olmayan geçmiş günler için aynı kuralla sonradan hesaplanan kupon
 const gecmisKupon = {};
 for (const gun of [...new Set(biten.map((m) => m.gun))]) {

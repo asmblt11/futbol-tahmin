@@ -41,6 +41,13 @@ LEAGUES.push(...globalThis.EK_LIGLER.map((l) => ({ id: l.id, name: l.ad, src: 'e
 const args = process.argv.slice(2);
 const incr = args.includes('--guncel'); // sadece güncel sezonu çek, mevcut dosyayla birleştir (günlük çalışma için hızlı)
 const only = args.filter((a) => !a.startsWith('--'));
+// --bekleyen: 2 saatlik skor güncellemesi; yalnız yayınlanmış tahmini sonuç bekleyen alt ligler çekilir
+if (args.includes('--bekleyen')) {
+  const k = await readFile(join(here, 'veri', 'karne.json'), 'utf8').then(JSON.parse).catch(() => ({ kayit: {} }));
+  const gecen = (x) => Date.now() - new Date(x.t);
+  only.push(...new Set(Object.entries(k.kayit).filter(([id, x]) => id.startsWith('sdb') && x.tuttu == null && gecen(x) > 2 * 36e5 && gecen(x) < 3 * 864e5).map(([, x]) => x.lig)));
+  if (!only.length) { console.log('Sonucu beklenen alt lig maçı yok.'); process.exit(0); }
+}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const now = new Date();
 const curStart = now.getUTCMonth() >= 6 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;

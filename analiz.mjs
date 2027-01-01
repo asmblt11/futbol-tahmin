@@ -45,9 +45,12 @@ if (onbellek.sezon !== sezon) Object.assign(onbellek, { sezon, maclar: {} });
 const aylar = [];
 for (let y = sezon, m = 7; y < now.getUTCFullYear() || (y === now.getUTCFullYear() && m <= now.getUTCMonth() + 1); m === 12 ? (y++, m = 1) : m++)
   aylar.push(`${y}${String(m).padStart(2, '0')}`);
+// --son: 2 saatlik güncellemede bütün sezon değil, yalnız son üç günün ayı taranır
+const taranacak = process.argv.includes('--son')
+  ? [...new Set([+now - 3 * 864e5, +now].map((t) => new Date(t).toISOString().slice(0, 7).replace('-', '')))] : aylar;
 const eksik = [];
 for (const [lig, kod] of Object.entries(LIGLER)) {
-  await havuz(aylar, 3, async (ay) => {
+  await havuz(taranacak, 3, async (ay) => {
     const j = await getJson(`${ESPN}/${kod}/scoreboard?dates=${ay}&limit=500`);
     for (const e of j?.events || []) {
       if (!e.status?.type?.completed || onbellek.maclar[e.id]) continue;

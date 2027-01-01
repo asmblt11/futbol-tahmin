@@ -16,7 +16,7 @@ await import('./ligler.js');
 for (const l of globalThis.EK_LIGLER) LIGLER[l.id] = l.kod;
 const ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const gun = (t) => new Date(t).toISOString().slice(0, 10).replaceAll('-', '');
-const bas = Date.now() - 864e5, son = Date.now() + 10 * 864e5;
+const bas = Date.now() - 3 * 864e5, son = Date.now() + 10 * 864e5;
 // ESPN gün aralığını kabul etmiyor; ay sorgusu (YYYYMM) çalışıyor
 const aylar = [...new Set([gun(bas).slice(0, 6), gun(son).slice(0, 6)])];
 
@@ -27,7 +27,7 @@ function kirp(e, kod) {
   return {
     id: e.id,
     date: e.date,
-    status: { type: { state: e.status.type.state } },
+    status: { type: { state: e.status.type.state, completed: !!e.status.type.completed } },
     competitions: [{
       competitors: c.competitors.map((x) => ({ homeAway: x.homeAway, score: x.score, team: { displayName: takimAdi(kod, x.team.displayName) } })),
       odds: o ? [{
@@ -39,6 +39,7 @@ function kirp(e, kod) {
 }
 
 const ligler = {};
+const eskiBulten = await readFile(join(here, 'veri', 'bulten.js'), 'utf8').then((x) => JSON.parse(x.slice(x.indexOf('=') + 1).trim().replace(/;$/, ''))).catch(() => ({ ligler: {} }));
 let hata = 0;
 for (const [lig, kod] of Object.entries(LIGLER)) {
   try {
@@ -52,6 +53,7 @@ for (const [lig, kod] of Object.entries(LIGLER)) {
     console.log(`${lig}: ${ligler[lig].length} maç`);
   } catch (e) {
     hata++;
+    if (eskiBulten.ligler[lig]) ligler[lig] = eskiBulten.ligler[lig];
     console.log(`${lig}: alınamadı (${e.message})`);
   }
 }

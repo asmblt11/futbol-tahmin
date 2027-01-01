@@ -81,6 +81,13 @@ for (const x of tum.filter((x) => trGun(x.m.t) >= ilk)) {
   biten.push({ id: m.id, t: m.t, gun: trGun(m.t), h: m.h, a: m.a, hk: m.hk, ak: m.ak, po: m.po, ...t, takim: { h: takim(m.h, m.z), a: takim(m.a, m.z) }, yayinlandi: !!k,
     sonuc: { s: m.s, sa: m.sa, q: m.q, qa: m.qa, uz: m.uz } });
 }
+// başlamış, henüz bitmemiş maçlar maç öncesi hâliyle kalır
+const onceki = await readFile(new URL('./veri/nba.js', import.meta.url), 'utf8').then((x) => JSON.parse(x.slice(x.indexOf('=') + 1).trim().replace(/;$/, ''))).catch(() => null);
+for (const m of onceki?.maclar || []) {
+  const gecen = simdi - +new Date(m.t);
+  if (gecen >= 0 && gecen < 12 * 3600000 && !yaklasan.some((x) => x.id === m.id) && !biten.some((x) => x.id === m.id)) yaklasan.push(m);
+}
+yaklasan.sort((a, b) => a.t.localeCompare(b.t));
 for (const [id, k] of Object.entries(karne.kayit)) if (+new Date(k.t) < simdi - 10 * 864e5) delete karne.kayit[id];
 
 await writeFile(new URL('./veri/nba-karne.json', import.meta.url), JSON.stringify(karne));

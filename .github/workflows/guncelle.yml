@@ -1,10 +1,12 @@
-name: Günlük veri güncelleme ve yayın
+name: Veri güncelleme ve yayın
 
 on:
   schedule:
     - cron: '0 3 * * *'   # her gün 03:00 UTC (Türkiye saati 06:00)
-    - cron: '30 9 * * *'  # yalnız NBA: gece maçları bittikten sonra (TR 12:30)
-  workflow_dispatch: {}    # elle de başlatılabilir
+    - cron: '20 */2 * * *' # 2 saatte bir: skorlar ve tutma karnesi (kısa çalışma)
+  workflow_dispatch:       # elle de başlatılabilir
+    inputs:
+      skor: { description: 'Yalnız kısa skor güncellemesi', type: boolean, default: false }
   push:
     branches: [main]
     paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'hareket.js', 'tahmin-ekran.js', 'hakem.mjs', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
@@ -24,6 +26,8 @@ jobs:
     timeout-minutes: 240
     environment:
       name: github-pages
+    env:
+      SKOR: ${{ github.event.schedule == '20 */2 * * *' || inputs.skor == true }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,30 +37,35 @@ jobs:
           node-version: 22
 
       - name: Güncel sezon sonuçlarını çek
-        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        if: github.event_name != 'push' && env.SKOR != 'true'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node fetch.mjs --guncel
 
+      - name: Sonucu beklenen alt lig maçları
+        if: env.SKOR == 'true'
+        run: node fetch.mjs --guncel --bekleyen
+        continue-on-error: true
+
       - name: Günün maçları bülteni
-        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        if: github.event_name != 'push'
         run: node bulten.mjs
         continue-on-error: true
 
       - name: xG, şut ve oran istatistikleri
-        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
-        run: node analiz.mjs
+        if: github.event_name != 'push'
+        run: node analiz.mjs ${{ env.SKOR == 'true' && '--son' || '' }}
         continue-on-error: true
 
       - name: Şut, korner, kart listesi ve hakemler
-        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        if: github.event_name != 'push' && env.SKOR != 'true'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node istatistik.mjs
         continue-on-error: true
 
       - name: Hakem atamaları
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && env.SKOR != 'true'
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
@@ -64,7 +73,7 @@ jobs:
         continue-on-error: true
 
       - name: Tahminler, günün kuponu ve tutma karnesi
-        if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
+        if: github.event_name != 'push'
         run: node tahmin.mjs
         continue-on-error: true
 
@@ -82,7 +91,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Veri değişmedi."
           else
-            git commit -m "Günlük veri güncellemesi"
+            git commit -m "$([ "$SKOR" = true ] && echo 'Skor güncellemesi' || echo 'Günlük veri güncellemesi')"
             git pull --rebase origin main   # arada başka kayıt geldiyse üstüne ekle
             git push
           fi
