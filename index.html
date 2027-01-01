@@ -469,12 +469,19 @@ function golGrafigi(t) {
     return `<g><title>${x.x.date}: ${esc(x.x.home)} ${x.x.hg}-${x.x.ag} ${esc(x.x.away)}</title><rect x="${sx}" y="${y-u}" width="${adim-8}" height="${u}" rx="2" fill="#3ddc97"/><rect x="${sx}" y="${y+1}" width="${adim-8}" height="${a}" rx="2" fill="#ff6b6b"/></g>`; }).join('')}<line x1="0" x2="${W}" y1="${y+.5}" y2="${y+.5}" stroke="#4a6079"/></svg>
     <div class="mut" style="font-size:11px">Son ${m.length} maç (eskiden yeniye): yeşil attığı, kırmızı yediği gol</div>`;
 }
+// Toplam ziyaret (GoatCounter); ayar kapalıysa ya da ulaşılamazsa kutu görünmez
+let ziyaret="";
+const ziyaretKutusu=()=>ziyaret?`<div><b>${esc(ziyaret)}</b><span>ziyaret</span></div>`:"";
+fetch("https://skorx.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(d=>{
+  if (!d || !d.count) return;
+  ziyaret=d.count; $("sayac").insertAdjacentHTML("beforeend", ziyaretKutusu());
+}).catch(()=>{});
 // Açılış: her ligin en güçlü iki takımı + üstte sayaçlar
 function anaGorunum() {
   const L=window.LIG_VERISI||[];
   const tarih=L.map(l=>l.cekildi).sort().pop();
   $('sayac').innerHTML = db.matches.length ? `<div><b>${db.matches.length.toLocaleString('tr-TR')}</b><span>maç</span></div><div><b>${teamNames().length}</b><span>takım</span></div>`
-    + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') : '';
+    + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') + ziyaretKutusu() : ziyaretKutusu();
   if (!L.length || !db.matches.length || last) return;
   const m=model();
   const kart=L.map(l=>{
