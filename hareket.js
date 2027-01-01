@@ -1,6 +1,12 @@
 // Sayfa hareketleri: projektör ışıkları, imleci (telefonda kaydırmayı) izleyen hale, kaydırma çizgisi,
 // satır üstü ışık ve kaydırdıkça belirme. Sürekli çalışan döngü yok; yalnız kaydırma ve fare hareketinde güncellenir.
 (function () {
+  let gizlendi = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) gizlendi = Date.now();
+    else if (gizlendi && Date.now() - gizlendi > 10 * 60 * 1000 && navigator.onLine) location.reload();
+  });
+
   const kok = document.documentElement;
   const az = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const yap = (sinif) => { const e = document.createElement('div'); e.className = sinif; e.setAttribute('aria-hidden', 'true'); return e; };

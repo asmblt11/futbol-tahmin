@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <color name="zemin">#06080C</color>
     <color name="ikon_zemin">#14553A</color>
     <style name="Tema" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/zemin</item>
+        <!-- site zaten koyu; telefonun zorla karartması renkleri bozuyor -->
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
         <item name="android:statusBarColor">@color/zemin</item>
         <item name="android:navigationBarColor">@color/zemin</item>
     </style>
