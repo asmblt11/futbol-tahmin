@@ -42,6 +42,7 @@
       <div class="tm-x">Beraberlik ${yz(m.pX)}</div>
       <div class="tm-pano">${kutu(m.skorlar[0][0], 'en olası skor')}${kutu(yz(m.o25), '2,5 üst')}${kutu(yz(m.kg), 'KG var')}${kutu(s1(m.korner?.top), 'korner')}${kutu(s1(m.kart?.top), 'kart')}${kutu(s1(m.sut?.top), 'şut')}</div>
       ${m.sec ? `<div class="sec"><span>⭐ ${m.sec.ad}${m.tuttu === true ? ' ✓' : m.tuttu === false ? ' ✗' : ''}</span><b>${yz(m.sec.p)}</b></div>` : ''}
+      ${m.sur ? `<div class="sec surp"><span>⚡ Sürpriz İY/MS ${m.sur.k}</span><b>${yz(m.sur.p)}</b></div>` : ''}
       ${h ? `<div class="hakem-satir">${h}</div>` : ''}
       <button type="button" class="b sec tm-ac" data-ac="${esc(m.id)}">Ayrıntılı analiz →</button>
     </article>`;
@@ -64,7 +65,7 @@
     const ad = (x) => window.ISTATISTIK?.ligler?.[m.lig]?.takim?.[x] || x;
     liste.hidden = true; ust.hidden = true;
     detay.innerHTML = '<button type="button" class="b sec tm-geri">← Maç listesine dön</button><div id="pAna"></div>';
-    window.ayrintiGoster(ad(m.h), ad(m.a), { lh: m.lh, la: m.la, hakem: m.hakem || window.HAKEM?.[m.id] });
+    window.ayrintiGoster(ad(m.h), ad(m.a), { lh: m.lh, la: m.la, pay: m.pay, hakem: m.hakem || window.HAKEM?.[m.id] });
     window.scrollTo(0, 0);
   }
 

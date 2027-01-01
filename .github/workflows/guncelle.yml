@@ -9,7 +9,7 @@ on:
       skor: { description: 'Yalnız kısa skor güncellemesi', type: boolean, default: false }
   push:
     branches: [main]
-    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'hareket.js', 'tahmin-ekran.js', 'hakem.mjs', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
+    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'hareket.js', 'tahmin-ekran.js', 'hakem.mjs', 'tema.css', 'ligler.js', 'dil.js', 'eksik.mjs', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -72,6 +72,13 @@ jobs:
         run: node hakem.mjs
         continue-on-error: true
 
+      - name: Sakat ve cezalı oyuncular, alt lig ilk yarı skorları
+        if: github.event_name != 'push' && env.SKOR != 'true'
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: node eksik.mjs
+        continue-on-error: true
+
       - name: Tahminler, günün kuponu ve tutma karnesi
         if: github.event_name != 'push'
         run: node tahmin.mjs
@@ -99,7 +106,7 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html ek.js kartlar.js ligler.js nba-ekran.js ana.js hareket.js tahmin-ekran.js tema.css _site/
+          cp index.html dil.js ek.js kartlar.js ligler.js nba-ekran.js ana.js hareket.js tahmin-ekran.js tema.css _site/
           cp veri/veri.js veri/istatistik.js veri/tahmin.js veri/nba.js veri/hakem.js _site/veri/
           # her yayında dosya adresleri değişsin; telefon eski kodla yeni temayı karıştırmasın
           sed -i -E "s#(src|href)=\"((veri/)?[a-z-]+\.(js|css))\"#\1=\"\2?v=${GITHUB_RUN_ID}\"#g" _site/index.html

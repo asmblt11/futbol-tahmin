@@ -48,12 +48,28 @@ for (let y = sezon, m = 7; y < now.getUTCFullYear() || (y === now.getUTCFullYear
 // --son: 2 saatlik güncellemede bütün sezon değil, yalnız son üç günün ayı taranır
 const taranacak = process.argv.includes('--son')
   ? [...new Set([+now - 3 * 864e5, +now].map((t) => new Date(t).toISOString().slice(0, 7).replace('-', '')))] : aylar;
+export function olaylar(e) {
+  const c = e.competitions[0], ev = c.competitors.find((x) => x.homeAway === 'home'), dep = c.competitors.find((x) => x.homeAway === 'away');
+  const det = (c.details || []).filter((d) => !d.shootout), taraf = (d) => (String(d.team?.id) === String(ev.team.id) ? 0 : 1);
+  const dk = (d) => parseInt(d.clock?.displayValue, 10), kisi = (d) => d.athletesInvolved?.[0];
+  const goller = det.filter((d) => d.scoringPlay);
+  const say = (cevir) => { const t = [0, 0], iy = [0, 0]; for (const d of goller) { const s = cevir && d.ownGoal ? 1 - taraf(d) : taraf(d); t[s]++; if (dk(d) <= 45) iy[s]++; } return t[0] === +ev.score && t[1] === +dep.score ? iy : null; };
+  const iy = say(false) || say(true); // kendi kalesine golde takım bilgisi ters gelebiliyor
+  return {
+    iy,
+    gol: goller.filter((d) => !d.ownGoal && kisi(d)).map((d) => [kisi(d).id, kisi(d).displayName, taraf(d)]),
+    kirmizi: det.filter((d) => d.redCard && kisi(d)).map((d) => [kisi(d).id, kisi(d).displayName, taraf(d)]),
+  };
+}
+const olayMap = new Map();
 const eksik = [];
 for (const [lig, kod] of Object.entries(LIGLER)) {
   await havuz(taranacak, 3, async (ay) => {
     const j = await getJson(`${ESPN}/${kod}/scoreboard?dates=${ay}&limit=500`);
     for (const e of j?.events || []) {
-      if (!e.status?.type?.completed || onbellek.maclar[e.id]) continue;
+      if (!e.status?.type?.completed) continue;
+      olayMap.set(e.id, olaylar(e));
+      if (onbellek.maclar[e.id]) continue;
       const c = e.competitions[0].competitors;
       const taraf = (x) => { const t = c.find((y) => y.homeAway === x); return { id: t.team.id, ad: takimAdi(kod, t.team.displayName), g: +t.score }; };
       eksik.push({ id: e.id, lig, kod, t: e.date, h: taraf('home'), a: taraf('away') });
@@ -79,7 +95,27 @@ await havuz(eksik, 8, async (m) => {
   onbellek.maclar[m.id] = { lig: m.lig, t: m.t, h: { ...m.h, ...(dolu ? h : {}) }, a: { ...m.a, ...(dolu ? a : {}) } };
   if (++n % 250 === 0) console.log(`  ${n}/${eksik.length}`);
 });
+for (const [id, o] of olayMap) if (onbellek.maclar[id]) onbellek.maclar[id].o = o;
+
+// ESPN'de istatistiği olmayan ama olayları olan alt lig (National League): yalnız ilk yarı skoru, adlar sonuç verisiyle eşleştirilir
+const sadeAd = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/\b(a?fc)\b/g, '').replace(/[^a-z]/g, '');
+const benzer = (a, b) => sadeAd(a).startsWith(sadeAd(b)) || sadeAd(b).startsWith(sadeAd(a));
+onbellek.sdbIy ||= {};
+for (const [lig, kod] of [['ingiltere-national', 'eng.5']]) {
+  const d = await readFile(veri(`${lig}.json`), 'utf8').then(JSON.parse).catch(() => null);
+  if (!d) continue;
+  await havuz(taranacak, 3, async (ay) => {
+    const j = await getJson(`${ESPN}/${kod}/scoreboard?dates=${ay}&limit=500`);
+    for (const e of j?.events || []) {
+      if (!e.status?.type?.completed) continue;
+      const o = olaylar(e), c = e.competitions[0].competitors, ev = c.find((x) => x.homeAway === 'home'), dep = c.find((x) => x.homeAway === 'away');
+      const m = o.iy && d.matches.find((x) => Math.abs(new Date(x.date) - new Date(e.date.slice(0, 10))) <= 864e5 && x.hg === +ev.score && x.ag === +dep.score && benzer(ev.team.displayName, x.home) && benzer(dep.team.displayName, x.away));
+      if (m) onbellek.sdbIy[`${lig}|${m.date}|${m.home}`] = o.iy;
+    }
+  });
+}
 await writeFile(veri('analiz.json'), JSON.stringify(onbellek));
+console.log(`ilk yarı: ${Object.values(onbellek.maclar).filter((m) => m.o?.iy).length} maç + ${Object.keys(onbellek.sdbIy).length} alt lig`);
 console.log(`kaydedildi: ${Object.keys(onbellek.maclar).length} maç (${bos} maçta istatistik yok)`);
 
 // ---------- 2b) kapanış oranları (piyasanın maç öncesi son tahmini) ----------

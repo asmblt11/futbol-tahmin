@@ -174,9 +174,9 @@
 <link rel="stylesheet" href="tema.css">
 </head>
 <body>
-<div class="ustbar"><div class="logo">Skor<b>X</b></div><span>Futbol ve NBA tahminleri</span></div>
+<div class="ustbar"><div class="marka"><div class="logo">Skor<b>X</b></div><small class="ziy"></small></div><span>Futbol ve NBA tahminleri</span></div>
 <nav id="tabs">
-  <div class="logo">Skor<b>X</b></div>
+  <div class="marka"><div class="logo">Skor<b>X</b></div><small class="ziy"></small></div>
   <button data-t="ana" class="on"><i>🏠</i><span>Ana sayfa</span></button>
   <button data-t="gunluk"><i>📅</i><span>Maçlar</span></button>
   <button data-t="tahmin"><i>🎯</i><span>Tahmin</span></button>
@@ -289,7 +289,7 @@
   <p class="mut">Veriler bu tarayıcıda (localStorage) saklanır. Başka bilgisayara geçmeden önce JSON indir.</p>
 </section>
 
-<p class="disc">Bu araç istatistiksel bir tahmindir, kesinlik taşımaz; bahis tavsiyesi değildir. Sakatlık, kadro, motivasyon gibi şeyleri bilmez.</p>
+<p class="disc">Bu araç istatistiksel bir tahmindir, kesinlik taşımaz; bahis tavsiyesi değildir. Sakat ve cezalı bilgisi yalnız bazı liglerde vardır; kadro seçimi, motivasyon gibi şeyleri bilmez.</p>
 </main>
 <datalist id="teamList"></datalist>
 <button id="kDugme" title="Kuponu aç">🧾 Kupon <b id="kAdet">0</b></button>
@@ -302,6 +302,7 @@
 </aside>
 <div id="toast"></div>
 
+<script src="dil.js"></script>
 <script src="veri/veri.js" onerror="void 0"></script>
 <script>
 // ---------- Model (Poisson, zaman ağırlıklı, büzülmeli, Dixon-Coles) ----------
@@ -397,9 +398,9 @@ function predict(model, home, away, fix) {
   sc.sort((a,b)=>b.p-a.p);
   // Yarılar: gol oranı yarılara bölünür (bağımsız Poisson). Maç sonu skor dağılımı yukarıdaki
   // Dixon-Coles tablosuyla aynı olsun diye her kombinasyon yeniden ağırlıklandırılır.
-  const s1=model.share||0.45, K=8;
+  const s1=model.share||0.45, sEv=fix?.pay?.[0]??s1, sDep=fix?.pay?.[1]??s1, K=8;
   const pv=l=>Array.from({length:K+1},(_,k)=>pois(k,l));
-  const ph1=pv(lh*s1), pa1=pv(la*s1), ph2=pv(lh*(1-s1)), pa2=pv(la*(1-s1));
+  const ph1=pv(lh*sEv), pa1=pv(la*sDep), ph2=pv(lh*(1-sEv)), pa2=pv(la*(1-sDep));
   const olas=PAZARLAR.map(pz=>pz.o.map(()=>0)); let tt=0;
   for (let i=0;i<=K;i++) for (let j=0;j<=K;j++) for (let k=0;k<=K;k++) for (let l=0;l<=K;l++) {
     const x=i+k, y=j+l; if (x>G || y>G) continue;
@@ -478,18 +479,16 @@ function golGrafigi(t) {
     <div class="mut" style="font-size:11px">Son ${m.length} maç (eskiden yeniye): yeşil attığı, kırmızı yediği gol</div>`;
 }
 // Toplam ziyaret (GoatCounter); ayar kapalıysa ya da ulaşılamazsa kutu görünmez
-let ziyaret="";
-const ziyaretKutusu=()=>ziyaret?`<div><b>${esc(ziyaret)}</b><span>ziyaret</span></div>`:"";
 fetch("https://skorx.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(d=>{
   if (!d || !d.count) return;
-  ziyaret=d.count; $("sayac").insertAdjacentHTML("beforeend", ziyaretKutusu());
+  document.querySelectorAll(".ziy").forEach(e => e.innerHTML = `👁 <b>${esc(d.count)}</b> <span>ziyaret</span>`);
 }).catch(()=>{});
 // Ana sayfanın altındaki sayaçlar
 function anaGorunum() {
   const L=window.LIG_VERISI||[];
   const tarih=L.map(l=>l.cekildi).sort().pop();
   $('sayac').innerHTML = db.matches.length ? `<div><b>${db.matches.length.toLocaleString('tr-TR')}</b><span>maç</span></div><div><b>${teamNames().length}</b><span>takım</span></div>`
-    + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') + ziyaretKutusu() : ziyaretKutusu();
+    + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') : '';
 }
 
 // ---------- Arayüz ----------
@@ -628,7 +627,7 @@ window.ayrintiGoster = (home, away, fix) => {
       <div>${PAZAR_SOL.map((pz,n)=>pazarHtml(pz,r.olas[n],home+' – '+away)).join('')}</div>
       <div>${PAZAR_SAG.map((pz,n)=>pazarHtml(pz,r.olas[PAZAR_SOL.length+n],home+' – '+away)).join('')}</div>
     </div>
-    <div class="mut" style="margin:8px 0 10px">Sayılar modele göre gerçekleşme olasılığıdır. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}.</div>
+    <div class="mut" style="margin:8px 0 10px">Sayılar modele göre gerçekleşme olasılığıdır. Yeşil: o bahiste en olası seçenek. Handikap (1:0) = ev sahibi 1-0 önde başlar.<br>${fix?.pay ? `İlk yarıya düşen gol payı (takımların kendi maçlarından): ev sahibi %${(fix.pay[0]*100).toFixed(0)}, deplasman %${(fix.pay[1]*100).toFixed(0)}` : `Gollerin %${(r.share*100).toFixed(0)}'i ilk yarıda varsayıldı${r.nHt?` (${r.nHt} maçın İY skorundan)`:' (İY skoru girilmiş maç yok, varsayılan değer)'}`}.</div>
     <div id="ekIst"></div>
     <h2 style="margin-top:20px">Takımların kendi fikstürleri</h2>
     <div class="mut" style="margin-bottom:8px">Hücum/Savunma sütunu: o maçta takımın, rakibin gücüne göre <i>beklenenin kaç katı</i> gol attığı/yediği. Hücum &gt;1 iyi, savunma &lt;1 iyi. E = ev, D = deplasman; rakip yanındaki sayı onun genel gücü.</div>

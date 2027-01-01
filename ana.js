@@ -57,6 +57,14 @@
     return `<div class="blok"><div class="akupon acilir"><h2>Günün<br>kuponu</h2><div>${kupon.length ? ic + `<div class="alt"><p>Üçünün birden tutma olasılığı <b>${yz(p)}</b></p>${eklenir ? '<button type="button" class="b" id="anaKupon">Kuponuma ekle</button>' : ''}</div>` : '<p>Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p>'}</div></div></div>`;
   }
 
+  const surKupon = T.surpriz?.kuponlar?.[gun] || [];
+  function surprizKutusu() {
+    if (!surKupon.length) return '';
+    const p = surKupon.reduce((a, x) => a * x.sur.p, 1), eklenir = surKupon.some((x) => !basladi(x));
+    return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span> · <span>${window.surAcik(x.sur.k)}</span></div><b>${yz(x.sur.p)}</b></div>`).join('')}
+      <div class="alt"><p>Üçünün birden tutma olasılığı <b>%${(p * 100).toFixed(1)}</b></p>${eklenir ? '<button type="button" class="b" id="anaSur">Kuponuma ekle</button>' : ''}</div></div></div></div>`;
+  }
+
   function karneKutusu() {
     const c = T.karne.canli.toplam, s = T.karne.sinama;
     const ana = c.n ? c : s.toplam, y = ana.n ? Math.round((ana.tutan / ana.n) * 100) : 0;
@@ -97,7 +105,7 @@
   const sayac = document.getElementById('sayac');
   kok.innerHTML = `${seritHtml()}<div class="bas"><div><h1>${gun === trGun(Date.now()) ? 'Bugünün tahminleri' : 'Günün tahminleri'}</h1><p>${uzunGun(gun)} · ${maclar.length} maç · ${new Set(maclar.map((m) => m.lig)).size} lig</p></div>
       <input class="ara" id="anaAra" type="search" placeholder="🔍 Takım ya da lig ara" aria-label="Takım ya da lig ara"></div>
-    ${vitrin()}${enKutusu()}${kuponKutusu()}
+    ${vitrin()}${enKutusu()}${kuponKutusu()}${surprizKutusu()}
     <div class="blok" id="anaMaclar"><div class="bb"><h2 id="anaBaslik">Günün maçları</h2></div>
       <div class="cipler"><button type="button" class="on" data-grup="">Tümü</button>${gruplar.map(([ad2]) => `<button type="button" data-grup="${ad2}">${ad2}</button>`).join('')}</div>
       <div class="mgrid" id="anaListe"></div><button type="button" class="b sec tumbtn" data-sekme="gunluk">Tüm maçları ve ayrıntıları gör →</button></div>
@@ -111,6 +119,10 @@
   kok.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'anaAra') document.getElementById('anaMaclar').scrollIntoView({ behavior: 'smooth' }); });
   kok.addEventListener('search', (e) => { if (e.target.value) document.getElementById('anaMaclar').scrollIntoView({ behavior: 'smooth' }); }, true);
   kok.addEventListener('click', (e) => {
+    if (e.target.closest('#anaSur')) {
+      window.ekKuponEkle?.(surKupon.filter((x) => !basladi(x)).map((x) => ({ mac: `${x.h} – ${x.a}`, pazar: 'İY/MS', secim: x.sur.k, p: x.sur.p })));
+      return;
+    }
     if (e.target.closest('#anaKupon')) {
       window.ekKuponEkle?.(kupon.filter((x) => !basladi(x)).map((x) => ({ mac: `${x.h} – ${x.a}`, pazar: x.sec.grup, secim: x.sec.ad, p: x.sec.p })));
       return;
