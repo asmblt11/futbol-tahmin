@@ -23,8 +23,8 @@ import java.nio.charset.StandardCharsets;
 
 /** Yayındaki siteyi uygulama olarak açar; site güncellenince uygulama da güncellenir. */
 public class MainActivity extends Activity {
-    private static final String SITE = "https://asmblt11.github.io/futbol-tahmin/";
-    private static final String ALAN = "skorxtr.com"; // sitenin yeni adresi; eski adres buraya yönlenir
+    private static final String SITE = "https://www.skorxtr.com/";
+    private static final String ALAN = "skorxtr.com";
     private static final int DOSYA_SEC = 1;
     private static final int DOSYA_KAYDET = 2;
     private static final long TAZELEME = 3 * 60 * 60 * 1000L;
@@ -96,11 +96,10 @@ public class MainActivity extends Activity {
         if (Guncelleme.DURUM.equals(getIntent().getAction())) guncelleme.durum(getIntent());
     }
 
-    /** Kendi sayfamız mı? (eski github.io adresi ya da skorxtr.com) */
+    /** Kendi sayfamız mı? (skorxtr.com ya da www.skorxtr.com) */
     private static boolean bizim(Uri adres) {
         String ev = adres.getHost();
-        return adres.toString().startsWith(SITE)
-                || "https".equals(adres.getScheme()) && (ALAN.equals(ev) || ("www." + ALAN).equals(ev));
+        return "https".equals(adres.getScheme()) && (ALAN.equals(ev) || ("www." + ALAN).equals(ev));
     }
 
     private void yukle() {
