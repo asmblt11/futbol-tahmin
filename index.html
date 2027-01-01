@@ -409,7 +409,7 @@ function predict(model, home, away, fix) {
     PAZARLAR.forEach((pz,n)=>pz.f(i,j,k,l).forEach((v,o)=>{ if(v) olas[n][o]+=p; }));
   }
   const mk={};
-  PAZARLAR.forEach((pz,n)=>{ olas[n]=olas[n].map(v=>v/tt); if(pz.id) mk[pz.id]=olas[n]; });
+  PAZARLAR.forEach((pz,n)=>{ olas[n]=olas[n].map(v=>v/tt); if(pz.id){ if((pz.id==='iyms'||pz.id==='iy') && fix?.[pz.id]) olas[n]=fix[pz.id].slice(); mk[pz.id]=olas[n]; } });
   const htft=[0,1,2].map(a=>mk.iyms.slice(a*3,a*3+3));
   const mat=grid.slice(0,6).map(r=>r.slice(0,6).map(v=>v/tot));
   return { mat, lh, la, p1, pX, p2, o25, o15, o55, btts, top:sc.slice(0,3), nH:H.n, nA:A.n,

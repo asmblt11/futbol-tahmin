@@ -26,16 +26,11 @@
 
   // ---------- ilk yarı / maç sonucu (İY/MS) ve sürpriz ----------
   const IYMS = ['1/1', '1/0', '1/2', '0/1', '0/0', '0/2', '2/1', '2/0', '2/2'];
-  const IY_AD = { 1: 'İlk yarı ev sahibi önde', 0: 'İlk yarı berabere', 2: 'İlk yarı deplasman önde' };
-  const MS_AD = { 1: 'maçı ev sahibi kazanır', 0: 'maç berabere biter', 2: 'maçı deplasman kazanır' };
-  const surAcik = (k) => `${IY_AD[k[0]]}, ${MS_AD[k[2]]}`;
-  window.surAcik = surAcik;
   const kucukYz = (p) => (p < 0.1 ? (p * 100).toFixed(1) + '%' : yz(p));
-  const YARISIZ = 'Bu ligde ilk yarı verisi yok; genel ortalamayla hesaplandı.';
   function surSatiri(m) {
     if (!m.sur) return '';
     const d = m.sonuc ? m.surTuttu : null;
-    return `<div class="mk-sur${d === true ? ' tuttu' : d === false ? ' yatti' : ''}"><small>⚡ Sürpriz İY/MS${d === true ? ' · ✓ TUTTU' : d === false ? ' · ✗ TUTMADI' : ''}</small><b>${m.sur.k}</b><span>${yz(m.sur.p)} <em>lig ort. ${yz(m.sur.taban)}</em></span><p>${surAcik(m.sur.k)}</p>${m.yarisiz ? `<p>${YARISIZ}</p>` : ''}</div>`;
+    return `<div class="mk-sur${d === true ? ' tuttu' : d === false ? ' yatti' : ''}"><small>⚡ Sürpriz İY/MS${d === true ? ' · ✓ TUTTU' : d === false ? ' · ✗ TUTMADI' : ''}</small><b>${m.sur.k}</b><span>${yz(m.sur.p)} <em>lig ort. ${yz(m.sur.taban)}</em></span></div>`;
   }
   // form düşüşü ve eksik kilit oyuncu uyarıları
   function uyari(m) {
@@ -53,7 +48,7 @@
     const en = Math.max(...m.iyms);
     return `<div class="mk-pano">${kutu(yz(m.iy[0]), 'İlk yarı 1')}${kutu(yz(m.iy[1]), 'İlk yarı X')}${kutu(yz(m.iy[2]), 'İlk yarı 2')}</div>
       <div class="mk-pano mk-iyms">${IYMS.map((k, i) => `<div class="${m.iyms[i] === en ? 'en' : ''}${m.sur?.k === k ? ' sur' : ''}"><b>${yz(m.iyms[i])}</b><span>İY/MS ${k}</span></div>`).join('')}</div>
-      ${m.pay ? `<p class="mk-not">Gollerin ilk yarıya düşen payı: ev sahibi ${yz(m.pay[0])}, deplasman ${yz(m.pay[1])}.</p>` : ''}${m.yarisiz ? `<p class="mk-not">${YARISIZ}</p>` : ''}`;
+      ${m.pay ? `<p class="mk-not">Gollerin ilk yarıya düşen payı: ev sahibi ${yz(m.pay[0])}, deplasman ${yz(m.pay[1])}.</p>` : ''}`;
   }
   const SATIR = [['Maç', 'n'], ['Gol', 'g'], ['Yediği gol', 'ye'], ['Korner', 'k'], ['Şut', 's'], ['İsabetli şut', 'si'], ['İsabetliden gol', 'don'], ['Kart', 'kart']];
   const deger = (x, a) => (x?.[a] == null ? '–' : a === 'n' ? x[a] : a === 'don' ? yz(x[a]) : s1(x[a]));
@@ -62,11 +57,11 @@
     const tablo = (baslik, a, b) => (a || b ? `<h4>${baslik}</h4><table class="mk-tablo mk-sut"><tr><th>${esc(m.h)}</th><th></th><th>${esc(m.a)}</th></tr>${SATIR.filter(([, k]) => a?.[k] != null || b?.[k] != null).map(([ad, k]) => `<tr><td>${deger(a, k)}</td><th>${ad}</th><td>${deger(b, k)}</td></tr>`).join('')}</table>` : '');
     const eksikler = [[m.h, m.eksik?.h], [m.a, m.eksik?.a]].filter(([, l]) => l?.length).map(([t, l]) => `<h4><span>Eksikler:</span> ${esc(t)}</h4>${l.map((x) => `<div class="mk-son"><span>${esc(x.ad)} <small>${x.neden}${x.supheli ? ' · şüpheli' : ''}</small></span><span><small>${x.mac} maç · ${x.gol} gol · ${x.asist} asist${x.kilit ? ` · ${x.kilit}` : ''}</small></span></div>`).join('')}`).join('');
     const ist = d?.h || d?.a ? tablo('Evinde / deplasmanında (bu sezon)', d.h?.saha, d.a?.saha) + tablo('Son 5 maç', d.h?.son, d.a?.son) + tablo('Bu sezon tüm maçlar', d.h?.tum, d.a?.tum) : '<p class="mk-not">Bu sezon için maç istatistiği yok.</p>';
-    return `${ist}${eksikler}<p class="mk-not">Sakat ve cezalı bilgisi yalnız bazı liglerde, bugün ve yarınki maçlar için var.</p>`;
+    return `${ist}${eksikler}`;
   }
   function kartNotu(m) {
     const h = m.an?.h?.saha?.kart, a = m.an?.a?.saha?.kart, hk = window.hakemBilgisi?.(m);
-    return `${h != null && a != null ? `<p class="mk-not">Bu sezon maç başına kart: ev sahibi evinde ${s1(h)}, deplasman dışarıda ${s1(a)}.</p>` : ''}<p class="mk-not">${hk || 'Bu maç için hakem bilgisi yok.'}</p>`;
+    return `${h != null && a != null ? `<p class="mk-not">Bu sezon maç başına kart: ev sahibi evinde ${s1(h)}, deplasman dışarıda ${s1(a)}.</p>` : ''}${hk ? `<p class="mk-not">${hk}</p>` : ''}`;
   }
 
   // ---------- kupon ----------
@@ -84,13 +79,12 @@
       ${eklenebilir ? '<button class="b" id="mkKuponEkle">Kuponuma ekle</button>' : ''}</div>`;
   }
   function surprizKuponu() {
-    const k = T.surpriz?.kuponlar?.[gun], s = T.surpriz?.sinama;
+    const k = T.surpriz?.kuponlar?.[gun];
     if (!k) return '<div class="mk-kutu"><h3>⚡ Sürpriz Kupon</h3><p class="mk-not">Bu gün için 3 sürprizlik kupon yok.</p></div>';
     const p = k.reduce((a, x) => a * x.sur.p, 1), bitti = k.every((x) => x.tuttu != null), eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
     return `<div class="mk-kutu mk-kupon mk-skupon"><h3>⚡ Sürpriz Kupon · ${gunAdi(gun)}${bitti ? (k.every((x) => x.tuttu) ? ' <i class="ok">✓ tuttu</i>' : ' <i class="yok">✗ tutmadı</i>') : ''}</h3>
-      ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b><small>${surAcik(x.sur.k)}</small></div><div class="mk-sag"><span class="mk-cip">İY/MS ${x.sur.k}</span><small>${yz(x.sur.p)} ${isaret(x)}</small></div></div>`).join('')}
+      ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b></div><div class="mk-sag"><span class="mk-cip">İY/MS ${x.sur.k}</span><small>${yz(x.sur.p)} ${isaret(x)}</small></div></div>`).join('')}
       <div class="mk-toplam"><span>Üçünün birden tutma olasılığı <b>${kucukYz(p)}</b></span></div>
-      ${s?.kupon.n ? `<p class="mk-not">Sürpriz kupon zor tutar: geçmiş sınamada ${s.kupon.n} kuponun ${s.kupon.tutan} tanesi tam tuttu.</p>` : ''}
       ${eklenebilir ? '<button class="b" id="mkSurEkle">Kuponuma ekle</button>' : ''}</div>`;
   }
   const surKarne = () => {
@@ -267,7 +261,7 @@
     :is(#mk,#nk) .mk-radar { display:block; width:100%; max-width:250px; margin:8px auto 0; } :is(#mk,#nk) .mk-radar text { fill:#aab4c5; font-size:10px; }
     :is(#mk,#nk) .mk-cipler { display:flex; flex-wrap:wrap; gap:5px; margin:10px 0; } :is(#mk,#nk) .mk-cipler button { flex:1 0 17%; padding:7px 0; font-size:11.5px; min-width:0; }
     :is(#mk,#nk) .mk-sur { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:10px; align-items:center; margin-top:8px; padding:9px 12px; border-radius:14px; background:#ffb0201c; border:1px solid #ffb02070; }
-    :is(#mk,#nk) .mk-sur small { grid-column:1/3; color:#ffb020; font-size:11px; } :is(#mk,#nk) .mk-sur b { font-size:18px; } :is(#mk,#nk) .mk-sur span { font-weight:800; font-size:18px; text-align:right; } :is(#mk,#nk) .mk-sur em { display:block; font-style:normal; font-weight:400; font-size:10.5px; color:#aab4c5; } :is(#mk,#nk) .mk-sur p { grid-column:1/3; margin:3px 0 0; font-size:11.5px; color:#aab4c5; }
+    :is(#mk,#nk) .mk-sur small { grid-column:1/3; color:#ffb020; font-size:11px; } :is(#mk,#nk) .mk-sur b { font-size:18px; } :is(#mk,#nk) .mk-sur span { font-weight:800; font-size:18px; text-align:right; } :is(#mk,#nk) .mk-sur em { display:block; font-style:normal; font-weight:400; font-size:10.5px; color:#aab4c5; }
     :is(#mk,#nk) .mk-sur.tuttu { border-color:#c9ff2faa; } :is(#mk,#nk) .mk-sur.yatti { border-color:#ff6b6baa; }
     :is(#mk,#nk) .mk-uyari p { margin:7px 0 0; font-size:12px; color:#ffd9a0; }
     :is(#mk,#nk) .mk-skupon .mk-cip { background:#ffb020; } :is(#mk,#nk) .mk-skupon .mk-toplam b { color:#ffb020; }

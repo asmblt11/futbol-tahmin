@@ -61,7 +61,7 @@
   function surprizKutusu() {
     if (!surKupon.length) return '';
     const p = surKupon.reduce((a, x) => a * x.sur.p, 1), eklenir = surKupon.some((x) => !basladi(x));
-    return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span> · <span>${window.surAcik(x.sur.k)}</span></div><b>${yz(x.sur.p)}</b></div>`).join('')}
+    return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span></div><b>${yz(x.sur.p)}</b></div>`).join('')}
       <div class="alt"><p>Üçünün birden tutma olasılığı <b>%${(p * 100).toFixed(1)}</b></p>${eklenir ? '<button type="button" class="b" id="anaSur">Kuponuma ekle</button>' : ''}</div></div></div></div>`;
   }
 

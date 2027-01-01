@@ -65,7 +65,7 @@
     const ad = (x) => window.ISTATISTIK?.ligler?.[m.lig]?.takim?.[x] || x;
     liste.hidden = true; ust.hidden = true;
     detay.innerHTML = '<button type="button" class="b sec tm-geri">← Maç listesine dön</button><div id="pAna"></div>';
-    window.ayrintiGoster(ad(m.h), ad(m.a), { lh: m.lh, la: m.la, pay: m.pay, hakem: m.hakem || window.HAKEM?.[m.id] });
+    window.ayrintiGoster(ad(m.h), ad(m.a), { lh: m.lh, la: m.la, pay: m.pay, iy: m.iy, iyms: m.iyms, hakem: m.hakem || window.HAKEM?.[m.id] });
     window.scrollTo(0, 0);
   }
 

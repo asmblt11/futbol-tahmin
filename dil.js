@@ -142,7 +142,6 @@ Bu gün için kupona girecek kadar güçlü 3 seçim yok.|Not enough strong pick
 Bu gün kupon yayınlanmamıştı; aynı kuralla sonradan hesaplandı.|No coupon was published that day; computed afterwards with the same rule.|Ese día no se publicó cupón; calculado después con la misma regla.|Quel giorno non fu pubblicata; calcolata dopo con la stessa regola.|An dem Tag wurde kein Schein veröffentlicht; nachträglich berechnet.
 Sürpriz Kupon|Surprise coupon|Cupón sorpresa|Schedina sorpresa|Überraschungsschein
 Bu gün için 3 sürprizlik kupon yok.|No 3-match surprise coupon for this day.|No hay cupón sorpresa para este día.|Nessuna schedina sorpresa per questo giorno.|Für diesen Tag kein Überraschungsschein.
-Sürpriz kupon zor tutar: geçmiş sınamada # kuponun # tanesi tam tuttu.|Surprise coupons rarely win: in the back-test {2} of {1} coupons hit.|El cupón sorpresa rara vez acierta: en la prueba acertaron {2} de {1}.|La schedina sorpresa vince di rado: nel test {2} su {1}.|Überraschungsscheine treffen selten: im Rücktest {2} von {1}.
 Sürpriz İY/MS|Surprise HT/FT|Sorpresa 1T/Final|Sorpresa 1°T/Finale|Überraschung HZ/Endstand
 Sürpriz İY/MS karnesi|Surprise HT/FT record|Historial sorpresa 1T/Final|Storico sorpresa 1°T/Finale|Bilanz Überraschung HZ/Endstand
 Sürpriz İY/MS #/#|Surprise HT/FT #/#|Sorpresa 1T/Final #/#|Sorpresa 1°T/Finale #/#|Überraschung HZ/Endstand #/#
@@ -152,16 +151,6 @@ Sürpriz İY/MS #/#|Surprise HT/FT #/#|Sorpresa 1T/Final #/#|Sorpresa 1°T/Final
 Analiz|Analysis|Análisis|Analisi|Analyse
 İlk yarı #|1st half #|1.ª parte #|1° tempo #|1. Halbzeit #
 İlk yarı X|1st half X|1.ª parte X|1° tempo X|1. Halbzeit X
-İlk yarı ev sahibi önde, maçı ev sahibi kazanır|Home leads at half-time and wins|El local gana al descanso y el partido|Casa in vantaggio all'intervallo e vince|Heimteam führt zur Pause und gewinnt
-İlk yarı ev sahibi önde, maç berabere biter|Home leads at half-time, match ends level|El local gana al descanso, acaba en empate|Casa in vantaggio all'intervallo, finisce pari|Heimteam führt zur Pause, Endstand unentschieden
-İlk yarı ev sahibi önde, maçı deplasman kazanır|Home leads at half-time, away wins|El local gana al descanso, vence el visitante|Casa in vantaggio all'intervallo, vince la trasferta|Heimteam führt zur Pause, Auswärtsteam gewinnt
-İlk yarı berabere, maçı ev sahibi kazanır|Level at half-time, home wins|Empate al descanso, gana el local|Pari all'intervallo, vince la squadra di casa|Pause unentschieden, Heimsieg
-İlk yarı berabere, maç berabere biter|Level at half-time and at full time|Empate al descanso y al final|Pari all'intervallo e alla fine|Unentschieden zur Pause und am Ende
-İlk yarı berabere, maçı deplasman kazanır|Level at half-time, away wins|Empate al descanso, gana el visitante|Pari all'intervallo, vince la trasferta|Pause unentschieden, Auswärtssieg
-İlk yarı deplasman önde, maçı ev sahibi kazanır|Away leads at half-time, home wins|El visitante gana al descanso, remonta el local|Ospiti avanti all'intervallo, vince la casa|Gast führt zur Pause, Heimteam gewinnt
-İlk yarı deplasman önde, maç berabere biter|Away leads at half-time, match ends level|El visitante gana al descanso, acaba en empate|Ospiti avanti all'intervallo, finisce pari|Gast führt zur Pause, Endstand unentschieden
-İlk yarı deplasman önde, maçı deplasman kazanır|Away leads at half-time and wins|El visitante gana al descanso y el partido|Ospiti avanti all'intervallo e vincono|Gast führt zur Pause und gewinnt
-Bu ligde ilk yarı verisi yok; genel ortalamayla hesaplandı.|No half-time data for this league; based on the overall average.|Sin datos del descanso en esta liga; calculado con la media general.|Nessun dato sul primo tempo; calcolato con la media generale.|Keine Halbzeitdaten für diese Liga; mit Gesamtschnitt berechnet.
 İlk yarı tahmini yok.|No first-half prediction.|Sin pronóstico del primer tiempo.|Nessun pronostico sul primo tempo.|Keine Halbzeitprognose.
 Gollerin ilk yarıya düşen payı: ev sahibi #%, deplasman #%.|Share of goals in the first half: home #%, away #%.|Goles en la primera parte: local #%, visitante #%.|Quota di gol nel primo tempo: casa #%, trasferta #%.|Anteil der Tore in Halbzeit 1: Heim #%, Gast #%.
 Evinde / deplasmanında (bu sezon)|Home side at home / away side away (this season)|Local en casa / visitante fuera (esta temporada)|Casa in casa / ospiti fuori (stagione)|Heim zu Hause / Gast auswärts (diese Saison)
@@ -173,7 +162,6 @@ Yediği gol|Goals conceded|Goles encajados|Gol subiti|Gegentore
 Bu sezon için maç istatistiği yok.|No match statistics this season.|Sin estadísticas esta temporada.|Nessuna statistica stagionale.|Keine Statistiken für diese Saison.
 Eksikler:|Absentees:|Bajas:|Assenti:|Ausfälle:
 eksik:|missing:|baja:|assente:|fehlt:
-Sakat ve cezalı bilgisi yalnız bazı liglerde, bugün ve yarınki maçlar için var.|Injury and suspension data exists only for some leagues, for today's and tomorrow's matches.|Las lesiones y sanciones solo están disponibles en algunas ligas, para hoy y mañana.|Infortuni e squalifiche solo per alcuni campionati, per oggi e domani.|Verletzte und Gesperrte nur für einige Ligen, für heute und morgen.
 Sakat|Injured|Lesionado|Infortunato|Verletzt
 Hasta|Ill|Enfermo|Malato|Krank
 Cezalı|Suspended|Sancionado|Squalificato|Gesperrt
@@ -192,7 +180,6 @@ as oyuncu|regular starter|titular|titolare|Stammspieler
 (asist, şüpheli)|(assists, doubtful)|(asistente, duda)|(uomo assist, in dubbio)|(Vorlagengeber, fraglich)
 (as oyuncu, şüpheli)|(regular starter, doubtful)|(titular, duda)|(titolare, in dubbio)|(Stammspieler, fraglich)
 Bu sezon maç başına kart: ev sahibi evinde #, deplasman dışarıda #.|Cards per match this season: home side at home #, away side away #.|Tarjetas por partido: local en casa #, visitante fuera #.|Cartellini a partita: casa in casa #, ospiti fuori #.|Karten pro Spiel: Heim zu Hause #, Gast auswärts #.
-Bu maç için hakem bilgisi yok.|No referee information for this match.|Sin información del árbitro.|Nessuna informazione sull'arbitro.|Keine Schiedsrichterangabe.
 # maçta ortalama # sarı|# yellows on average over {1} matches|media de {2} amarillas en {1} partidos|media di {2} gialli in {1} partite|im Schnitt {2} Gelbe in {1} Spielen
 En güvendiğim|My most confident pick|Mi favorita|La mia scelta più sicura|Mein sicherster Tipp
 En güvendiğim · #%|Most confident pick · #%|Mi favorita · #%|Scelta più sicura · #%|Sicherster Tipp · #%
