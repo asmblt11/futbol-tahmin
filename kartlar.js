@@ -26,7 +26,7 @@
 
   // ---------- ilk yarı / maç sonucu (İY/MS) ve sürpriz ----------
   const IYMS = ['1/1', '1/0', '1/2', '0/1', '0/0', '0/2', '2/1', '2/0', '2/2'];
-  const kucukYz = (p) => (p < 0.1 ? (p * 100).toFixed(1) + '%' : yz(p));
+  const kucukYz = (p) => (p < 0.1 ? (p * 100).toFixed(p < 0.01 ? 2 : 1) + '%' : yz(p));
   function surSatiri(m) {
     if (!m.sur) return '';
     const d = m.sonuc ? m.surTuttu : null;
