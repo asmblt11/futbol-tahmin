@@ -21,7 +21,7 @@ const oncekiMac = new Map([...(onceki?.biten || []), ...(onceki?.maclar || [])].
 const EKSIK = await oku('./veri/eksik.json').then(JSON.parse).catch(() => ({ mac: {} }));
 const karne = await oku('./veri/karne.json').then(JSON.parse).catch(() => ({ kayit: {}, kupon: {} }));
 if (karne.surKural !== 2) Object.assign(karne, { sur: {}, skupon: {}, surKural: 2 }); // sürpriz kuralı değişti: eski kayıtlar karışmasın
-if (karne.skuponKural !== 2) Object.assign(karne, { skupon: {}, skuponKural: 2 });
+if (karne.skuponKural !== 3) Object.assign(karne, { skupon: {}, skuponKural: 3 });
 
 // Ayarlar Ağustos–Ekim 2026 maçlarında seçildi, Kasım–Aralık maçlarında sınandı
 const AYAR = {
@@ -254,8 +254,8 @@ const yariModeli = (gun) => bir('yari' + gun, () => {
 });
 // sürpriz seçimi: İY/MS tablosunda olasılığı en yüksek sonuç
 const surBul = (M, taban, sira = [...M.keys()]) => { const i = sira.reduce((a, b) => (M[b] > M[a] ? b : a)); return { k: IYMS[i], p: yuv(M[i]), taban: yuv(taban[i]) }; };
-// Sürpriz Kupon yalnız ilk yarıyı önde kapatanın maçı kazanamadığı sonuçlardan seçer
-const TERS = ['1/0', '2/0', '1/2', '2/1'].map((k) => IYMS.indexOf(k));
+// Sürpriz Kupon yalnız ilk yarı sonucu ile maç sonucu farklı olanlardan seçer (1/1, 0/0, 2/2 girmez)
+const TERS = ['1/0', '2/0', '1/2', '2/1', '0/1', '0/2'].map((k) => IYMS.indexOf(k));
 // yarılar ayrı Poisson; maç sonu toplamları maç tahminiyle (1-X-2) aynı olacak şekilde ölçeklenir
 function yariSonuc(t, mac) {
   const y = yariModeli(mac.gun)(mac.lig, site(mac.lig, mac.h), site(mac.lig, mac.a));
@@ -270,7 +270,7 @@ function yariSonuc(t, mac) {
     sur: surBul(M, y.taban), ters: surBul(M, y.taban, TERS), yarisiz: y.yarisiz, pay: [yuv(y.ev), yuv(y.dep)],
   };
 }
-// Sürpriz kupon: ilk yarı verisi olan (sonucu denetlenebilen) farklı maçlardan, 1/0, 2/0, 1/2, 2/1 arasında olasılığı en yüksek 3 seçim
+// Sürpriz kupon: ilk yarı verisi olan (sonucu denetlenebilen) farklı maçlardan, 1/0, 2/0, 1/2, 2/1, 0/1, 0/2 arasında olasılığı en yüksek 3 seçim
 export const surprizSec = (maclar) => maclar.filter((m) => m.ters && !m.yarisiz).sort((a, b) => b.ters.p - a.ters.p).slice(0, 3);
 
 // ---------- maç kartındaki döküm: evinde / deplasmanda bu sezon ve son 5 maç ----------
