@@ -90,7 +90,7 @@
     if (k === 'gol') return `<div class="mk-pano">${kutu(yz(m.o15), '1,5 Üst')}${kutu(yz(m.o25), '2,5 Üst')}${kutu(yz(m.o35), '3,5 Üst')}</div>`;
     if (k === 'kg') return `<div class="mk-pano">${kutu(yz(m.kg), 'KG Var')}${kutu(yz(1 - m.kg), 'KG Yok')}${kutu(s2(m.lh + m.la), 'beklenen gol')}</div>`;
     if (k === 'korner') return m.korner ? `<div class="mk-pano">${kutu(s1(m.korner.top), `beklenen (${s1(m.korner.ev)}–${s1(m.korner.dep)})`)}${kutu(yz(m.korner.u85), '8,5 Üst')}${kutu(yz(m.korner.u95), '9,5 Üst')}</div>` : '<p class="mk-not">Korner verisi yok.</p>';
-    if (k === 'kart') return m.kart ? `<div class="mk-pano">${kutu(s1(m.kart.top), m.hakem ? 'beklenen (hakem dahil)' : 'beklenen')}${kutu(yz(m.kart.u35), '3,5 Üst')}${kutu(yz(m.kart.u45), '4,5 Üst')}</div>${m.hakem ? `<p class="mk-not">Hakem: ${esc(m.hakem)}</p>` : ''}` : '<p class="mk-not">Kart verisi yok.</p>';
+    if (k === 'kart') return m.kart ? `<div class="mk-pano">${kutu(s1(m.kart.top), m.hakem ? 'beklenen (hakem dahil)' : 'beklenen')}${kutu(yz(m.kart.u35), '3,5 Üst')}${kutu(yz(m.kart.u45), '4,5 Üst')}</div>` : '<p class="mk-not">Kart verisi yok.</p>';
     if (k === 'sut') return sutPanosu(m);
     if (!m.fh || !m.fa) return '<p class="mk-not">Son maç istatistiği yok.</p>';
     const seri = (f) => `<span class="mk-form">${f.seri.map(([r, rakip, skor, xg, xga]) => `<i class="${r}" title="${esc(rakip)} ${skor} · xG ${xg}-${xga}">${r}</i>`).join('')}</span>`;
@@ -108,6 +108,7 @@
     const sekmeler = [['skor', 'Skor'], ['gol', 'Gol'], ['kg', 'KG'], ['korner', 'Korner'], ['kart', 'Kart'], ['sut', 'Şut'], ...(r ? [] : [['son', 'Son 7']])];
     return `<article class="mk-kart${r ? ' mk-bitti' : ''}" style="animation-delay:${Math.min(i, 8) * 0.05}s">
       <div class="mk-ust"><span>${LIG[m.lig]}</span><span>${r ? '<b>bitti</b>' : basladi(m) ? '<b>başladı</b>' : ''}${m.t ? (basladi(m) ? ' · ' : '') + saat(m) : ''}</span></div>
+      ${window.hakemBilgisi?.(m) ? `<div class="hakem-satir">${window.hakemBilgisi(m)}</div>` : ''}
       <div class="mk-takim"><div>${rozet(m.h)}<b>${esc(m.h)}</b></div><div class="mk-skor">${r ? `${r.h}-${r.a}<small>beklenen ${m.skorlar[0][0]}</small>` : `${m.skorlar[0][0]}<small>skor beklentisi</small>`}</div><div>${rozet(m.a)}<b>${esc(m.a)}</b></div></div>
       <div class="mk-serit"><i style="width:${m.p1 * 100}%"></i><i style="width:${m.pX * 100}%"></i><i style="width:${m.p2 * 100}%"></i></div>
       <div class="mk-yuz">${['1', 'X', '2'].map((ad, j) => `<span class="${r && sonucu(m) === j ? 'mk-oldu' : ''}">${ad} · ${yz([m.p1, m.pX, m.p2][j])}${r && favori(m) === j ? ' ' + isareti(sonucu(m) === j) : ''}</span>`).join('')}</div>

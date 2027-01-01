@@ -6,6 +6,7 @@ const oku = (f) => readFile(new URL(f, import.meta.url), 'utf8');
 globalThis.window = globalThis;
 for (const f of ['./veri/veri.js', './veri/istatistik.js', './veri/bulten.js', './veri/analiz.js']) new Function(await oku(f))();
 await import('./analiz-model.js');
+await oku('./veri/hakem.js').then((x) => new Function(x)()).catch(() => {}); // atanan hakemler (hakem.mjs)
 const HAM = JSON.parse(await oku('./veri/analiz.json'));
 const karne = await oku('./veri/karne.json').then(JSON.parse).catch(() => ({ kayit: {}, kupon: {} }));
 
@@ -210,7 +211,7 @@ for (const [lig, L] of Object.entries(window.BULTEN.ligler)) for (const e of L) 
   const oran = ml ? { h: ondalik(ml.home?.close?.odds), d: ondalik(ml.draw?.close?.odds), a: ondalik(ml.away?.close?.odds),
     cizgi: Number(String(tt?.over?.close?.line || '').replace(/^[ou]/, '')) || null, ust: ondalik(tt?.over?.close?.odds), alt: ondalik(tt?.under?.close?.odds) } : null;
   const gun = new Date(zaman).toISOString().slice(0, 10);
-  const hakem = window.ISTATISTIK.atama.find((x) => x.lig === lig && x.d === gun && x.h === site(lig, h))?.ref || null;
+  const hakem = window.ISTATISTIK.atama.find((x) => x.lig === lig && x.d === gun && x.h === site(lig, h))?.ref || window.HAKEM?.[e.id] || null;
   const t = tahminEt({ lig, gun, h, a, oran, hakem });
   if (!t) continue;
   const fh = formAl(h), fa = formAl(a);

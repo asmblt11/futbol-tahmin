@@ -58,16 +58,16 @@ function kornerBek(H, A) {
   return { kh, ka, top: kh != null && ka != null ? kh + ka : null };
 }
 
-function istBolumu(home, away) {
+function istBolumu(home, away, hakem) {
   const H = takimIst(home), A = takimIst(away);
   if (!H.tum.n && !A.tum.n) return `<h2 style="margin-top:20px">Şut, korner, kart ve hakem</h2><div class="mut">Bu takımlar için şut / korner / kart verisi yok (bu ligde kaynak yok).</div>`;
   const satir = (t, X) => `<tr><td><b>${esc(t)}</b></td><td>${X.tum.n}</td><td>${f1(X.tum.k)} <span class="mut">/ ${f1(X.tum.kr)}</span></td><td>${f1(X.ev.k)}</td><td>${f1(X.dep.k)}</td><td>${f2(X.tum.s)}</td><td>${f2(X.tum.r)}</td></tr>`;
   const { kh, ka, top } = kornerBek(H, A);
   const lig = H.lig || A.lig, liste = hakemler(lig);
-  const atanan = IST.atama.find(a => a.h === home && a.a === away)?.ref;
+  const atanan = hakem || IST.atama.find(a => a.h === home && a.a === away)?.ref;
   const hakemKismi = !liste.length
     ? `<div class="mut">${esc(LIG_AD[lig] || '')} için hakem adı veren ücretsiz kaynak yok.</div>`
-    : `<div class="row" style="margin-bottom:8px"><label>Maçın hakemi${atanan ? ' (atanan)' : ' (açıklanınca seç)'}
+    : `${atanan && !liste.some(h => h.ad === atanan) ? `<div class="mut">Atanan hakem: <b>${esc(atanan)}</b> (bu sezon kart kaydı yok)</div>` : ''}<div class="row" style="margin-bottom:8px"><label>Maçın hakemi${atanan ? ' (atanan)' : ' (açıklanınca seç)'}
         <select id="hakemSec" data-lig="${lig}"><option value="">Hakem seç…</option>${liste.map(h => `<option${h.ad === atanan ? ' selected' : ''}>${esc(h.ad)}</option>`).join('')}</select></label></div>
        <div id="hakemBilgi"></div>`;
   return `<h2 style="margin-top:20px">Şut, korner, kart ve hakem</h2>
@@ -128,12 +128,6 @@ document.addEventListener('click', (e) => {
   if (kutu) return kuponaEkle(kutu.dataset);
   const sil = e.target.closest('[data-sil]');
   if (sil) { kupon.splice(+sil.dataset.sil, 1); return kuponCiz(); }
-  const t = e.target.closest('[data-tahmin]');
-  if (t) {
-    const [h, a] = t.dataset.tahmin.split('|');
-    el('pHome').value = h; el('pAway').value = a;
-    document.querySelector('#tabs [data-t=tahmin]').click(); el('pGo').click(); window.scrollTo(0, 0);
-  }
 });
 document.addEventListener('change', (e) => { if (e.target.id === 'hakemSec') hakemGoster(); });
 el('kDugme').onclick = () => el('kupon').classList.toggle('acik');
@@ -144,6 +138,13 @@ el('hLig').onchange = hakemTablosu;
 document.querySelector('#tabs [data-t=hakem]').addEventListener('click', hakemTablosu);
 kuponCiz();
 
+window.hakemBilgisi = (m) => {
+  const ad = m.hakem || window.HAKEM?.[m.id];
+  if (!ad) return '';
+  const h = hakemler(m.lig).find(x => x.ad === ad);
+  return `Hakem: <b>${esc(ad)}</b>${h && h.n >= 5 ? ` · ${h.n} maçta ortalama ${f1(h.s).replace('.', ',')} sarı` : ''}`;
+};
+
 // kartlar.js için: kuponu toplu ekle, seçili kutuları işaretle
 window.ekIsaretle = kuponIsaretle;
 window.ekKuponEkle = (liste) => {
@@ -152,8 +153,8 @@ window.ekKuponEkle = (liste) => {
   kuponCiz(); el('kupon').classList.add('acik');
 };
 
-window.ekTahmin = (home, away) => {
-  el('ekIst').innerHTML = istBolumu(home, away); hakemGoster();
+window.ekTahmin = (home, away, hakem) => {
+  el('ekIst').innerHTML = istBolumu(home, away, hakem); hakemGoster();
   kuponIsaretle();
 };
 })();

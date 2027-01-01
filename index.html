@@ -200,12 +200,12 @@
 <!-- TAHMİN -->
 <section id="tahmin">
   <h2>Maç Tahmini</h2>
-  <div class="row">
-    <label>Ev sahibi <input id="pHome" list="teamList" placeholder="Takım adı" style="width:200px"></label>
-    <label>Deplasman <input id="pAway" list="teamList" placeholder="Takım adı" style="width:200px"></label>
-    <button class="b" id="pGo">Tahmin et</button>
+  <div id="tUst">
+    <div class="row"><label>Lig <select id="tLig"></select></label></div>
+    <div class="cipler" id="tGunler"></div>
   </div>
-  <div id="pOut"><div class="mut">İki takım yazıp “Tahmin et”e bas. Veri yoksa önce “Maç Verileri” sekmesine sonuç ekle.</div></div>
+  <div id="pOut"></div>
+  <div id="pDetay"></div>
 </section>
 
 <!-- GÜNÜN MAÇLARI -->
@@ -378,9 +378,9 @@ const PAZAR_SAG=[
   { id:'kg12', n:'Her İki Yarıda Karşılıklı Gol', o:['Evet','Hayır'], f:(a,b,c,d)=>evetHayir(a>0&&b>0&&c>0&&d>0) },
 ];
 const PAZARLAR=[...PAZAR_SOL,...PAZAR_SAG];
-function predict(model, home, away) {
+function predict(model, home, away, fix) {
   const H=model.teams.get(home)||{att:1,def:1,n:0}, A=model.teams.get(away)||{att:1,def:1,n:0};
-  const lh=model.muHome*H.att*A.def, la=model.muAway*A.att*H.def;
+  const lh=fix?.lh ?? model.muHome*H.att*A.def, la=fix?.la ?? model.muAway*A.att*H.def;
   const G=9, rho=-0.06; const grid=[]; let tot=0;
   for (let i=0;i<=G;i++){ grid[i]=[]; for (let j=0;j<=G;j++){
     let p=pois(i,lh)*pois(j,la);
@@ -483,22 +483,12 @@ fetch("https://skorx.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():
   if (!d || !d.count) return;
   ziyaret=d.count; $("sayac").insertAdjacentHTML("beforeend", ziyaretKutusu());
 }).catch(()=>{});
-// Açılış: her ligin en güçlü iki takımı + üstte sayaçlar
+// Ana sayfanın altındaki sayaçlar
 function anaGorunum() {
   const L=window.LIG_VERISI||[];
   const tarih=L.map(l=>l.cekildi).sort().pop();
   $('sayac').innerHTML = db.matches.length ? `<div><b>${db.matches.length.toLocaleString('tr-TR')}</b><span>maç</span></div><div><b>${teamNames().length}</b><span>takım</span></div>`
     + (L.length?`<div><b>${L.length}</b><span>lig</span></div>`:'') + (tarih?`<div><b>${esc(String(tarih).slice(5,10).split('-').reverse().join('.'))}</b><span>son veri</span></div>`:'') + ziyaretKutusu() : ziyaretKutusu();
-  if (!L.length || !db.matches.length || last) return;
-  const m=model();
-  const kart=L.map(l=>{
-    const bas=l.matches.map(x=>x.date).sort().pop(); if(!bas) return '';
-    const esik=new Date(+new Date(bas)-90*DAY).toISOString().slice(0,10);
-    const ad=[...new Set(l.matches.filter(x=>x.date>=esik).flatMap(x=>[x.home,x.away]))].filter(t=>m.teams.get(t)?.n>=5)
-      .sort((a,b)=>{ const A=m.teams.get(a), B=m.teams.get(b); return B.att/B.def - A.att/A.def; });
-    return ad.length<2 ? '' : `<button class="oneri" data-tahmin="${esc(ad[0])}|${esc(ad[1])}"><small>${esc(l.lig)}</small><span>${rozet(ad[0])}${esc(ad[0])}</span><span>${rozet(ad[1])}${esc(ad[1])}</span></button>`;
-  }).join('');
-  $('pOut').innerHTML = `<div class="mut">İki takım yaz ya da hazır bir zirve eşleşmesine tıkla (ligin modele göre en güçlü iki takımı; fikstür değildir).</div><div class="oneriler">${kart}</div>`;
 }
 
 // ---------- Arayüz ----------
@@ -603,17 +593,15 @@ let tRows = [];
 function showTeam(i) { $('tDetail').innerHTML = teamCard(tRows[i].t, model()); }
 
 let last=null;
-$('pGo').onclick = () => {
-  const home=$('pHome').value.trim(), away=$('pAway').value.trim();
-  if (!home||!away) return toast('İki takımı da yaz');
-  if (home.toLowerCase()===away.toLowerCase()) return toast('Takımlar aynı olamaz');
+// fix: maç kartındaki beklenen goller ve hakem (listeyle aynı sayılar çıksın)
+window.ayrintiGoster = (home, away, fix) => {
   const m=model(); if(!m.n) return toast('Önce maç verisi ekle');
-  const r=predict(m,home,away); last={home,away,r};
-  const warn=[]; if(r.nH<5) warn.push(home+' için yalnızca '+r.nH+' maç verisi var'); if(r.nA<5) warn.push(away+' için yalnızca '+r.nA+' maç verisi var');
+  const r=predict(m,home,away,fix); last={home,away,r};
+  const warn=[]; if(!fix && r.nH<5) warn.push(home+' için yalnızca '+r.nH+' maç verisi var'); if(!fix && r.nA<5) warn.push(away+' için yalnızca '+r.nA+' maç verisi var');
   const R1='#c9ff2f', RX='#ffc857', R2='#5b7bff';
   const enb = Math.max(r.p1,r.pX,r.p2);
   const lej=(renk,ad,p)=>`<div><i style="background:${renk}"></i>${esc(ad)}<b>${pct(p)}</b></div>`;
-  $('pOut').innerHTML = `
+  $('pAna').innerHTML = `
     <div class="tabela">
       <div class="tk">${rozet(home)}<b>${esc(home)}</b>${formHtml(home)}</div>
       <div class="orta"><div class="skor">${r.top[0].s.replace('-',' - ')}</div><span>en olası skor · ${pct(r.top[0].p)}</span><span>beklenen gol ${r.lh.toFixed(2)} – ${r.la.toFixed(2)}</span></div>
@@ -632,9 +620,7 @@ $('pGo').onclick = () => {
       <div class="panel"><h3>Skor ısı haritası</h3>${isiHaritasi(r,home,away)}</div>
     </div>
     <div class="tile" style="margin:6px 0 12px">
-      <span>Bu tahmin nasıl çıktı? Her takımın gücü, <u>kendi</u> maçlarından (rakip gücü düzeltilerek) ayrı ayrı hesaplandı:</span>
-      <div style="margin-top:6px">⚽ <b>${esc(home)}</b> beklenen gol = lig ev ort. <b>${r.muHome.toFixed(2)}</b> × ${esc(home)} hücumu <b>${r.hAtt.toFixed(2)}</b> × ${esc(away)} savunma zayıflığı <b>${r.aDef.toFixed(2)}</b> = <b>${r.lh.toFixed(2)}</b></div>
-      <div>⚽ <b>${esc(away)}</b> beklenen gol = lig deplasman ort. <b>${r.muAway.toFixed(2)}</b> × ${esc(away)} hücumu <b>${r.aAtt.toFixed(2)}</b> × ${esc(home)} savunma zayıflığı <b>${r.hDef.toFixed(2)}</b> = <b>${r.la.toFixed(2)}</b></div>
+      <span>Beklenen goller maç kartlarındaki analizden alınır: takımların güncel gol ve xG verisi birlikte değerlendirilir. ${esc(home)} <b>${r.lh.toFixed(2)}</b>, ${esc(away)} <b>${r.la.toFixed(2)}</b>.</span>
     </div>
     <h2 style="margin-top:20px">İlk yarı / Maç sonucu</h2>
     <div class="pazarlar">
@@ -648,7 +634,7 @@ $('pGo').onclick = () => {
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:12px;margin-bottom:14px">${teamCard(home,m)}${teamCard(away,m)}</div>
     <div class="row"><button class="b sec" id="aiCopy">🤖 AI analiz istemini kopyala</button><span class="mut">Kopyala, Claude'a yapıştır; sakatlık/form gibi bağlamı o yorumlasın.</span></div>`;
   $('aiCopy').onclick = copyPrompt;
-  window.ekTahmin?.(home, away, r);
+  window.ekTahmin?.(home, away, fix?.hakem);
 };
 function copyPrompt() {
   const {home,away,r}=last;
@@ -723,10 +709,12 @@ anaGorunum();
 <script src="ligler.js"></script>
 <script src="ek.js"></script>
 <script src="veri/tahmin.js" onerror="void 0"></script>
+<script src="veri/hakem.js" onerror="void 0"></script>
 <script src="kartlar.js"></script>
 <script src="veri/nba.js" onerror="void 0"></script>
 <script src="nba-ekran.js"></script>
 <script src="ana.js"></script>
+<script src="tahmin-ekran.js"></script>
 <!-- ziyaretçi sayacı (GoatCounter, çerezsiz); uygulama ve tarayıcı ayrı sayılır -->
 <script>window.goatcounter = { path: window.AndroidKopru ? "/uygulama" : "/site" };</script>
 <script data-goatcounter="https://skorx.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

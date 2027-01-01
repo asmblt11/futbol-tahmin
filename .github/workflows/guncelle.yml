@@ -7,7 +7,7 @@ on:
   workflow_dispatch: {}    # elle de başlatılabilir
   push:
     branches: [main]
-    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
+    paths: ['nba.mjs', 'nba-veri.mjs', 'nba-model.mjs', 'nba-ekran.js', 'ana.js', 'tahmin-ekran.js', 'hakem.mjs', 'tema.css', 'ligler.js', 'fetch.mjs', 'index.html', 'ek.js', 'istatistik.mjs', 'bulten.mjs', 'analiz.mjs', 'analiz-model.js', 'tahmin.mjs', 'kartlar.js', '.github/workflows/guncelle.yml']
 
 concurrency:
   group: guncelle
@@ -55,6 +55,14 @@ jobs:
         run: node istatistik.mjs
         continue-on-error: true
 
+      - name: Hakem atamaları
+        if: github.event_name != 'push'
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: node hakem.mjs
+        continue-on-error: true
+
       - name: Tahminler, günün kuponu ve tutma karnesi
         if: github.event_name != 'push' && github.event.schedule != '30 9 * * *'
         run: node tahmin.mjs
@@ -82,8 +90,8 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir -p _site/veri
-          cp index.html ek.js kartlar.js ligler.js nba-ekran.js ana.js tema.css _site/
-          cp veri/veri.js veri/istatistik.js veri/tahmin.js veri/nba.js _site/veri/
+          cp index.html ek.js kartlar.js ligler.js nba-ekran.js ana.js tahmin-ekran.js tema.css _site/
+          cp veri/veri.js veri/istatistik.js veri/tahmin.js veri/nba.js veri/hakem.js _site/veri/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
