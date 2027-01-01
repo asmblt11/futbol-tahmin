@@ -4,7 +4,7 @@
   --acc:#c9ff2f; --acc2:#ffc857; --acc3:#5b7bff; --bad:#ff6b6b; --dar:'Big Shoulders Display','Arial Narrow',sans-serif;
   color-scheme:dark; scrollbar-color:#2a3445 transparent; }
 html { overflow-x:hidden; overflow-x:clip; background:var(--bg); }
-body { font:14px/1.55 'Sora',system-ui,"Segoe UI",sans-serif; background:none; }
+body { font:14px/1.55 'Sora',system-ui,"Segoe UI",sans-serif; background:none; overflow-x:clip; }
 
 /* ---------- ışıklar ---------- */
 .isiklar { position:fixed; inset:0; overflow:hidden; pointer-events:none; z-index:-1; }
