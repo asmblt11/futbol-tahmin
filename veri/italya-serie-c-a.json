@@ -3995,12 +3995,6 @@
  ],
  "fikstur": [
   {
-   "id": "2556985",
-   "t": "2027-01-02T13:30:00Z",
-   "home": "Novara",
-   "away": "Juventus Next Gen"
-  },
-  {
    "id": "2556986",
    "t": "2027-01-03T16:30:00Z",
    "home": "Renate",
@@ -4233,6 +4227,66 @@
    "t": "2027-01-25T19:45:00Z",
    "home": "Union Brescia",
    "away": "Trento"
+  },
+  {
+   "id": "2557029",
+   "t": "2027-01-30T16:30:00Z",
+   "home": "Folgore Caratese",
+   "away": "Pergolettese"
+  },
+  {
+   "id": "2557030",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Trento",
+   "away": "Giana Erminio"
+  },
+  {
+   "id": "2557031",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Dolomiti Bellunesi",
+   "away": "Renate"
+  },
+  {
+   "id": "2557032",
+   "t": "2027-01-30T13:30:00Z",
+   "home": "Alcione Milano",
+   "away": "Pro Vercelli"
+  },
+  {
+   "id": "2557025",
+   "t": "2027-01-31T16:30:00Z",
+   "home": "Novara",
+   "away": "Lumezzane"
+  },
+  {
+   "id": "2557027",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Arzignano Valchiampo",
+   "away": "AlbinoLeffe"
+  },
+  {
+   "id": "2557028",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Lecco",
+   "away": "Desenzano"
+  },
+  {
+   "id": "2557033",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Treviso",
+   "away": "Union Brescia"
+  },
+  {
+   "id": "2557034",
+   "t": "2027-01-31T13:30:00Z",
+   "home": "Ospitaletto",
+   "away": "Carpi"
+  },
+  {
+   "id": "2557026",
+   "t": "2027-02-01T19:45:00Z",
+   "home": "Juventus Next Gen",
+   "away": "Cittadella"
   }
  ],
  "tur": {
