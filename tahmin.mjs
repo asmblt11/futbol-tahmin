@@ -466,6 +466,13 @@ for (const gun of [...new Set(biten.map((m) => m.gun))]) {
   const k = kuponSec(biten.filter((m) => m.gun === gun && !String(m.id).startsWith('sdb') && m.ktuttu != null));
   if (k.length === 3) gecmisKupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sec: m.ksec, tuttu: m.ktuttu, skor: `${m.sonuc.h}-${m.sonuc.a}` }));
 }
+// sürpriz kuponu kaydı olmayan geçmiş günler için de aynısı
+const gecmisSurKupon = {};
+for (const gun of [...new Set(biten.map((m) => m.gun))]) {
+  if (karne.skupon[gun]) continue;
+  const k = surprizSec(biten.filter((m) => m.gun === gun && !String(m.id).startsWith('sdb') && m.surTuttu != null));
+  if (k.length === 3) gecmisSurKupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sur: m.sur, tuttu: m.surTuttu, skor: `${m.sonuc.iy[0]}-${m.sonuc.iy[1]} / ${m.sonuc.h}-${m.sonuc.a}` }));
+}
 
 // ---------- 3) karne özetleri ----------
 function ozet(secimler, kuponlar) {
@@ -498,6 +505,7 @@ const surOzet = (secim, kuponlar) => {
   return { tek: say(secim), kupon: { n: bitmis.length, tutan: bitmis.filter((k) => k.every((x) => x.tuttu)).length } };
 };
 const surpriz = {
+  gecmis: gecmisSurKupon,
   kuponlar: Object.fromEntries(Object.entries(karne.skupon).filter(([g]) => g >= trGun(simdi - 7 * GUN))),
   sinama: surOzet(gecmisSur, Object.values(Object.groupBy(gecmisSur, (x) => x.gun)).map(surprizSec).filter((k) => k.length === 3)),
   canli: surOzet(Object.values(karne.sur).filter((x) => x.tuttu != null), Object.values(karne.skupon)),

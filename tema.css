@@ -156,6 +156,8 @@ select option, select optgroup { background:var(--solid); color:var(--txt); }
 .akupon button.b { background:#050800; color:var(--acc); box-shadow:none; width:100%; }
 .akupon.surpriz { background:#ffb020; box-shadow:0 0 80px rgba(255,176,32,.28); }
 .akupon.surpriz button.b { color:#ffb020; }
+.akupon i.ok, .akupon i.yok { display:inline-block; font:700 12px/1.4 Sora,sans-serif; background:#050800; border-radius:99px; padding:3px 10px; white-space:nowrap; }
+.akupon i.ok { color:var(--acc); } .akupon i.yok { color:#ff6b6b; }
 .mkart .sec.surp, .tm .sec.surp { background:rgba(255,176,32,.12); margin-top:6px; }
 .mkart .sec.surp b, .tm .sec.surp b { color:#ffb020; }
 

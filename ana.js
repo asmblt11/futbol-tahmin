@@ -51,17 +51,20 @@
     ${havuz.filter((m) => m.sec).sort((a, b) => b.sec.p - a.sec.p).slice(0, 6).map((m) => `<button type="button" class="sat acilir" data-git="${esc(m.id)}"><span><span class="s">${saat(m.t)}</span><span class="lg" lang="en">${lig(m.lig)}</span></span>
       <span class="ad">${ad(kisa(m.h))}<br>${ad(kisa(m.a))}</span><span class="secim">⭐ ${m.sec.ad}<em>lig ortalaması ${yz(m.sec.taban)}</em></span><span class="yz">${yz(m.sec.p)}</span></button>`).join('')}</div>`;
 
+  // sonuçlanan seçimler: tuttu / tutmadı
+  const isaret = (x) => (x.tuttu == null ? '' : x.tuttu ? ' <i class="ok">✓ tuttu</i>' : ' <i class="yok">✗ tutmadı</i>');
+  const genel = (k) => (k.some((x) => x.tuttu === false) ? isaret({ tuttu: false }) : k.length && k.every((x) => x.tuttu) ? isaret({ tuttu: true }) : '');
   function kuponKutusu() {
-    const ic = kupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br>${saat(x.t)} · ${x.sec.ad}</div><b>${yz(x.sec.p)}</b></div>`).join('');
+    const ic = kupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br>${saat(x.t)} · ${x.sec.ad}${isaret(x)}</div><b>${yz(x.sec.p)}</b></div>`).join('');
     const eklenir = kupon.some((x) => !basladi(x));
-    return `<div class="blok"><div class="akupon acilir"><h2>Günün<br>kuponu</h2><div>${kupon.length ? ic + `<div class="alt">${eklenir ? '<button type="button" class="b" id="anaKupon">Kuponuma ekle</button>' : ''}</div>` : '<p>Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p>'}</div></div></div>`;
+    return `<div class="blok"><div class="akupon acilir"><h2>Günün<br>kuponu</h2><div>${genel(kupon)}${kupon.length ? ic + `<div class="alt">${eklenir ? '<button type="button" class="b" id="anaKupon">Kuponuma ekle</button>' : ''}</div>` : '<p>Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p>'}</div></div></div>`;
   }
 
   const surKupon = T.surpriz?.kuponlar?.[gun] || [];
   function surprizKutusu() {
     if (!surKupon.length) return '';
     const eklenir = surKupon.some((x) => !basladi(x));
-    return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span></div><b>${yz(x.sur.p)}</b></div>`).join('')}
+    return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${genel(surKupon)}${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span>${isaret(x)}</div><b>${yz(x.sur.p)}</b></div>`).join('')}
       <div class="alt">${eklenir ? '<button type="button" class="b" id="anaSur">Kuponuma ekle</button>' : ''}</div></div></div></div>`;
   }
 

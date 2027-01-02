@@ -66,20 +66,22 @@
   // ---------- kupon ----------
   const kuponSecimi = (m, sec) => ({ mac: `${m.h} – ${m.a}`, pazar: sec.grup, secim: sec.ad, p: sec.p });
   const isaret = (x) => (x.tuttu == null ? '' : x.tuttu ? '<i class="ok">✓ tuttu</i>' : '<i class="yok">✗ tutmadı</i>');
+  const kuponIsareti = (k) => (k.some((x) => x.tuttu === false) ? ' <i class="yok">✗ tutmadı</i>' : k.every((x) => x.tuttu) ? ' <i class="ok">✓ tuttu</i>' : '');
   function gununKuponu() {
     const k = T.kuponlar[gun] || T.gecmisKupon?.[gun], sonradan = !T.kuponlar[gun] && !!k;
     if (!k) return `<div class="mk-kutu"><h3>🎟️ Günün Kuponu</h3><p class="mk-not">Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p></div>`;
-    const bitti = k.every((x) => x.tuttu != null), eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
-    return `<div class="mk-kutu mk-kupon"><h3>🎟️ Günün Kuponu · ${gunAdi(gun)}${bitti ? (k.every((x) => x.tuttu) ? ' <i class="ok">✓ tuttu</i>' : ' <i class="yok">✗ tutmadı</i>') : ''}</h3>
+    const eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
+    return `<div class="mk-kutu mk-kupon"><h3>🎟️ Günün Kuponu · ${gunAdi(gun)}${kuponIsareti(k)}</h3>
       ${sonradan ? '<p class="mk-not">Bu gün kupon yayınlanmamıştı; aynı kuralla sonradan hesaplandı.</p>' : ''}
       ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b></div><div class="mk-sag"><span class="mk-cip">${x.sec.ad}</span><small>${yz(x.sec.p)} ${isaret(x)}</small></div></div>`).join('')}
       ${eklenebilir ? '<button class="b" id="mkKuponEkle">Kuponuma ekle</button>' : ''}</div>`;
   }
   function surprizKuponu() {
-    const k = T.surpriz?.kuponlar?.[gun];
+    const k = T.surpriz?.kuponlar?.[gun] || T.surpriz?.gecmis?.[gun], sonradan = !T.surpriz?.kuponlar?.[gun] && !!k;
     if (!k) return '<div class="mk-kutu"><h3>⚡ Sürpriz Kupon</h3><p class="mk-not">Bu gün için 3 sürprizlik kupon yok.</p></div>';
-    const bitti = k.every((x) => x.tuttu != null), eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
-    return `<div class="mk-kutu mk-kupon mk-skupon"><h3>⚡ Sürpriz Kupon · ${gunAdi(gun)}${bitti ? (k.every((x) => x.tuttu) ? ' <i class="ok">✓ tuttu</i>' : ' <i class="yok">✗ tutmadı</i>') : ''}</h3>
+    const eklenebilir = k.some((x) => !basladi(hepsi.find((m) => m.id === x.id) || x));
+    return `<div class="mk-kutu mk-kupon mk-skupon"><h3>⚡ Sürpriz Kupon · ${gunAdi(gun)}${kuponIsareti(k)}</h3>
+      ${sonradan ? '<p class="mk-not">Bu gün kupon yayınlanmamıştı; aynı kuralla sonradan hesaplandı.</p>' : ''}
       ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b></div><div class="mk-sag"><span class="mk-cip">İY/MS ${x.sur.k}</span><small>${yz(x.sur.p)} ${isaret(x)}</small></div></div>`).join('')}
       ${eklenebilir ? '<button class="b" id="mkSurEkle">Kuponuma ekle</button>' : ''}</div>`;
   }
