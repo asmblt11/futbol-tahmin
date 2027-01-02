@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
     <color name="zemin">#06080C</color>
-    <color name="ikon_zemin">#14553A</color>
+    <color name="ikon_zemin">#04060A</color>
     <style name="Tema" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/zemin</item>
         <!-- site zaten koyu; telefonun zorla karartması renkleri bozuyor -->

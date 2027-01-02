@@ -21,6 +21,7 @@ body { font:14px/1.55 'Sora',system-ui,"Segoe UI",sans-serif; background:none; o
 /* ---------- menü ---------- */
 .logo { font:900 32px/1 var(--dar); text-transform:uppercase; letter-spacing:0; }
 .logo b { color:var(--acc); text-shadow:0 0 18px rgba(201,255,47,.55); }
+.logo::before { content:""; display:inline-block; width:.92em; height:.94em; margin-right:.24em; vertical-align:-.1em; background:url(logo.svg) center/contain no-repeat; }
 #tabs { position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:center; gap:4px; padding:10px 4vw; overflow:visible;
   background:rgba(4,6,10,.72); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px); border:0; border-bottom:1px solid var(--line); }
 #tabs .marka { margin-right:auto; }
