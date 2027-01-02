@@ -1,6 +1,6 @@
 {
  "lig": "İngiltere Championship (2. seviye)",
- "cekildi": "2027-01-01",
+ "cekildi": "2027-01-02",
  "matches": [
   {
    "date": "2025-08-08",
@@ -7604,6 +7604,114 @@
    "ag": 3,
    "hh": 0,
    "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Millwall",
+   "away": "Wolverhampton",
+   "hg": 2,
+   "ag": 0,
+   "hh": 2,
+   "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Middlesbrough",
+   "away": "Preston NE",
+   "hg": 7,
+   "ag": 1,
+   "hh": 4,
+   "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Southampton",
+   "away": "Cardiff",
+   "hg": 2,
+   "ag": 1,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Watford",
+   "away": "QPR",
+   "hg": 0,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Derby County",
+   "away": "Blackburn",
+   "hg": 1,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Birmingham",
+   "away": "Portsmouth",
+   "hg": 2,
+   "ag": 1,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "West Brom",
+   "away": "Stoke",
+   "hg": 1,
+   "ag": 0,
+   "hh": 0,
+   "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Norwich",
+   "away": "Lincoln City",
+   "hg": 3,
+   "ag": 0,
+   "hh": 1,
+   "ha": 0
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Swansea",
+   "away": "Charlton",
+   "hg": 3,
+   "ag": 1,
+   "hh": 3,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Wrexham",
+   "away": "Bolton",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Bristol City",
+   "away": "West Ham",
+   "hg": 1,
+   "ag": 2,
+   "hh": 0,
+   "ha": 1
+  },
+  {
+   "date": "2027-01-01",
+   "home": "Burnley",
+   "away": "Sheffield Utd",
+   "hg": 4,
+   "ag": 2,
+   "hh": 0,
+   "ha": 2
   }
  ]
 }
