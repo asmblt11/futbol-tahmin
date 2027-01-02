@@ -5825,6 +5825,69 @@
    "away": "Dorking Wanderers",
    "hg": 0,
    "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Dagenham and Redbridge",
+   "away": "Chelmsford City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Torquay United",
+   "away": "Farnborough",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Dover Athletic",
+   "away": "Maidstone United",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Braintree Town",
+   "away": "Ebbsfleet United",
+   "hg": 1,
+   "ag": 5
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Billericay Town",
+   "away": "Folkestone Invicta",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Weston-super-Mare",
+   "away": "Slough Town",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "AFC Totton",
+   "away": "Truro City",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Horsham",
+   "away": "Hemel Hempstead Town",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Farnham Town",
+   "away": "Walton and Hersham",
+   "hg": 3,
+   "ag": 2
   }
  ],
  "fikstur": [
@@ -5869,78 +5932,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Hampton and Richmond Borough",
    "away": "Salisbury"
-  },
-  {
-   "id": "2529781",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Dagenham and Redbridge",
-   "away": "Chelmsford City"
-  },
-  {
-   "id": "2529782",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Torquay United",
-   "away": "Farnborough"
-  },
-  {
-   "id": "2529783",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Dover Athletic",
-   "away": "Maidstone United"
-  },
-  {
-   "id": "2529784",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Braintree Town",
-   "away": "Ebbsfleet United"
-  },
-  {
-   "id": "2529785",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Maidenhead United",
-   "away": "Salisbury"
-  },
-  {
-   "id": "2529786",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Billericay Town",
-   "away": "Folkestone Invicta"
-  },
-  {
-   "id": "2529787",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Hampton and Richmond Borough",
-   "away": "Tonbridge Angels"
-  },
-  {
-   "id": "2529788",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Weston-super-Mare",
-   "away": "Slough Town"
-  },
-  {
-   "id": "2529789",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Chesham United",
-   "away": "Dorking Wanderers"
-  },
-  {
-   "id": "2529790",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "AFC Totton",
-   "away": "Truro City"
-  },
-  {
-   "id": "2529791",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Horsham",
-   "away": "Hemel Hempstead Town"
-  },
-  {
-   "id": "2529792",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Farnham Town",
-   "away": "Walton and Hersham"
   },
   {
    "id": "2529793",

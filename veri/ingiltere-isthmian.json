@@ -5062,6 +5062,83 @@
    "away": "Maldon and Tiptree",
    "hg": 2,
    "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Eastbourne Borough",
+   "away": "Lewes",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "St Albans City",
+   "away": "Cheshunt",
+   "hg": 4,
+   "ag": 4
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Aveley",
+   "away": "Stanway Rovers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Burgess Hill Town",
+   "away": "Whitehawk",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Whyteleafe",
+   "away": "Ramsgate",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Maldon and Tiptree",
+   "away": "Brentwood Town",
+   "hg": 0,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Carshalton Athletic",
+   "away": "Three Bridges",
+   "hg": 3,
+   "ag": 7
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Enfield Town",
+   "away": "Wingate and Finchley",
+   "hg": 4,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Dulwich Hamlet",
+   "away": "Leatherhead",
+   "hg": 3,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Welling United",
+   "away": "Cray Wanderers",
+   "hg": 3,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Chatham Town",
+   "away": "Dartford",
+   "hg": 1,
+   "ag": 1
   }
  ],
  "fikstur": [
@@ -5118,72 +5195,6 @@
    "t": "2027-01-26T19:45:00Z",
    "home": "Cray Wanderers",
    "away": "Maldon and Tiptree"
-  },
-  {
-   "id": "2542810",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Eastbourne Borough",
-   "away": "Lewes"
-  },
-  {
-   "id": "2542811",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "St Albans City",
-   "away": "Cheshunt"
-  },
-  {
-   "id": "2542812",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Aveley",
-   "away": "Stanway Rovers"
-  },
-  {
-   "id": "2542813",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Burgess Hill Town",
-   "away": "Whitehawk"
-  },
-  {
-   "id": "2542814",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Whyteleafe",
-   "away": "Ramsgate"
-  },
-  {
-   "id": "2542815",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Maldon and Tiptree",
-   "away": "Brentwood Town"
-  },
-  {
-   "id": "2542816",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Carshalton Athletic",
-   "away": "Three Bridges"
-  },
-  {
-   "id": "2542817",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Enfield Town",
-   "away": "Wingate and Finchley"
-  },
-  {
-   "id": "2542818",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Dulwich Hamlet",
-   "away": "Leatherhead"
-  },
-  {
-   "id": "2542819",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Welling United",
-   "away": "Cray Wanderers"
-  },
-  {
-   "id": "2542820",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Chatham Town",
-   "away": "Dartford"
   },
   {
    "id": "2542821",
@@ -5452,7 +5463,7 @@
  ],
  "tur": {
   "sezon": 2026,
-  "son": 24,
+  "son": 25,
   "acik": [
    9,
    11,
@@ -5460,9 +5471,9 @@
    18,
    20,
    22,
-   25,
    26,
-   27
+   27,
+   28
   ]
  }
 }

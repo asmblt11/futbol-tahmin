@@ -5881,6 +5881,55 @@
    "away": "Darlington",
    "hg": 2,
    "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Morecambe",
+   "away": "Hebburn Town",
+   "hg": 6,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Southport",
+   "away": "Chorley",
+   "hg": 0,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Bedford Town",
+   "away": "Brackley Town",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Spalding United",
+   "away": "Hereford",
+   "hg": 1,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Hednesford Town",
+   "away": "Macclesfield",
+   "hg": 2,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Merthyr Town",
+   "away": "Harborough Town",
+   "hg": 2,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Scarborough Athletic",
+   "away": "Chester",
+   "hg": 0,
+   "ag": 5
   }
  ],
  "fikstur": [
@@ -5901,78 +5950,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Southport",
    "away": "Hebburn Town"
-  },
-  {
-   "id": "2530342",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Morecambe",
-   "away": "Hebburn Town"
-  },
-  {
-   "id": "2530343",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Southport",
-   "away": "Chorley"
-  },
-  {
-   "id": "2530344",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Oxford City",
-   "away": "King's Lynn Town"
-  },
-  {
-   "id": "2530345",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "AFC Telford United",
-   "away": "Marine"
-  },
-  {
-   "id": "2530346",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Spennymoor Town",
-   "away": "Worksop Town"
-  },
-  {
-   "id": "2530347",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Bedford Town",
-   "away": "Brackley Town"
-  },
-  {
-   "id": "2530348",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Spalding United",
-   "away": "Hereford"
-  },
-  {
-   "id": "2530349",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Buxton",
-   "away": "Darlington"
-  },
-  {
-   "id": "2530350",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Hednesford Town",
-   "away": "Macclesfield"
-  },
-  {
-   "id": "2530351",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Merthyr Town",
-   "away": "Harborough Town"
-  },
-  {
-   "id": "2530352",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Scarborough Athletic",
-   "away": "Chester"
-  },
-  {
-   "id": "2530353",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "South Shields",
-   "away": "Radcliffe"
   },
   {
    "id": "2530354",

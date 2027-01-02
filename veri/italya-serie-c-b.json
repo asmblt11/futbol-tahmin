@@ -3858,15 +3858,16 @@
    "away": "Livorno",
    "hg": 2,
    "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Pineto",
+   "away": "Latina",
+   "hg": 2,
+   "ag": 0
   }
  ],
  "fikstur": [
-  {
-   "id": "2556573",
-   "t": "2027-01-02T16:30:00Z",
-   "home": "Pineto",
-   "away": "Latina"
-  },
   {
    "id": "2556568",
    "t": "2027-01-03T13:30:00Z",

@@ -5902,6 +5902,62 @@
    "away": "Eastleigh",
    "hg": 1,
    "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Sutton United",
+   "away": "Harrogate Town",
+   "hg": 2,
+   "ag": 3
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Woking",
+   "away": "Scunthorpe United",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "AFC Fylde",
+   "away": "Boreham Wood",
+   "hg": 3,
+   "ag": 2
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Halifax Town",
+   "away": "Southend United",
+   "hg": 1,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Tamworth",
+   "away": "Gateshead",
+   "hg": 5,
+   "ag": 3
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Worthing",
+   "away": "Kidderminster Harriers",
+   "hg": 2,
+   "ag": 0
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Boston United",
+   "away": "Eastleigh",
+   "hg": 1,
+   "ag": 1
+  },
+  {
+   "date": "2027-01-02",
+   "home": "Wealdstone",
+   "away": "Aldershot Town",
+   "hg": 4,
+   "ag": 0
   }
  ],
  "fikstur": [
@@ -5952,78 +6008,6 @@
    "t": "2027-01-19T19:45:00Z",
    "home": "Barrow",
    "away": "Boreham Wood"
-  },
-  {
-   "id": "2528459",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Carlisle United",
-   "away": "Solihull Moors"
-  },
-  {
-   "id": "2528460",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Forest Green Rovers",
-   "away": "Barrow"
-  },
-  {
-   "id": "2528461",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Sutton United",
-   "away": "Harrogate Town"
-  },
-  {
-   "id": "2528462",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Woking",
-   "away": "Scunthorpe United"
-  },
-  {
-   "id": "2528463",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "AFC Fylde",
-   "away": "Boreham Wood"
-  },
-  {
-   "id": "2528464",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Halifax Town",
-   "away": "Southend United"
-  },
-  {
-   "id": "2528465",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Altrincham",
-   "away": "Yeovil Town"
-  },
-  {
-   "id": "2528466",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Hornchurch",
-   "away": "Hartlepool United"
-  },
-  {
-   "id": "2528467",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Tamworth",
-   "away": "Gateshead"
-  },
-  {
-   "id": "2528468",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Worthing",
-   "away": "Kidderminster Harriers"
-  },
-  {
-   "id": "2528469",
-   "t": "2027-01-02T15:00:00Z",
-   "home": "Boston United",
-   "away": "Eastleigh"
-  },
-  {
-   "id": "2528470",
-   "t": "2027-01-02T13:00:00Z",
-   "home": "Wealdstone",
-   "away": "Aldershot Town"
   },
   {
    "id": "2528471",
@@ -6244,7 +6228,7 @@
  ],
  "tur": {
   "sezon": 2026,
-  "son": 25,
+  "son": 26,
   "acik": [
    12,
    14,
@@ -6254,7 +6238,8 @@
    24,
    26,
    27,
-   28
+   28,
+   29
   ]
  }
 }
