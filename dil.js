@@ -94,7 +94,6 @@ Günün|Today's|Cupón|Schedina|Tipp-
 kuponu|coupon|del día|del giorno|schein des Tages
 Sürpriz|Surprise|Cupón|Schedina|Über-
 kupon|coupon|sorpresa|sorpresa|raschungsschein
-Üçünün birden tutma olasılığı|Chance all three win|Probabilidad de acertar las tres|Probabilità di prenderle tutte e tre|Chance, dass alle drei treffen
 Kuponuma ekle|Add to my coupon|Añadir a mi cupón|Aggiungi alla mia schedina|Zu meinem Schein
 Günün maçları|Matches of the day|Partidos del día|Partite del giorno|Spiele des Tages
 Arama sonuçları (#)|Search results (#)|Resultados (#)|Risultati (#)|Suchergebnisse (#)

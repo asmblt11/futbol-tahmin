@@ -53,16 +53,16 @@
 
   function kuponKutusu() {
     const ic = kupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br>${saat(x.t)} · ${x.sec.ad}</div><b>${yz(x.sec.p)}</b></div>`).join('');
-    const p = kupon.reduce((a, x) => a * x.sec.p, 1), eklenir = kupon.some((x) => !basladi(x));
-    return `<div class="blok"><div class="akupon acilir"><h2>Günün<br>kuponu</h2><div>${kupon.length ? ic + `<div class="alt"><p>Üçünün birden tutma olasılığı <b>${yz(p)}</b></p>${eklenir ? '<button type="button" class="b" id="anaKupon">Kuponuma ekle</button>' : ''}</div>` : '<p>Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p>'}</div></div></div>`;
+    const eklenir = kupon.some((x) => !basladi(x));
+    return `<div class="blok"><div class="akupon acilir"><h2>Günün<br>kuponu</h2><div>${kupon.length ? ic + `<div class="alt">${eklenir ? '<button type="button" class="b" id="anaKupon">Kuponuma ekle</button>' : ''}</div>` : '<p>Bu gün için kupona girecek kadar güçlü 3 seçim yok.</p>'}</div></div></div>`;
   }
 
   const surKupon = T.surpriz?.kuponlar?.[gun] || [];
   function surprizKutusu() {
     if (!surKupon.length) return '';
-    const p = surKupon.reduce((a, x) => a * x.sur.p, 1), eklenir = surKupon.some((x) => !basladi(x));
+    const eklenir = surKupon.some((x) => !basladi(x));
     return `<div class="blok"><div class="akupon surpriz acilir"><h2>Sürpriz<br>kupon</h2><div>${surKupon.map((x) => `<div class="bacak"><div><strong>${esc(x.h)} – ${esc(x.a)}</strong><br><span>${saat(x.t)} · İY/MS ${x.sur.k}</span></div><b>${yz(x.sur.p)}</b></div>`).join('')}
-      <div class="alt"><p>Üçünün birden tutma olasılığı <b>%${(p * 100).toFixed(p < 0.01 ? 2 : 1)}</b></p>${eklenir ? '<button type="button" class="b" id="anaSur">Kuponuma ekle</button>' : ''}</div></div></div></div>`;
+      <div class="alt">${eklenir ? '<button type="button" class="b" id="anaSur">Kuponuma ekle</button>' : ''}</div></div></div></div>`;
   }
 
   function karneKutusu() {
