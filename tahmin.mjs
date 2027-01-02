@@ -20,7 +20,7 @@ const onceki = await oku('./veri/tahmin.js').then((x) => JSON.parse(x.slice(x.in
 const oncekiMac = new Map([...(onceki?.biten || []), ...(onceki?.maclar || [])].map((m) => [String(m.id), m]));
 const EKSIK = await oku('./veri/eksik.json').then(JSON.parse).catch(() => ({ mac: {} }));
 const karne = await oku('./veri/karne.json').then(JSON.parse).catch(() => ({ kayit: {}, kupon: {} }));
-if (karne.surKural !== 2) Object.assign(karne, { sur: {}, skupon: {}, surKural: 2 }); // sürpriz kuralı değişti: eski kayıtlar karışmasın
+if (karne.surKural !== 3) Object.assign(karne, { sur: {}, surKural: 3 }); // sürpriz kuralı değişti: eski kayıtlar karışmasın
 if (karne.skuponKural !== 4) Object.assign(karne, { skupon: {}, skuponKural: 4 });
 
 // Ayarlar Ağustos–Ekim 2026 maçlarında seçildi, Kasım–Aralık maçlarında sınandı
@@ -252,10 +252,9 @@ const yariModeli = (gun) => bir('yari' + gun, () => {
     };
   };
 });
-// sürpriz seçimi: İY/MS tablosunda olasılığı en yüksek sonuç
-const surBul = (M, taban, sira = [...M.keys()]) => { const i = sira.reduce((a, b) => (M[b] > M[a] ? b : a)); return { k: IYMS[i], p: yuv(M[i]), taban: yuv(taban[i]) }; };
-// Sürpriz Kupon yalnız ilk yarıyı önde kapatanın maçı kazanamadığı sonuçlardan seçer
+// sürpriz (kart ve kupon): ilk yarıyı önde kapatanın maçı kazanamadığı dört sonuçtan olasılığı en yüksek olan
 const TERS = ['1/0', '2/0', '2/1', '1/2'].map((k) => IYMS.indexOf(k));
+const surBul = (M, taban) => { const i = TERS.reduce((a, b) => (M[b] > M[a] ? b : a)); return { k: IYMS[i], p: yuv(M[i]), taban: yuv(taban[i]) }; };
 // yarılar ayrı Poisson; maç sonu toplamları maç tahminiyle (1-X-2) aynı olacak şekilde ölçeklenir
 function yariSonuc(t, mac) {
   const y = yariModeli(mac.gun)(mac.lig, site(mac.lig, mac.h), site(mac.lig, mac.a));
@@ -267,11 +266,11 @@ function yariSonuc(t, mac) {
   for (let c = 0; c < 3; c++) { const s = M[c] + M[3 + c] + M[6 + c]; for (let r = 0; r < 3; r++) M[r * 3 + c] *= s ? ms[c] / s : 0; }
   return {
     iy: [M[0] + M[1] + M[2], M[3] + M[4] + M[5], M[6] + M[7] + M[8]], iyms: M,
-    sur: surBul(M, y.taban), ters: surBul(M, y.taban, TERS), yarisiz: y.yarisiz, pay: [yuv(y.ev), yuv(y.dep)],
+    sur: surBul(M, y.taban), yarisiz: y.yarisiz, pay: [yuv(y.ev), yuv(y.dep)],
   };
 }
-// Sürpriz kupon: ilk yarı verisi olan (sonucu denetlenebilen) farklı maçlardan, 1/0, 2/0, 2/1, 1/2 arasında olasılığı en yüksek 3 seçim
-export const surprizSec = (maclar) => maclar.filter((m) => m.ters && !m.yarisiz).sort((a, b) => b.ters.p - a.ters.p).slice(0, 3);
+// Sürpriz kupon: ilk yarı verisi olan (sonucu denetlenebilen) farklı maçlardan, sürpriz olasılığı en yüksek 3 maç
+export const surprizSec = (maclar) => maclar.filter((m) => m.sur && !m.yarisiz).sort((a, b) => b.sur.p - a.sur.p).slice(0, 3);
 
 // ---------- maç kartındaki döküm: evinde / deplasmanda bu sezon ve son 5 maç ----------
 const dokum = (gun) => bir('dokum' + gun, () => {
@@ -380,7 +379,7 @@ for (const [lig, L] of Object.entries(window.BULTEN.ligler)) for (const e of L) 
   maclar.push({ id: e.id || `${lig}|${gun}|${h}`, lig, t: e.date, gun: trGun(zaman), h, a, hakem, piyasa: t.piyasa,
     ...olasilikAlanlari(t),
     fh, fa, sec: enGuvenli(t, gun, lig), ksec: kuponAdayi(t),
-    iy: y.iy.map((x) => yuv(x)), iyms: y.iyms.map((x) => yuv(x)), sur: y.sur, ters: y.ters, yarisiz: y.yarisiz, pay: y.pay,
+    iy: y.iy.map((x) => yuv(x)), iyms: y.iyms.map((x) => yuv(x)), sur: y.sur, yarisiz: y.yarisiz, pay: y.pay,
     an: { h: d(lig, h, 1), a: d(lig, a, 0) }, eksik: eksik && { h: eksik.h, a: eksik.a } });
 }
 maclar.sort((a, b) => a.t.localeCompare(b.t));
@@ -401,7 +400,7 @@ for (const m of maclar) { if (m.sur && !m.yarisiz) karne.sur[m.id] = { t: m.t, g
 for (const gun of [...new Set(maclar.map((m) => m.gun))]) {
   if (karne.skupon[gun]?.some((x) => +new Date(x.t) <= simdi)) continue;
   const k = surprizSec(maclar.filter((m) => m.gun === gun));
-  if (k.length === 3) karne.skupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sur: m.ters }));
+  if (k.length === 3) karne.skupon[gun] = k.map((m) => ({ id: m.id, t: m.t, lig: m.lig, h: m.h, a: m.a, sur: m.sur }));
   else delete karne.skupon[gun];
 }
 const sonuclandirSur = (x, id) => {
@@ -476,15 +475,14 @@ function ozet(secimler, kuponlar) {
   return { toplam: say(secimler), gruplar, kupon: { n: bitmis.length, tutan: bitmis.filter((k) => k.every((x) => x.tuttu)).length, bacak: say(bitmis.flat()) } };
 }
 // geçmiş sınama: son 60 gün, her maç yalnız ondan önceki verilerle
-const sinir = new Date(simdi - 60 * GUN).toISOString().slice(0, 10), gecmisSecim = [], gecmisAday = [], gecmisSur = [], gecmisTers = [];
+const sinir = new Date(simdi - 60 * GUN).toISOString().slice(0, 10), gecmisSecim = [], gecmisAday = [], gecmisSur = [];
 for (const m of ham) {
   if (m.gun < sinir || m.h.s == null) continue;
   const hakem = hakemKaydi.get(`${m.lig}|${m.gun}|${site(m.lig, m.h.ad)}`) || null;
   const t = tahminEt({ lig: m.lig, gun: m.gun, h: m.h.ad, a: m.a.ad, oran: m.oran, hakem });
   if (!t) continue;
   if (m.o?.iy) { const ys = yariSonuc(t, { lig: m.lig, gun: m.gun, h: m.h.ad, a: m.a.ad });
-    if (ys.sur && !ys.yarisiz) gecmisSur.push({ gun: trGun(m.t), sur: ys.sur, sec: ys.sur, yarisiz: false, tuttu: IYMS[iymsNo(m.o.iy, m.h.g, m.a.g)] === ys.sur.k });
-    if (!ys.yarisiz) gecmisTers.push({ gun: trGun(m.t), ters: ys.ters, yarisiz: false, tuttu: IYMS[iymsNo(m.o.iy, m.h.g, m.a.g)] === ys.ters.k }); }
+    if (ys.sur && !ys.yarisiz) gecmisSur.push({ gun: trGun(m.t), sur: ys.sur, sec: ys.sur, yarisiz: false, tuttu: IYMS[iymsNo(m.o.iy, m.h.g, m.a.g)] === ys.sur.k }); }
   const ks = kuponAdayi(t), kv = ks ? tuttu(ks.k, m) : null;
   if (kv != null) gecmisAday.push({ gun: trGun(m.t), sec: ks, ksec: ks, tuttu: kv });
   const sec = enGuvenli(t, m.gun, m.lig); if (!sec) continue;
@@ -501,7 +499,7 @@ const surOzet = (secim, kuponlar) => {
 };
 const surpriz = {
   kuponlar: Object.fromEntries(Object.entries(karne.skupon).filter(([g]) => g >= trGun(simdi - 7 * GUN))),
-  sinama: surOzet(gecmisSur, Object.values(Object.groupBy(gecmisTers, (x) => x.gun)).map(surprizSec).filter((k) => k.length === 3)),
+  sinama: surOzet(gecmisSur, Object.values(Object.groupBy(gecmisSur, (x) => x.gun)).map(surprizSec).filter((k) => k.length === 3)),
   canli: surOzet(Object.values(karne.sur).filter((x) => x.tuttu != null), Object.values(karne.skupon)),
 };
 await writeFile(new URL('./veri/karne.json', import.meta.url), JSON.stringify(karne));
@@ -513,4 +511,3 @@ await writeFile(new URL('./veri/tahmin.js', import.meta.url), `window.TAHMIN=${J
 console.log(`yaklaşan ${maclar.length} maç (${maclar.filter((m) => m.piyasa).length} oranlı), kupon günü ${Object.keys(kuponlar).length}`);
 console.log('geçmiş sınama:', JSON.stringify(cikti.karne.sinama));
 console.log('sürpriz sınama:', JSON.stringify(cikti.surpriz.sinama));
-console.log('ters sonuç tek tek:', gecmisTers.filter((x) => x.tuttu).length, '/', gecmisTers.length);
