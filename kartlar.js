@@ -83,11 +83,6 @@
       ${k.map((x) => `<div class="mk-bacak"><div><small>${saat(x)} · ${LIG[x.lig]}</small><b>${esc(x.h)} – ${esc(x.a)}${x.skor ? ` <em>${x.skor}</em>` : ''}</b></div><div class="mk-sag"><span class="mk-cip">İY/MS ${x.sur.k}</span><small>${yz(x.sur.p)} ${isaret(x)}</small></div></div>`).join('')}
       ${eklenebilir ? '<button class="b" id="mkSurEkle">Kuponuma ekle</button>' : ''}</div>`;
   }
-  const surKarne = () => {
-    const s = T.surpriz; if (!s) return '';
-    const blok = (ad, x) => (x.tek.n ? oranSatiri(ad, x.tek) : '');
-    return `<h4>Sürpriz İY/MS karnesi</h4>${blok('Canlı', s.canli)}${blok('Sınama', s.sinama)}`;
-  };
   const favori = (m) => { const p = [m.p1, m.pX, m.p2]; return p.indexOf(Math.max(...p)); };
   const sonucu = (m) => (m.sonuc.h > m.sonuc.a ? 0 : m.sonuc.h === m.sonuc.a ? 1 : 2);
   function gunOzeti(maclar) {
@@ -113,7 +108,6 @@
       ${c.toplam.n ? blok(c) + kupon(c) + c.son.map((x) => `<div class="mk-son"><span>${esc(x.h)} – ${esc(x.a)} <small>${x.skor}</small></span><span>${x.sec.ad} ${isaret(x)}</span></div>`).join('')
         : '<p class="mk-not">Henüz sonuçlanan tahmin yok. Maçlar bittikçe her gün dolacak.</p>'}
       <h4>Geçmiş sınama (son ${s.gun} gün)</h4>${blok(s)}${kupon(s)}
-      ${surKarne()}
       <p class="mk-not">Geçmiş sınama gerçek yayın kaydı değildir: aynı yöntem, her maç için yalnız o maçtan önceki verilerle sonradan çalıştırıldı.</p></details>`;
   }
 

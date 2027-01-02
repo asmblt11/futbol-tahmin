@@ -142,7 +142,6 @@ Bu gün kupon yayınlanmamıştı; aynı kuralla sonradan hesaplandı.|No coupon
 Sürpriz Kupon|Surprise coupon|Cupón sorpresa|Schedina sorpresa|Überraschungsschein
 Bu gün için 3 sürprizlik kupon yok.|No 3-match surprise coupon for this day.|No hay cupón sorpresa para este día.|Nessuna schedina sorpresa per questo giorno.|Für diesen Tag kein Überraschungsschein.
 Sürpriz İY/MS|Surprise HT/FT|Sorpresa 1T/Final|Sorpresa 1°T/Finale|Überraschung HZ/Endstand
-Sürpriz İY/MS karnesi|Surprise HT/FT record|Historial sorpresa 1T/Final|Storico sorpresa 1°T/Finale|Bilanz Überraschung HZ/Endstand
 Sürpriz İY/MS #/#|Surprise HT/FT #/#|Sorpresa 1T/Final #/#|Sorpresa 1°T/Finale #/#|Überraschung HZ/Endstand #/#
 İY/MS #/#|HT/FT #/#|1T/Final #/#|1°T/Fin. #/#|HZ/End #/#
 İY/MS|HT/FT|1T/Final|1°T/Finale|HZ/Endstand
@@ -219,7 +218,6 @@ Henüz sonuçlanan tahmin yok. Maçlar bittikçe her gün dolacak.|No settled pr
 Geçmiş sınama (son # gün)|Back-test (last # days)|Prueba histórica (últimos # días)|Test storico (ultimi # giorni)|Rücktest (letzte # Tage)
 Geçmiş sınama gerçek yayın kaydı değildir: aynı yöntem, her maç için yalnız o maçtan önceki verilerle sonradan çalıştırıldı.|The back-test is not a publication record: the same method was run afterwards using only earlier data for each match.|La prueba no es un registro de publicaciones: el mismo método se ejecutó después solo con datos previos.|Il test non è un registro di pubblicazioni: stesso metodo eseguito dopo con soli dati precedenti.|Der Rücktest ist kein Veröffentlichungsprotokoll: gleiche Methode, nachträglich nur mit früheren Daten.
 Canlı|Live|En vivo|Live|Live
-Sınama|Back-test|Prueba|Test|Rücktest
 canlı|live|en vivo|live|live
 geçmiş sınama|back-test|prueba histórica|test storico|Rücktest
 kuponun|coupons:|cupones:|schedine:|Scheine:
